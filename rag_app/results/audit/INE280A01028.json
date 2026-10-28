@@ -1,0 +1,565 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Titan Company Ltd.",
+  "isin": "INE280A01028",
+  "nse_symbol": "TITAN",
+  "sector": "Consumer Durables"
+ },
+ "risk": {
+  "company_id": "INE280A01028",
+  "n_claims": 8,
+  "mean_vagueness": 0.4552375,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.25,
+  "cross_year_flags": 2,
+  "risk": 0.3074045833333333,
+  "components": {
+   "vagueness": 0.4552375,
+   "contradicted": 0.0,
+   "unverifiable": 0.25,
+   "cross_year": 0.6666666666666666
+  }
+ },
+ "cross_year_flags": [
+  {
+   "flag": "baseline_value_changed",
+   "metric": "scope1_emissions",
+   "fiscal_year": "2022-23",
+   "reported_in": [
+    "2022-23",
+    "2023-24"
+   ],
+   "before": 3686.73,
+   "after": 3068.0,
+   "relative_change": -0.16782623083328585
+  },
+  {
+   "flag": "baseline_value_changed",
+   "metric": "scope2_emissions",
+   "fiscal_year": "2022-23",
+   "reported_in": [
+    "2022-23",
+    "2023-24"
+   ],
+   "before": 18792.5,
+   "after": 24957.0,
+   "relative_change": 0.32802979912199026
+  }
+ ],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "Investment in Solar and wind power projects and feeding into manufacturing plants to reduce grid energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-54953b57f646:c168:81e15722a9",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-54953b57f646",
+    "page": 27,
+    "vagueness_score": 0.5566,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.8,
+   "rationale": [
+    "The claim gives no number, scope, or date (no investment amount, no specific plants, no timeframe), so it is too unspecific to check.",
+    "The report records solar and wind energy consumption of 177.68 lakh units in FY 2022-23 versus 147.56 lakh units in FY 2021-22, and grid electricity consumption of 314.71 lakh units versus 260.66 lakh units.",
+    "The report describes implementation of solar and wind energy but contains no investment figure and no statement tying the projects to specific manufacturing plants or a reduction in grid energy."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p26:c164",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-54953b57f646\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 219\n\nSurrounding Context: PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators 02-100101-229230-396 CORPORATEOVERVIEWSTATUTORYREPORTSFINANCIALSTATEMENTS 1. 1. Details of total energy consumption (in lakh units) and energy intensity, in the following format: Parameter FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Total electricity consumption (A) (Grid) 314.71 260.66 Total fuel consumption (B) (Energy created from Fuel) 12.35 12.90 Energy consumption through other sources (C) (Solar and Wind) 177.68 147.56 Total energy consumption (A+B+C) 504.74 421.12 Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees) 1,308.00 1,533.80 Energy intensity (optional) – the relevant metric may be selected by the entity - - Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency? No 2. 2.\n\nStructured Table Relationships:\n- Total electricity consumption (A) (Grid) | FY 2022-23 (Current Financial Year): 314.71\n- Total electricity consumption (A) (Grid) | FY 2021-22 (Previous Financial Year): 260.66\n- Total fuel consumption (B) (Energy created from Fuel) | FY 2022-23 (Current Financial Year): 12.35\n- Total fuel consumption (B) (Energy created from Fuel) | FY 2021-22 (Previous Financial Year): 12.90\n- Energy consumption through other sources (C) (Solar and Wind) | FY 2022-23 (Current Financial Year): 177.68\n- Energy consumption through other sources (C) (Solar and Wind) | FY 2021-22 (Previous Financial Year): 147.56\n- Total energy consumption (A+B+C) | FY 2022-23 (Current Financial Year): 504.74\n- Total energy consumption (A+B+C) | FY 2021-22 (Previous Financial Year): 421.12\n- Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees) | FY 2022-23 (Current Financial Year): 1,308.00\n- Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees) | FY 2021-22 (Previous Financial Year): 1,533.80\n\nKey Values:\n- FY 2022-23 (Current Financial Year): 314.71 (Total electricity consumption (A) (Grid))\n- FY 2021-22 (Previous Financial Year): 260.66 (Total electricity consumption (A) (Grid))\n- FY 2022-23 (Current Financial Year): 12.35 (Total fuel consumption (B) (Energy created from Fuel))\n- FY 2021-22 (",
+     "url_or_citation": "BRSR_2022-23-54953b57f646 page 26",
+     "date": "2022-23",
+     "score": 0.19178111851215363,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 219",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p31:c192",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-54953b57f646\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > Parameter FY 2022-23 FY 2021-22\n\nImportant Metrics:\n- 1: No Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) 1.\n- 1: 1.\n- 2022, 23, 177.68, 14,392, 2: Reduction of energy Implementation of energy such as Solar and Wind (During FY 2022-23 177.68 lakh units of renewable energy used thereby reducing carbon emission of 14,392 tCo2 always) Positive 2.\n- 2: 2.\n- 2022, 23,, 217, 1,598: (During FY 2022-23, 217 lakh litres of water were saved and recycled water quantity was 1,598 kilolitres.) During the year several groundwater recharge pits were created as well as sumps/ cisterns were constructed to store rainwater.\n- 3: Positive 3.\n- 3: 3.\n- 2022, 23: (During FY 2022-23 significant efforts were made to recycle the plastics used in packaging and trial are ongoing.) Outcome of the initiative Positive\n\nClimate Quantities:\n- 14,392 tCo2\n- 1,598 kilolitres\n\nSource Text:\nemissions/effluent discharge/waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format:\nSr. No\n\nInitiative undertaken\n\nDetails of the initiative (Web-link, if any, may be provided along-with summary)\n\n1. 1. Reduction of energy Implementation of energy such as Solar and Wind (During FY 2022-23 177.68 lakh units of renewable energy used thereby reducing carbon emission of 14,392 tCo2 always) Positive\n2. 2. Reduction of fresh water Implementation of several water-saving initiatives including recycling efforts. (During FY 2022-23, 217 lakh litres of water were saved and recycled water quantity was 1,598 kilolitres.) During the year several groundwater recharge pits were created as well as sumps/ cisterns were constructed to store rainwater. Positive\n3. 3. Reduction of plastic in packaging\n\nImplementation of recycling efforts. (During FY 2022-23 significant efforts were made to recycle the plastics used in packaging and trial are ongoing.)\n\nOutcome of the initiative\n\nPositive",
+     "url_or_citation": "BRSR_2022-23-54953b57f646 page 31",
+     "date": "2022-23",
+     "score": 0.15398816764354706,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter FY 2022-23 FY 2021-22",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company's administration department has initiated use of electric cars as taxis for domestic local travel to prevent use of diesel-powered cars.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-54953b57f646:c168:e4cc71bd83",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-54953b57f646",
+    "page": 27,
+    "vagueness_score": 0.661,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 22 of the BRSR report describes stakeholder consultation processes, ISO 14000 Environmental standards certification, and CSR programmes implemented through NGOs.",
+    "Page 29 of the BRSR report reports total energy consumed from renewable sources of 177.68 for FY 2022-23 and 147.56 for FY 2021-22.",
+    "Page 6 of the BRSR report describes a grievance redressal mechanism and customer complaints filed during the year.",
+    "The provided evidence covers pages 6, 22, and 29 but does not include page 27 of the report, and none of the provided excerpts mention electric cars, taxis, the administration department, or diesel-powered cars."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p22:c134",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-54953b57f646\n\nPage: 22\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > Business Responsibility & Sustainability Report 215\n\nImportant Metrics:\n- 1: Leadership Indicators 1.\n- 1: 1.\n- 14000: The Company's operations are certified to ISO 14000 Environmental standards.\n- 2: 2.\n\nSource Text:\nwellbeing including Capacity Building and local area development in order to improve the livelihoods of the communities.\n\nLeadership Indicators\n1. 1. Provide the processes for consultation between stakeholders and the Board on economic, environmental, and social topics or if consultation is delegated, how is feedback from such consultations provided to the Board. The Company's operations are certified to ISO 14000 Environmental standards. Stakeholder consultations, internal and external, are part of the requirements of the standards, besides adherence to local regulatory requirements such as Pollution Control Board norms. The Company has a full-fledged CSR team as part of the corporate sustainability function. This team identifies social projects and programmes in line with the CSR Policy and are implemented through reputed NGOs. The CSR programmes, partner's locations and impact of the projects are updated to the Board for their approval through the CSR Committee of the Board.\n2. 2.",
+     "url_or_citation": "BRSR_2022-23-54953b57f646 page 22",
+     "date": "2022-23",
+     "score": 0.01975429430603981,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > Business Responsibility & Sustainability Report 215",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p29:c182",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-54953b57f646\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Location of operations/offices Type operations of Whether the conditions of environmental\n\nSurrounding Context: 1. 10. 2. 11. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year: Name and brief details of project EIA Notification No.\n\nStructured Table Relationships:\n- Energy consumption through other sources (C) | FY 2022-23 (Current Financial Year) - -: 177.68\n- Energy consumption through other sources (C) | FY 2021-22 (Previous Financial Year) - -: 147.56\n- Total energy consumed from renewable sources (A+B+C) | FY 2022-23 (Current Financial Year) - -: 177.68\n- Total energy consumed from renewable sources (A+B+C) | FY 2021-22 (Previous Financial Year) - -: 147.56\n- Total electricity consumption (D) | FY 2022-23 (Current Financial Year) - -: 314.71\n- Total electricity consumption (D) | FY 2021-22 (Previous Financial Year) - -: 260.66\n- Total fuel consumption (E) | FY 2022-23 (Current Financial Year) - -: 12.35\n- Total fuel consumption (E) | FY 2021-22 (Previous Financial Year) - -: 12.90\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2022-23 (Current Financial Year) - -: 327.06\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2021-22 (Previous Financial Year) - -: 273.56\n\nKey Values:\n- FY 2022-23 (Current Financial Year) - -: 177.68 (Energy consumption through other sources (C))\n- FY 2021-22 (Previous Financial Year) - -: 147.56 (Energy consumption through other sources (C))\n- FY 2022-23 (Current Financial Year) - -: 177.68 (Total energy consumed from renewable sources (A+B+C))\n- FY 2021-22 (Previous Financial Year) - -: 147.56 (Total energy consumed from renewable sources (A+B+C))\n- FY 2022-23 (Current Financial Year) - -: 314.71 (Total electricity consumption (D))\n- FY 2021-22 (Previous Financial Year) - -: 260.66 (Total electricity consumption (D))\n- FY 2022-23 (Current Financial Year) - -: 12.35 (Total fuel consumption (E))\n- FY 2021-22 (Previous Financial Year) - -: 12.90 (Total fuel consumption (E))\n- FY 2022-23 (Current Financial Year) - -: 327.06 (Total energy consumed from non-renewable sources (D+E+F))\n- FY 2021-22 (Previous Financial Year) - -: 273.56 (Total energy consumed from non-renewable sources (D+E+F))\n\nOriginal Table:\n| Parameter From renewable sources Total electricity consumption (A) | FY 2022-23 (Curr",
+     "url_or_citation": "BRSR_2022-23-54953b57f646 page 29",
+     "date": "2022-23",
+     "score": 0.014138203114271164,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Location of operations/offices Type operations of Whether the conditions of environmental",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p6:c30",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-54953b57f646\n\nPage: 6\n\nSection: BRSR Section A — General Disclosures > Business Responsibility & Sustainability Report 199\n\nSurrounding Context: FY 2022-23 Current Financial Year FY 2021-22 Previous Financial Year Grievance Redressal Mechanism in Place (Yes/No) (If Yes, then provide web-link for grievance redress policy) Stakeholder group from whom complaint is received 02-100101-229230-396 CORPORATEOVERVIEWSTATUTORYREPORTSFINANCIALSTATEMENTS Remarks Number of complaints pending resolution at close of the year Remarks Number of complaints filed during the year Number of complaints pending resolution at close of the year Number of complaints filed during the year The Company is currently in the process of evaluating the pending complaints, appropriate action will be taken as per the Company's resolution time period. 71,919 1,153 47,209 982 Customers 24. Overview of the entity's material responsible business conduct issues Please indicate material responsible business conduct and sustainability issues pertaining to environmental and social matters that present a risk or an opportunity to your business, rationale for identifying the same, approach to adapt or mitigate the risk along-with its financial implications, as per the following format. Financial implications of the risk or opportunity (Indicate positive or negative imp\n\nStructured Table Relationships:\n- Customers Yes. https://www. titan.co.in/help-and- contactus. | FY 2022-23 Current Financial Year Number of complaints filed during the year: 71,919\n- Customers Yes. https://www. titan.co.in/help-and- contactus. | Number of complaints pending resolution at close of the year: 1,153\n- Customers Yes. https://www. titan.co.in/help-and- contactus. | FY 2021-22 Previous Financial Year Number of complaints filed during the year: 47,209 982 The Company is currently in the process of evaluating the pending complaints, appropriate action will be taken as per the Company's resolution time period.\n\nKey Values:\n- FY 2022-23 Current Financial Year Number of complaints filed during the year: 71,919 (Customers Yes. https://www. titan.co.in/help-and- contactus.)\n- Number of complaints pending resolution at close of the year: 1,153 (Customers Yes. https://www. titan.co.in/help-and- contactus.)\n- FY 2021-22 Previous Financial Year Number of complaints filed during the year: 47,209 982 The Company is currently in the process of evaluating the pending complaints, appropriate actio",
+     "url_or_citation": "BRSR_2022-23-54953b57f646 page 6",
+     "date": "2022-23",
+     "score": 0.013528979383409023,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Business Responsibility & Sustainability Report 199",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "177.68 lakh units of renewable energy used",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 177.68,
+    "unit": "lakh units",
+    "claim_id": "BRSR_2022-23-54953b57f646:c192:3a8b4b4197",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-54953b57f646",
+    "page": 31,
+    "vagueness_score": 0.0631,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The FY 2022-23 energy table is expressed in lakh units and lists energy consumption through other sources (Solar and Wind) at 177.68 for the current financial year (\"Details of total energy consumption (in lakh units)... Energy consumption through other sources (C) (Solar and Wind) 177.68 147.56\"). [report:BRSR_2022-23-54953b57f646:p26:c159]",
+    "Total energy consumed from renewable sources (A+B+C) for FY 2022-23 is reported as 177.68 (\"Total energy consumed from renewable sources (A+B+C) 177.68 147.56\"). [report:BRSR_2022-23-54953b57f646:p29:c179]",
+    "The report text states that during FY 2022-23, 177.68 units of renewable energy was used in the manufacturing plants (\"(During FY 2022-23, 177.68 units of renewable energy was used in the manufacturing plants.)\"). [report:BRSR_2022-23-54953b57f646:p27:c168]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p26:c159",
+     "text": "Details of total energy consumption (in lakh units) and energy intensity, in the following format: Parameter FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Total electricity consumption (A) (Grid) 314.71 260.66 Total fuel consumption (B) (Energy created from Fuel) 12.35 12.90 Energy consumption through other sources (C) (Solar and Wind) 177.68 147.56"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p29:c179",
+     "text": "Total energy consumed from renewable sources (A+B+C) 177.68 147.56"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p27:c168",
+     "text": "(During FY 2022-23, 177.68 units of renewable energy was used in the manufacturing plants.)"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p27:c168",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-54953b57f646\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:\n\nImportant Metrics:\n- 7: No 7.\n- 1: Some of the initiatives taken to reduce Green House Gas emission are given below: 1.\n- 1: 1.\n- 2022, 23,, 177.68 units, 2: (During FY 2022-23, 177.68 units of renewable energy was used in the manufacturing plants.) 2.\n- 2: 2.\n- 3: 3.\n\nSource Text:\nIndicate if any independent assessment/evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. No\n7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details. Some of the initiatives taken to reduce Green House Gas emission are given below:\n\n1. 1. Investment in Solar and wind power projects and feeding into manufacturing plants to reduce grid energy. (During FY 2022-23, 177.68 units of renewable energy was used in the manufacturing plants.)\n2. 2. The Company's administration department has initiated use of electric cars as taxis for domestic local travel to prevent use of diesel-powered cars.\n3. 3. The manufacturing plants have eliminated use of trichloroethylene and replaced the same with alkaline solution in cleaning operations.",
+     "url_or_citation": "BRSR_2022-23-54953b57f646 page 27",
+     "date": "2022-23",
+     "score": 0.985912024974823,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p26:c159",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-54953b57f646\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 219\n\nImportant Metrics:\n- 02, 100101, 229230, 396, 1: make efforts to protect and restore the environment Essential Indicators 02-100101-229230-396 CORPORATEOVERVIEWSTATUTORYREPORTSFINANCIALSTATEMENTS 1.\n- 1: 1.\n- 2022, 23, 2021, 22, 314.71, 260.66, 12.35, 12.90, 177.68, 147.56, 504.74, 421.12, 1,308.00, 1,533.80: Details of total energy consumption (in lakh units) and energy intensity, in the following format: Parameter FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Total electricity consumption (A) (Grid) 314.71 260.66 Total fuel consumption (B) (Energy created from Fuel) 12.35 12.90 Energy consumption through other sources (C) (Solar and Wind) 177.68 147.56 Total energy consumption (A+B+C) 504.74 421.12 Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees) 1,308.00 1,533.80 Energy intensity (optional) – the relevant metric may be selected by the entity - - Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency?\n- 2: No 2.\n- 2: 2.\n\nSource Text:\nmake efforts to protect and restore the environment Essential Indicators\n\n02-100101-229230-396 CORPORATEOVERVIEWSTATUTORYREPORTSFINANCIALSTATEMENTS\n1. 1. Details of total energy consumption (in lakh units) and energy intensity, in the following format: Parameter FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Total electricity consumption (A) (Grid) 314.71 260.66 Total fuel consumption (B) (Energy created from Fuel) 12.35 12.90 Energy consumption through other sources (C) (Solar and Wind) 177.68 147.56 Total energy consumption (A+B+C) 504.74 421.12 Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees) 1,308.00 1,533.80 Energy intensity (optional) – the relevant metric may be selected by the entity - - Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. No\n2. 2.",
+     "url_or_citation": "BRSR_2022-23-54953b57f646 page 26",
+     "date": "2022-23",
+     "score": 0.8594946265220642,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 219",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p29:c179",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-54953b57f646\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Location of operations/offices Type operations of Whether the conditions of environmental\n\nImportant Metrics:\n- 2022, 23, 2021, 22, 177.68, 147.56, 177.68, 147.56, 314.71, 260.66, 12.35, 12.90, 327.06, 273.56: renewable and non-renewable sources, in the following format: Parameter FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) From renewable sources Total electricity consumption (A) - Total fuel consumption (B) - Energy consumption through other sources (C) 177.68 147.56 Total energy consumed from renewable sources (A+B+C) 177.68 147.56 From non-renewable sources Total electricity consumption (D) 314.71 260.66 Total fuel consumption (E) 12.35 12.90 Energy consumption through other sources (F) - Total energy consumed from non-renewable sources (D+E+F) 327.06 273.56 Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency?\n\nSource Text:\nrenewable and non-renewable sources, in the following format:\n\nParameter FY 2022-23 (Current Financial Year)\n\nFY 2021-22 (Previous Financial Year)\nFrom renewable sources Total electricity consumption (A) - Total fuel consumption (B) - Energy consumption through other sources (C) 177.68 147.56 Total energy consumed from renewable sources (A+B+C) 177.68 147.56 From non-renewable sources Total electricity consumption (D) 314.71 260.66 Total fuel consumption (E) 12.35 12.90 Energy consumption through other sources (F) - Total energy consumed from non-renewable sources (D+E+F) 327.06 273.56\n\nNote: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. No",
+     "url_or_citation": "BRSR_2022-23-54953b57f646 page 29",
+     "date": "2022-23",
+     "score": 0.7516547441482544,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Location of operations/offices Type operations of Whether the conditions of environmental",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "reducing carbon emission of 14,392 tCo2",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 14392.0,
+    "unit": "tCo2",
+    "claim_id": "BRSR_2022-23-54953b57f646:c192:2d6a135b4e",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-54953b57f646",
+    "page": 31,
+    "vagueness_score": 0.0743,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.85,
+   "rationale": [
+    "Page 31 reports total Scope 3 emissions of 80,573.60 metric tonnes of CO2 equivalent for FY 2022-23 and 70,328.24 for FY 2021-22.",
+    "Page 27 reports total Scope 1 emissions of 3,686.73 metric tonnes of CO2 equivalent for FY 2022-23 and 4,337.33 for FY 2021-22.",
+    "Page 27 reports total Scope 2 emissions of 18,792.50 metric tonnes of CO2 equivalent for FY 2022-23 and 22,105.82 for FY 2021-22.",
+    "None of the reported Scope 1, Scope 2, or Scope 3 emission figures for either year equals 14,392 tCo2, and the claim provides no baseline year, comparison year, or emissions scope to map it to any reported figure."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p31:c190",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-54953b57f646\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > Parameter FY 2022-23 FY 2021-22\n\nImportant Metrics:\n- 1: No 1.\n- 4: 4.\n- 3, 2022, 23, 2021, 22, 3, N2, 80,573.60, 70,328.24, 3, 2.09, 2.57, 3: Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 80,573.60 70,328.24 Total Scope 3 emissions per rupee of turnover tCO2/crore 2.09 2.57 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity - - - Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency?\n- 2: -No 2.\n- 5: 5.\n\nClimate Quantities:\n- Scopes: 3\n\nSource Text:\nIndicate if any independent assessment/evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. No\n1. 4. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 80,573.60 70,328.24 Total Scope 3 emissions per rupee of turnover tCO2/crore 2.09 2.57 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity - - - Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. -No\n2. 5.",
+     "url_or_citation": "BRSR_2022-23-54953b57f646 page 31",
+     "date": "2022-23",
+     "score": 0.017225518822669983,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter FY 2022-23 FY 2021-22",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-54953b57f646:p27:c170",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-54953b57f646\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:\n\nSurrounding Context: 5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format: FY 2021-22 (Previous Parameter Please specify unit FY 2022-23 (Current Financial Year) Financial Year) NOx µg/m³ 133.15 132.90 SOx µg/m³ 70.05 71.70 Particulate matter (PM2.5) µg/m³ 402.78 389.13 Particulate matter (PM10) µg/m³ 183.80 179.7 Persistent organic pollutants (POP) ppm 0 0 Volatile organic compounds (VOC) ppm 0 0 Hazardous air pollutants (HAP) mg/m3 1.15 1.15 Others – please specify Carbon Monoxides (as CO) mg/m³ 1.15 1.15 Ozone (as O3) µg/m³ 24.93 26.84 Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency? No 6. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) 1. Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 3,686.73 4,337.33 2.\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | FY 2022-23 (Current Financial Year): 3,686.73\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | FY 2021-22 (Previous Financial Year): 4,337.33\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | FY 2022-23 (Current Financial Year): 18,792.50\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | FY 2021-22 (Previous Financial Year): 22,105.82\n- Total Scope 1 and Scope 2 emissions per rupee of turnover tCO2 per ` crore | FY 2022-23 (Current Financial Year): 0.58\n- Total Scope 1 and Scope 2 emissions per rupee of turnover tCO2 per ` crore | FY 2021-22 (Previous Financial Year): 0.97\n- Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity tCO2/Employee | FY 2022-23 (Current Financial Year): 2.52\n- Total ",
+     "url_or_citation": "BRSR_2022-23-54953b57f646 page 27",
+     "date": "2022-23",
+     "score": 0.017017632722854614,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Titan Company has also invested significantly in renewable energy and continues to foster a greener environment for the future.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-8d184771bab0:c51:376ca5905a",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-8d184771bab0",
+    "page": 11,
+    "vagueness_score": 0.6075,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The page 11 director statement says the Company is committed to integrating Environmental, Social and Governance principles into its business strategy and that the CSR committee was reconstituted as the CSR and Sustainability Committee to assist in developing ESG centric goals and targets.",
+    "Page 40 reports that 15,881 square feet, around 1,600 native trees and mostly fruit bearings trees have been planted to attract birds and increase biodiversity.",
+    "The SBTi Target Dashboard snapshot does not list the company under its own name or ISIN INE280A01028."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-8d184771bab0:p40:c230",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-8d184771bab0\n\nPage: 40\n\nSection: BRSR Section C — Principle 6: Environment > CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS\n\nImportant Metrics:\n- 15,881, 1,600: 15,881 square feet, around 1,600 native trees and mostly fruit bearings trees have been planted.\n- 4: Positive 4.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nGraph or Trend Interpretation From Text:\n- This is to attract birds and increase biodiversity.\n\nSource Text:\n15,881 square feet, around 1,600 native trees and mostly fruit bearings trees have been planted. This is to attract birds and increase biodiversity.\nPositive\n4. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link. To strengthen the process and delivery of BCP, the Company is implementing the \"Manage Continuity Process\" under the COBIT framework. Having a wide vendor network within and outside India for cases and movements, assembly units at various locations, multiple Karigar parks, second case plant at Coimbatore, regional sourcing hubs, multiple lens labs etc. are some examples of emergency readiness to ensuring business continuity. A detailed exercise on Business Continuity plan (BCP) has been worked out with the help of an external consultant. TITAN Company has built an enterprise Disaster Recovery Site (DRS) for all business, critical applications in a distant location falling under a different seismic zone.",
+     "url_or_citation": "BRSR_2023-24-8d184771bab0 page 40",
+     "date": "2023-24",
+     "score": 0.6835601925849915,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-8d184771bab0:p11:c49",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-8d184771bab0\n\nPage: 11\n\nSection: BRSR Section B — Management and Process Disclosures > TITAN COMPANY LIMITED\n\nImportant Metrics:\n- 1: leadership and oversight 1.\n- 7: 7.\n\nSource Text:\nleadership and oversight\n1. 7. Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure) The Company is committed to integrating Environmental, Social and Governance (ESG) principles into its business strategy which is central to improving the quality of life of the stakeholders it serves. The Company has taken measures to inculcate beneficial and fair business practices to the labour, human capital and to the community at large. It provides employees and workers with working conditions that are clean, healthy and safe. During the reporting period, our CSR committee was reconstituted as CSR and Sustainability Committee, which would assist in developing ESG centric goals and targets.",
+     "url_or_citation": "BRSR_2023-24-8d184771bab0 page 11",
+     "date": "2023-24",
+     "score": 0.6553719639778137,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > TITAN COMPANY LIMITED",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE280A01028",
+     "source_type": "registry",
+     "company_id": "INE280A01028",
+     "text": "The listed company (ISIN INE280A01028) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Investment in solar and wind power projects and feeding into our manufacturing plants to reduce grid energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-8d184771bab0:c207:88c498831a",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-8d184771bab0",
+    "page": 36,
+    "vagueness_score": 0.5725,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.75,
+   "rationale": [
+    "The report says Titan \"invested significantly in renewable energy\" and sourced \"1.72 crore units of renewable energy for our manufacturing plants and offices\" during the reporting period.",
+    "The report describes the energy only as \"renewable energy\" and does not specify solar and wind power projects.",
+    "The report does not state that the energy was fed into plants to reduce grid energy; it says the units were sourced for manufacturing plants and offices."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-8d184771bab0:p11:c51",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-8d184771bab0\n\nPage: 11\n\nSection: BRSR Section B — Management and Process Disclosures > TITAN COMPANY LIMITED\n\nImportant Metrics:\n- 1.72 cr: During the reporting period, we had sourced 1.72 crore units of renewable energy for our manufacturing plants and offices.\n\nSource Text:\nhas influenced the vendor partners also to emulate the same, thereby improving the working conditions and health & safety of the Karigar community.\nTitan Company has also invested significantly in renewable energy and continues to foster a greener environment for the future. During the reporting period, we had sourced 1.72 crore units of renewable energy for our manufacturing plants and offices. The Company has also identified Water as a key focus area and has taken up projects of scale both within and outside the fence. Waste management especially plastics will be a key focus area from this year. On the Governance side, Titan has a very strong and versatile Board which has won many accolades in the recent past. It also has a strong programme around ethical conduct that has been crafted on the lines of the Tata Code of Conduct (TCOC) and has an independent oversight by the Board of Ethics Committee.",
+     "url_or_citation": "BRSR_2023-24-8d184771bab0 page 11",
+     "date": "2023-24",
+     "score": 0.1892271637916565,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > TITAN COMPANY LIMITED",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company's admin department has initiated use of electric cars as taxis for domestic local travel and prevent the use of diesel-powered cars.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-8d184771bab0:c207:c6acc8af67",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-8d184771bab0",
+    "page": 36,
+    "vagueness_score": 0.6287,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim is tied to page 36, but none of the provided report evidence is from page 36; the available excerpts are from pages 11, 38, and 40 only.",
+    "Page 40 mentions electric vehicles only within the Scope 3 emissions discussion, quoting \"usage of more Electric vehicles for employee commute, shared logistics for ensuring full truck shipments,\" with no mention of the admin department, taxis, domestic local travel, or preventing diesel cars. [report:BRSR_2023-24-8d184771bab0:p40:c228]",
+    "No provided evidence confirms that the admin department initiated electric cars as taxis for domestic local travel or prevented the use of diesel-powered cars."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-8d184771bab0:p40:c228",
+     "text": "usage of more Electric vehicles for employee commute, shared logistics for ensuring full truck shipments"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-8d184771bab0:p40:c228",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-8d184771bab0\n\nPage: 40\n\nSection: BRSR Section C — Principle 6: Environment > CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS\n\nImportant Metrics:\n- 1: 1.\n- 2: 2.\n- 3, 2023, 24, 2022, 23, 3, N2, 3, 3: Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit Financial Year 2023-24 (Current Financial Year Financial Year 2022-23 (Previous Financial Year) Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent While there is no formal mechanism to track this, the Company has been taking several initiatives such as usage of more Electric vehicles for employee commute, shared logistics for ensuring full truck shipments in this regard Total Scope 3 emissions per rupee of turnover tCo2/crore Total Scope 3 emission intensity (optional) - the relevant metric may be selected by the entity - Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n- 2: - No 2.\n- 3: 3.\n\nClimate Quantities:\n- Scopes: 3\n\nSource Text:\n1. 2. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit Financial Year 2023-24 (Current Financial Year Financial Year 2022-23 (Previous Financial Year) Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent While there is no formal mechanism to track this, the Company has been taking several initiatives such as usage of more Electric vehicles for employee commute, shared logistics for ensuring full truck shipments in this regard Total Scope 3 emissions per rupee of turnover tCo2/crore Total Scope 3 emission intensity (optional) - the relevant metric may be selected by the entity - Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. - No\n2. 3.",
+     "url_or_citation": "BRSR_2023-24-8d184771bab0 page 40",
+     "date": "2023-24",
+     "score": 0.08294252306222916,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company encourages its employees to buy electric cars with a subsidy of ` 1 lakh to eligible employees.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-8d184771bab0:c208:0aba957e52",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-8d184771bab0",
+    "page": 36,
+    "vagueness_score": 0.4782,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.92,
+   "rationale": [
+    "Page 36's GHG initiative describes the admin department using electric cars as taxis for domestic local travel to prevent diesel-powered car use.",
+    "Page 40 mentions usage of more electric vehicles for employee commute in the Scope 3 emissions discussion and states there is no formal mechanism to track these emissions.",
+    "The provided evidence contains no figure of `1 lakh or any employee electric-car purchase subsidy."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-8d184771bab0:p36:c207",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-8d184771bab0\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS\n\nImportant Metrics:\n- 2023, 24: Yes, KPMG Assurance and Consulting Services LLP (for Financial Year 2023-24).\n- 2022, 23, 2023, 24: **Comparatives for Financial Year 2022-23 have been restated due to the re-computation of BRSR attributes on the basis of the approach and methodology adopted for the disclosures of Financial Year 2023-24.\n- 2: 2.\n- 8: 8.\n- 1: Some of the initiatives taken to reduce GHG emission are given below: 1.\n- 2023, 24, 172.05: During Financial Year 2023-24 around 172.05 lakh units of renewable energy was used in our manufacturing plants and offices.\n- 3: 3.\n\nSource Text:\nmay be selected by the entity - - - Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n(Y/N) If yes, name of the external agency. Yes, KPMG Assurance and Consulting Services LLP (for Financial Year 2023-24). **Comparatives for Financial Year 2022-23 have been restated due to the re-computation of BRSR attributes on the basis of the approach and methodology adopted for the disclosures of Financial Year 2023-24.\n2. 8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details. Some of the initiatives taken to reduce GHG emission are given below: 1. Investment in solar and wind power projects and feeding into our manufacturing plants to reduce grid energy. During Financial Year 2023-24 around 172.05 lakh units of renewable energy was used in our manufacturing plants and offices. 2. The Company's admin department has initiated use of electric cars as taxis for domestic local travel and prevent the use of diesel-powered cars. 3.",
+     "url_or_citation": "BRSR_2023-24-8d184771bab0 page 36",
+     "date": "2023-24",
+     "score": 0.03159887343645096,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-8d184771bab0:p40:c235",
+     "source_type": "report",
+     "company_id": "INE280A01028",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-8d184771bab0\n\nPage: 40\n\nSection: BRSR Section C — Principle 6: Environment > CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit Financial Year 2023-24 (Current Financial Year Financial Year 2022-23 (Previous Financial Year) Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent While there is no formal mechanism to track this, the Company has been taking several initiatives such as usage of more Electric vehicles for employee commute, shared logistics for ensuring full truck shipments in this regard Total Scope 3 emissions per rupee of turnover tCo2/crore Total Scope 3 emission intensity (optional) - the relevant metric may be selected by the entity - Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? - No 2. 3.\n\nStructured Table Relationships:\n- 1. | Details of the initiative (Web-link, if any, may be provided along-with summary): Over an area of 15,881 square feet, around 1,600 native trees and mostly fruit bearings trees have been planted. This is to attract birds and increase biodiversity.\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): Over an area of 15,881 square feet, around 1,600 native trees and mostly fruit bearings trees have been planted. This is to attract birds and increase biodiversity. (1.)\n\nOriginal Table:\n| Sr. No | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along-with summary) | Outcome of the initiative |\n| --- | --- | --- | --- |\n| 1. | Afforestation | Over an area of 15,881 square feet, around 1,600 native trees and mostly fruit bearings trees have been planted. This is to attract birds and increase biodiversity. | Positive |",
+     "url_or_citation": "BRSR_2023-24-8d184771bab0 page 40",
+     "date": "2023-24",
+     "score": 0.02128961682319641,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > CORPORATE OVERVIEW STATUTORY REPORTS FINANCIAL STATEMENTS",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

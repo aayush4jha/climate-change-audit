@@ -1,0 +1,1857 @@
+{
+  "experiment": "claims_netzero",
+  "split": "train-sample",
+  "timestamp": "2026-10-27T06:47:35+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": 13,
+  "chunker_version": "opendataloader-pdf-json-v3-brsr",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "nvidia",
+    "embed": "nvidia/nemotron-3-embed-1b",
+    "embed_revision": "",
+    "rerank_backend": "none",
+    "rerank": "",
+    "rerank_revision": "",
+    "rerank_status": "disabled"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "dataset": "climatebert/netzero_reduction_data",
+    "revision": null,
+    "n_per_class": 50,
+    "sample_rows": [
+      21,
+      28,
+      32,
+      48,
+      86,
+      95,
+      115,
+      120,
+      125,
+      128,
+      139,
+      148,
+      171,
+      190,
+      196,
+      202,
+      250,
+      289,
+      317,
+      319,
+      321,
+      322,
+      330,
+      354,
+      365,
+      387,
+      393,
+      422,
+      438,
+      449,
+      466,
+      469,
+      517,
+      530,
+      616,
+      619,
+      626,
+      633,
+      704,
+      708,
+      736,
+      741,
+      758,
+      793,
+      800,
+      848,
+      865,
+      918,
+      937,
+      961,
+      964,
+      975,
+      999,
+      1030,
+      1084,
+      1092,
+      1101,
+      1107,
+      1109,
+      1199,
+      1265,
+      1332,
+      1336,
+      1347,
+      1368,
+      1425,
+      1452,
+      1469,
+      1505,
+      1536,
+      1546,
+      1572,
+      1599,
+      1610,
+      1662,
+      1694,
+      1727,
+      1731,
+      1734,
+      1753,
+      1822,
+      1832,
+      1835,
+      1877,
+      1929,
+      1930,
+      1946,
+      2004,
+      2053,
+      2070,
+      2120,
+      2127,
+      2131,
+      2155,
+      2172,
+      2211,
+      2247,
+      2295,
+      2319,
+      2354,
+      2380,
+      2382,
+      2383,
+      2387,
+      2445,
+      2454,
+      2470,
+      2481,
+      2525,
+      2558,
+      2594,
+      2633,
+      2636,
+      2637,
+      2674,
+      2730,
+      2742,
+      2743,
+      2765,
+      2766,
+      2790,
+      2821,
+      2831,
+      2837,
+      2841,
+      2865,
+      2908,
+      2923,
+      2935,
+      2962,
+      2967,
+      2969,
+      2977,
+      2994,
+      2998,
+      3008,
+      3017,
+      3039,
+      3062,
+      3065,
+      3116,
+      3120,
+      3182,
+      3281,
+      3285,
+      3287,
+      3291,
+      3361,
+      3389,
+      3431
+    ],
+    "label_mapping": "see eval/claims_netzero.py:to_label"
+  },
+  "metrics": {
+    "macro_f1_3class": {
+      "value": 0.8925999520850069,
+      "ci95": [
+        0.837015194433127,
+        0.9413087011635692
+      ],
+      "n": 150
+    },
+    "macro_f1_nz_vs_red": {
+      "value": 0.8801843317972351,
+      "ci95": [
+        0.817685604059722,
+        0.9328544502723697
+      ],
+      "n": 100
+    },
+    "per_class_f1": {
+      "none": 0.9174311926605504,
+      "net-zero": 0.8571428571428572,
+      "reduction": 0.9032258064516129
+    },
+    "confusion": {
+      "none": {
+        "none": 50,
+        "net-zero": 0,
+        "reduction": 0
+      },
+      "net-zero": {
+        "none": 7,
+        "net-zero": 42,
+        "reduction": 1
+      },
+      "reduction": {
+        "none": 2,
+        "net-zero": 6,
+        "reduction": 42
+      }
+    },
+    "extractor_failures": 2
+  },
+  "n": 150,
+  "per_item": [
+    {
+      "row": 21,
+      "gold": "reduction",
+      "pred": "net-zero",
+      "claim_types": [
+        "pct_reduction",
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "- Reduce CO2 emissions by 50% by fiscal 2030 (compared to fiscal 2010)\n- Achieve carbon neutrality at business sites (factories and offices) by fiscal 2030"
+    },
+    {
+      "row": 28,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "pct_reduction",
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "'By 2035, we will reduce our US carbon emissions by 40% and by 2030 we aspire to achieve net zero carbon emissions' (p11)"
+    },
+    {
+      "row": 32,
+      "gold": "net-zero",
+      "pred": "none",
+      "claim_types": [
+        "generic"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": ". Climate Positive 2040 highlights the transformational changes\nneeded for Salt Lake City to reach long-term climate and energy goals. Salt Lake City is prioritizing a near-term\ntransition to clean, renewable energy to remove carbon pollution from electricity generation that makes up over\nhalf of th"
+    },
+    {
+      "row": 48,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "In fiscal year 2021, more than 200 million annual active consumers spent more than US$1,000 (RMB6,550) through our China retail marketplaces."
+    },
+    {
+      "row": 86,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Losses from limitation of export may occur due to trade barriers and various regulations related to water footprint regulations."
+    },
+    {
+      "row": 95,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The BRC meetings for the financial year 2019 were scheduled immediately upon its establishment to allow the Directors to plan ahead and incorporate the meeting dates into their respective schedules."
+    },
+    {
+      "row": 115,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Business and strategic risk is the volatility of the Group’s projected outcomes (including income, net worth or reputation) associated with damage to the franchise or operational economics of a business and reflected in the income or net worth of the Group."
+    },
+    {
+      "row": 120,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "intensity"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "'• Reduce absolute scope 1 and scope 2 greehouse gas (GHG) emissions 28% by 2030 from a 2019 base year (the target boundary includes biogenic emissions and removals from bioenergy feedstocks)' (p6)\n'• Reduce scope 3 GHG emissions 22% per unit of sold product by 2030 from a 2019 base year' (p6)"
+    },
+    {
+      "row": 125,
+      "gold": "reduction",
+      "pred": "none",
+      "claim_types": [],
+      "failed": true,
+      "span_rejected": 0,
+      "text": "By\nusing SBTi 1), a methodology in compliance with the Paris Agreement, we\nplan to reduce our own emissions by 46.2% by 2030, 88.2% by 2040, and\nto zero by 2043 while also seeking to reduce our asset portfolio 2)’s\naggregate carbon emissions by 38.6% by 2030, 69.6% by 2040, and to zero\nby 2050."
+    },
+    {
+      "row": 128,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero",
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "We are targeting carbon neutral scope 1 and 2 emissions by 2030.\nCutting carbon emissions from the company’s operations by at least 50 percent by 2030, positioning Eaton to achieve carbon neutrality at the same time. Eaton will also work with its customers and suppliers to reduce its indirect emissi"
+    },
+    {
+      "row": 139,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "These initiatives reached out to more than 2,700 participants and volunteers."
+    },
+    {
+      "row": 148,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "[We define short term as up to a year aligned with budget ; medium term as\n 3 - 4 years aligned with budget planning ; long term as 5 - 7 years\n aligned with strategic planning ; and , for ad hoc analysis , we define\n longer term as beyond 7 years .]"
+    },
+    {
+      "row": 171,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "generic"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "30% reduction or\n2,663 MT CO2e by\nYear 2025"
+    },
+    {
+      "row": 190,
+      "gold": "net-zero",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "In attuazione del parere reso dalla Commissione Europea n. 773/2018 e denominato “Un pianeta pulito per tutti”, il Presidente della Giunta Regionale Michele Emiliano è stato nominato relatore dal Comitato delle Regioni ai fini della redazione del parere denominato “Un pianeta pulito per tutti. Una v"
+    },
+    {
+      "row": 196,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "intensity",
+        "intensity",
+        "intensity",
+        "intensity"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "\"Honda has formulated and promoted initiatives under a goal to reduce CO2 emissions intensity of motorcycles, automobiles and power products by 30% from 2000 levels by 2020.\"\nNote that the goal was only achieved for motorcycles in 2020: \"In 2020, Honda succeeded in achieving the goal for motorcycles"
+    },
+    {
+      "row": 202,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "generic",
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": " El\ngobierno del Estado de Jalisco ha establecido como uno de los resultados del Plan Estatal de Gobernanza y Desarrollo 2018-2024, que las\nemisiones estatales deberán reducirse para ser consistentes con un\nescenario que limite el aumento de temperatura a 1.5ºC (PEGyD, 2019).\nAsimismo, el artículo 3"
+    },
+    {
+      "row": 250,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "become climate neutral by 2021"
+    },
+    {
+      "row": 289,
+      "gold": "net-zero",
+      "pred": "none",
+      "claim_types": [],
+      "failed": true,
+      "span_rejected": 0,
+      "text": "The Carbon Neutral Adelaide Foundation Report found that\nwith considerable community and government action it is\npossible to reduce the City’s emissions by 50% from 2007\nlevels by 2020, and by approximately 65% by 2025. Scenario\nmodelling confirmed that the City could reduce operational\nemissions fr"
+    },
+    {
+      "row": 317,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Kellogg aims to achieve a 66% reduction in absolute scope 1 and 2 emissions by 2050, along with a 50% reduction in scope 3 emissions."
+    },
+    {
+      "row": 319,
+      "gold": "reduction",
+      "pred": "net-zero",
+      "claim_types": [
+        "pct_reduction",
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Atos is committing to reducing the global carbon emissions under its control and influence by 50% by 2025[1] (scopes 1, 2, 3[2]), and to offset all its residual emissions by 2028."
+    },
+    {
+      "row": 321,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "generic",
+        "generic",
+        "intensity",
+        "generic",
+        "generic"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The company is committed to reducing their carbon foot print but still do not have target (net zero target, carbon neutrality, etc).\nSCOPE 1 &2: \n•  Beginning in 2022, all new stores will meet our In-Store Energy Efficiency standards. \n • By 2031, we will reduce Scope 1 and 2 emissions by 25% per sq"
+    },
+    {
+      "row": 322,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "' the company has formally joined The Climate Pledge, co-founded by Amazon and Global Optimism. The Climate Pledge is a commitment to reaching net-zero carbon across our business by 2040, 10 years ahead of the Paris Agreement. Moreover, IPG plans to join additional initiatives that encourage busines"
+    },
+    {
+      "row": 330,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Sasol Limited (Sasol) today announced its updated strategy that commits it to be at net zero emissions by 2050. (Source: "
+    },
+    {
+      "row": 354,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "2030\n/ 90%\nSBTi commitments\nreduction in our scope 1 and 2\nemissions (compared to 2018).\n/ 20% reduction in emissions from\nour supply chain (compared to 2018)."
+    },
+    {
+      "row": 365,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero",
+        "net_zero",
+        "intensity"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The Climate Action Plan will allow in 2026 to achieve carbon\nneutrality and on the way to achieving Net Zero in 2040, a 94%\nreduction in 2030 will be obtained in emissions per passenger associated with Aena's own operations"
+    },
+    {
+      "row": 387,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "VINCI Airports will invest €1.15 billion over the next 10 years in this two-pronged project."
+    },
+    {
+      "row": 393,
+      "gold": "net-zero",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Fuzhou passed its 14th 5-year plan, which added that in 2035, it hopes to peak carbon emissions\n展望二〇三五年，习近平生态文明思想深入人心，绿色生产生活方式广泛形成，在碳排放达峰基础上推进碳中和，..."
+    },
+    {
+      "row": 422,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "[Financing line for micro and small companies , with or without associated\n working capital , for investment projects that provide generation or\n maintenance of employment and income in urban areas to enable sustainable\n development of micro and small companies aligned with Proger Urbano .]"
+    },
+    {
+      "row": 438,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "intensity"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "到2030年，... 单位GDP二氧化碳排放比2005年下降65%以上\nBy 2030, .. CO2 emissions per unit of GDP drop by more than 65% compared with 2005"
+    },
+    {
+      "row": 449,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Speech by Putin: \"I will add that in practice Russia will strive for carbon neutrality of its economy, and we set a specific benchmark here - no later than 2060.\"        \n\nThe target then appears in the following document ."
+    },
+    {
+      "row": 466,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "'Net Zero carbon emissions' by 2050 (p25)"
+    },
+    {
+      "row": 469,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "This was partially offset by increased sales in our Building Products Division driven by a strong residential sector in the United States (US), particularly in Repair, Maintenance and Improvement (RMI) activity."
+    },
+    {
+      "row": 517,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Andorra's NDC in 2022 pledges a 55% reduction in unabsorbed gas emissions with respect to BAU by 2030. This is not written above as BAU because I could not find the target emissions/BAU emissions in the document.\n\n\n2020:\nThey quote -193.73 Gg CO2e (=-0.19MTCO2e), which is expanded to 0.5236 BAU and "
+    },
+    {
+      "row": 530,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "generic"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "(Pg. 45) \"Reduce our Scope 1 & 2 Emissions by 27.5%by 2030 from a CY2019 base year. Work with suppliers representing 67% of Scope 3 emissions* to set science-based targets by 2026.\" * Focusing on purchased goods and services and upstream transportation suppliers."
+    },
+    {
+      "row": 616,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "We have progressed our work with 34 of 100 of our largest greenhouse gas emitting customers to support them in developing or improving their low-carbon transition plans by 30 September 2023.\n\nNAB also provides finance to help customers reduce their emissions with tailored products and services, in 2"
+    },
+    {
+      "row": 619,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "HP will be carbon neutral in its operations by 2025 and reduce Scope 1, 2, and 3 greenhouse gas (GHG) emissions by 50% on an absolute basis by 2030, compared to 2019."
+    },
+    {
+      "row": 626,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [
+        "offset_based"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "We are committed to procuring high quality off-sets externally verified by Gold Standard and Verified Carbon Standard and support the Oxford Principles for Net Zero Aligned Carbon Offsetting."
+    },
+    {
+      "row": 633,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "generic",
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "二氧化碳排放量力争於2025年达到峰值，并积极探索有效路径，努力争取2060年前实现“碳中和”。\n\n\"The Company strives to achieve the peak of carbon dioxide emissions in 2025, and actively explores effective paths and strives to achieve “carbon neutrality” by 2060\""
+    },
+    {
+      "row": 704,
+      "gold": "reduction",
+      "pred": "net-zero",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction",
+        "renewable_share",
+        "renewable_share",
+        "net_zero",
+        "generic"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "- Company aims to reduce emissions by 50% for Scope 1 & 2 and 45% for Scope 3 (category 11: Housing) compared to FY2013 (an SBT goal) by 2030.\n- As an RE100 member company, they will ensure that 50% of the electric power consumed by business operations is from renewable energy source by 2030 and 100"
+    },
+    {
+      "row": 708,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The success of our global sourcing strategy and the key role played by our suppliers in ensuring that our products meet our quality and sustainability standards and our values of respect, care and honesty.  "
+    },
+    {
+      "row": 736,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The nature and timing of extreme weather events are uncertain but they are increasing in frequency and their impact on the economy is predicted to be more acute in the future."
+    },
+    {
+      "row": 741,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Whirlpool Corporation has also committed to a 20% reduction in emissions linked to the use of its products across the globe (Scope 3) by 2030, compared to 2016 levels."
+    },
+    {
+      "row": 758,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "As energy is typically 25% of a residential building's total operating expenses, energy savings from LEED certification are expected to be between 4.5-10% of the total operating expenses."
+    },
+    {
+      "row": 793,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "These valuation techniques involve some level of management estimation and judgment, the degree of which will depend on the price transparency for the instrument or market and the instrument’s complexity."
+    },
+    {
+      "row": 800,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Linked to climate change is water scarcity, a threat to 3.2 billion people."
+    },
+    {
+      "row": 848,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Carbon zero, net zero carbon emissions, net zero greenhouse gas emissions- in line with county "
+    },
+    {
+      "row": 865,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero",
+        "pct_reduction",
+        "generic"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "(Pg. 76) \"In September 2021, Cisco committed to net zero greenhouse gas emissions by 2040, 10 years ahead of the time by which climate scientists say the planet must reach net zero to avoid the worst effects of climate change. Our net zero goal covers Cisco’s full carbon footprint, including the use"
+    },
+    {
+      "row": 918,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "By their nature forward looking statements relate to events and circumstances that could occur in the future and therefore involve the risk and uncertainty that the Group’s actual results may differ materially from the results expressed or implied in the forward looking statements."
+    },
+    {
+      "row": 937,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "We work toward a “30 by 30” target to reduce greenhouse gas (GHG) emissions 30% by 2030 against a 2016 baseline year. "
+    },
+    {
+      "row": 961,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Our net zero journey continues with a focus on reducing our value chain emissions 50% by 2030 and 90%+ by 2040, relative to a 2018 baseline. See: "
+    },
+    {
+      "row": 964,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "In 2019, we co-founded The Climate Pledge and made a commitment to achieve net-zero carbon by 2040—10 years ahead of the Paris Agreement."
+    },
+    {
+      "row": 975,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "\"Dover commits to reduce our direct greenhouse gas emissions from operations (Scope 1 and 2) 30% by 2030 from a 2019 base year and reduce our indirect (Scope 3) emissions 15% by 2030\" "
+    },
+    {
+      "row": 999,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Washington DC Mayeor pledged to make Washington, DC carbon-neutral and climate resilient by 2050. By joining 25 other C40 member cities in committing to this goal, \"80% by 2050\""
+    },
+    {
+      "row": 1030,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Oslo's greenhouse gas emissions in 2030 will be\nreduced by 95 per cent compared with 2009,\nand by 52 per cent by 2023"
+    },
+    {
+      "row": 1084,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "In this way, certain virgin raw materials such as sand and gypsum can be replaced by recycled materials."
+    },
+    {
+      "row": 1092,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Under our science-based target goal linked to our annual CDP reporting, we have committed to reducing our Scope 1 and Scope 2 carbon dioxide emissions 2.1% per year to achieve a 40% reduction by 2030 and a 50% reduction by 2035."
+    },
+    {
+      "row": 1101,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "generic",
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "'Kohl’s climate action goals are focused on the reduction of greenhouse gas emissions and increase of renewable energy use. We are committed to reducing our combined scope 1 and 2 greenhouse gas emissions by 50% versus a 2014 baseline by 2025.' (p11)\n\n\n'Reduce greenhouse gas emissions in Kohl’s-owne"
+    },
+    {
+      "row": 1107,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "We have reported our Scope 2 emissions using both the location and market-based methods in line with the GHG Protocol Scope 2 Guidance."
+    },
+    {
+      "row": 1109,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Our business activities are subject to regulation by various regulatory authorities.  "
+    },
+    {
+      "row": 1199,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero",
+        "net_zero",
+        "net_zero",
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "En mai 2020, la compagnie TotalEnergies a annoncé son ambition d’atteindre la neutralité carbone à horizon 2050. Toutes les activités mondiales sont concernées, depuis la production jusqu’à l’utilisation des produits énergétiques vendus aux clients.\nCompany’s ambition is to reach carbon neutrality ("
+    },
+    {
+      "row": 1265,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "In 2020, the Vermont Legislature passed the Global Warming Solutions Act (Act 153 as Enacted), which created legally binding emission reduction targets. The Act was created in response to concerns around Vermont’s changing climate and the magnitude of what must be done to reduce greenhouse gas emiss"
+    },
+    {
+      "row": 1332,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Operational climate neutrality by 2040 in our own global business operations,\nlargely through our own efforts."
+    },
+    {
+      "row": 1336,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Nottingham City Council has responded to the climate and environmental crisis by setting an ambition to become the first carbon neutral city in the UK by 2028. "
+    },
+    {
+      "row": 1347,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "19.3% reduction in carbon emissions"
+    },
+    {
+      "row": 1368,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "At the general shareholders' meeting held in June 2020, the company set a target of net zero CO2 emissions by 2050 and incorporated the acceleration of its response to climate change into the 2021 -2025 JAL Group Medium-Term Management Plan."
+    },
+    {
+      "row": 1425,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Business can spur positive change and achieving food security could create 80 million jobs and business opportunities worth $2.3 trillion annually by 2030."
+    },
+    {
+      "row": 1452,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "We have also included disclosures required as part of the EU Directive on disclosure of non-financial information and diversity information, which was implemented in 2017 and is decreed as part of the Dutch Civil Code."
+    },
+    {
+      "row": 1469,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "We are committed to continuous improvement and strengthening of the internal control environment of the company.  "
+    },
+    {
+      "row": 1505,
+      "gold": "reduction",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "To become carbon neutral, DKI Jakarta commits itself\nto a minimum of d 62% GHG emission reductions from the\nbusiness-as-usual scenario of 189.5 MtCO2e in 2050 in\ncomparison with the base year of 2016."
+    },
+    {
+      "row": 1536,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "If we fail to do this, we may incur liabilities or sanctions, lose business opportunities, harm our reputation, or our licence to operate may be impacted (see “Risk factors” on page 13)."
+    },
+    {
+      "row": 1546,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "And in fact, investing in bonds became more difficult following the global financial crisis, as greater regulatory oversight and capital restrictions significantly reduced banks’ balance sheets and as a result, bond inventories."
+    },
+    {
+      "row": 1572,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Our climate commitments and goals are ambitious, but the steps we’re taking now to reduce our carbon emissions and invest in renewable energy will help us become net zero in our operations by 2035."
+    },
+    {
+      "row": 1599,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero",
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Maintain carbon neutrality (for Scope 1 and Scope 2 emissions) and show progress in absolute emissions reductions on the path to net-zero by 2050, water reduction, and waste recycling. "
+    },
+    {
+      "row": 1610,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Our environment We continually strive to reduce our direct environmental impacts, focusing specifically on reducing our impact in relation to climate change, waste management and water consumption."
+    },
+    {
+      "row": 1662,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "\"50% reduction by 2030 in all emissions (Scope 1, 2 and 3) on FY19 levels by AGL Australia\""
+    },
+    {
+      "row": 1694,
+      "gold": "net-zero",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "\"120 Countries plus the EU (full list below) are demonstrating genuine leadership either by having developed plans to achieve net zero CO2 emissions by 2050, by having identified this target as a long-term national goal, or by advancing consultations on a long-term strategy for climate-neutrality in"
+    },
+    {
+      "row": 1727,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "27TAIHEIYO CEMENT REPORT 2020 ince introducing a WHR power generation system at its Kumagaya plant in Kumagaya City, Saitama Prefecture in 1982, the company has installed similar facilities in its other plants in Japan."
+    },
+    {
+      "row": 1731,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "To reduce and offset 63% of our global refining Scope 1 and 2 GHG emissions by 2025 through board-approved projects."
+    },
+    {
+      "row": 1734,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "intensity",
+        "intensity"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "goal to reduce CO2 emissions per unit of sales to about one-third by 2030 and to one-fifth by 2055, compared by 2005'"
+    },
+    {
+      "row": 1753,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "\"We’re committing to be “climate positive”—actively removing more greenhouse gases than we emit—by the year 2050.\"\n"
+    },
+    {
+      "row": 1822,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "'Economy-wide net domestic reduction of at least 55% in greenhouse gas emissions by 2030 compared to 1990.' [Updated NDC of EU and its member states, including Lithuania]\n"
+    },
+    {
+      "row": 1832,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The Legal department has also developed methodologies for measuring litigation risk for adherence to the Bank’s risk appetite."
+    },
+    {
+      "row": 1835,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "pct_reduction",
+        "net_zero",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Rhineland-Palatinate has clearly defined its role as part of the community of solidarity \nin that it was already promoting the decentralised energy revolution as an important \npillar in climate protection many years ago and passed a state climate protection law \nin 2014, which determined that the gr"
+    },
+    {
+      "row": 1877,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Jardines supports the widespread consensus that\neffective responses to climate change hinge upon credible\nstrategies to transition towards net-zero. Ultimately what\nthis means for our business is rapid decarbonisation.\nIn parallel to reducing our emissions output, we are\nexploring investment opportu"
+    },
+    {
+      "row": 1929,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [
+        "generic"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Among our initiatives, we are starting to integrate an innovative new hydrogen-based technology to enable our cement kilns to increase their use of alternative fuels by optimizing their combustion process, while lowering their consumption of fossil fuels and reducing their CO2 emissions."
+    },
+    {
+      "row": 1930,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The fair value of the performance shares over and above the price paid for them by the employees was charged to the income statement."
+    },
+    {
+      "row": 1946,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Eaton commits to reduce absolute scope 1 and 2 GHG emissions 50% by 2030 from a 2018 base year. Eaton commits to reduce absolute scope 3 GHG emissions 15% by 2030 from a 2018 base year."
+    },
+    {
+      "row": 2004,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "\"\"Net Zero Now\" initiative, which means that as of January 1, 2021, every hydrocarbon molecule produced by Diamondback is anticipated to be produced with zero net Scope 1 emissions\""
+    },
+    {
+      "row": 2053,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [
+        "renewable_share"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The 7-megawatt rooftop solar-power plant will provide critical energy to 32 factories in the Gaza Industrial Estate — much more cheaply than before."
+    },
+    {
+      "row": 2070,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "An additional advantage of these programs is increased pilot diversity, something the industry currently lacks (see 'Case Study: JetBlue Foundation')."
+    },
+    {
+      "row": 2120,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The improved miniature integrated watch modules have extremely low power consumption, which guar- antees long watch battery life."
+    },
+    {
+      "row": 2127,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "For many investors, climate change poses significant financial challenges and opportunities."
+    },
+    {
+      "row": 2131,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "During his presentation, Mayor Bima emphasized the need for accelerated climate action at the local level not only to support international agreements and national commitments but because this also translates to a better quality of life for people in the city. He also shared that Bogor potentially a"
+    },
+    {
+      "row": 2155,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction",
+        "generic"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Reduce municipal GHG emissions 55% by 2025 and 65%\nby 2035 from 2008 baseline levels\n\"reduce our fair share of global emissions by 2030\" in accordance with Paris Agreement "
+    },
+    {
+      "row": 2172,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "As a result an analysis of the Group’s assets by contractual maturity is not considered appropriate to evaluate the nature and extent of the Group’s liquidity risk."
+    },
+    {
+      "row": 2211,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "\"supporting the business aviation industry’s goal to reduce carbon emissions by 50% by 2050\""
+    },
+    {
+      "row": 2247,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "generic",
+        "net_zero",
+        "generic"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "'As the first banking financial institution in China to join the initiative, IB aims to help meet China’s goal to “peak CO2 emission by 2030 and achieve carbon neutrality by 2060” (the 30·60 goals) through an internationally recognized carbon neutral system. It set the goals and developed the roadma"
+    },
+    {
+      "row": 2295,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "generic",
+        "generic",
+        "renewable_share",
+        "renewable_share",
+        "generic",
+        "generic",
+        "generic",
+        "renewable_share",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "To reduce our direct Scope 1 and 2 emissions 42% by 2032 \nusing a 2021 base year\n$825 investment in RNG. With this investment, we expect that 65% of landfill gas \nwill be captured for beneficial reuse, an anticipated \nincrease of 600% at WM-owned RNG plants, over the \nnext four years. This will gene"
+    },
+    {
+      "row": 2319,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "'For the past few years we have been on a path to reduce our carbon emissions and in 2021, we took a key step forward – setting a goal of net zero greenhouse gas emissions across our full value chain by 2050' (p41)"
+    },
+    {
+      "row": 2354,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Climate commitment extended to net-zero GHG emissions across Scopes 1, 2 and 3 by 2045"
+    },
+    {
+      "row": 2380,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Additionally, technological disruption can occur quickly."
+    },
+    {
+      "row": 2382,
+      "gold": "reduction",
+      "pred": "net-zero",
+      "claim_types": [
+        "pct_reduction",
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Wipro, while unveiling its pledge on Earth Day, also set an intermediate target of a 55 per cent reduction in GHG emissions by 2030 in absolute emission levels compared to its base year of 2016-17 (April-March). \n\nThese targets are based on the globally accepted Science Based Targets initiative (SBT"
+    },
+    {
+      "row": 2383,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Mastercard is currently working towards its SBTi-approved goal to reduce total Scope 1 and 2 emissions by 38% and Scope 3 emissions by 20% by 2025 from a 2016 baseline. "
+    },
+    {
+      "row": 2387,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "'Reach net-zero operations from 2022 through compensation of all measured, unavoidable CO2 emissions of own business activities' (p161)"
+    },
+    {
+      "row": 2445,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "B. Information is provided exclusively on water withdrawal from the public network."
+    },
+    {
+      "row": 2454,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "£3 billion (20 per cent) of the Group’s revenue and our customer facing channels to market are mentioned on page 24."
+    },
+    {
+      "row": 2470,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Vision 2050: Aim to be carbon neutral (Pg. 15)"
+    },
+    {
+      "row": 2481,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "In 2016, the System LSI Business featured a full mobile System-on-Chip (SoC) lineup with 14-nanometer (nm) FinFET process technology, including the Exynos 8 Octa for premium mobile devices, Exynos 7 Quad, a solution with inte- grated full connectivity for entry-level devices, to the Exynos 7 Dual, w"
+    },
+    {
+      "row": 2525,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Our wealth management business is developing a range of new thematic and pooled impact investments."
+    },
+    {
+      "row": 2558,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Our longer-term goal is to achieve net zero emission levels by 2050"
+    },
+    {
+      "row": 2594,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "This is IFC’s inaugural investment in electric mobility."
+    },
+    {
+      "row": 2633,
+      "gold": "net-zero",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "As part of The Climate Pledge platform, participating organizations must commit to three principal areas of action to advance the goal of reaching net-zero carbon by 2040. "
+    },
+    {
+      "row": 2636,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Chief among these is scenario modelling."
+    },
+    {
+      "row": 2637,
+      "gold": "reduction",
+      "pred": "none",
+      "claim_types": [
+        "generic"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Design a Paris target-compliant portfolio development plan by 2025, which will ensure that UNIQA continuously reduces the proportionate reduction of CO2 equivalent emissions in such a way that the maximum 2 degree target can be achieved by the end of the century."
+    },
+    {
+      "row": 2674,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "a 25% abatement from FYE 3/2019 levels by 2030"
+    },
+    {
+      "row": 2730,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Unconditional target: By 2030, the Municipality of São Paulo should reduce its greenhouse gas emissions by 20% in relation to the base year 2017."
+    },
+    {
+      "row": 2742,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "\"Set new target to reduce the Mizuho group’s worldwide Scope 1 and Scope 2 greenhouse gas emissions • Reduce the FY2019 amount by 35% by FY2030\""
+    },
+    {
+      "row": 2743,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The Group Code of Conduct defines rules and standards of Conduct to control risks concerning “Fight against corruption”, as described in Paragraph “Identification of Risks and Opportunity”."
+    },
+    {
+      "row": 2765,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "VtoV has provided grants to Verizon employees around the world to use toward food, clothing, shelter, and other necessities during life-changing disasters."
+    },
+    {
+      "row": 2766,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "However, based on its business activity, DBAG has the economic intention of providing finances to the co-investment vehicles in cases of investment decisions by DBAG funds for the purposes of profitably investing its capital and of aligning its interest with that of the fund investors."
+    },
+    {
+      "row": 2790,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Until 2050 may seem a long time, but the projection for this plan has “milestones”, or time horizons, which show the reduction in stages:\n2030 (30%), 2037 (50%) and 2050 (100%). \n"
+    },
+    {
+      "row": 2821,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The carrying values of the olive grove property ($999,901), trees ($65,500) and water licence ($627,750) are based on an independent valuation of the assets undertaken for the 30 June 2012 accounts."
+    },
+    {
+      "row": 2831,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "13.6% GHG reduction by 2030 compared to BAU (conditional). Base Year: 2005\nTarget Years: 2020 to 2030\nContribution Type: Conditional\nSectors: Energy, natural resource management, agriculture, waste management and mining\nGases Covered: Carbon dioxide (CO2), methane (CH4), and nitrous oxide (N2O)\nTarg"
+    },
+    {
+      "row": 2837,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "\"Goal: Reduce absolute greenhouse gas (GHG) emissions 25% by 2030, against a 2015 baseline\""
+    },
+    {
+      "row": 2841,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Pledge at 2019 Climate Ambition Summit\n\nThe result of these positive changes is that Jamaica’s latest NDC will be significantly more ambitious. By 2030, it foresees emission reductions covering these two sectors of between 25.4 per cent (unconditional) and 28.5 per cent (conditional) relative to a b"
+    },
+    {
+      "row": 2865,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The SEMS process is used in Nedbank’s RBB and Wealth clusters."
+    },
+    {
+      "row": 2908,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The plan commits Colorado to cut climate-warming emissions 26 percent by 2025, 50 percent by 2030 and 90 percent by 2050 below 2005 emissions levels.\nIt is covered in the following statute:\n"
+    },
+    {
+      "row": 2923,
+      "gold": "net-zero",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "LG Chem is the first to declare carbon neutral growth in Korea's petrochemical sector. As a result, approximately 50% of the estimated emissions in 2050 (BAU) will be reduced, maintaining the carbon emission levels of 2019 in 2050. "
+    },
+    {
+      "row": 2935,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "generic",
+        "renewable_share",
+        "pct_reduction",
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Ferrari is committed to improving the efficiency of its production process and reducing the emissions of its production plants and vehicles. Over the years, the Group has strived to lower its energy consumption and to minimize its environmental impact, adopting innovative solutions and using renewab"
+    },
+    {
+      "row": 2962,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Our business objectives are to achieve net-zero emissions by 2050 at the latest..."
+    },
+    {
+      "row": 2967,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "PETRONAS PowerClean™ WS601, an all-in-one well bore solution."
+    },
+    {
+      "row": 2969,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "generic",
+        "pct_reduction",
+        "generic",
+        "generic"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "La contribution nationale de Madagascar est la résultante des mesures d’atténuation pour tous les secteurs, comparée au scénario de référence national BAU (« business as usual » ; voir\nFigure 1). A l’horizon 2030, Madagascar vise une réduction de l’ordre de 30 MtéqCO2 de ses émissions de GES, soit 1"
+    },
+    {
+      "row": 2977,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Les émissions de Valeo baisseront de 45% par rapport à 2019, dès 2030, sur l’ensemble de sa chaine de valeur, en intégrant ses fournisseurs, ses activités opérationnelles et l’utilisation finale de ses produits\n[By 2030 Valeos emissions will be reduced by 45% from 2019 levels, including those from t"
+    },
+    {
+      "row": 2994,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Reduce scope 1 and 2 emissions by 20% by 2025 and 50% by 2030."
+    },
+    {
+      "row": 2998,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "For buildings owned by Chunghwa Telecom, reduce 10% of carbon emissions by 2023, with 2017 as the base year. "
+    },
+    {
+      "row": 3008,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "A long-term commitment to achieve net zero emissions covering Scope 1, 2 and 3 emissions by 2050 in absolute terms.\n\n"
+    },
+    {
+      "row": 3017,
+      "gold": "reduction",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "We have formulated the Seventh Environmental Action\nPlan, a five-year plan for the period from fiscal 2022 to\nfiscal 2026. In the plan, we have set targets for each of the\nfour action themes specified in the Global Environmental\nCommitment, namely, 1) establishing a carbon neutral society; 2) establ"
+    },
+    {
+      "row": 3039,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "long-term reductions of greenhouse gas emissions to zero or near-zero by the year 2050"
+    },
+    {
+      "row": 3062,
+      "gold": "net-zero",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "In the light of the latest available science and of the need to step up global climate action, Cyprus endorses the objective of achieving a climate-neutral EU by 2050, in line with the objectives of the Paris Agreement."
+    },
+    {
+      "row": 3065,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "\"ACCIONA is also committed to net zero emissions by 2040.\" "
+    },
+    {
+      "row": 3116,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "La visión que orientó el proceso de actualización de la CDN1 es la resiliencia y reducción progresiva de emisiones de dióxido de carbono hacia la neutralidad en carbono\ndel país al 2050. "
+    },
+    {
+      "row": 3120,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "'Announced long-term goal of achieving net-zero greenhouse gas (GHG) emissions across our operations and value chain by 2040' (p29)\n\nPayPal Holdings Inc. said it would achieve net-zero greenhouse-gas emissions by 2040 as it looks for ways financial technology can prevent climate change.\n"
+    },
+    {
+      "row": 3182,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "pct_reduction",
+        "renewable_share",
+        "net_zero",
+        "pct_reduction",
+        "renewable_share"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Energy-Climate Plan: objectives to reduce Île-de-France’s dependence on fossil fuels and nuclear power by 50% by 2030 and to work towards a Region that uses 100% renewable energy and zero carbon by 2050, thanks to a 40% reduction in regional energy consumption and a fourfold increase in the amount o"
+    },
+    {
+      "row": 3281,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero",
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "'– Emissions reduction: achieve carbon neutrality by 2022 and net zero emissions by 2025;' (p109)"
+    },
+    {
+      "row": 3285,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "\"Our goal is to be completely carbon \nemissions-free by no later \nthan 2045.\""
+    },
+    {
+      "row": 3287,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "3) Considering that there can be different types of industry within a single sector, the methodology proposes a sector segmentation that differentiates the impact in each segment in terms of cost, revenue and investment."
+    },
+    {
+      "row": 3291,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Until the end of March 2021, a total of 29 institutions, including domestic and foreign automobile manufacturers, automotive component manufacturers, and universities, will participate in these field operation tests to acquire test data, conduct analysis, and report test results."
+    },
+    {
+      "row": 3361,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Ultimately, sustainable growth is also about culture and tone from the top."
+    },
+    {
+      "row": 3389,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "We will accelerate the transition to a\nlow-carbon economy by targeting a\nnet-zero carbon proprietary investment\nportfolio by 2050"
+    },
+    {
+      "row": 3431,
+      "gold": "reduction",
+      "pred": "reduction",
+      "claim_types": [
+        "pct_reduction",
+        "pct_reduction"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "Indian multinational provider of information technology Tech Mahindra commits to reduce absolute scopes 1 and 2 GHG emissions 22% by 2030 and 50% by 2050, from a 2016 base-year."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Exact versions used for reported results (Python 3.12). Install with: pip install -r requirements-lock.txt
+faiss-cpu==1.15.1
+fastapi==0.129.0
+google-genai==2.33.0
+httpx==0.28.1
+openai==3.38.0
+opendataloader-pdf==2.5.15
+pydantic==2.12.5
+pymupdf==2.0
+python-dotenv==1.2.3
+python-multipart==0.0.22
+rank-bm25==0.2.2
+sentence-transformers==6.2.0
+torch==2.10.0
+transformers==5.5.0
+uvicorn==0.40.0
+numpy==1.26.4
+scikit-learn==1.8.0

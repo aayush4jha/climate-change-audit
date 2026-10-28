@@ -1,0 +1,1295 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "State Bank of India",
+  "isin": "INE062A01020",
+  "nse_symbol": "SBIN",
+  "sector": "Financial Services"
+ },
+ "risk": {
+  "company_id": "INE062A01020",
+  "n_claims": 19,
+  "mean_vagueness": 0.5604052631578947,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.3157894736842105,
+  "cross_year_flags": 0,
+  "risk": 0.21549000000000001,
+  "components": {
+   "vagueness": 0.5604052631578947,
+   "contradicted": 0.0,
+   "unverifiable": 0.3157894736842105,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "As of 31.03.2023, 32 of the Bank's establishments have been certified as Green buildings by Indian Green Building Council.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 32.0,
+    "unit": "establishments",
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c31:7090198634",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 8,
+    "vagueness_score": 0.0226,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.96,
+   "rationale": [
+    "The FY2022-23 BRSR report records that 32 of the Bank's premises have been certified by the Indian Green Building Council (IGBC) under Platinum, Gold, and Silver categories.",
+    "The report's Value Creation Model lists IGBC-certified green buildings as 32.",
+    "The report covers FY2022-23, ending 31 March 2023, matching the claim's date."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c238",
+     "text": "Currently, 32 of the Bank's premises have been certified by the Indian Green Building Council (IGBC) under various categories such as Platinum, Gold, and Silver."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p18:c124",
+     "text": "IGBC-certiﬁed green buildings: 32*"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c238",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 31\n\nSection: Parameter FY23 FY22\n\nImportant Metrics:\n- 2,901, 34,534, 36,660, 14,716 Mt, 2030,: 2,901 GJ 34,534 GJ 36,660 GJ 14,716 MtCO2 Emissions avoided due Renewable Energy usage for FY23 Wind electricity consumption for FY23 Solar electricity consumption for FY23 Green Power through DISCOM for FY23 To achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting.\n- 32: Currently, 32 of the Bank's premises have been certified by the Indian Green Building Council (IGBC) under various categories such as Platinum, Gold, and Silver.\n\nClimate Quantities:\n- 2,901 GJ\n- 34,534 GJ\n- 36,660 GJ\n- Target year: 2030\n\nSource Text:\n2,901 GJ\n\n34,534 GJ\n\n36,660 GJ\n\n14,716 MtCO2\n\nEmissions avoided due Renewable Energy usage for FY23\n\nWind electricity consumption for FY23\n\nSolar electricity consumption for FY23\n\nGreen Power through DISCOM for FY23\n\nTo achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting. In addition, the Bank is increasingly getting\n\nits own premises certified as per the green building standards. Currently, 32 of the Bank's premises have been certified by the Indian Green Building Council (IGBC) under various categories such as Platinum, Gold, and Silver. The Bank's initiatives in this regard are summarized in the table below.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 31",
+     "date": "2022-23",
+     "score": 0.9976471066474915,
+     "direction": "supporting",
+     "meta": {
+      "section": "Parameter FY23 FY22",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p18:c124",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 18\n\nSection: Value Creation Model:\n\nImportant Metrics:\n- 35.89%, 32, 94.68%, 3,534, 27001, 6.07 cr, 75, 344, 54, 10.45, 43.83%, INR 36,243.42 cr, 8, 444.68 MT, 0.67%, 19.43%, 0.96%, 75.56: ¤ Branches in rural area: 35.89% ¤ IGBC-certiﬁed green buildings: 32* ¤ Disability-friendly branches: 94.68% ¤ ATMs with solar power backup: 3,534* Intellectual Capital ¤ ISD wings ISO 27001-compliant ¤ SBSOC for real-time monitoring and incident management ¤ Suite of innovative digital offerings ¤ YONO registrations: 6.07 crore+* ¤ Operational studies undertaken: 75 Social Capital ¤ Anganwadi revamps: 344 ¤ CSR beneﬁciaries: 54 lakh+ ¤ Youth trained through RSETIs: 10.45 lakh+* ¤ Bank's share in PMJJBY: 43.83% Natural Capital ¤ Amount sanctioned for RE projects: INR 36,243.42 crore ¤ Trees planted: 8 lakh+ ¤ Paper saving through YONO: 444.68 MT ¤ GHG emission monitoring & reporting OUTCOMES IMPACT ON SDGs ¤ Long-term value creation ¤ Net NPA : 0.67% ¤ Return on Equity (ROE): 19.43% ¤ Return on Asset (ROA): 0.96% ¤ Average employee training hours: 75.56 hours\n\nClimate Quantities:\n- 35.89%\n- 94.68%\n- 43.83%\n- 0.67%\n- 19.43%\n- 0.96%\n\nSource Text:\n¤ Branches in rural area: 35.89% ¤ IGBC-certiﬁed green buildings: 32* ¤ Disability-friendly branches: 94.68% ¤ ATMs with solar power backup: 3,534*\n\nIntellectual Capital\n\n¤ ISD wings ISO 27001-compliant ¤ SBSOC for real-time monitoring and\n\nincident management ¤ Suite of innovative digital offerings ¤ YONO registrations: 6.07 crore+* ¤ Operational studies undertaken: 75\n\nSocial Capital\n\n¤ Anganwadi revamps: 344 ¤ CSR beneﬁciaries: 54 lakh+ ¤ Youth trained through RSETIs: 10.45\n\nlakh+*\n\n¤ Bank's share in PMJJBY: 43.83%\n\nNatural Capital\n\n¤ Amount sanctioned for RE projects:\n\nINR 36,243.42 crore ¤ Trees planted: 8 lakh+ ¤ Paper saving through YONO: 444.68 MT ¤ GHG emission monitoring & reporting\n\nOUTCOMES IMPACT ON SDGs\n\n¤ Long-term value creation ¤ Net NPA : 0.67% ¤ Return on Equity (ROE): 19.43% ¤ Return on Asset (ROA): 0.96%\n\n¤ Average employee training hours: 75.56\n\nhours",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 18",
+     "date": "2022-23",
+     "score": 0.9327936768531799,
+     "direction": "supporting",
+     "meta": {
+      "section": "Value Creation Model:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "embarking on its own journey towards carbon-neutral operations",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c32:3a5cdc8cc9",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 8,
+    "vagueness_score": 0.8241,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The Bank is implementing an integrated actionable strategy roadmap to help guide its transition towards carbon neutrality: \"To achieve its carbon neutrality target, the Bank is in the process of implementing an integrated actionable strategy roadmap to help guide its transition towards carbon neutrality.\" [BRSR_2022-23-9d4a45fb2e0e:p33:c258]",
+    "The Bank aims to achieve its carbon neutrality target by 2030 by managing its facilities efficiently and reducing energy consumption. [BRSR_2022-23-9d4a45fb2e0e:p31:c238]",
+    "As of 31.03.2023, 32 of the Bank's establishments have been certified as Green buildings by Indian Green Building Council. [BRSR_2022-23-9d4a45fb2e0e:p8:c30]"
+   ],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "id_whitelist",
+     "action": "dropped_ids",
+     "ids": [
+      "BRSR_2022-23-9d4a45fb2e0e:p33:c258",
+      "BRSR_2022-23-9d4a45fb2e0e:p31:c238",
+      "BRSR_2022-23-9d4a45fb2e0e:p8:c30"
+     ]
+    },
+    {
+     "guard": "id_whitelist",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no cited evidence id is in the bundle"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "strategically directing investments in renewable energy",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c32:e937dcd41e",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 8,
+    "vagueness_score": 0.7906,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.92,
+   "rationale": [
+    "The claim \"strategically directing investments in renewable energy\" gives no number, scope, or date, so there is no specific metric to check. Page 8 states \"Bank has also availed lines of credit from multilateral agencies viz. World Bank, KfW, and European Investment Bank for onward lending to RE Power developers.\" Page 17 states \"the Bank provides a 10 bps concession across the board to renewable energy projects.\"",
+    "confidence: 0.92"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p8:c35",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 8\n\nSection: From the\n\nImportant Metrics:\n- s 2023, 1,000: The Bank utilizes these Lines of Credit to fund initiatives that contribute to a beneficial environmental and social effect in alignment with the Bank's 2023 is set to be a defining year in the Indian Environment, Social and Governance (ESG) reporting domain, as Business Responsibility and Sustainability Reporting (BRSR) framework introduced by SEBI becomes mandatory for the top 1,000 listed companies in India.\n\nSource Text:\nEnvironment, Social, and Governance (ESG) loan raised by a commercial Bank in the Asia-Pacific market and the second largest social loan globally.\nIn line with the country's vision for scaling up Renewable Energy (RE) power generation, Bank has also availed lines of credit from multilateral agencies viz. World Bank, KfW, and European Investment Bank for onward lending to RE Power developers. The Bank utilizes these Lines of Credit to fund initiatives that contribute to a beneficial environmental and social effect in alignment with the Bank's\n\n2023 is set to be a defining year in the Indian Environment, Social and Governance (ESG) reporting domain, as Business Responsibility and Sustainability Reporting (BRSR) framework introduced by SEBI becomes mandatory for the top 1,000 listed companies in India.\n\nRenewable Energy Policy guideline for financing RE projects.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 8",
+     "date": "2022-23",
+     "score": 0.1626995950937271,
+     "direction": "supporting",
+     "meta": {
+      "section": "From the",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p17:c114",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 17\n\nSection: Partnering for Purpose Strengthening Responsible Banking\n\nImportant Metrics:\n- 10 bps: Additionally, the Bank provides a 10 bps concession across the board to renewable energy projects.\n- 500 million, 120 million, 600 million, 277 million, 10 million, 1.50 million, 20 million:  IBRD USD 500 million  CTF USD 120 million Current project status  USD 600 million drawn KfW German Development Bank Incentivizing builders and home loan borrowers for energy-efficient alternatives Energy Efficient Housing Programme  Loan of USD 277 million  Investment Grant for EUR 10 million  Technical Grant for EUR 1.50 million Current project status  USD 20 million drawdown KfW German Development Bank\n\nSource Text:\non\n\nThe World Bank\n\nTo enhance renewable energy generation by financing the installation of rooftop solar panels\n\n Grid-Connected Rooftop Solar\nfinancing solar power, wind power, and small hydropower projects. Additionally, the Bank provides a 10 bps concession across the board to renewable energy projects. During FY23, the Bank conducted several programmes to ensure that employees are abreast with its developmental initiatives, such as the World Bank Roof Top Solar project and the Environmental and Social Management System under the KfW Solar Program.\n\n IBRD USD 500 million  CTF USD 120 million Current project status  USD 600 million drawn\n\nKfW German Development Bank\n\nIncentivizing builders and home loan borrowers for energy-efficient alternatives\n\nEnergy Efficient Housing Programme  Loan of USD 277 million\n\n Investment Grant for EUR 10 million  Technical Grant for EUR 1.50 million Current project status  USD 20 million drawdown\n\nKfW German Development Bank",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 17",
+     "date": "2022-23",
+     "score": 0.15174664556980133,
+     "direction": "supporting",
+     "meta": {
+      "section": "Partnering for Purpose Strengthening Responsible Banking",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Bank is steadfastly incorporating environmental, social, and governancerelated criteria into lending decisions, thereby driving decarbonization at scale in India while simultaneously fostering economic growth.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c34:3c03d186dd",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 8,
+    "vagueness_score": 0.8162,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.75,
+   "rationale": [
+    "The report states the Bank is \"increasingly considering a range of Environmental, Social, and Governance (ESG) aspects while making lending decisions.\" [report:BRSR_2022-23-9d4a45fb2e0e:p16:c107]",
+    "The report states the Bank is \"increasingly incorporating ESG facets into its business, promoting sustainable green investments and green financing.\" [report:BRSR_2022-23-9d4a45fb2e0e:p9:c49]",
+    "The evidence contains no emissions or decarbonization figures (computed facts: none) and the SBTi registry snapshot does not list the company under its own name or ISIN, so the claim that lending is \"driving decarbonization at scale\" is not evidenced. [registry:sbti:INE062A01020]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p9:c49",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 9\n\nSection: Message from\n\nImportant Metrics:\n- 14, 2022, 23, 2022, 23, 15: 14 | Sustainability Report 2022-23 Sustainability Report 2022-23 | 15\n\nGraph or Trend Interpretation From Text:\n- have helped drive the Bank's growth on various fronts, including innovation, community-building, environmental protection, and profitability.\n\nSource Text:\nhave helped drive the Bank's growth on various fronts, including innovation, community-building, environmental protection, and profitability.\nSBI ensures that its values of Service, Transparency, Ethics, Politeness, and Sustainability (STEPS) guide the Bank's internal operations, business offerings, as well as its investments. With this, SBI aims not only to make a positive impact on its business but also to encourage the theme of sustainability within its customers and contribute to the sustainable transformation of India's economy. The Bank is increasingly incorporating ESG facets into its business, promoting sustainable green investments and green financing. SBI is also taking adequate steps to address the transition risk in a seamless manner.\n\n14 | Sustainability Report 2022-23 Sustainability Report 2022-23 | 15",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 9",
+     "date": "2022-23",
+     "score": 0.9459524750709534,
+     "direction": "supporting",
+     "meta": {
+      "section": "Message from",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p16:c107",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 16\n\nSection: Responsible Banking\n\nGraph or Trend Interpretation From Text:\n- Responsible Banking About the Report About the Bank: Legacy to future Financial Capital: Sustainable foundation for future Leadership Messages Governance: Steering sustainable growth Strategy: Future-proofing our growth Value Creation: Empowering people and partnerships Manufacturing Capital: Empowering Inclusion Natural Capital: Empowering green growth Human Capital: Empowering people for success Social Capital: Steering social partnerships Empowering through Innovation Pioneering for Purpose SBI's Commitment to ESG SBI, as India's largest public sector bank, has a longstanding commitment to making a positive social and environmental impact.\n\nSource Text:\nResponsible Banking\n\nAbout the Report About the Bank: Legacy to future\n\nFinancial Capital: Sustainable foundation for future\n\nLeadership Messages Governance: Steering sustainable growth\n\nStrategy: Future-proofing our growth\n\nValue Creation: Empowering people and partnerships\n\nManufacturing Capital: Empowering Inclusion\n\nNatural Capital: Empowering green growth\n\nHuman Capital: Empowering people for success\n\nSocial Capital: Steering social partnerships\n\nEmpowering through Innovation\n\nPioneering for Purpose\n\nSBI's Commitment to ESG\n\nSBI, as India's largest public sector bank, has a longstanding commitment to making a positive social and environmental impact. The Bank undertakes both direct and indirect actions to mitigate the adverse effects of its operations, while also increasingly considering a range of Environmental, Social, and Governance (ESG) aspects while making lending decisions.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 16",
+     "date": "2022-23",
+     "score": 0.9402124285697937,
+     "direction": "supporting",
+     "meta": {
+      "section": "Responsible Banking",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE062A01020",
+     "source_type": "registry",
+     "company_id": "INE062A01020",
+     "text": "The listed company (ISIN INE062A01020) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "in place a Board approved Climate Change risk management Policy to transition towards low-carbon and climate-resilient operations and investments.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c51:47625db580",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 10,
+    "vagueness_score": 0.9496,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.8,
+   "rationale": [
+    "The Bank instituted a Climate Change Risk Management Policy that aims to mitigate risks posed by climate change.",
+    "The Climate Change Risk Management Policy and ESG financing framework is effectively guiding the Bank's low-carbon transition.",
+    "Climate-related risk exposure and progress in managing risks from an adaptation and mitigation perspective is routinely presented to SBI's senior management and the Board."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p30:c225",
+     "text": "the Bank instituted its Climate Change Risk Management Policy, which aims to mitigate risks posed by climate change."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p10:c56",
+     "text": "The Bank's Climate Change Risk Management Policy and ESG financing framework is effectively guiding the Bank's low-carbon transition."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p30:c225",
+     "text": "The Bank's exposure to identified climate-related risks, the associated exposure of its major portfolios and progress in managing them from an adaptation and mitigation perspective is routinely presented to SBI's senior management and the Board."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p30:c225",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 30\n\nSection: Natural Capital\n\nSource Text:\nPolicy and Manual have been developed to ensure uninterrupted operations during natural calamities – including those related to climate change.\nof the Bank's activities required soliciting EIA. Further, taking cognizance of the urgency for climate action, the Bank instituted its Climate Change Risk Management Policy, which aims to mitigate risks posed by climate change. This Policy is intended to address climaterelated concerns by identifying key risks and opportunities, integrating their considerations into SBI's operations, and helping enhance future-readiness and stakeholder relations. Understanding the impacts of these risks\n\nThe Bank's exposure to identified climate-related risks, the associated exposure of its major portfolios and progress in managing them from an adaptation and mitigation perspective is routinely presented to SBI's senior management and the Board.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 30",
+     "date": "2022-23",
+     "score": 0.8360793590545654,
+     "direction": "supporting",
+     "meta": {
+      "section": "Natural Capital",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p10:c56",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 10\n\nSection: Message from\n\nImportant Metrics:\n- 2007: Green banking and Sustainability have long been areas of priority for SBI, with the Bank launching the Green Banking Policy more than a decade ago in early 2007.\n\nSource Text:\nmanagement, we are confident we are well-positioned to do so.\n\nOur commitment to Sustainability is also reflected in our business offerings. Green\nbanking and Sustainability have long been areas of priority for SBI, with the Bank launching the Green Banking Policy more than a decade ago in early 2007. Building on these foundations, the Bank is increasingly developing stronger frameworks and policies for greater integration of contemporary and emerging issues. The Bank's Climate Change Risk Management Policy and ESG financing framework is effectively guiding the Bank's low-carbon transition.\n\nSBI endeavours to work towards offering products and services with embedded ESG virtues. This, combined with our community development work in areas such as education, skill development healthcare, sanitation, rural development, and women's empowerment, can be seen as a testimony of our allegiance towards creating an ecosystem that embraces the concept of Sustainability.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 10",
+     "date": "2022-23",
+     "score": 0.6312427520751953,
+     "direction": "supporting",
+     "meta": {
+      "section": "Message from",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "becoming carbon neutral by the year 2030",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c230:5937b6308f",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 30,
+    "vagueness_score": 0.3138,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report states \"To achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting.\"",
+    "Page 32 states \"In light of its target to become carbon neutral, the Bank is taking measures to reduce its GHG emissions, by recording its emissions and will continue to track and report their carbon footprint.\"",
+    "Page 33 describes a Carbon Neutrality Strategy built around three pillars to achieve its carbon neutrality target."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c238",
+     "text": "To achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p32:c245",
+     "text": "In light of its target to become carbon neutral, the Bank is taking measures to reduce its GHG emissions, by recording its emissions and will continue to track and report their carbon footprint."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p33:c258",
+     "text": "To achieve its carbon neutrality target, the Bank is in the process of implementing an integrated actionable strategy roadmap to help guide its transition towards carbon neutrality."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c238",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 31\n\nSection: Parameter FY23 FY22\n\nImportant Metrics:\n- 2,901, 34,534, 36,660, 14,716 Mt, 2030,: 2,901 GJ 34,534 GJ 36,660 GJ 14,716 MtCO2 Emissions avoided due Renewable Energy usage for FY23 Wind electricity consumption for FY23 Solar electricity consumption for FY23 Green Power through DISCOM for FY23 To achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting.\n- 32: Currently, 32 of the Bank's premises have been certified by the Indian Green Building Council (IGBC) under various categories such as Platinum, Gold, and Silver.\n\nClimate Quantities:\n- 2,901 GJ\n- 34,534 GJ\n- 36,660 GJ\n- Target year: 2030\n\nSource Text:\n2,901 GJ\n\n34,534 GJ\n\n36,660 GJ\n\n14,716 MtCO2\n\nEmissions avoided due Renewable Energy usage for FY23\n\nWind electricity consumption for FY23\n\nSolar electricity consumption for FY23\n\nGreen Power through DISCOM for FY23\n\nTo achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting. In addition, the Bank is increasingly getting\n\nits own premises certified as per the green building standards. Currently, 32 of the Bank's premises have been certified by the Indian Green Building Council (IGBC) under various categories such as Platinum, Gold, and Silver. The Bank's initiatives in this regard are summarized in the table below.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 31",
+     "date": "2022-23",
+     "score": 0.9118415117263794,
+     "direction": "both",
+     "meta": {
+      "section": "Parameter FY23 FY22",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p33:c258",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 33\n\nSection: Carbon Neutrality Strategy\n\nSource Text:\nCarbon Neutrality Strategy\n\nTo achieve its carbon neutrality target, the Bank is in the process of implementing an integrated actionable strategy roadmap to help guide its transition towards carbon neutrality. It is built around three main pillars:\n\nRetiring carbon offsets for the residual emissions\n\nReducing the Bank's carbon footprint on the supply side\n\nPromoting sustainable practices on the demand side\n\nThe Bank is in the process of developing an implementation roadmap with interim targets and a financial plan based on an assessment of availability, readiness level, potential effectiveness, feasibility, commercial viability of technology and RE procurement instruments, as well as current regulations, and operational requirements of different location categories.\n\nEmission calculation methodology Electricity",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 33",
+     "date": "2022-23",
+     "score": 0.16922999918460846,
+     "direction": "both",
+     "meta": {
+      "section": "Carbon Neutrality Strategy",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p32:c245",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 32\n\nSection: Total GHG Emissions (tCO2) Total GHG Emissions (tCO2e), FY23\n\nImportant Metrics:\n- 69.10%, 1,, 2,, 3: Being in the service sector industry, most of the Bank's emissions (69.10%) are on account of consumption of electricity procured from the grid, but it reports its emissions in all the scopes (Scope 1, Scope 2, and Scope 3).\n- 1: In FY22, companyowned vehicles were the only reported of the Bank's Scope 1 emissions.\n- 1: This year onwards, the Bank has expanded the sources of emissions considered in its Scope 1 inventory and will be also reporting GHG emissions due to refrigerant leaks\n\nClimate Quantities:\n- 69.10%\n- Scopes: 1, 2, 3\n\nSource Text:\nEmissions and Climate  GHG and Air emissions other than GHG\n\nEmissions\n\nIn light of its target to become carbon neutral, the Bank is taking measures to reduce its GHG emissions, by recording its emissions and will continue to track and report their carbon footprint.\n\nBeing in the service sector industry, most of the Bank's emissions (69.10%) are on account of consumption of electricity procured from the grid, but it reports its emissions in all the scopes (Scope 1, Scope 2, and Scope 3). In FY22, companyowned vehicles were the only reported of the Bank's Scope 1 emissions. This year onwards, the Bank has expanded the sources of emissions considered in its Scope 1 inventory and will be also reporting GHG emissions due to refrigerant leaks",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 32",
+     "date": "2022-23",
+     "score": 0.12455714493989944,
+     "direction": "refuting",
+     "meta": {
+      "section": "Total GHG Emissions (tCO2) Total GHG Emissions (tCO2e), FY23",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Bank is committed to minimizing its negative impact on the environment and/ or reduce the severity of the impact of the identified climate-related risks.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c231:b179fe7e31",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 30,
+    "vagueness_score": 0.8285,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.85,
+   "rationale": [
+    "The Bank instituted a Climate Change Risk Management Policy that aims to mitigate risks posed by climate change. [report:BRSR_2022-23-9d4a45fb2e0e:p30:c225]",
+    "The policy is intended to address climate-related concerns by identifying key risks and opportunities and integrating them into SBI's operations. [report:BRSR_2022-23-9d4a45fb2e0e:p30:c225]",
+    "SBI states it is committed to using its position of strength to steer positive change. [report:BRSR_2022-23-9d4a45fb2e0e:p8:c29]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p30:c225",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 30\n\nSection: Natural Capital\n\nSource Text:\nPolicy and Manual have been developed to ensure uninterrupted operations during natural calamities – including those related to climate change.\nof the Bank's activities required soliciting EIA. Further, taking cognizance of the urgency for climate action, the Bank instituted its Climate Change Risk Management Policy, which aims to mitigate risks posed by climate change. This Policy is intended to address climaterelated concerns by identifying key risks and opportunities, integrating their considerations into SBI's operations, and helping enhance future-readiness and stakeholder relations. Understanding the impacts of these risks\n\nThe Bank's exposure to identified climate-related risks, the associated exposure of its major portfolios and progress in managing them from an adaptation and mitigation perspective is routinely presented to SBI's senior management and the Board.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 30",
+     "date": "2022-23",
+     "score": 0.9870402216911316,
+     "direction": "supporting",
+     "meta": {
+      "section": "Natural Capital",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p8:c29",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 8\n\nSection: From the\n\nSource Text:\nSustainable Finance, the impact of climate-related risk seems to be gaining attention in the Indian regulatory landscape for financial institutions.\nSBI believes that financial institutions will play a critical role in supporting this climate transition and building a low-carbon economy. As the leading public sector bank in India, SBI is fully cognizant of the significance of its role in the country's economy and society. We are committed to using our position of strength to steer positive change and ensure that our success and resilience translate into that of all our stakeholders.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 8",
+     "date": "2022-23",
+     "score": 0.9516052007675171,
+     "direction": "supporting",
+     "meta": {
+      "section": "From the",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "is committed to enhancing installed RE capacity on yearly basis",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c231:03e87c4d95",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 30,
+    "vagueness_score": 0.5706,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "As of 31st March, 2023, the total capacity of solar installations is >22 MW.",
+    "SBI also owns 10 windmills with an installed capacity of 15 MW for captive use.",
+    "The report gives installed capacity only as a snapshot at 31st March 2023, with no earlier-year installed capacity figure to demonstrate yearly enhancement.",
+    "No report evidence states a commitment to enhance installed RE capacity on a yearly basis."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p8:c32",
+     "text": "As of 31st March, 2023, the total capacity of solar installations is >22 MW."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p8:c32",
+     "text": "SBI also owns 10 windmills with an installed capacity of 15 MW for captive use."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p8:c32",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 8\n\nSection: From the\n\nImportant Metrics:\n- 31, 2023,, 22 MW: As of 31st March, 2023, the total capacity of solar installations is >22 MW.\n- 10, 15 MW: SBI also owns 10 windmills with an installed capacity of 15 MW for captive use.\n- 48: To augment the green mobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.\n\nSource Text:\npolicies to enhance the procurement of Green Power and switch to renewable power. As of 31st March, 2023, the total capacity of solar installations\nis >22 MW. SBI also owns 10 windmills with an installed capacity of 15 MW for captive use.\n\nAs the country's premier bank, State Bank of India is demonstrating its dedication to this cause by embarking on its own journey towards carbon-neutral operations and strategically directing investments in renewable energy, and sunrise sectors like Electric Vehicles, battery storage, and green hydrogen. To augment the green mobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 8",
+     "date": "2022-23",
+     "score": 0.02980988658964634,
+     "direction": "supporting",
+     "meta": {
+      "section": "From the",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "As part of its efforts to reduce its environmental footprint, the Bank has been gradually increasing the proportion of renewable energy sources in its energy blend by utilizing solar or wind power at multiple locations, such as the Corporate Center, the Global IT Center in Mumbai and six Local Head Offices.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c235:00f6c937e9",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 31,
+    "vagueness_score": 0.5645,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.85,
+   "rationale": [
+    "The report records FY23 renewable electricity consumption of 74,094 GJ against total FY23 energy consumption of 43,39,160 GJ, but provides no FY22 renewable-energy figure, so a change in the renewable share cannot be established.",
+    "FY23 wind electricity consumption was 34,534 GJ and solar electricity consumption was 36,660 GJ, confirming solar and wind power are in use.",
+    "As of 31 March 2023 the Bank had switched to green power at its Corporate Center, four LHOs, and one AO using about 12 lakh units monthly."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c236",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 31\n\nSection: Parameter FY23 FY22\n\nImportant Metrics:\n- 31, 2023,, 12: As on 31st March 2023, the Bank has switched to green power through state-favorable green tariff policies at its Corporate Center, four LHOs, and one AO by using approximately 12 lakh units monthly.\n- 74,094: Break-up of the total energy consumed from renewable and non-renewable sources (GJ) in FY23 From renewable sources Total electricity consumption 74,094\n\nSource Text:\nsupply systems. This switch has the added benefit of extending the life of electronic equipment, resulting in a reduction in e-waste generation.\nThe Bank procures renewable energy through various instruments available – including Open Access power purchase agreements, green tariffs, windmills installed for captive use, and installation of rooftop solar power systems at the Bank's Bank's premises and ATMs. As on 31st March 2023, the Bank has switched to green power through state-favorable green tariff policies at its Corporate Center, four LHOs, and one AO by using approximately 12 lakh units monthly.\n\nBreak-up of the total energy consumed from renewable and non-renewable sources (GJ) in FY23\n\nFrom renewable sources\n\nTotal electricity consumption 74,094",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 31",
+     "date": "2022-23",
+     "score": 0.8884785175323486,
+     "direction": "both",
+     "meta": {
+      "section": "Parameter FY23 FY22",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c238",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 31\n\nSection: Parameter FY23 FY22\n\nImportant Metrics:\n- 2,901, 34,534, 36,660, 14,716 Mt, 2030,: 2,901 GJ 34,534 GJ 36,660 GJ 14,716 MtCO2 Emissions avoided due Renewable Energy usage for FY23 Wind electricity consumption for FY23 Solar electricity consumption for FY23 Green Power through DISCOM for FY23 To achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting.\n- 32: Currently, 32 of the Bank's premises have been certified by the Indian Green Building Council (IGBC) under various categories such as Platinum, Gold, and Silver.\n\nClimate Quantities:\n- 2,901 GJ\n- 34,534 GJ\n- 36,660 GJ\n- Target year: 2030\n\nSource Text:\n2,901 GJ\n\n34,534 GJ\n\n36,660 GJ\n\n14,716 MtCO2\n\nEmissions avoided due Renewable Energy usage for FY23\n\nWind electricity consumption for FY23\n\nSolar electricity consumption for FY23\n\nGreen Power through DISCOM for FY23\n\nTo achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting. In addition, the Bank is increasingly getting\n\nits own premises certified as per the green building standards. Currently, 32 of the Bank's premises have been certified by the Indian Green Building Council (IGBC) under various categories such as Platinum, Gold, and Silver. The Bank's initiatives in this regard are summarized in the table below.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 31",
+     "date": "2022-23",
+     "score": 0.8158808350563049,
+     "direction": "supporting",
+     "meta": {
+      "section": "Parameter FY23 FY22",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c237",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 31\n\nSection: Parameter FY23 FY22\n\nSurrounding Context: Total energy consumption (in GJ) and energy intensity, FY23 Parameter FY23 FY22 Total Electricity consumption 35,01,067 52,16,088 | Total fuel consumption (owned cars and DG sets) | 8,38,093 8,04,365 | | --- | --- | | Total energy consumption | 43,39,160 60,20,453 | | Energy intensity per FTE^ | 18.40 24.65 | | ^Energy consumption within the organisation that includes fuel (diesel) and electricity: Energy and Emissions boundary is only for national locations. As on 31st March 2023, the Bank has switched to green power through state-favorable green tariff policies at its Corporate Center, four LHOs, and one AO by using approximately 12 lakh units monthly. Break-up of the total energy consumed from renewable and non-renewable sources (GJ) in FY23 From renewable sources Total electricity consumption 74,094 | Total fuel consumption | 0 | | --- | --- | | Total energy consumed from renewable sources | 74,094 | | From non-renewable sources | | | Total electricity consumption | 34,26,973 | | Total fuel consumption | 8,38,093 | | Total energy consumed from non-renewable sources | 42,65,066 | 2,901 GJ 34,534 GJ 36,660 GJ 14,716 MtCO2 Emissions avoided due Renewable Energy usage for FY23 Wind\n\nStructured Table Relationships:\n- Total energy consumed from renewable sources | 0: 74,094\n- Total electricity consumption | 0: 34,26,973\n- Total fuel consumption | 0: 8,38,093\n- Total energy consumed from non-renewable sources | 0: 42,65,066\n\nKey Values:\n- 0: 74,094 (Total energy consumed from renewable sources)\n- 0: 34,26,973 (Total electricity consumption)\n- 0: 8,38,093 (Total fuel consumption)\n- 0: 42,65,066 (Total energy consumed from non-renewable sources)\n\nOriginal Table:\n| Total fuel consumption | 0 |\n| --- | --- |\n| Total energy consumed from renewable sources | 74,094 |\n| From non-renewable sources | |\n| Total electricity consumption | 34,26,973 |\n| Total fuel consumption | 8,38,093 |\n| Total energy consumed from non-renewable sources | 42,65,066 |",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 31",
+     "date": "2022-23",
+     "score": 0.8070007562637329,
+     "direction": "both",
+     "meta": {
+      "section": "Parameter FY23 FY22",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Total energy saving of 13.41 GWh",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 13.41,
+    "unit": "GWh",
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c239:c1ef415d53",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 31,
+    "vagueness_score": 0.0446,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.92,
+   "rationale": [
+    "Total energy consumption was 43,39,160 GJ in FY23 and 60,20,453 GJ in FY22, reported in GJ rather than GWh.",
+    "Renewable energy use was 74,094 GJ and emissions avoided were 14,716 MtCO2, with no energy saving figure given.",
+    "The figure 13.41 GWh does not appear in the page 31 evidence."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c240",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 31\n\nSection: Parameter FY23 FY22\n\nSurrounding Context: Total energy consumption (in GJ) and energy intensity, FY23 Parameter FY23 FY22 Total Electricity consumption 35,01,067 52,16,088 | Total fuel consumption (owned cars and DG sets) | 8,38,093 8,04,365 | | --- | --- | | Total energy consumption | 43,39,160 60,20,453 | | Energy intensity per FTE^ | 18.40 24.65 | | ^Energy consumption within the organisation that includes fuel (diesel) and electricity: Energy and Emissions boundary is only for national locations. As on 31st March 2023, the Bank has switched to green power through state-favorable green tariff policies at its Corporate Center, four LHOs, and one AO by using approximately 12 lakh units monthly. Break-up of the total energy consumed from renewable and non-renewable sources (GJ) in FY23 From renewable sources Total electricity consumption 74,094 | Total fuel consumption | 0 | | --- | --- | | Total energy consumed from renewable sources | 74,094 | | From non-renewable sources | | | Total electricity consumption | 34,26,973 | | Total fuel consumption | 8,38,093 | | Total energy consumed from non-renewable sources | 42,65,066 | 2,901 GJ 34,534 GJ 36,660 GJ 14,716 MtCO2 Emissions avoided due Renewable Energy usage for FY23 Wind\n\nStructured Table Relationships:\n- 3. | Energy conservation The Bank's physical servers were mitigated to a centralized, secure, and virtual location. Saved energy used to cool over 25,000+ servers as of 31st March 2023: Paper saving driven by YONO in FY23 The Bank's flagship mobile application has been a key driver in digital journey leading to paper savings through various processes Avoided 445 MT of paper waste and 503.62 MtCO2e of GHG emissions*.\n- 4. | Energy conservation The Bank's physical servers were mitigated to a centralized, secure, and virtual location. Saved energy used to cool over 25,000+ servers as of 31st March 2023: Sewage Treatment Plant (STP) The Bank's STP facilities pan India treat wastewater generated in large establishments. 27 STPs, present at large establishments of the Bank pan India, recycle the wastewater generated by these establishments\n- 5. | Energy conservation The Bank's physical servers were mitigated to a centralized, secure, and virtual location. Saved energy used to cool over 25,000+ servers as of 31st March 2023: E-waste recycling The Bank ensures that electronic waste generated by its operations or activities, is disposed",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 31",
+     "date": "2022-23",
+     "score": 0.050831958651542664,
+     "direction": "supporting",
+     "meta": {
+      "section": "Parameter FY23 FY22",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c234",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 31\n\nSection: Parameter FY23 FY22\n\nSurrounding Context: Total energy consumption (in GJ) and energy intensity, FY23 Parameter FY23 FY22 Total Electricity consumption 35,01,067 52,16,088 | Total fuel consumption (owned cars and DG sets) | 8,38,093 8,04,365 | | --- | --- | | Total energy consumption | 43,39,160 60,20,453 | | Energy intensity per FTE^ | 18.40 24.65 | | ^Energy consumption within the organisation that includes fuel (diesel) and electricity: Energy and Emissions boundary is only for national locations. As on 31st March 2023, the Bank has switched to green power through state-favorable green tariff policies at its Corporate Center, four LHOs, and one AO by using approximately 12 lakh units monthly. Break-up of the total energy consumed from renewable and non-renewable sources (GJ) in FY23 From renewable sources Total electricity consumption 74,094 | Total fuel consumption | 0 | | --- | --- | | Total energy consumed from renewable sources | 74,094 | | From non-renewable sources | | | Total electricity consumption | 34,26,973 | | Total fuel consumption | 8,38,093 | | Total energy consumed from non-renewable sources | 42,65,066 | 2,901 GJ 34,534 GJ 36,660 GJ 14,716 MtCO2 Emissions avoided due Renewable Energy usage for FY23 Wind\n\nStructured Table Relationships:\n- Total energy consumption | 8,38,093 8,04,365: 43,39,160 60,20,453\n- Energy intensity per FTE^ | 8,38,093 8,04,365: 18.40 24.65\n\nKey Values:\n- 8,38,093 8,04,365: 43,39,160 60,20,453 (Total energy consumption)\n- 8,38,093 8,04,365: 18.40 24.65 (Energy intensity per FTE^)\n\nOriginal Table:\n| Total fuel consumption (owned cars and DG sets) | 8,38,093 8,04,365 |\n| --- | --- |\n| Total energy consumption | 43,39,160 60,20,453 |\n| Energy intensity per FTE^ | 18.40 24.65 |\n| ^Energy consumption within the organisation that includes fuel (diesel) and electricity: Energy and Emissions boundary is only for national locations. | |",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 31",
+     "date": "2022-23",
+     "score": 0.04935263469815254,
+     "direction": "supporting",
+     "meta": {
+      "section": "Parameter FY23 FY22",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c237",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 31\n\nSection: Parameter FY23 FY22\n\nSurrounding Context: Total energy consumption (in GJ) and energy intensity, FY23 Parameter FY23 FY22 Total Electricity consumption 35,01,067 52,16,088 | Total fuel consumption (owned cars and DG sets) | 8,38,093 8,04,365 | | --- | --- | | Total energy consumption | 43,39,160 60,20,453 | | Energy intensity per FTE^ | 18.40 24.65 | | ^Energy consumption within the organisation that includes fuel (diesel) and electricity: Energy and Emissions boundary is only for national locations. As on 31st March 2023, the Bank has switched to green power through state-favorable green tariff policies at its Corporate Center, four LHOs, and one AO by using approximately 12 lakh units monthly. Break-up of the total energy consumed from renewable and non-renewable sources (GJ) in FY23 From renewable sources Total electricity consumption 74,094 | Total fuel consumption | 0 | | --- | --- | | Total energy consumed from renewable sources | 74,094 | | From non-renewable sources | | | Total electricity consumption | 34,26,973 | | Total fuel consumption | 8,38,093 | | Total energy consumed from non-renewable sources | 42,65,066 | 2,901 GJ 34,534 GJ 36,660 GJ 14,716 MtCO2 Emissions avoided due Renewable Energy usage for FY23 Wind\n\nStructured Table Relationships:\n- Total energy consumed from renewable sources | 0: 74,094\n- Total electricity consumption | 0: 34,26,973\n- Total fuel consumption | 0: 8,38,093\n- Total energy consumed from non-renewable sources | 0: 42,65,066\n\nKey Values:\n- 0: 74,094 (Total energy consumed from renewable sources)\n- 0: 34,26,973 (Total electricity consumption)\n- 0: 8,38,093 (Total fuel consumption)\n- 0: 42,65,066 (Total energy consumed from non-renewable sources)\n\nOriginal Table:\n| Total fuel consumption | 0 |\n| --- | --- |\n| Total energy consumed from renewable sources | 74,094 |\n| From non-renewable sources | |\n| Total electricity consumption | 34,26,973 |\n| Total fuel consumption | 8,38,093 |\n| Total energy consumed from non-renewable sources | 42,65,066 |",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 31",
+     "date": "2022-23",
+     "score": 0.03950422629714012,
+     "direction": "supporting",
+     "meta": {
+      "section": "Parameter FY23 FY22",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "GHG emissions avoided by 13,413.4 MtCO2e",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 13413.4,
+    "unit": "MtCO2e",
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c239:c8eda9cced",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 31,
+    "vagueness_score": 0.0596,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.85,
+   "rationale": [
+    "The claim is attributed to page 31, but none of the provided evidence is from page 31 or contains the value 13,413.4 MtCO2e.",
+    "The page-67 assured version states \"28,633.02 MtCO₂e GHG emission avoided with newer interventions,\" which does not equal 13,413.4 MtCO2e.",
+    "The page-67 unassured version states \"28,821 MtCO₂e GHG emission reduced,\" which also differs from the claimed 13,413.4 MtCO2e."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p67:c521",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 67\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SBI SUSTAINABILITY REPORT FY 2022-23\n\nSurrounding Context: SBI SUSTAINABILITY REPORT FY 2022-23 Material Changes in the Assured version | S.No. | Page number (older version) | Parameter (as per new version) | Unassured version | Assured version | | --- | --- | --- | --- | --- | | 1. | 5 | Change in Sustainability highlight figure for 'Natural Capital' | 28,821 MtCO₂e GHG emission reduced | 28,633.02 MtCO₂e GHG emission avoided with newer interventions | | 2. | 7. | | 3.\n\nStructured Table Relationships:\n- 1. | Column 2: 5\n- 1. | Unassured version: 28,821 MtCO₂e GHG emission reduced\n- 1. | Assured version: 28,633.02 MtCO₂e GHG emission avoided with newer interventions\n- 2. | Column 2: 7.\n- 3. | Column 2: 9\n- 3. | Unassured version: SBI's business activities and services accounting for 90% of turnover \"infographic\"\n- 3. | Assured version: SBI's business activities and services accounting for 90% of turnover \"table\"\n- | Unassured version: The Bank's services accounting for 90% of the turnover\n- | Assured version: The Bank's services accounting for 90% of the turnover (text explaining about the services)\n- 4. | Column 2: 33\n- 4. | Unassured version: Paper saving through YONO: 555.45 MT\n- 4. | Assured version: Paper saving through YONO: 444.68 MT\n\nKey Values:\n- Column 2: 5 (1.)\n- Unassured version: 28,821 MtCO₂e GHG emission reduced (1.)\n- Assured version: 28,633.02 MtCO₂e GHG emission avoided with newer interventions (1.)\n- Column 2: 7. (2.)\n- Column 2: 9 (3.)\n- Unassured version: SBI's business activities and services accounting for 90% of turnover \"infographic\" (3.)\n- Assured version: SBI's business activities and services accounting for 90% of turnover \"table\" (3.)\n- Unassured version: The Bank's services accounting for 90% of the turnover ()\n- Assured version: The Bank's services accounting for 90% of the turnover (text explaining about the services) ()\n- Column 2: 33 (4.)\n- Unassured version: Paper saving through YONO: 555.45 MT (4.)\n- Assured version: Paper saving through YONO: 444.68 MT (4.)\n\nClimate Quantities:\n- 90%\n\nOriginal Table:\n| S.No. | Column 2 | Page number (older | Column 4 | Parameter (as per new version) | Unassured version | Assured version |\n| --- | --- | --- | --- | --- | --- | --- |\n| | | version) | | | | |\n| 1. | 5 | | | Change in Sustainability highlight figure for 'Natural Capital' | 28,821 MtCO₂e GHG em",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 67",
+     "date": "2022-23",
+     "score": 0.8842549324035645,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SBI SUSTAINABILITY REPORT FY 2022-23",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p67:c520",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 67\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SBI SUSTAINABILITY REPORT FY 2022-23\n\nSurrounding Context: SBI SUSTAINABILITY REPORT FY 2022-23 Material Changes in the Assured version | S.No. | Page number (older version) | Parameter (as per new version) | Unassured version | Assured version | | --- | --- | --- | --- | --- | | 1. | 5 | Change in Sustainability highlight figure for 'Natural Capital' | 28,821 MtCO₂e GHG emission reduced | 28,633.02 MtCO₂e GHG emission avoided with newer interventions | | 2. | 7. | | 3.\n\nStructured Table Relationships:\n- 1. | Page number (older version): 5\n- 1. | Unassured version: 28,821 MtCO₂e GHG emission reduced\n- 1. | Assured version: 28,633.02 MtCO₂e GHG emission avoided with newer interventions\n- 2. | Page number (older version): 7.\n- 3. | Page number (older version): 9\n- 3. | Unassured version: SBI's business activities and services accounting for 90% of turnover \"infographic\"\n- 3. | Assured version: SBI's business activities and services accounting for 90% of turnover \"table\"\n- | Unassured version: The Bank's services accounting for 90% of the turnover\n- | Assured version: The Bank's services accounting for 90% of the turnover (text explaining about the services)\n- 4. | Page number (older version): 33\n- 4. | Unassured version: Paper saving through YONO: 555.45 MT\n- 4. | Assured version: Paper saving through YONO: 444.68 MT\n\nKey Values:\n- Page number (older version): 5 (1.)\n- Unassured version: 28,821 MtCO₂e GHG emission reduced (1.)\n- Assured version: 28,633.02 MtCO₂e GHG emission avoided with newer interventions (1.)\n- Page number (older version): 7. (2.)\n- Page number (older version): 9 (3.)\n- Unassured version: SBI's business activities and services accounting for 90% of turnover \"infographic\" (3.)\n- Assured version: SBI's business activities and services accounting for 90% of turnover \"table\" (3.)\n- Unassured version: The Bank's services accounting for 90% of the turnover ()\n- Assured version: The Bank's services accounting for 90% of the turnover (text explaining about the services) ()\n- Page number (older version): 33 (4.)\n- Unassured version: Paper saving through YONO: 555.45 MT (4.)\n- Assured version: Paper saving through YONO: 444.68 MT (4.)\n\nClimate Quantities:\n- 90%\n\nOriginal Table:\n| S.No. | Page number (older version) | Parameter (as per new version) | Unassured version | Assured version |\n| --- | --- | --- | --- | --- |",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 67",
+     "date": "2022-23",
+     "score": 0.8631325960159302,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SBI SUSTAINABILITY REPORT FY 2022-23",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "target to become carbon neutral",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c245:36e068a2bd",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 32,
+    "vagueness_score": 0.6988,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report says the Bank is working to achieve its carbon neutrality target by 2030 through energy efficiency measures such as retrofitting LED lighting.",
+    "The assured version states the Bank's goal of becoming carbon neutral by the year 2030.",
+    "The Bank's carbon neutrality strategy includes retiring carbon offsets for residual emissions and an implementation roadmap with interim targets."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c238",
+     "text": "To achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p68:c523",
+     "text": "Bank's goal of becoming carbon neutral by the year 2030"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p33:c258",
+     "text": "To achieve its carbon neutrality target, the Bank is in the process of implementing an integrated actionable strategy roadmap to help guide its transition towards carbon neutrality."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p33:c258",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 33\n\nSection: Carbon Neutrality Strategy\n\nSource Text:\nCarbon Neutrality Strategy\n\nTo achieve its carbon neutrality target, the Bank is in the process of implementing an integrated actionable strategy roadmap to help guide its transition towards carbon neutrality. It is built around three main pillars:\n\nRetiring carbon offsets for the residual emissions\n\nReducing the Bank's carbon footprint on the supply side\n\nPromoting sustainable practices on the demand side\n\nThe Bank is in the process of developing an implementation roadmap with interim targets and a financial plan based on an assessment of availability, readiness level, potential effectiveness, feasibility, commercial viability of technology and RE procurement instruments, as well as current regulations, and operational requirements of different location categories.\n\nEmission calculation methodology Electricity",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 33",
+     "date": "2022-23",
+     "score": 0.923305094242096,
+     "direction": "both",
+     "meta": {
+      "section": "Carbon Neutrality Strategy",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c238",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 31\n\nSection: Parameter FY23 FY22\n\nImportant Metrics:\n- 2,901, 34,534, 36,660, 14,716 Mt, 2030,: 2,901 GJ 34,534 GJ 36,660 GJ 14,716 MtCO2 Emissions avoided due Renewable Energy usage for FY23 Wind electricity consumption for FY23 Solar electricity consumption for FY23 Green Power through DISCOM for FY23 To achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting.\n- 32: Currently, 32 of the Bank's premises have been certified by the Indian Green Building Council (IGBC) under various categories such as Platinum, Gold, and Silver.\n\nClimate Quantities:\n- 2,901 GJ\n- 34,534 GJ\n- 36,660 GJ\n- Target year: 2030\n\nSource Text:\n2,901 GJ\n\n34,534 GJ\n\n36,660 GJ\n\n14,716 MtCO2\n\nEmissions avoided due Renewable Energy usage for FY23\n\nWind electricity consumption for FY23\n\nSolar electricity consumption for FY23\n\nGreen Power through DISCOM for FY23\n\nTo achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting. In addition, the Bank is increasingly getting\n\nits own premises certified as per the green building standards. Currently, 32 of the Bank's premises have been certified by the Indian Green Building Council (IGBC) under various categories such as Platinum, Gold, and Silver. The Bank's initiatives in this regard are summarized in the table below.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 31",
+     "date": "2022-23",
+     "score": 0.722067654132843,
+     "direction": "both",
+     "meta": {
+      "section": "Parameter FY23 FY22",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p68:c523",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 68\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Page Parameter (as\n\nSurrounding Context: | Page number (older version) | Parameter (as per new version) | Unassured version | Assured version | | --- | --- | --- | --- | --- | | 5. | 57. | Addition of sentence in Our Environmental Footprint | | \"The reporting boundary on energy consumption and emission calculations is restricted to operations in India across offices and 22,405 branches.\" | | | | Words inserted in para 1 of Energy | Bank's goal of becoming carbon neutral…. | \"Bank's goal of becoming carbon neutral by the year 2030\" | | 6. | 58 | Change in figure | Total fuel consumption (owned cars and DG sets) 9,89,663 | Total fuel consumption (owned cars and DG sets) 8,38,093 | | | | Change in figure | Total energy consumption 44,90,730 | Total energy consumption 43,39,160 | | | | Change in figure | Energy intensity per FTE^ 19.04 | Energy intensity per FTE^ 18.40 | | | | Alteration in sentence below table | ^Energy consumption within the organisation that includes fuel (diesel) and electricity | ^Energy consumption within the organisation that includes fuel (diesel) and electricity: Energy and Emissions boundary is only for national locations.\n\nStructured Table Relationships:\n- 5. | Column 2: 57.\n- 5. | Assured version: \"The reporting boundary on energy consumption and emission calculations is restricted to operations in India across offices and 22,405 branches.\"\n- | Parameter (as per new version): Words inserted in para 1 of Energy\n- | Assured version: \"Bank's goal of becoming carbon neutral by the year 2030\"\n- 6. | Column 2: 58\n- 6. | Unassured version: Total fuel consumption (owned cars and DG sets) 9,89,663\n- 6. | Assured version: Total fuel consumption (owned cars and DG sets) 8,38,093\n- | Unassured version: Total energy consumption 44,90,730\n- | Assured version: Total energy consumption 43,39,160\n- | Unassured version: Energy intensity per FTE^ 19.04\n- | Assured version: Energy intensity per FTE^ 18.40\n- | Unassured version: Total fuel consumption 9,89,663\n- | Assured version: Total fuel consumption 8,38,093\n- | Unassured version: Total energy consumed from non- renewable sources 44,16,636\n- | Assured version: Total energy consumed from non-renewable sources 42,65,066\n\nKey Values:\n- Column 2: 57. (5.)\n- Assured version: \"The reporting boundary on energy consumption and emission calculations is restricted to operations",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 68",
+     "date": "2022-23",
+     "score": 0.683371901512146,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Page Parameter (as",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "the Bank has partnered with Tata Power to set up EV charging facility at the identified Bank-owned premises including corporate office, Local Head offices and residential premises across the country.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c247:708fd278f9",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 32,
+    "vagueness_score": 0.5303,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.8,
+   "rationale": [
+    "The report states the Bank partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises. [report:BRSR_2022-23-9d4a45fb2e0e:p8:c32]",
+    "Page 8 repeats that the Bank partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises. [report:BRSR_2022-23-9d4a45fb2e0e:p8:c33]",
+    "Page 31 ties solar or wind power to the Corporate Center, the Global IT Center in Mumbai and six Local Head Offices, without linking those sites to Tata Power EV charging. [report:BRSR_2022-23-9d4a45fb2e0e:p31:c235]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p8:c32",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 8\n\nSection: From the\n\nImportant Metrics:\n- 31, 2023,, 22 MW: As of 31st March, 2023, the total capacity of solar installations is >22 MW.\n- 10, 15 MW: SBI also owns 10 windmills with an installed capacity of 15 MW for captive use.\n- 48: To augment the green mobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.\n\nSource Text:\npolicies to enhance the procurement of Green Power and switch to renewable power. As of 31st March, 2023, the total capacity of solar installations\nis >22 MW. SBI also owns 10 windmills with an installed capacity of 15 MW for captive use.\n\nAs the country's premier bank, State Bank of India is demonstrating its dedication to this cause by embarking on its own journey towards carbon-neutral operations and strategically directing investments in renewable energy, and sunrise sectors like Electric Vehicles, battery storage, and green hydrogen. To augment the green mobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 8",
+     "date": "2022-23",
+     "score": 0.9993492960929871,
+     "direction": "supporting",
+     "meta": {
+      "section": "From the",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p8:c33",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 8\n\nSection: From the\n\nImportant Metrics:\n- 48: mobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.\n- 2030: SBI is committed to playing a pivotal role in driving India's progress toward achieving the United Nations' 2030 Agenda for Sustainable Development.\n\nSource Text:\nmobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.\nSBI is committed to playing a pivotal role in driving India's progress toward achieving the United Nations' 2030 Agenda for Sustainable Development. The Bank's continuous endeavour has been to develop products and services which effectively meet the socioeconomic aspirations and are aligned with the Sustainable Development Goals (SDGs) on the promotion of renewable energy, climate action, poverty alleviation, and gender equality.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 8",
+     "date": "2022-23",
+     "score": 0.9992795586585999,
+     "direction": "supporting",
+     "meta": {
+      "section": "From the",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c235",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 31\n\nSection: Parameter FY23 FY22\n\nSource Text:\n'The reduction in electricity consumption in FY23 as compared to FY22 is on account of change in methodology for estimation of electricity consumption between the two years as discussed in 'Calculation Methodology'.\n\nAs part of its efforts to reduce its environmental footprint, the Bank has been gradually increasing the proportion of renewable energy sources in its energy blend by utilizing solar or wind power at multiple locations, such as the Corporate Center, the Global IT Center in Mumbai and six Local Head Offices. Moreover, in rural and semi-urban branches, the diesel generator sets were replaced by solar energybacked uninterruptible power supply systems. This switch has the added benefit of extending the life of electronic equipment, resulting in a reduction in e-waste generation.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 31",
+     "date": "2022-23",
+     "score": 0.6999790668487549,
+     "direction": "supporting",
+     "meta": {
+      "section": "Parameter FY23 FY22",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Bank has signed a MoU with Tata Power to install 48 state-of-the-art charging infrastructures covering both two-wheelers and four-wheeler passenger cars.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 48.0,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c247:9f7eeb3933",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 32,
+    "vagueness_score": 0.0204,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states the Bank partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.",
+    "The same figure of 48 state-of-the-art EV charging facilities with Tata Power is restated on page 8."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p8:c32",
+     "text": "To augment the green mobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p8:c32",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 8\n\nSection: From the\n\nImportant Metrics:\n- 31, 2023,, 22 MW: As of 31st March, 2023, the total capacity of solar installations is >22 MW.\n- 10, 15 MW: SBI also owns 10 windmills with an installed capacity of 15 MW for captive use.\n- 48: To augment the green mobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.\n\nSource Text:\npolicies to enhance the procurement of Green Power and switch to renewable power. As of 31st March, 2023, the total capacity of solar installations\nis >22 MW. SBI also owns 10 windmills with an installed capacity of 15 MW for captive use.\n\nAs the country's premier bank, State Bank of India is demonstrating its dedication to this cause by embarking on its own journey towards carbon-neutral operations and strategically directing investments in renewable energy, and sunrise sectors like Electric Vehicles, battery storage, and green hydrogen. To augment the green mobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 8",
+     "date": "2022-23",
+     "score": 0.9973244667053223,
+     "direction": "supporting",
+     "meta": {
+      "section": "From the",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p8:c33",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 8\n\nSection: From the\n\nImportant Metrics:\n- 48: mobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.\n- 2030: SBI is committed to playing a pivotal role in driving India's progress toward achieving the United Nations' 2030 Agenda for Sustainable Development.\n\nSource Text:\nmobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.\nSBI is committed to playing a pivotal role in driving India's progress toward achieving the United Nations' 2030 Agenda for Sustainable Development. The Bank's continuous endeavour has been to develop products and services which effectively meet the socioeconomic aspirations and are aligned with the Sustainable Development Goals (SDGs) on the promotion of renewable energy, climate action, poverty alleviation, and gender equality.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 8",
+     "date": "2022-23",
+     "score": 0.99647057056427,
+     "direction": "supporting",
+     "meta": {
+      "section": "From the",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The initiative is in line with the Bank's dedication to promotion of sustainable mobility and will encourage the use of electric vehicles among its employees",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c247:a115af5eee",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 32,
+    "vagueness_score": 0.6551,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.72,
+   "rationale": [
+    "The report states the Bank partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises. [report:BRSR_2022-23-9d4a45fb2e0e:p8:c33]",
+    "The claim concerns an initiative on page 32 that will encourage employee electric vehicle use, but page 32 is not included in the provided evidence.",
+    "No provided evidence states that the Bank's EV charging facilities are for employees or will encourage employee electric vehicle use."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p8:c33",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 8\n\nSection: From the\n\nImportant Metrics:\n- 48: mobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.\n- 2030: SBI is committed to playing a pivotal role in driving India's progress toward achieving the United Nations' 2030 Agenda for Sustainable Development.\n\nSource Text:\nmobility ecosystem, Bank has partnered with Tata Power to set up 48 state-of-the-art EV charging facilities at identified Bank's owned premises.\nSBI is committed to playing a pivotal role in driving India's progress toward achieving the United Nations' 2030 Agenda for Sustainable Development. The Bank's continuous endeavour has been to develop products and services which effectively meet the socioeconomic aspirations and are aligned with the Sustainable Development Goals (SDGs) on the promotion of renewable energy, climate action, poverty alleviation, and gender equality.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 8",
+     "date": "2022-23",
+     "score": 0.8457255363464355,
+     "direction": "supporting",
+     "meta": {
+      "section": "From the",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "To achieve its carbon neutrality target, the Bank is in the process of implementing an integrated actionable strategy roadmap to help guide its transition towards carbon neutrality.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c258:c5837c8b91",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 33,
+    "vagueness_score": 0.7927,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 31 states the Bank is managing facilities efficiently and implementing energy efficiency measures such as retrofitting existing LED lighting to achieve carbon neutrality by 2030.",
+    "Page 32 states the Bank is recording its GHG emissions and will continue to track and report its carbon footprint.",
+    "Page 33 contains hired car/cab emissions calculation parameters (100 km per day, 24 operational days per month, 0.00017 MtCO2/km) and does not mention a strategy roadmap."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p31:c238",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 31\n\nSection: Parameter FY23 FY22\n\nImportant Metrics:\n- 2,901, 34,534, 36,660, 14,716 Mt, 2030,: 2,901 GJ 34,534 GJ 36,660 GJ 14,716 MtCO2 Emissions avoided due Renewable Energy usage for FY23 Wind electricity consumption for FY23 Solar electricity consumption for FY23 Green Power through DISCOM for FY23 To achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting.\n- 32: Currently, 32 of the Bank's premises have been certified by the Indian Green Building Council (IGBC) under various categories such as Platinum, Gold, and Silver.\n\nClimate Quantities:\n- 2,901 GJ\n- 34,534 GJ\n- 36,660 GJ\n- Target year: 2030\n\nSource Text:\n2,901 GJ\n\n34,534 GJ\n\n36,660 GJ\n\n14,716 MtCO2\n\nEmissions avoided due Renewable Energy usage for FY23\n\nWind electricity consumption for FY23\n\nSolar electricity consumption for FY23\n\nGreen Power through DISCOM for FY23\n\nTo achieve its carbon neutrality target by 2030, the Bank is managing its facilities efficiently and is making dedicated efforts towards reducing its energy consumption by implementing energy efficiency measures such as retrofitting existing LED lighting. In addition, the Bank is increasingly getting\n\nits own premises certified as per the green building standards. Currently, 32 of the Bank's premises have been certified by the Indian Green Building Council (IGBC) under various categories such as Platinum, Gold, and Silver. The Bank's initiatives in this regard are summarized in the table below.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 31",
+     "date": "2022-23",
+     "score": 0.9650261998176575,
+     "direction": "both",
+     "meta": {
+      "section": "Parameter FY23 FY22",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p33:c261",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 33\n\nSection: Carbon Neutrality Strategy\n\nImportant Metrics:\n- 100: distance traveled per day: 100 km b.\n- 24: Number of operational days per month: 24 c.\n- 0.00017 Mt, 2: Emission factor used: 0.00017 MtCO2/km 2.\n- 2: 2.\n- 0.00017 Mt: For hired cars/cabs: Per km cost was derived from the distance travelled by the Bank's employees using taxi as mode of transport recorded in Q4 and was used for emissions calculations Emission factor used: 0.00017 MtCO2/km\n\nSource Text:\ndistance traveled per day: 100 km b. Number of operational days per month: 24 c. Emission factor used: 0.00017 MtCO2/km\n2. 2. For hired cars/cabs:\nPer km cost was derived from the distance travelled by the Bank's employees using taxi as mode of transport recorded in Q4 and was used for emissions calculations\n\nEmission factor used: 0.00017 MtCO2/km",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 33",
+     "date": "2022-23",
+     "score": 0.8032910823822021,
+     "direction": "both",
+     "meta": {
+      "section": "Carbon Neutrality Strategy",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p32:c245",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 32\n\nSection: Total GHG Emissions (tCO2) Total GHG Emissions (tCO2e), FY23\n\nImportant Metrics:\n- 69.10%, 1,, 2,, 3: Being in the service sector industry, most of the Bank's emissions (69.10%) are on account of consumption of electricity procured from the grid, but it reports its emissions in all the scopes (Scope 1, Scope 2, and Scope 3).\n- 1: In FY22, companyowned vehicles were the only reported of the Bank's Scope 1 emissions.\n- 1: This year onwards, the Bank has expanded the sources of emissions considered in its Scope 1 inventory and will be also reporting GHG emissions due to refrigerant leaks\n\nClimate Quantities:\n- 69.10%\n- Scopes: 1, 2, 3\n\nSource Text:\nEmissions and Climate  GHG and Air emissions other than GHG\n\nEmissions\n\nIn light of its target to become carbon neutral, the Bank is taking measures to reduce its GHG emissions, by recording its emissions and will continue to track and report their carbon footprint.\n\nBeing in the service sector industry, most of the Bank's emissions (69.10%) are on account of consumption of electricity procured from the grid, but it reports its emissions in all the scopes (Scope 1, Scope 2, and Scope 3). In FY22, companyowned vehicles were the only reported of the Bank's Scope 1 emissions. This year onwards, the Bank has expanded the sources of emissions considered in its Scope 1 inventory and will be also reporting GHG emissions due to refrigerant leaks",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 32",
+     "date": "2022-23",
+     "score": 0.7654884457588196,
+     "direction": "refuting",
+     "meta": {
+      "section": "Total GHG Emissions (tCO2) Total GHG Emissions (tCO2e), FY23",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Bank is shifting to digital banking to reduce the carbon footprint and has developed products such as green car loan, e-rickshaw scheme, biofuel project loans, etc. to influence customers towards eco-friendly behaviour and lifestyles.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c374:31e31a6439",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 47,
+    "vagueness_score": 0.713,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.8,
+   "rationale": [
+    "Page 23 lists a Green Car Loan to finance the purchase of green cars to promote cleaner mobility with longer repayment and concessional interest rates.",
+    "Page 23 lists an E-Rickshaw Scheme to promote cleaner fuel and ensure a boost in environment-friendly practices.",
+    "Page 9 describes digital banking such as YONO as democratizing access and enhancing customer experience, and page 23 describes SBI e-Mudra as digital term loans for employment generation, without stating a carbon footprint purpose.",
+    "No evidence in the report mentions biofuel project loans."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p23:c165",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 23\n\nSection: SBI's Contribution to SDGs\n\nGraph or Trend Interpretation From Text:\n- Financing Polyhouse Financing polyhouse farming projects to increase yields and drive progress towards achieving multiple SDGs.\n\nSource Text:\ncities and villages.\n\nFinancing Polyhouse Financing polyhouse farming projects to increase yields and drive progress towards achieving multiple SDGs.\nGreen Car Loan Financing the purchase of green car to promote cleaner mobility by offering longer repayment period and concessional interest rates.\n\nHome Loan Provides home loans to help people achieve homeownership dreams.\n\nSelf Help Group (SHG) Financing Funding SHGs (mainly comprising women) for generating sustainable livelihoods and contributing to gender equality.\n\nSkill Loan Scheme Promoting opportunities for all by helping individuals to enhance their skills and improve their livelihood.\n\nE-Rickshaw Scheme Promoting the usage of cleaner fuel and ensuring a boost in environment-friendly practices.\n\nSBI e-Mudra Extending digital term loans to help microentrepreneurs to meet key business requirements thereby enhancing employment generation potential.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 23",
+     "date": "2022-23",
+     "score": 0.7263773083686829,
+     "direction": "supporting",
+     "meta": {
+      "section": "SBI's Contribution to SDGs",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p9:c47",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 9\n\nSection: Message from\n\nSource Text:\nbuilding financial inclusion but also driving resource efficiency and acting as an enabler in the complex arena of Sustainability. The Bank continues\nto be at the forefront of the digital banking domain with a steady stream of technology and innovation-driven business offerings. Catering to the needs of today's tech-savvy consumers, the Bank has been continuously innovating to enhance customer experience by integrating technology into its internal operations as well as in its products and services, such as YONO. Digital offerings such as YONO are transforming SBI's approach to banking by democratizing access to banking facilities, reaching individuals far and wide in the Indian landscape. SBI continues to align business strategy with ESG, turning global challenges into business opportunities while ensuring that its success is translated into that for all its stakeholders – whether domestic or global.\n\nSwaminathan J. MD, Corporate Banking & Subsidiaries",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 9",
+     "date": "2022-23",
+     "score": 0.7075479626655579,
+     "direction": "supporting",
+     "meta": {
+      "section": "Message from",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Bank also supports GoI's green initiatives to maximize the positive environmental and social impact and strives to align its own initiatives to national green commitments.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c374:a0833ad997",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-9d4a45fb2e0e",
+    "page": 47,
+    "vagueness_score": 0.7827,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim specifies no number, scope, baseline year, or target year that can be checked against reported data.",
+    "Page 47 of the BRSR report contains the text \"green initiatives to maximize the positive environmental and social impact and strives to align its own initiatives to national green commitments.\" [report:BRSR_2022-23-9d4a45fb2e0e:p47:c375]",
+    "The report's repetition of the claim's own wording is not independent evidence that the claim is true."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-9d4a45fb2e0e:p47:c375",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-9d4a45fb2e0e\n\nPage: 47\n\nSection: Awareness programmes on responsible business conduct organized by the Bank for its outsourced vendors\n\nSource Text:\ngreen initiatives to maximize the positive environmental and social impact and strives to align its own initiatives to national green commitments.\nThe Bank is also in constant engagement with policy makers, industry associations and knowledge partners on climate change issues which are aligned to the objectives of its Sustainability and Business Responsibility Policy.",
+     "url_or_citation": "BRSR_2022-23-9d4a45fb2e0e page 47",
+     "date": "2022-23",
+     "score": 0.9991773962974548,
+     "direction": "supporting",
+     "meta": {
+      "section": "Awareness programmes on responsible business conduct organized by the Bank for its outsourced vendors",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Bank is also in the process of calculating emissions from its financed portfolio and develop roadmap towards net zero.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-7d25b4581b63:c262:013315d15c",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-7d25b4581b63",
+    "page": 26,
+    "vagueness_score": 0.67,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The page 26 initiative table lists digitalization, green buildings, PET bottle crushing machines, EV chargers, rainwater harvesting, and STPs, with no financed portfolio emissions work.",
+    "Page 26 text says the Bank is cognizant of the banking sector's role in climate resilience and a carbon-neutral economy, without mentioning financed portfolio emissions or a net zero roadmap.",
+    "The SBTi Target Dashboard snapshot does not list ISIN INE062A01020 under its own name or ISIN."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-7d25b4581b63:p26:c265",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-7d25b4581b63\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.\n\nSurrounding Context: 4. No Initiative undertaken 1. 1 Digitalizaiton and automation of Banking Processes Bank's flagship initiative YONO promotes digitalisation of products and services across segments The initiative promoting reduction in paper usage due to digitisation of existing processes and development of new products thus leading to resource efficiency. 884.23 lakh pages during the year. 2.\n\nStructured Table Relationships:\n- | Outcome of the Initiative: Paper savings approx. 884.23 lakh pages during the year.\n- 2 | Details of the initiative (Web-link, if any, may be provided along with summary): As on 31.03.2024 ,45 of bank's buildings has been certified green by Indian green Building council\n- 3. | Details of the initiative (Web-link, if any, may be provided along with summary): Bank has installed around 20 PET Bottle crushing machines across India for reducing plastic waste\n- 4. | Details of the initiative (Web-link, if any, may be provided along with summary): Bank has installed 48 EV chargers\n- 5. | Details of the initiative (Web-link, if any, may be provided along with summary): Bank has installed rainwater harvesting measures at 538 locations\n- 6. | Outcome of the Initiative: 27 STPs installed at big\n\nKey Values:\n- Outcome of the Initiative: Paper savings approx. 884.23 lakh pages during the year. ()\n- Details of the initiative (Web-link, if any, may be provided along with summary): As on 31.03.2024 ,45 of bank's buildings has been certified green by Indian green Building council (2)\n- Details of the initiative (Web-link, if any, may be provided along with summary): Bank has installed around 20 PET Bottle crushing machines across India for reducing plastic waste (3.)\n- Details of the initiative (Web-link, if any, may be provided along with summary): Bank has installed 48 EV chargers (4.)\n- Details of the initiative (Web-link, if any, may be provided along with summary): Bank has installed rainwater harvesting measures at 538 locations (5.)\n- Outcome of the Initiative: 27 STPs installed at big (6.)\n\nOriginal Table:\n| S. No | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along with summary) | Outcome of the Initiative |\n| --- | --- | --- | --- |\n| 1 | Digitalizaiton and automa",
+     "url_or_citation": "BRSR_2023-24-7d25b4581b63 page 26",
+     "date": "2023-24",
+     "score": 0.025429802015423775,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-7d25b4581b63:p26:c261",
+     "source_type": "report",
+     "company_id": "INE062A01020",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-7d25b4581b63\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.\n\nImportant Metrics:\n- 6: 6.\n\nSource Text:\nrestore business in the event of disruptions, along with the alternate arrangements for switching, in case the branch/office has to be closed down.\nBesides the Bank-wide BC&OR Policy, a comprehensive Business Continuity Management (BCM) Policy is also in place in the Bank to deal with IT Applications & Operations. Bank's Outsourcing Policy also incorporates the provisions of Business Continuity Planning in respect of outsourced activities.\n\n6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigation or adaptation measures have been taken by the entity in this regard?\n\nThe Bank is cognizant of the significant role banking sector has to play for facilitating climate resilience, the shift towards a carbon-neutral economy and the attainment of Sustainable Developmental Goals.",
+     "url_or_citation": "BRSR_2023-24-7d25b4581b63 page 26",
+     "date": "2023-24",
+     "score": 0.02496321126818657,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE062A01020",
+     "source_type": "registry",
+     "company_id": "INE062A01020",
+     "text": "The listed company (ISIN INE062A01020) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

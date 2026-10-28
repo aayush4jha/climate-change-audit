@@ -1,0 +1,630 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "InterGlobe Aviation Ltd.",
+  "isin": "INE646L01027",
+  "nse_symbol": "INDIGO",
+  "sector": "Services"
+ },
+ "risk": {
+  "company_id": "INE646L01027",
+  "n_claims": 9,
+  "mean_vagueness": 0.6709444444444445,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.1111111111111111,
+  "cross_year_flags": 0,
+  "risk": 0.21795,
+  "components": {
+   "vagueness": 0.6709444444444445,
+   "contradicted": 0.0,
+   "unverifiable": 0.1111111111111111,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "As an airline, we are aware of our environment related responsibilities and are taking steps to mitigate climate related risks.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-b95b7610c6a8:c7:82939d6793",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-b95b7610c6a8",
+    "page": 4,
+    "vagueness_score": 0.9529,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 10 identifies climate change as a material risk and states the company is committed to reduce its carbon footprint.",
+    "Page 17 states SAF can reduce greenhouse gas emissions by up to 80% compared to traditional jet fuel and describes phasing out single-use plastic.",
+    "Page 30 reports Scope 1 and Scope 2 emissions per ASK of 59.5 grams in FY 2023 versus 61.1 grams in FY 2022.",
+    "The claim itself contains no number, emissions scope, baseline year, or target year to verify against these figures."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p10:c39",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 10\n\nSection: BRSR Section A — General Disclosures > 24. Overview of the entity's material responsible business conduct issues:\n\nImportant Metrics:\n- 1: Material issue identified Indicate whether risk or opportunity (R/O) Rationale for identifying the risk / Opportunity 1.\n- 1: 1 Climate change Risk Climate is an important part of our environmental responsibility.\n\nSource Text:\nfollowing format:\n\nS. No.\n\nMaterial issue identified\n\nIndicate whether risk or opportunity (R/O)\n\nRationale for identifying the risk / Opportunity\n1. 1 Climate change Risk Climate is an important part of our environmental responsibility. We are committed to reduce our carbon footprint. Some of the key climate risks that we foresee are: • Policy and legal risk from emerging regulatory changes e.g., CORSIA • Increased fuel cost e.g., SAF • Reduced demand due to stigmatization of sector • We are closely monitoring the regulatory developments, so that we can better respond to the requirements.",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 10",
+     "date": "2022-23",
+     "score": 0.44186931848526,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 24. Overview of the entity's material responsible business conduct issues:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p17:c81",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 17\n\nSection: BRSR Section B — Management and Process Disclosures > Corporate Overview Statutory Reports Financial Statements\n\nImportant Metrics:\n- 80%: By using SAF, we can reduce upstream and downstream greenhouse gas emissions by up to 80% compared to traditional jet fuel.\n\nClimate Quantities:\n- 80%\n\nSource Text:\nrelevant stakeholders to accelerate the viability of SAF in the aviation sector, since SAF is critical in transition towards a low-carbon pathway.\nAs a renewable and low-carbon alternative to traditional jet fuel that can significantly reduce greenhouse gas emissions, SAF represents the best option for airline companies to decarbonize in the short to medium term while we await the eventual transition to hydrogen in the long-term. By using SAF, we can reduce upstream and downstream greenhouse gas emissions by up to 80% compared to traditional jet fuel. This significant reduction in emissions can contribute towards achieving our sustainability goals and mitigating our impact on the environment. However, global limited SAF availability reduces our reach on this front. Moreover, we are steadily making progress to manage plastic waste on our flights and are phasing out single-use plastic. We also have innovative programs in place to recycle the seats and carpets in our aircraft into products like bags.",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 17",
+     "date": "2022-23",
+     "score": 0.42221081256866455,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Corporate Overview Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p30:c183",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > InterGlobe Aviation Limited\n\nSurrounding Context: 1. 2. Response: NA 2. 3. Provide details of the following disclosures related to water, in the following format: Response: NA 3.\n\nStructured Table Relationships:\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | FY 2023: 4,445\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | FY 2022: 1,844\n- Total Scope 1 and Scope 2 emissions per ASK Grams/ASK | FY 2023: 59.5\n- Total Scope 1 and Scope 2 emissions per ASK Grams/ASK | FY 2022: 61.1\n- Total Scope 1 and Scope 2 emissions per rupee of turnover Tonnes / Rupee | FY 2023: 0.000012\n- Total Scope 1 and Scope 2 emissions per rupee of turnover Tonnes / Rupee | FY 2022: 0.000016\n\nKey Values:\n- FY 2023: 4,445 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent)\n- FY 2022: 1,844 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent)\n- FY 2023: 59.5 (Total Scope 1 and Scope 2 emissions per ASK Grams/ASK)\n- FY 2022: 61.1 (Total Scope 1 and Scope 2 emissions per ASK Grams/ASK)\n- FY 2023: 0.000012 (Total Scope 1 and Scope 2 emissions per rupee of turnover Tonnes / Rupee)\n- FY 2022: 0.000016 (Total Scope 1 and Scope 2 emissions per rupee of turnover Tonnes / Rupee)\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| Parameter | Unit | FY 2023 | FY 2022 |\n| --- | --- | --- | --- |\n| Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 67,89,520 43,11,693 | | | |\n| Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | | 4,445 | 1,844 |\n| Total Scope 1 and Scope 2 emissions per ASK Grams/ASK | | 59.5 | 61.1 |\n| Total Scope 1 and Scope 2 emissions per rupee of turnover Tonnes / Rupee | | 0.000012 | 0.000016 |",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 30",
+     "date": "2022-23",
+     "score": 0.18530702590942383,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > InterGlobe Aviation Limited",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We are committed to reduce our carbon footprint.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-b95b7610c6a8:c39:08cb25e230",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-b95b7610c6a8",
+    "page": 10,
+    "vagueness_score": 0.5822,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states that investments in new generation aircraft reduced CO2 footprint by around 20% since FY 2016. [report:BRSR_2022-23-b95b7610c6a8:p4:c7]",
+    "The report states the fleet is primarily Airbus A320 NEO family aircraft which are 15% more energy efficient than the older A320 CEO family aircraft. [report:BRSR_2022-23-b95b7610c6a8:p17:c80]",
+    "The report states the company recognizes the vital importance of managing its carbon footprint effectively. [report:BRSR_2022-23-b95b7610c6a8:p17:c80]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p4:c7",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 4\n\nSection: BRSR Section A — General Disclosures > Executive Summary\n\nImportant Metrics:\n- 2, 3: 2 and Tier 3 cities in India.\n- 2%: Aviation industry contributes slightly over 2% of overall global CO2 emissions.\n- 2011,, 15%: Since 2011, we have made our aircraft investments in latest generation Airbus A320 NEO aircraft which are 15% more fuel efficient, compared to the earlier generation aircraft.\n- 20%, 2016: With our investments in the new generation aircraft, we have been able to reduce CO2 footprint by around 20% since FY 2016.\n\nGraph or Trend Interpretation From Text:\n- These aircraft also have a lower noise footprint.\n\nClimate Quantities:\n- 2%\n- 15%\n- 20%\n\nSource Text:\n2 and Tier 3 cities in India. Our ambition is well formulated in our purpose of 'Giving wings to the nation, by connecting people and aspirations'.\nAviation industry contributes slightly over 2% of overall global CO2 emissions. As an airline, we are aware of our environment related responsibilities and are taking steps to mitigate climate related risks. Since 2011, we have made our aircraft investments in latest generation Airbus A320 NEO aircraft which are 15% more fuel efficient, compared to the earlier generation aircraft. With our investments in the new generation aircraft, we have been able to reduce CO2 footprint by around 20% since FY 2016. These aircraft also have a lower noise footprint. In addition, we are making investments in electrification of our ground equipment and usage of renewable energy wherever an opportunity exits.\n\nWe have made efforts in elimination of waste in a responsible manner and have made significant replacements of single use plastic items in our flights with biodegradable and eco-friendly options.",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 4",
+     "date": "2022-23",
+     "score": 0.6736693382263184,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Executive Summary",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p17:c80",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 17\n\nSection: BRSR Section B — Management and Process Disclosures > Corporate Overview Statutory Reports Financial Statements\n\nImportant Metrics:\n- 15%: Our fleet is comprised primarily of Airbus A320 NEO family aircraft which are 15% more energy efficient than the older generation Airbus A320 CEO family aircraft.\n\nClimate Quantities:\n- 15%\n\nSource Text:\nenergy efficient fleets in the world, to implementing DEI programmes, and focusing on building the skills and capacity of our employees among others.\nAs an aviation company, we recognize the vital importance of managing our carbon footprint effectively. Our fleet is comprised primarily of Airbus A320 NEO family aircraft which are 15% more energy efficient than the older generation Airbus A320 CEO family aircraft. Apart from this we have also implemented a slew of operational measures to conserve as much fuel as possible during take-off, cruise and landing. Our ground operations team is also working towards gradually phasing out diesel operated equipment and replace them with electric equipment where possible. We continue to work with the Council of Scientific and Industrial Research-Indian Institute of Petroleum (CSIR-IIP) in our aim to use SAF in the future. We are working with relevant stakeholders to accelerate the viability of SAF in the aviation sector, since SAF is critical in transition towards a low-carbon pathway.",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 17",
+     "date": "2022-23",
+     "score": 0.4499078392982483,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Corporate Overview Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We are working with relevant stakeholders to accelerate the viability of SAF in the aviation sector, since SAF is critical in transition towards a low-carbon pathway.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-b95b7610c6a8:c80:b5fb766ef9",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-b95b7610c6a8",
+    "page": 17,
+    "vagueness_score": 0.7633,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.8,
+   "rationale": [
+    "The report states the company is \"working with regulators and oil marketing companies to identify cost effective solutions\" for sustainable aviation fuel.",
+    "The report describes sustainable aviation fuel as \"one of the proposed solutions towards mitigating CO2 emissions.\""
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p10:c40",
+     "text": "Sustainable aviation fuel is one of the proposed solutions towards mitigating CO2 emissions, we are working with regulators and oil marketing companies to identify cost effective solutions"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p10:c40",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 10\n\nSection: BRSR Section A — General Disclosures > 24. Overview of the entity's material responsible business conduct issues:\n\nGraph or Trend Interpretation From Text:\n- Our investments in fuel efficient aircraft will help us to reduce our carbon offset requirements under CORSIA • Sustainable aviation fuel is one of the proposed solutions towards mitigating CO2 emissions, we are working with regulators and oil marketing companies to identify cost effective solutions • Communication with customers on IndiGo's low carbon footprint shall help IndiGo to position itself as a greener airline option compared to other airlines • Policy action in recent years point towards a stricter regime, e.g., CORSIA requirements require airline companies to offset carbon emissions from international operations, resulting in higher cost of operations • The cost of Sustainable Aviation Fuel is disproportionately higher than the cost of normal jet fuel.\n\nSource Text:\ndemand due to stigmatization of sector • We are closely monitoring the regulatory developments, so that we can better respond to the requirements.\nOur investments in fuel efficient aircraft will help us to reduce our carbon offset requirements under CORSIA • Sustainable aviation fuel is one of the proposed solutions towards mitigating CO2 emissions, we are working with regulators and oil marketing companies to identify cost effective solutions • Communication with customers on IndiGo's low carbon footprint shall help IndiGo to position itself as a greener airline option compared to other airlines • Policy action in recent years point towards a stricter regime, e.g., CORSIA requirements require airline companies to offset carbon emissions from international operations, resulting in higher cost of operations • The cost of Sustainable Aviation Fuel is disproportionately higher than the cost of normal jet fuel.",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 10",
+     "date": "2022-23",
+     "score": 0.18772388994693756,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 24. Overview of the entity's material responsible business conduct issues:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Apart from this we have also implemented a slew of operational measures to conserve as much fuel as possible during take-off, cruise and landing.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-b95b7610c6a8:c80:728bbf785e",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-b95b7610c6a8",
+    "page": 17,
+    "vagueness_score": 0.8207,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The claim contains no number, metric, baseline year, target year, or date, so there is no specific figure or period to verify.",
+    "Page 10 of the BRSR report states that flight operations Standard operating procedures \"SOP's\" are designed to optimize fuel cost.",
+    "Page 10 lists fuel measures including lightweight aircraft and Usage of Ground Power Units and Air Conditioning Units instead of Auxiliary power units."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p10:c43",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 10\n\nSection: BRSR Section A — General Disclosures > 24. Overview of the entity's material responsible business conduct issues:\n\nImportant Metrics:\n- 2: compared to old generation aircraft 2.\n- is 3.5, 1: Young fleet- IndiGo maintains a young aircraft fleet, currently the average fleet age is 3.5 years 1.\n- 2: • Light weight aircraft 2.\n- 3: • Our flight operations Standard operating procedures \"SOP's\" are designed to optimize fuel cost 3.\n- 4: • Usage of Ground Power Units and Air Conditioning Units instead of Auxiliary power units 4.\n- 5: • Deploy alternative energy sources wherever possible 5.\n- 1: • Utilize energy efficient practices in all corporate offices and airport Financial implications of the risk or opportunity (Indicate positive or Negative implications) 1.\n- 40, 50%, 15%, 2: • Fuel cost comprises 40-50% of the total airline cost and 15% improvement in fuel consumption results in significant cost savings 2.\n- 3: • Younger aircraft are relatively fuel efficient, and result in lower cost 3.\n- 4: • Low aircraft weight results in lower fuel burn, thereby resulting in lower cost 4.\n\nGraph or Trend Interpretation From Text:\n- • Younger aircraft are relatively fuel efficient, and result in lower cost 3.\n- • Low aircraft weight results in lower fuel burn, thereby resulting in lower cost 4.\n\nClimate Quantities:\n- 50%\n- 15%\n\nSource Text:\ncompared to old generation aircraft\n2. ii. Young fleet- IndiGo maintains a young aircraft fleet, currently the average fleet age is 3.5 years\n1. • Light weight aircraft\n2. • Our flight operations Standard operating procedures \"SOP's\" are designed to optimize fuel cost\n3. • Usage of Ground Power Units and Air Conditioning Units instead of Auxiliary power units\n4. • Deploy alternative energy sources wherever possible\n5. • Utilize energy efficient practices in all corporate offices and airport\n\nFinancial implications of the risk or opportunity (Indicate positive or Negative implications)\n\n1. • Fuel cost comprises 40-50% of the total airline cost and 15% improvement in fuel consumption results in significant cost savings\n2. • Younger aircraft are relatively fuel efficient, and result in lower cost\n3. • Low aircraft weight results in lower fuel burn, thereby resulting in lower cost\n4. • Usage of Ground power unit and ACUs help in reducing the cost of operations and have a better carbon footprint",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 10",
+     "date": "2022-23",
+     "score": 0.2081877738237381,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 24. Overview of the entity's material responsible business conduct issues:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We continue to work with the Council of Scientific and Industrial Research-Indian Institute of Petroleum (CSIR-IIP) in our aim to use SAF in the future.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-b95b7610c6a8:c80:10df00b41a",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-b95b7610c6a8",
+    "page": 17,
+    "vagueness_score": 0.7863,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.92,
+   "rationale": [
+    "The report's SAF discussion says SAF can cut upstream and downstream greenhouse gas emissions by up to 80% versus traditional jet fuel, but it does not name CSIR-IIP. [report:BRSR_2022-23-b95b7610c6a8:p17:c81]",
+    "The report's director statement discusses SAF and the IATA 25 by 2025 women-leadership initiative without mentioning CSIR-IIP. [report:BRSR_2022-23-b95b7610c6a8:p17:c87]",
+    "No other supplied report evidence or the SBTi registry record for INE646L01027 references any collaboration with the Council of Scientific and Industrial Research-Indian Institute of Petroleum."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p17:c81",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 17\n\nSection: BRSR Section B — Management and Process Disclosures > Corporate Overview Statutory Reports Financial Statements\n\nImportant Metrics:\n- 80%: By using SAF, we can reduce upstream and downstream greenhouse gas emissions by up to 80% compared to traditional jet fuel.\n\nClimate Quantities:\n- 80%\n\nSource Text:\nrelevant stakeholders to accelerate the viability of SAF in the aviation sector, since SAF is critical in transition towards a low-carbon pathway.\nAs a renewable and low-carbon alternative to traditional jet fuel that can significantly reduce greenhouse gas emissions, SAF represents the best option for airline companies to decarbonize in the short to medium term while we await the eventual transition to hydrogen in the long-term. By using SAF, we can reduce upstream and downstream greenhouse gas emissions by up to 80% compared to traditional jet fuel. This significant reduction in emissions can contribute towards achieving our sustainability goals and mitigating our impact on the environment. However, global limited SAF availability reduces our reach on this front. Moreover, we are steadily making progress to manage plastic waste on our flights and are phasing out single-use plastic. We also have innovative programs in place to recycle the seats and carpets in our aircraft into products like bags.",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 17",
+     "date": "2022-23",
+     "score": 0.4240942597389221,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Corporate Overview Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p17:c87",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 17\n\nSection: BRSR Section B — Management and Process Disclosures > Corporate Overview Statutory Reports Financial Statements\n\nSurrounding Context: Disclosure Question P1 P2 P3 P4 P5 P6 P7 P8 P9 Governance, leadership, and oversight 1. 7 Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets, and achievements (listed entity has flexibility regarding the placement of this disclosure) Response: At IndiGo, we take pride in our commitment to prioritize responsible business practices, ethical conduct and sustainability with integration of Environment, Social and Governance (ESG) aspects in our business operations. Our fleet is comprised primarily of Airbus A320 NEO family aircraft which are 15% more energy efficient than the older generation Airbus A320 CEO family aircraft. By using SAF, we can reduce upstream and downstream greenhouse gas emissions by up to 80% compared to traditional jet fuel. We have policy and initiatives in place to increase the numbver of women in management positions and joined IATA's 25 by 2025 initiatives that focuses on increasing women leadership to 25%.\n\nOriginal Table:\n| Column 1 | We are proud of our progress towards becoming a more sustainable and inclusive company, but we know that there is still more work to be done. We invite all our stakeholders to read our ESG report and provide feedback at IndiGoGreen@goindigo.in. Your feedback is critical in helping us reach new heights on our ESG journey. |\n| --- | --- |\n| 8 | Details of the highest authority responsible for implementation and oversight of the Business Responsibility policy (ies). Response: Mr. Petrus Jahannes Theodorus Elbers. Chief Executive Officer of the Company |\n| 9 | Does the entity have a specified Committee of the Board/ Director responsible for decision making on sustainability related issues? (Yes / No). If yes, provide details. Response: Yes. The Corporate Social Responsibility Committee and the Risk Management Committee constituted by the Board of the Company evaluated the sustainability related issues, from time to time. |",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 17",
+     "date": "2022-23",
+     "score": 0.2972900867462158,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Corporate Overview Statutory Reports Financial Statements",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE646L01027",
+     "source_type": "registry",
+     "company_id": "INE646L01027",
+     "text": "The listed company (ISIN INE646L01027) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Our ground operations team is also working towards gradually phasing out diesel operated equipment and replace them with electric equipment where possible.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-b95b7610c6a8:c80:510b41a6e5",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-b95b7610c6a8",
+    "page": 17,
+    "vagueness_score": 0.6957,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.92,
+   "rationale": [
+    "The report says the company is making investments in electrification of its ground equipment.",
+    "The report states its spend on EVs and environment friendly ground equipment helped improve the carbon footprint of its ground operations.",
+    "The report lists using electrical vehicles and other ground equipment like electric baggage tugs as a mechanism for ground CO2 reduction by minimising diesel consumption."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p4:c7",
+     "text": "we are making investments in electrification of our ground equipment"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p21:c119",
+     "text": "Our spend on EVs and environment friendly ground equipment has helped in improvement of carbon footprint of our ground operations."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p30:c179",
+     "text": "By using electrical vehicles and other ground equipment like electric baggage tugs"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p21:c119",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 21\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > PRINCIPLE 2\n\nSurrounding Context: PRINCIPLE 2 Businesses should provide goods and services in a manner that is sustainable and safe. Essential Indicators 1. 1. Segment FY 2023 FY 2022 Details of improvements in environmental and social impacts R&D NA NA NA Capex 3.0% 1.3% Our spend on EVs and environment friendly ground equipment has helped in improvement of carbon footprint of our ground operations. 2.\n\nClimate Quantities:\n- 3.0%\n- 1.3%\n\nOriginal Table:\n| Segment R&D NA NA NA Capex 3.0% 1.3% Our spend on EVs and environment friendly ground equipment has helped in improvement of carbon footprint of our ground operations. Capex | FY 2023 3.0% | FY 2022 1.3% Our spend on EVs and environment friendly ground equipment has helped in improvement of carbon footprint of our ground operations. | Column 4 | Details of improvements in environmental and social impacts |\n| --- | --- | --- | --- | --- |",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 21",
+     "date": "2022-23",
+     "score": 0.7073249816894531,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > PRINCIPLE 2",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p4:c7",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 4\n\nSection: BRSR Section A — General Disclosures > Executive Summary\n\nImportant Metrics:\n- 2, 3: 2 and Tier 3 cities in India.\n- 2%: Aviation industry contributes slightly over 2% of overall global CO2 emissions.\n- 2011,, 15%: Since 2011, we have made our aircraft investments in latest generation Airbus A320 NEO aircraft which are 15% more fuel efficient, compared to the earlier generation aircraft.\n- 20%, 2016: With our investments in the new generation aircraft, we have been able to reduce CO2 footprint by around 20% since FY 2016.\n\nGraph or Trend Interpretation From Text:\n- These aircraft also have a lower noise footprint.\n\nClimate Quantities:\n- 2%\n- 15%\n- 20%\n\nSource Text:\n2 and Tier 3 cities in India. Our ambition is well formulated in our purpose of 'Giving wings to the nation, by connecting people and aspirations'.\nAviation industry contributes slightly over 2% of overall global CO2 emissions. As an airline, we are aware of our environment related responsibilities and are taking steps to mitigate climate related risks. Since 2011, we have made our aircraft investments in latest generation Airbus A320 NEO aircraft which are 15% more fuel efficient, compared to the earlier generation aircraft. With our investments in the new generation aircraft, we have been able to reduce CO2 footprint by around 20% since FY 2016. These aircraft also have a lower noise footprint. In addition, we are making investments in electrification of our ground equipment and usage of renewable energy wherever an opportunity exits.\n\nWe have made efforts in elimination of waste in a responsible manner and have made significant replacements of single use plastic items in our flights with biodegradable and eco-friendly options.",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 4",
+     "date": "2022-23",
+     "score": 0.5148687958717346,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Executive Summary",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p30:c179",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > InterGlobe Aviation Limited\n\nImportant Metrics:\n- 1: (Y/N) If yes, name the external agency: No 1.\n- 6: 6.\n- 1, 2, 1: Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following format: Note 1: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n- 2, 2022: (Y/N) If yes, name of the external agency: No Note 2: Figures for FY 2022 are restated.\n- 2: 2.\n- 7: 7.\n- 1: Response: IndiGo has undertaken the following mechanisms for GHG emission reduction and Ground CO2 reduction by minimising diesel after consumption: 1.\n- 2: By using electrical vehicles and other ground equipment like electric baggage tugs 2.\n- 3: 3.\n- 8: 8.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nIndicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name the external agency: No\n1. 6. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following format: Note 1: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency: No Note 2: Figures for FY 2022 are restated.\n2. 7. Does the entity have any project related to reducing Green House Gas emission? If yes, then provide details. Response: IndiGo has undertaken the following mechanisms for GHG emission reduction and Ground CO2 reduction by minimising diesel after consumption: 1. By using electrical vehicles and other ground equipment like electric baggage tugs 2. By using CNG vehicles. 3. By using other fuel economical diesel equipment.\n3. 8.",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 30",
+     "date": "2022-23",
+     "score": 0.268581748008728,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > InterGlobe Aviation Limited",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "By using SAF, we can reduce upstream and downstream greenhouse gas emissions by up to 80% compared to traditional jet fuel.",
+    "claim_type": "pct_reduction",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 80.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-b95b7610c6a8:c81:cc26a768da",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-b95b7610c6a8",
+    "page": 17,
+    "vagueness_score": 0.0281,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The report says IndiGo is working with CSIR-IIP in its aim to use SAF in the future. [report:BRSR_2022-23-b95b7610c6a8:p17:c80]",
+    "The report describes SAF as one of the proposed solutions towards mitigating CO2 emissions. [report:BRSR_2022-23-b95b7610c6a8:p10:c40]",
+    "No report evidence gives an 80% reduction in upstream and downstream greenhouse gas emissions from SAF compared to traditional jet fuel."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p17:c80",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 17\n\nSection: BRSR Section B — Management and Process Disclosures > Corporate Overview Statutory Reports Financial Statements\n\nImportant Metrics:\n- 15%: Our fleet is comprised primarily of Airbus A320 NEO family aircraft which are 15% more energy efficient than the older generation Airbus A320 CEO family aircraft.\n\nClimate Quantities:\n- 15%\n\nSource Text:\nenergy efficient fleets in the world, to implementing DEI programmes, and focusing on building the skills and capacity of our employees among others.\nAs an aviation company, we recognize the vital importance of managing our carbon footprint effectively. Our fleet is comprised primarily of Airbus A320 NEO family aircraft which are 15% more energy efficient than the older generation Airbus A320 CEO family aircraft. Apart from this we have also implemented a slew of operational measures to conserve as much fuel as possible during take-off, cruise and landing. Our ground operations team is also working towards gradually phasing out diesel operated equipment and replace them with electric equipment where possible. We continue to work with the Council of Scientific and Industrial Research-Indian Institute of Petroleum (CSIR-IIP) in our aim to use SAF in the future. We are working with relevant stakeholders to accelerate the viability of SAF in the aviation sector, since SAF is critical in transition towards a low-carbon pathway.",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 17",
+     "date": "2022-23",
+     "score": 0.5612239241600037,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Corporate Overview Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p10:c40",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 10\n\nSection: BRSR Section A — General Disclosures > 24. Overview of the entity's material responsible business conduct issues:\n\nGraph or Trend Interpretation From Text:\n- Our investments in fuel efficient aircraft will help us to reduce our carbon offset requirements under CORSIA • Sustainable aviation fuel is one of the proposed solutions towards mitigating CO2 emissions, we are working with regulators and oil marketing companies to identify cost effective solutions • Communication with customers on IndiGo's low carbon footprint shall help IndiGo to position itself as a greener airline option compared to other airlines • Policy action in recent years point towards a stricter regime, e.g., CORSIA requirements require airline companies to offset carbon emissions from international operations, resulting in higher cost of operations • The cost of Sustainable Aviation Fuel is disproportionately higher than the cost of normal jet fuel.\n\nSource Text:\ndemand due to stigmatization of sector • We are closely monitoring the regulatory developments, so that we can better respond to the requirements.\nOur investments in fuel efficient aircraft will help us to reduce our carbon offset requirements under CORSIA • Sustainable aviation fuel is one of the proposed solutions towards mitigating CO2 emissions, we are working with regulators and oil marketing companies to identify cost effective solutions • Communication with customers on IndiGo's low carbon footprint shall help IndiGo to position itself as a greener airline option compared to other airlines • Policy action in recent years point towards a stricter regime, e.g., CORSIA requirements require airline companies to offset carbon emissions from international operations, resulting in higher cost of operations • The cost of Sustainable Aviation Fuel is disproportionately higher than the cost of normal jet fuel.",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 10",
+     "date": "2022-23",
+     "score": 0.24633412063121796,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 24. Overview of the entity's material responsible business conduct issues:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-b95b7610c6a8:c81:cc26a768da",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1+scope2_emissions",
+    "unit": "tCO2e",
+    "target_reduction": 0.8,
+    "baseline_year": null,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 6793965.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": 0.5750334354382494,
+    "values": {
+     "2021": 4313537.0,
+     "2022": 6793965.0
+    },
+    "sources": [
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2021-22",
+      "page": 30,
+      "doc_id": "BRSR_2022-23-b95b7610c6a8"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2021-22",
+      "page": 30,
+      "doc_id": "BRSR_2022-23-b95b7610c6a8"
+     },
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2022-23",
+      "page": 30,
+      "doc_id": "BRSR_2022-23-b95b7610c6a8"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2022-23",
+      "page": 30,
+      "doc_id": "BRSR_2022-23-b95b7610c6a8"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Our local outreach efforts to societies we serve include afforestation and tree plantation in certain rural areas to aid efforts to mitigate climate change.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-b95b7610c6a8:c84:6cc8f263ee",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-b95b7610c6a8",
+    "page": 17,
+    "vagueness_score": 0.8388,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The CSR beneficiaries table lists \"Environment Community-led Environment Restoration and Women-led Livelihood Enhancement Gram Vikas\" covering 2,111 households but does not mention afforestation or tree plantation. [report:BRSR_2022-23-b95b7610c6a8:p33:c202]",
+    "A separate entry describes \"Environment Climate-friendly interventions to improve quality of life in rural areas while reducing total carbon footprint\" without mentioning tree planting. [report:BRSR_2022-23-b95b7610c6a8:p33:c202]",
+    "No cited evidence contains the terms afforestation or tree plantation, and the claim's own wording is not evidence for itself."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p33:c202",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 33\n\nSection: BRSR Section C — Principle 8: Inclusive Growth and Equitable Development > 2. Details of beneficiaries of CSR Projects:\n\nImportant Metrics:\n- 100%, 15: Women 100% 15.\n- 15: 15.\n- 2,111, 100%, 16: Environment Community-led Environment Restoration and Women-led Livelihood Enhancement Gram Vikas 2,111 Households 100% 16.\n- 16: 16.\n- 4,000, 100%, 17: Suvidha 4,000 Households/ Women 100% 17.\n- 17: 17.\n- 100%, 18: Heritage Maintenance and Upkeep of the mausoleum Aga Khan FoundationRahim NA 100% 18.\n- 18: 18.\n\nClimate Quantities:\n- 100%\n\nSource Text:\nWomen 100%\n15. 15. Environment Community-led Environment Restoration and Women-led Livelihood Enhancement Gram Vikas 2,111 Households 100%\n16. 16.\nEnvironment Climate-friendly interventions to improve quality of life in rural areas while reducing total carbon footprint. Suvidha 4,000 Households/ Women 100%\n17. 17. Heritage Maintenance and Upkeep of the mausoleum Aga Khan FoundationRahim NA 100%\n18. 18. Heritage Conservation and Restoration of the mausoleum",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 33",
+     "date": "2022-23",
+     "score": 0.05114767700433731,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 8: Inclusive Growth and Equitable Development > 2. Details of beneficiaries of CSR Projects:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Our spend on EVs and environment friendly ground equipment has helped in improvement of carbon footprint of our ground operations.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-b95b7610c6a8:c114:74abffd415",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-b95b7610c6a8",
+    "page": 21,
+    "vagueness_score": 0.5705,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.85,
+   "rationale": [
+    "The ground operations team is working towards gradually phasing out diesel operated equipment and replacing them with electric equipment where possible. [report:BRSR_2022-23-b95b7610c6a8:p17:c80]",
+    "The company is making investments in electrification of its ground equipment and usage of renewable energy wherever an opportunity exits. [report:BRSR_2022-23-b95b7610c6a8:p4:c7]",
+    "The reported reduction of CO2 footprint by around 20% since FY 2016 is linked to investments in new generation aircraft. [report:BRSR_2022-23-b95b7610c6a8:p4:c7]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p17:c80",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 17\n\nSection: BRSR Section B — Management and Process Disclosures > Corporate Overview Statutory Reports Financial Statements\n\nImportant Metrics:\n- 15%: Our fleet is comprised primarily of Airbus A320 NEO family aircraft which are 15% more energy efficient than the older generation Airbus A320 CEO family aircraft.\n\nClimate Quantities:\n- 15%\n\nSource Text:\nenergy efficient fleets in the world, to implementing DEI programmes, and focusing on building the skills and capacity of our employees among others.\nAs an aviation company, we recognize the vital importance of managing our carbon footprint effectively. Our fleet is comprised primarily of Airbus A320 NEO family aircraft which are 15% more energy efficient than the older generation Airbus A320 CEO family aircraft. Apart from this we have also implemented a slew of operational measures to conserve as much fuel as possible during take-off, cruise and landing. Our ground operations team is also working towards gradually phasing out diesel operated equipment and replace them with electric equipment where possible. We continue to work with the Council of Scientific and Industrial Research-Indian Institute of Petroleum (CSIR-IIP) in our aim to use SAF in the future. We are working with relevant stakeholders to accelerate the viability of SAF in the aviation sector, since SAF is critical in transition towards a low-carbon pathway.",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 17",
+     "date": "2022-23",
+     "score": 0.7923885583877563,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Corporate Overview Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-b95b7610c6a8:p4:c7",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-b95b7610c6a8\n\nPage: 4\n\nSection: BRSR Section A — General Disclosures > Executive Summary\n\nImportant Metrics:\n- 2, 3: 2 and Tier 3 cities in India.\n- 2%: Aviation industry contributes slightly over 2% of overall global CO2 emissions.\n- 2011,, 15%: Since 2011, we have made our aircraft investments in latest generation Airbus A320 NEO aircraft which are 15% more fuel efficient, compared to the earlier generation aircraft.\n- 20%, 2016: With our investments in the new generation aircraft, we have been able to reduce CO2 footprint by around 20% since FY 2016.\n\nGraph or Trend Interpretation From Text:\n- These aircraft also have a lower noise footprint.\n\nClimate Quantities:\n- 2%\n- 15%\n- 20%\n\nSource Text:\n2 and Tier 3 cities in India. Our ambition is well formulated in our purpose of 'Giving wings to the nation, by connecting people and aspirations'.\nAviation industry contributes slightly over 2% of overall global CO2 emissions. As an airline, we are aware of our environment related responsibilities and are taking steps to mitigate climate related risks. Since 2011, we have made our aircraft investments in latest generation Airbus A320 NEO aircraft which are 15% more fuel efficient, compared to the earlier generation aircraft. With our investments in the new generation aircraft, we have been able to reduce CO2 footprint by around 20% since FY 2016. These aircraft also have a lower noise footprint. In addition, we are making investments in electrification of our ground equipment and usage of renewable energy wherever an opportunity exits.\n\nWe have made efforts in elimination of waste in a responsible manner and have made significant replacements of single use plastic items in our flights with biodegradable and eco-friendly options.",
+     "url_or_citation": "BRSR_2022-23-b95b7610c6a8 page 4",
+     "date": "2022-23",
+     "score": 0.6781882643699646,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Executive Summary",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

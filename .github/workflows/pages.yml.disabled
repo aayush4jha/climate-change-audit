@@ -1,13 +1,13 @@
 name: Deploy project page to GitHub Pages
 
-# Publishes the "FInancial Rag chatbot" folder as the site root, so the page is
+# Publishes the "website" folder as the site root, so the page is
 # served at https://<user>.github.io/<repo>/ instead of a URL-encoded subpath.
 
 on:
   push:
     branches: [main]
     paths:
-      - 'FInancial Rag chatbot/**'
+      - 'website/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -34,7 +34,7 @@ jobs:
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
         with:
-          path: 'FInancial Rag chatbot'
+          path: 'website'
 
       - id: deployment
         uses: actions/deploy-pages@v4

@@ -1,0 +1,163 @@
+claim_id,company_id,fiscal_year,doc_id,page,verbatim_span,context,rule_filled,is_claim,claim_type,gold_claim_type,scope,gold_scope,baseline_year,gold_baseline_year,target_year,gold_target_year,metric,gold_metric,value,gold_value,unit,gold_unit,is_quantified,gold_is_quantified,is_conditional,gold_is_conditional,relies_on_offsets,gold_relies_on_offsets,notes
+BRSR_2023-24-5a7e0f744325:c76:bd3f94e382,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,5,"In FY 2023-24, JKCL co-processed 7 times the amount of plastic waste introduced into the environment through plastic packaging bags of our cement.","Indicate input material
+
+Slag Fly ash
+
+4. Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused, recycled, and safely disposed, as per the following format:
+
+FY 2023-24 Current Financial Year FY 2022-23 Previous Financial Year
+
+Safely Disposed
+
+Re-Used Recycled
+
+Re-Used Recycled Safely Disposed
+
+Plastics (including packaging)
+
+In FY 2023-24, JKCL co-processed 7 times the amount of plastic waste introduced into the environment through plastic packaging bags of our cement. We have successfully co-processed 181.69 kilo tonnes of plastic waste as Alternative Fuel and Raw material (AFR).",,,generic,,null,,null,,null,,plastic waste co-processed relative to plastic waste introduced through cement packaging bags,,7,,times,,true,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c179:0427e1cde6,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,11,The company has consistently integrated the best available technologies in the market to enhance energy efficiency and reduce its environmental impact.,"Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency.
+DNV Business Assurance India Private Limited has carried out the independent assessment of the GRI Indicator assurance (Non- Financial) and BRSR core elements. The financial assurance was carried out by S.R Batliboi & Co. LLP.
+
+Over the years, JKCL has undertaken numerous initiatives to adopt clean and green technologies. The company has consistently integrated the best available technologies in the market to enhance energy efficiency and reduce its environmental impact.
+
+184 JK Cement Ltd. | Integrated Report 2023-24 185",,,generic,,null,,null,,null,,null,,null,,null,,false,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c21:9ca463b73b,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,2,"Use of AFR reduces GHG emissions and utilises waste from other industries, thereby embedding circular economy within our operations.","for identifying the risk / opportunity
+
+In case of risk, approach to adapt or mitigate
+
+Material issue identified
+
+S. No.
+
+Permanent Workers
+1. 1 Emissions Management Risk Emerging climate-related regulations such as carbon pricing mechanisms and ETS (Emission Trading Scheme) may impact JKCL's business in the long-run. Developed and implemented decarbonization strategies, implemented internal carbon pricing and got the SBTi targets validated. Negative
+2. 2 Alternative Fuel Resources Opportunity Use of AFR reduces GHG emissions and utilises waste from other industries, thereby embedding circular economy within our operations. - Positive
+3. 3 Water management Opportunity Reusing, recycling and rainwater harvesting, reduces our dependency on water withdrawals leading to increased availability of water resource. Implementation of water efficient technologies reduce dependency on shared water resources. - Positive
+4. 4 Occupational Health & Safety
+
+Note: No female in permanent workers for FY23-24.",,,generic,,null,,null,,null,,GHG emissions,,null,,null,,false,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c37:27608f5579,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,3,Green Power Mix 51%,"disclosed by entities which aspire to progress to a higher level in their quest to be socially, environmentally and ethically responsible.
+1. 6. Performance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. Absolute Gross GHG Scope-1 & 2 563 kg CO2/t cementitious material (SBTi) Net GHG Scope-1 512 kg CO2/t cementitious material (GCCA), Green Power Mix 51% Water positivity: 4.5 X (Times) Diversity and inclusion: 3.33% women Training: 15.3 hours training per employee For further details, refer Integrated Annual Report 2024 Governance, leadership and oversight
+2. 7. Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure) Refer Deputy Managing Director and CEO's message in the Integrated Annual Report 2024
+3. 8.",,,renewable_share,,null,,null,,null,,share of green power,,51,,%,,true,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c21:276d8a3e8f,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,2,"Developed and implemented decarbonization strategies, implemented internal carbon pricing and got the SBTi targets validated.","for identifying the risk / opportunity
+
+In case of risk, approach to adapt or mitigate
+
+Material issue identified
+
+S. No.
+
+Permanent Workers
+1. 1 Emissions Management Risk Emerging climate-related regulations such as carbon pricing mechanisms and ETS (Emission Trading Scheme) may impact JKCL's business in the long-run. Developed and implemented decarbonization strategies, implemented internal carbon pricing and got the SBTi targets validated. Negative
+2. 2 Alternative Fuel Resources Opportunity Use of AFR reduces GHG emissions and utilises waste from other industries, thereby embedding circular economy within our operations. - Positive
+3. 3 Water management Opportunity Reusing, recycling and rainwater harvesting, reduces our dependency on water withdrawals leading to increased availability of water resource. Implementation of water efficient technologies reduce dependency on shared water resources. - Positive
+4. 4 Occupational Health & Safety
+
+Note: No female in permanent workers for FY23-24.",,,generic,,null,,null,,null,,null,,null,,null,,false,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c76:7d73de0084,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,5,We have successfully co-processed 181.69 kilo tonnes of plastic waste as Alternative Fuel and Raw material (AFR).,"Indicate input material
+
+Slag Fly ash
+
+4. Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused, recycled, and safely disposed, as per the following format:
+
+FY 2023-24 Current Financial Year FY 2022-23 Previous Financial Year
+
+Safely Disposed
+
+Re-Used Recycled
+
+Re-Used Recycled Safely Disposed
+
+Plastics (including packaging)
+
+In FY 2023-24, JKCL co-processed 7 times the amount of plastic waste introduced into the environment through plastic packaging bags of our cement. We have successfully co-processed 181.69 kilo tonnes of plastic waste as Alternative Fuel and Raw material (AFR).",,,generic,,null,,null,,null,,plastic waste co-processed as Alternative Fuel and Raw material (AFR),,181.69,,kilo tonnes,,true,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c57:56e24814b2,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,4,Development of green products (Composite cement) that lead to the minimisation of emissions,"Integrated Report 2024.
+
+PRINCIPLE 2: Businesses should provide goods and services in a manner that is sustainable and safe
+
+Essential Indicators
+1. 1. Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes to total R&D and capex investments made by the entity, respectively. Current Financial Year (FY 2023-24) Previous Financial Year (FY 2022-23) Details of improvements in Environmental and social impacts R&D 0.2% 0.55% Development of green products (Composite cement) that lead to the minimisation of emissions Capex 18.83% 9% _
+2. 2. a. Does the entity have procedures in place for sustainable sourcing? (Yes/No) JKCL strictly adheres to a well-defined ESG policy and a code of conduct for suppliers. We have an integrated system in place that permits business dealings exclusively with suppliers who commit to complying with JKCL's ESG guidelines. As a result, we ensure that our sourcing is fully sustainable.",,,generic,,null,,null,,null,,emissions minimisation,,null,,null,,false,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c179:4585ae2c37,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,11,"Over the years, JKCL has undertaken numerous initiatives to adopt clean and green technologies.","Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency.
+DNV Business Assurance India Private Limited has carried out the independent assessment of the GRI Indicator assurance (Non- Financial) and BRSR core elements. The financial assurance was carried out by S.R Batliboi & Co. LLP.
+
+Over the years, JKCL has undertaken numerous initiatives to adopt clean and green technologies. The company has consistently integrated the best available technologies in the market to enhance energy efficiency and reduce its environmental impact.
+
+184 JK Cement Ltd. | Integrated Report 2023-24 185",,,generic,,null,,null,,null,,null,,null,,null,,false,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c177:301b501a5b,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,11,Transitioning from fossil fuels to cleaner alternatives such as AFR,"to reduce its carbon footprint:
+
+6. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:
+1. 1. Integrations of advanced technologies and practices to enhance energy efficiency.
+2. 2. Transitioning from fossil fuels to cleaner alternatives such as AFR
+3. 3. Increasing the use of renewable energy and waste heat recovery systems (WHRS) to reduce reliance on fossil power.
+4. 4. Lowering the proportion of clinker in cement by producing more blended cement.
+
+FY 2023-24 (Current Financial Year)
+
+FY 2022-23 (Previous Financial Year)
+
+Parameter Please specify unit
+
+NOx MT/Annum 9118 8351.20 SO2 MT/Annum 1515 278.04 Particulate Matter (PM) MT/Annum 692 532.59 Persistent organic pollutants (POP) _ _ _ Volatile organic compounds (VOC) MT/Annum 50.28 _ Hazardous air pollutants (HAP) _ _ _ Others- please specify _ _ _",,,generic,,null,,null,,null,,null,,null,,null,,false,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c37:71350fb288,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,3,Net GHG Scope-1 512 kg CO2/t cementitious material (GCCA),"disclosed by entities which aspire to progress to a higher level in their quest to be socially, environmentally and ethically responsible.
+1. 6. Performance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. Absolute Gross GHG Scope-1 & 2 563 kg CO2/t cementitious material (SBTi) Net GHG Scope-1 512 kg CO2/t cementitious material (GCCA), Green Power Mix 51% Water positivity: 4.5 X (Times) Diversity and inclusion: 3.33% women Training: 15.3 hours training per employee For further details, refer Integrated Annual Report 2024 Governance, leadership and oversight
+2. 7. Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure) Refer Deputy Managing Director and CEO's message in the Integrated Annual Report 2024
+3. 8.",scope,,intensity,,1,,null,,null,,net GHG Scope-1 emissions per tonne of cementitious material,,512,,kg CO2/t cementitious material,,true,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c178:d266e81170,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,11,increasing the share of green power mix (renewable energy and WHRS) to 75%,"organic pollutants (POP) _ _ _ Volatile organic compounds (VOC) MT/Annum 50.28 _ Hazardous air pollutants (HAP) _ _ _ Others- please specify _ _ _
+JKCL has near-term targets aligned with the well-below 1.5-degree celsius scenario, which was validated by the Science Based Targets initiative (SBTi) in August 2023. The company aims to reduce GHG emissions (Scope 1 and Scope 2) by 21.7% from FY 2019-20 to FY 2029-30 through various decarbonisation measures. The action plan includes increasing the share of green power mix (renewable energy and WHRS) to 75%, reducing the clinker factor to 65%, and raising the thermal substitution rate (TSR) to 35% by partially replacing kiln fossil fuel with biomass and alternative fuels and raw materials (AFR).
+
+Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency.",,,renewable_share,,null,,null,,null,,share of green power mix (renewable energy and WHRS),,75,,%,,true,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c37:a0b73d4736,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,3,Absolute Gross GHG Scope-1 & 2 563 kg CO2/t cementitious material (SBTi),"disclosed by entities which aspire to progress to a higher level in their quest to be socially, environmentally and ethically responsible.
+1. 6. Performance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. Absolute Gross GHG Scope-1 & 2 563 kg CO2/t cementitious material (SBTi) Net GHG Scope-1 512 kg CO2/t cementitious material (GCCA), Green Power Mix 51% Water positivity: 4.5 X (Times) Diversity and inclusion: 3.33% women Training: 15.3 hours training per employee For further details, refer Integrated Annual Report 2024 Governance, leadership and oversight
+2. 7. Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure) Refer Deputy Managing Director and CEO's message in the Integrated Annual Report 2024
+3. 8.",scope,,intensity,,1+2,,null,,null,,absolute gross GHG Scope-1 & 2 emissions per tonne of cementitious material,,563,,kg CO2/t cementitious material,,true,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c178:c8c06dfe0e,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,11,The company aims to reduce GHG emissions (Scope 1 and Scope 2) by 21.7% from FY 2019-20 to FY 2029-30 through various decarbonisation measures.,"organic pollutants (POP) _ _ _ Volatile organic compounds (VOC) MT/Annum 50.28 _ Hazardous air pollutants (HAP) _ _ _ Others- please specify _ _ _
+JKCL has near-term targets aligned with the well-below 1.5-degree celsius scenario, which was validated by the Science Based Targets initiative (SBTi) in August 2023. The company aims to reduce GHG emissions (Scope 1 and Scope 2) by 21.7% from FY 2019-20 to FY 2029-30 through various decarbonisation measures. The action plan includes increasing the share of green power mix (renewable energy and WHRS) to 75%, reducing the clinker factor to 65%, and raising the thermal substitution rate (TSR) to 35% by partially replacing kiln fossil fuel with biomass and alternative fuels and raw materials (AFR).
+
+Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency.",scope,,pct_reduction,,1+2,,2019,,2029,,GHG emissions (Scope 1 and Scope 2),,21.7,,%,,true,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c178:f187dc980a,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,11,raising the thermal substitution rate (TSR) to 35% by partially replacing kiln fossil fuel with biomass and alternative fuels and raw materials (AFR),"organic pollutants (POP) _ _ _ Volatile organic compounds (VOC) MT/Annum 50.28 _ Hazardous air pollutants (HAP) _ _ _ Others- please specify _ _ _
+JKCL has near-term targets aligned with the well-below 1.5-degree celsius scenario, which was validated by the Science Based Targets initiative (SBTi) in August 2023. The company aims to reduce GHG emissions (Scope 1 and Scope 2) by 21.7% from FY 2019-20 to FY 2029-30 through various decarbonisation measures. The action plan includes increasing the share of green power mix (renewable energy and WHRS) to 75%, reducing the clinker factor to 65%, and raising the thermal substitution rate (TSR) to 35% by partially replacing kiln fossil fuel with biomass and alternative fuels and raw materials (AFR).
+
+Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency.",,,generic,,null,,null,,null,,thermal substitution rate (TSR),,35,,%,,true,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c177:a74f40053e,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,11,Integrations of advanced technologies and practices to enhance energy efficiency.,"to reduce its carbon footprint:
+
+6. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:
+1. 1. Integrations of advanced technologies and practices to enhance energy efficiency.
+2. 2. Transitioning from fossil fuels to cleaner alternatives such as AFR
+3. 3. Increasing the use of renewable energy and waste heat recovery systems (WHRS) to reduce reliance on fossil power.
+4. 4. Lowering the proportion of clinker in cement by producing more blended cement.
+
+FY 2023-24 (Current Financial Year)
+
+FY 2022-23 (Previous Financial Year)
+
+Parameter Please specify unit
+
+NOx MT/Annum 9118 8351.20 SO2 MT/Annum 1515 278.04 Particulate Matter (PM) MT/Annum 692 532.59 Persistent organic pollutants (POP) _ _ _ Volatile organic compounds (VOC) MT/Annum 50.28 _ Hazardous air pollutants (HAP) _ _ _ Others- please specify _ _ _",,,generic,,null,,null,,null,,null,,null,,null,,false,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c177:522f843f05,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,11,Increasing the use of renewable energy and waste heat recovery systems (WHRS) to reduce reliance on fossil power.,"to reduce its carbon footprint:
+
+6. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:
+1. 1. Integrations of advanced technologies and practices to enhance energy efficiency.
+2. 2. Transitioning from fossil fuels to cleaner alternatives such as AFR
+3. 3. Increasing the use of renewable energy and waste heat recovery systems (WHRS) to reduce reliance on fossil power.
+4. 4. Lowering the proportion of clinker in cement by producing more blended cement.
+
+FY 2023-24 (Current Financial Year)
+
+FY 2022-23 (Previous Financial Year)
+
+Parameter Please specify unit
+
+NOx MT/Annum 9118 8351.20 SO2 MT/Annum 1515 278.04 Particulate Matter (PM) MT/Annum 692 532.59 Persistent organic pollutants (POP) _ _ _ Volatile organic compounds (VOC) MT/Annum 50.28 _ Hazardous air pollutants (HAP) _ _ _ Others- please specify _ _ _",,,generic,,null,,null,,null,,null,,null,,null,,false,,false,,false,,
+BRSR_2023-24-5a7e0f744325:c176:63678591ae,INE823G01014,2023-24,BRSR_2023-24-5a7e0f744325,11,(JKCL) has identified four major strategies to reduce its carbon footprint,"is an energy-intensive process and hard to abate sector for the reduction of GHG emission that consumes both thermal and electrical energy.
+5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and implementation.
+
+The major source of emission is through primary raw material, limestone, which generates greenhouse gas (GHG) emissions during heating, (known as process emissions). The Process emissions account for approximately 60% of total emissions, while power and fuel contribute 10% and 30%, respectively.
+
+All the plants of JKCL are Zero Liquid Discharge facility. Total effluent generated is recycled through ETP and STP and used in the process, domestic purpose, gardening etc.
+
+JK Cement Ltd. (JKCL) has identified four major strategies to reduce its carbon footprint:
+
+6. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:",,,generic,,null,,null,,null,,carbon footprint,,null,,null,,false,,false,,false,,

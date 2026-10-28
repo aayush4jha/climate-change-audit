@@ -1,0 +1,2027 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Grasim Industries Ltd.",
+  "isin": "INE047A01021",
+  "nse_symbol": "GRASIM",
+  "sector": "Construction Materials"
+ },
+ "risk": {
+  "company_id": "INE047A01021",
+  "n_claims": 27,
+  "mean_vagueness": 0.7079666666666667,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.1111111111111111,
+  "cross_year_flags": 2,
+  "risk": 0.36239000000000005,
+  "components": {
+   "vagueness": 0.7079666666666667,
+   "contradicted": 0.0,
+   "unverifiable": 0.1111111111111111,
+   "cross_year": 0.6666666666666666
+  }
+ },
+ "cross_year_flags": [
+  {
+   "flag": "baseline_value_changed",
+   "metric": "scope1_emissions",
+   "fiscal_year": "2022-23",
+   "reported_in": [
+    "2022-23",
+    "2023-24"
+   ],
+   "before": 4.72,
+   "after": 4720000.0,
+   "relative_change": 999999.0
+  },
+  {
+   "flag": "baseline_value_changed",
+   "metric": "scope2_emissions",
+   "fiscal_year": "2022-23",
+   "reported_in": [
+    "2022-23",
+    "2023-24"
+   ],
+   "before": 1.62,
+   "after": 1620000.0,
+   "relative_change": 999998.9999999999
+  }
+ ],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "By adopting high-efficiency equipment, incorporating on-site renewable energy systems whenever possible, and pursuing other energy-saving projects, it not only reduces carbon emissions but also achieve financial savings.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c21:4f5ef3e54d",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 2,
+    "vagueness_score": 0.6268,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "The report states Grasim implemented projects aimed at reducing greenhouse gas emissions, including proactively replacing conventional equipment with highly efficient latest-design equipment.",
+    "The report states the company sources renewable energy by adding three more manufacturing units, taking the count to total 8 units.",
+    "The report states energy is a significant portion of business expenses and the company recognises the potential for cost savings by implementing energy efficiency initiatives."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p16:c209",
+     "text": "Grasim has implemented various projects aimed at reducing greenhouse gas emissions."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p16:c209",
+     "text": "Proactively replacing conventional equipment with highly efficient latest-design equipment."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p16:c209",
+     "text": "Sourcing renewable energy by adding three more manufacturing units, taking the count to total 8 units."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p2:c20",
+     "text": "Energy constitutes a significant portion of Grasim's business expenses. However, the Company recognises the potential for cost savings by implementing energy efficiency initiatives."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p16:c209",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277\n\nImportant Metrics:\n- 1: 1.\n- 2: 2.\n- 8 units: Sourcing renewable energy by adding three more manufacturing units, taking the count to total 8 units.\n\nSource Text:\nGreen House Gas emission? If yes, then provide detail.\n\nYes, Grasim has implemented various projects aimed at reducing greenhouse gas emissions.\n1. 1. Energy efficiency initiatives: a. Increasing the efficiency of coal-based captive power plants through continuous performance monitoring and advanced process control. b. Implementing measures to reduce specific energy consumption in the process and eliminating energy-intensive steps in the operational series. c. Upgrading and optimising the generation for electrolysers through recoating/ re-membraning. d. Implementing electrolyser cell power optimiser and Life Cycle & Performance Management Systems. e. Optimisation of system & equipment efficiency throughout our operations. f. Proactively replacing conventional equipment with highly efficient latest-design equipment.\n2. 2. Renewable Energy (RE): a. Sourcing renewable energy by adding three more manufacturing units, taking the count to total 8 units. Additional sites are being evaluated for sourcing RE power. b.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 16",
+     "date": "2022-23",
+     "score": 0.6811881065368652,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p2:c20",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 2\n\nSection: BRSR Section A — General Disclosures > Business Responsibility and Sustainability Report 249\n\nImportant Metrics:\n- 1: In case of risk, approach to adapt or mitigate 1.\n- 1: 1.\n\nSource Text:\nopportunity (R/O)\n\nMaterial Issue Identified\n\nRationale for identifying the risk/opportunity\n\nS. No.\n\nIn case of risk, approach to adapt or mitigate\n1. 1. Energy Consumption and GHG Emissions Risk Energy Consumption and GHG Emissions pose a risk for Grasim due to the environmental impact and regulatory compliance requirements. Rising energy costs, potential supply disruptions, and stricter emissions regulations can affect operations and profitability. By addressing energy efficiency, transitioning to cleaner energy sources, and implementing emission reduction measures, Grasim can mitigate these risks, enhance operational resilience, and contribute to a low-carbon future. Energy constitutes a significant portion of Grasim's business expenses. However, the Company recognises the potential for cost savings by implementing energy efficiency initiatives.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 2",
+     "date": "2022-23",
+     "score": 0.3318149447441101,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Business Responsibility and Sustainability Report 249",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Actively participate in Perform, Achieve and Trade (PAT) cycle as per Bureau of Energy Efficiency (BEE) which helps in conservation and efficient use of energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c93:9d9e8c02cb",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 7,
+    "vagueness_score": 0.9225,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 16 of the report describes energy efficiency initiatives and renewable energy sourcing at 8 manufacturing units but contains no mention of the Perform, Achieve and Trade cycle or the Bureau of Energy Efficiency. [report:BRSR_2022-23-f9b17d9f6b87:p16:c209]",
+    "Page 19 lists energy conservation measures including boiler steam-to-fuel ratio improvement, turbine upgradation, RE power sourcing, and green power utilisation without referencing PAT or BEE. [report:BRSR_2022-23-f9b17d9f6b87:p19:c239]",
+    "Page 4 identifies resource efficiency as a material opportunity but does not mention participation in the PAT cycle or BEE. [report:BRSR_2022-23-f9b17d9f6b87:p4:c43]",
+    "The SBTi registry does not list ISIN INE047A01021, and Climate TRACE attributes only calendar-year emissions to two Indian assets, neither of which evidences PAT cycle participation. [registry:sbti:INE047A01021] [registry:climatetrace:INE047A01021:2022]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p16:c209",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277\n\nImportant Metrics:\n- 1: 1.\n- 2: 2.\n- 8 units: Sourcing renewable energy by adding three more manufacturing units, taking the count to total 8 units.\n\nSource Text:\nGreen House Gas emission? If yes, then provide detail.\n\nYes, Grasim has implemented various projects aimed at reducing greenhouse gas emissions.\n1. 1. Energy efficiency initiatives: a. Increasing the efficiency of coal-based captive power plants through continuous performance monitoring and advanced process control. b. Implementing measures to reduce specific energy consumption in the process and eliminating energy-intensive steps in the operational series. c. Upgrading and optimising the generation for electrolysers through recoating/ re-membraning. d. Implementing electrolyser cell power optimiser and Life Cycle & Performance Management Systems. e. Optimisation of system & equipment efficiency throughout our operations. f. Proactively replacing conventional equipment with highly efficient latest-design equipment.\n2. 2. Renewable Energy (RE): a. Sourcing renewable energy by adding three more manufacturing units, taking the count to total 8 units. Additional sites are being evaluated for sourcing RE power. b.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 16",
+     "date": "2022-23",
+     "score": 0.04053294286131859,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p4:c43",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 4\n\nSection: BRSR Section A — General Disclosures > Grasim due to its potential responsible consumption practices, Grasim\n\nImportant Metrics:\n- 1: In case of risk, approach to adapt or mitigate 1.\n- 9: 9.\n\nSource Text:\nopportunity (R/O)\n\nMaterial Issue Identified\n\nRationale for identifying the risk/opportunity\n\nS. No.\n\nIn case of risk, approach to adapt or mitigate\n1. 9. Resource Efficiency Opportunity Resource efficiency presents a valuable opportunity for Grasim due to its potential to optimise resource utilisation and reduce waste. By implementing efficient practices in energy, water, and raw material consumption, Grasim can enhance operational efficiency, reduce costs, and minimise its environmental footprint, aligning with sustainability goals and gaining a competitive advantage. Through the implementation of efficient technologies, process improvements, and responsible consumption practices, Grasim aims to maximise resource utilisation and minimise inefficiencies. This not only contributes to its environmental stewardship but also enhances its competitiveness in a resource-constrained world.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 4",
+     "date": "2022-23",
+     "score": 0.023387325927615166,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Grasim due to its potential responsible consumption practices, Grasim",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p19:c239",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 19\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283\n\nImportant Metrics:\n- 4: 4.\n- 5: 5.\n- 6: 6.\n\nSource Text:\nArea and Efficiency new Economiser to extract more heat from Gases. Increased waste heat recovery and reduction in equivalent steam consumption.\nReplace old low efficiency air compressor with high energy efficient air compressor. Equipment specific power consumption reduction. Replacement of conventional lights by LED lights. Reduction in illumination power consumption. Upgradation of Conventional Ceiling fan with BLDC fans. Reduction in power consumption.\n4. 4. Power Plant Performance Monitoring and Improvement Improve Steam to Fuel ratio from of Boiler by various energy conservation measures and operational excellence. Reduction in Non-Renewable fuel consumption. Upgradation of turbine by Installing New Rotor and Diaphragms for Energy Efficiency-Boiler House. Drop in steam and power consumption.\n5. 5. RE Power Sourcing RE power in form of Solar and Wind Power. Site specific reduction in GHG Emission intensity.\n6. 6. Green Power Utilising waste liquor as fuel to run boilers. Equivalent reduction of NonRenewable fuel consumption.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 19",
+     "date": "2022-23",
+     "score": 0.016813157126307487,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE047A01021",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "The listed company (ISIN INE047A01021) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2022",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 727,380 tCO2e to 2 Indian assets owned by the company in calendar year 2022 (largest: Vilayat Caustic power station 364,440 t; Palamau Plant power station 362,940 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 727380.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Planning for decarbonisation and subsequently moving to green power and green steam required for fibre production.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c93:6acc8c77b5",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 7,
+    "vagueness_score": 0.7318,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The report sets increasing the share of renewable power from 5% to 8% on a year-on-year basis.",
+    "The Harihar unit in the Viscose business implemented a 10 MW green power generation system that utilises waste liquor, effectively reducing coal consumption.",
+    "The company is actively exploring additional initiatives to source power from waste steam, further enhancing green power generation."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p16:c210",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277\n\nImportant Metrics:\n- 8 units: energy by adding three more manufacturing units, taking the count to total 8 units.\n- 5%, 8%: Increasing the share of RE power from 5% to 8% on Y-o-Y basis.\n- 3: 3.\n- 10 MW: Harihar unit in our Viscose business has successfully implemented a 10 MW green power generation system that utilises waste liquor, effectively reducing coal consumption.\n- 4: 4.\n\nClimate Quantities:\n- 5%\n- 8%\n\nSource Text:\nenergy by adding three more manufacturing units, taking the count to total 8 units. Additional sites are being evaluated for sourcing RE power. b.\nIncreasing the share of RE power from 5% to 8% on Y-o-Y basis.\n3. 3. Green Power: a. Harihar unit in our Viscose business has successfully implemented a 10 MW green power generation system that utilises waste liquor, effectively reducing coal consumption. b. We are actively exploring additional initiatives to source power from waste steam, further enhancing our green power generation.\n4. 4. Alternate fuel:",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 16",
+     "date": "2022-23",
+     "score": 0.12510433793067932,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p16:c211",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277\n\nImportant Metrics:\n- 4: 4.\n- 8: 8.\n- 2022, 2023, 2021, 2022, 2,361.32, 104.60, 21.10, 12,537.31, 99.79: Provide details related to waste management by the entity, in the following format: Parameter FY 2022-2023 FY 2021-2022 Total Waste generated (in metric tonnes) Plastic waste (A) 2,361.32* E-waste (B) 104.60* Bio-medical waste (C) 21.10* Construction and demolition waste (D) 12,537.31* Battery waste (E) 99.79* Radioactive waste (F) - Other Hazardous waste.\n- 2,29,316.38, 1,33,865.01: (G) 2,29,316.38* 1,33,865.01** Other Non-hazardous waste generated (H).\n- 6,54,238.62, 8,94,063.10: (Break-up by composition i.e., by materials relevant to the sector) 6,54,238.62* 8,94,063.10\n\nSource Text:\nare actively exploring additional initiatives to source power from waste steam, further enhancing our green power generation.\n4. 4. Alternate fuel:\na. Pilot trial has been successfully carried out for replacing fossil fuels like coal with low carbon fuel or renewable fuel e.g. Agro waste/ Biofuel/ process waste as a fuel source.\n\n8. Provide details related to waste management by the entity, in the following format:\n\nParameter FY 2022-2023 FY 2021-2022\n\nTotal Waste generated (in metric tonnes) Plastic waste (A) 2,361.32* E-waste (B) 104.60* Bio-medical waste (C) 21.10* Construction and demolition waste (D) 12,537.31* Battery waste (E) 99.79* Radioactive waste (F) - Other Hazardous waste. Please specify, if any. (G) 2,29,316.38* 1,33,865.01** Other Non-hazardous waste generated (H). Please specify, if any. (Break-up by composition i.e., by materials relevant to the sector)\n\n6,54,238.62* 8,94,063.10",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 16",
+     "date": "2022-23",
+     "score": 0.07815834879875183,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Increased share of renewable power/green energy footprint to reduce fossil fuels & carbon emissions.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c94:346812532a",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 7,
+    "vagueness_score": 0.6773,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.92,
+   "rationale": [
+    "The report on page 7 states \"LOI signed for hybrid power for 30 lakh units. Renewable power share increased.\" [report:BRSR_2022-23-f9b17d9f6b87:p7:c95]",
+    "On page 16 it states \"Increasing the share of RE power from 5% to 8% on Y-o-Y basis.\" [report:BRSR_2022-23-f9b17d9f6b87:p16:c210]",
+    "On page 16 it states the Harihar unit implemented \"a 10 MW green power generation system that utilises waste liquor, effectively reducing coal consumption.\" [report:BRSR_2022-23-f9b17d9f6b87:p16:c210]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p16:c210",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277\n\nImportant Metrics:\n- 8 units: energy by adding three more manufacturing units, taking the count to total 8 units.\n- 5%, 8%: Increasing the share of RE power from 5% to 8% on Y-o-Y basis.\n- 3: 3.\n- 10 MW: Harihar unit in our Viscose business has successfully implemented a 10 MW green power generation system that utilises waste liquor, effectively reducing coal consumption.\n- 4: 4.\n\nClimate Quantities:\n- 5%\n- 8%\n\nSource Text:\nenergy by adding three more manufacturing units, taking the count to total 8 units. Additional sites are being evaluated for sourcing RE power. b.\nIncreasing the share of RE power from 5% to 8% on Y-o-Y basis.\n3. 3. Green Power: a. Harihar unit in our Viscose business has successfully implemented a 10 MW green power generation system that utilises waste liquor, effectively reducing coal consumption. b. We are actively exploring additional initiatives to source power from waste steam, further enhancing our green power generation.\n4. 4. Alternate fuel:",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 16",
+     "date": "2022-23",
+     "score": 0.6976539492607117,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p7:c95",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 7\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Business Responsibility and Sustainability Report 259\n\nImportant Metrics:\n- 1: in the processing step 1.\n- 1: 1.\n- 30: LOI signed for hybrid power for 30 lakh units.\n- 2: 2.\n- 2 units: ZLD installed for 2 units.\n- 3: Blue Water Consumption 3.\n- 2022, 2023, 2021, 2022, 4: Recycled or re-used input material to total material Indicated input Material FY 2022-2023 FY 2021-2022 NIL NIL 4.\n- 2022, 2023, 2021, 2022, 5: Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused, recycled, and safely disposed, as per the following format: FY 2022-2023 FY 2021-2022 Reused Recycled Topic Safely Disposed Safely Disposed Reused Recycled Plastics (including packaging) E-waste Hazardous waste Other waste None 5.\n\nSource Text:\nin the processing step\n\n1. 1. LOI signed for hybrid power for 30 lakh units. Renewable power share increased.\n2. 2. ZLD installed for 2 units.\n2. Blue Water Consumption\n\n3. Percentage of recycled or reused input material to total material (by value) used in production (for manufacturing industry) or providing services (for service industry).\n\nRecycled or re-used input material to total material\n\nIndicated input Material\n\nFY 2022-2023 FY 2021-2022\n\nNIL NIL\n\n4. Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused, recycled, and safely disposed, as per the following format:\n\nFY 2022-2023 FY 2021-2022 Reused Recycled\n\nTopic\n\nSafely Disposed\n\nSafely Disposed\n\nReused Recycled\n\nPlastics (including packaging)\n\nE-waste Hazardous waste Other waste\n\nNone\n\n5. Reclaimed products and their packaging materials (as percentage of products sold) for each product category.\n\nIndicated product category Reclaimed products and their packaging materials as % of total products sold in respective category",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 7",
+     "date": "2022-23",
+     "score": 0.13951605558395386,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Business Responsibility and Sustainability Report 259",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Moreover, the company is actively working on changing employee behaviour and promoting awareness about the importance of energy conservation and management.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c198:2cb70a14e4",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 15,
+    "vagueness_score": 0.8091,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 10 evidence states that regular awareness programmes are being done for relevant employees and contract workmen, but the surrounding context concerns occupational safety audits, ISO standards, and behaviour-based safety observations rather than energy conservation.",
+    "Page 6 evidence states that significant attention has been given to improving operational efficiency and reducing waste to enhance energy conservation, but this is discussed in relation to value chain partners and supplier criteria rather than employee behaviour change.",
+    "No evidence from page 15 of the report was provided, and none of the available evidence connects employee behaviour change to energy conservation awareness."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p6:c74",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 6\n\nSection: BRSR Section C — Principle 1: Ethics, Transparency and Accountability > Business Responsibility and Sustainability Report 257\n\nSource Text:\nprogrammes held\n\nTopics/principles covered under the training and its impact\n\n% Age of persons in value chain covered under the awareness programmes\nThe company actively organises programmes aimed at raising awareness among its value chain partners on important aspects such as health and safety, education, and adherence to the company's code of conduct. These programmes are designed to foster transparent business practices throughout the organisation. Furthermore, the company recognises its responsibility in promoting sustainability among its suppliers. To ensure alignment between supplier objectives and the company's own sustainability goals, specific supplier criteria have been developed. The company places great value on ESG (Environmental, Social, and Governance) aspects, in addition to evaluating general skills, finances, and capacity. In the past year, significant attention has been given to improving operational efficiency and reducing waste to enhance energy conservation.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 6",
+     "date": "2022-23",
+     "score": 0.8671560883522034,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 1: Ethics, Transparency and Accountability > Business Responsibility and Sustainability Report 257",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p6:c75",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 6\n\nSection: BRSR Section C — Principle 1: Ethics, Transparency and Accountability > Business Responsibility and Sustainability Report 257\n\nImportant Metrics:\n- 110: 110.\n\nSource Text:\nIn the past year, significant attention has been given to improving operational efficiency and reducing waste to enhance energy conservation.\nMoreover, the company has made progress in the procurement process, actively seeking out vendors who share their commitment to environmental stewardship and community engagement. For more detailed information on the company's interaction with suppliers, please refer to the Social and Relationship Capital section of the Integrated Reporting on Page No. 110.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 6",
+     "date": "2022-23",
+     "score": 0.7719708681106567,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 1: Ethics, Transparency and Accountability > Business Responsibility and Sustainability Report 257",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p10:c135",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 10\n\nSection: BRSR Section C — Principle 3: Employee Well-being > Business Responsibility and Sustainability Report 265\n\nSource Text:\nBusiness units are adhering their plant SOPs. Regular awareness programmes are being done for relevant employees and contract workmen as well.\nThe company has well-defined audit system for carrying out internal & external audit (Occupational Safety Parameters) as per schedule throughout the year and has already developed a pool of internal auditors trained in the different ISO Standards to review the compliance periodically. Internal and External Audits are conducted subsequently. Behaviour Based Safety Observation Round module has also in place, through its online platform where all employees are eligible for reporting Safe and Unsafe practices as well as condition and near miss at workplace to reduce hazards along with corrective actions which are then reviewed for respective mitigation actions.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 10",
+     "date": "2022-23",
+     "score": 0.0666164979338646,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 3: Employee Well-being > Business Responsibility and Sustainability Report 265",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Through these efforts, the company is committed to continuously improving its energy efficiency performance and achieving the targets set under the PAT scheme.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c198:9a3619eb1f",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 15,
+    "vagueness_score": 0.6549,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states the company actively participates in the Perform, Achieve and Trade (PAT) cycle as per the Bureau of Energy Efficiency (BEE) which helps in conservation and efficient use of energy. [report:BRSR_2022-23-f9b17d9f6b87:p7:c94]",
+    "The report lists energy efficiency actions including sixth generation electrolysers, timely recoating and re-membraning, installation of VFDs, and IE-3 grade motors to optimise power consumption. [report:BRSR_2022-23-f9b17d9f6b87:p7:c94]",
+    "The report also notes an LOI signed for hybrid power for 30 lakh units and an increased share of renewable power. [report:BRSR_2022-23-f9b17d9f6b87:p7:c94]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p7:c94",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 7\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Business Responsibility and Sustainability Report 259\n\nImportant Metrics:\n- 1: 1.\n- 6, 3, 2: Technology up-gradation use of 6th generation electrolysers, timely recoating & re-membraning to optimise power consumption, installation of VFDs, Installation of IE-3 Grade 2.\n- 2: 2.\n- 2: Motors by replacing the Old – Non-IE/below IE-2– Standard, installation of energy efficient equipment.\n- 3: 3.\n- 4: 4.\n- 1: Chlor-Alkali Electricity used in the Electrolysis process leading to GHG emission Linen Fabric 1.\n- 1: Global Warming Potential on account of electricity consumed and steam consumption in the processing step 1.\n- 30: LOI signed for hybrid power for 30 lakh units.\n- 2 units: ZLD installed for 2 units.\n\nSource Text:\nin Perform, Achieve and Trade (PAT) cycle as per Bureau of Energy Efficiency (BEE) which helps in conservation and efficient use of energy.\n1. 1. Technology up-gradation use of 6th generation electrolysers, timely recoating & re-membraning to optimise power consumption, installation of VFDs, Installation of IE-3 Grade\n2. 2. Motors by replacing the Old – Non-IE/below IE-2– Standard, installation of energy efficient equipment.\n3. 3. Actively participate in Perform, Achieve and Trade (PAT) cycle as per Bureau of Energy Efficiency (BEE) which helps in conservation and efficient use of energy.\n4. 4. Increased share of renewable power/green energy footprint to reduce fossil fuels & carbon emissions.\n\nChlor-Alkali Electricity used in the Electrolysis process leading to GHG emission\n\nLinen Fabric 1. Global Warming Potential on account of electricity consumed and steam consumption in the processing step\n\n1. 1. LOI signed for hybrid power for 30 lakh units. Renewable power share increased.\n2. 2. ZLD installed for 2 units.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 7",
+     "date": "2022-23",
+     "score": 0.3717782497406006,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Business Responsibility and Sustainability Report 259",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Yes, Grasim has implemented various projects aimed at reducing greenhouse gas emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c208:7f953d709c",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 16,
+    "vagueness_score": 0.5491,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "Grasim implements energy efficiency initiatives, including high-efficiency equipment and on-site renewable energy systems, aimed at reducing carbon emissions. [report:BRSR_2022-23-f9b17d9f6b87:p2:c21]",
+    "\"By adopting high-efficiency equipment, incorporating on-site renewable energy systems whenever possible, and pursuing other energy-saving projects, it not only reduces carbon emissions but also achieve financial savings.\" [report:BRSR_2022-23-f9b17d9f6b87:p2:c21]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p2:c21",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 2\n\nSection: BRSR Section A — General Disclosures > Business Responsibility and Sustainability Report 249\n\nImportant Metrics:\n- 2: Negative 2.\n- 2: 2.\n\nGraph or Trend Interpretation From Text:\n- This ambitious approach is expected to lower overhead costs while attracting environmentally conscious investors.\n\nSource Text:\nportion of Grasim's business expenses. However, the Company recognises the potential for cost savings by implementing energy efficiency initiatives.\nBy adopting high-efficiency equipment, incorporating on-site renewable energy systems whenever possible, and pursuing other energy-saving projects, it not only reduces carbon emissions but also achieve financial savings. The Company's goal to eliminate direct greenhouse gas emissions from its operations not only enhance its energy supply resilience but also appeals to investors who view carbon emissions as a growing risk. This ambitious approach is expected to lower overhead costs while attracting environmentally conscious investors. Negative\n2. 2. Responsible Supply Chain",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 2",
+     "date": "2022-23",
+     "score": 0.9733448624610901,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Business Responsibility and Sustainability Report 249",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Implementing measures to reduce specific energy consumption in the process and eliminating energy-intensive steps in the operational series.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c209:22f2c8e0f5",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 16,
+    "vagueness_score": 0.8219,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "We are actively exploring additional initiatives to source power from waste steam, further enhancing our green power generation.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c210:10e772830f",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 16,
+    "vagueness_score": 0.6578,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 19 lists \"Power generation using waste steam\" as an existing metric but contains no statement about actively exploring additional initiatives.",
+    "Page 19 details completed initiatives such as waste heat recovery and condensate recovery with specific outcomes, rather than future exploration of waste steam power.",
+    "No other provided evidence confirms that the company is actively exploring additional initiatives to source power from waste steam."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p19:c240",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 19\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283\n\nImportant Metrics:\n- 6: 6.\n- 7: Power generation using waste steam 7.\n- 7: 7.\n- 8: 8.\n\nSource Text:\nin GHG Emission intensity.\n6. 6. Green Power Utilising waste liquor as fuel to run boilers. Equivalent reduction of NonRenewable fuel consumption.\nPower generation using waste steam\n7. 7. Waste Characterisation Identifying the characteristics of each type of waste generated and finding suitable use for each of the waste. For e.g. Successfully being able to divert effluent plant waste sludge from land fill to cement industries. Further looking for innovative solutions to reduce the waste generation at source. Circularity of waste and thus reduction in waste to landfill.\n8. 8. Zero Liquid Discharge/Minimum Liquid Discharge",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 19",
+     "date": "2022-23",
+     "score": 0.6092895269393921,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p19:c238",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 19\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283\n\nImportant Metrics:\n- 1: No Initiative undertaken Outcome of the initiative 1.\n- 1: 1.\n- 2: 2.\n- 3: 3.\n\nGraph or Trend Interpretation From Text:\n- Decrease in freshwater consumption in process washing.\n- Increase in steam economy, thus reduction in absolute steam consumption.\n- Replacement of old Economiser with higher Heat Transfer Area and Efficiency new Economiser to extract more heat from Gases.\n\nSource Text:\nformat:\n\nDetails of the initiative (Web-link, if any, may be provided along-with summary)\n\nSr. No Initiative undertaken\n\nOutcome of the initiative\n1. 1. Waste Heat Recovery With help of Pinch analysis, we have been able to carry out utilisation of low temperature waste hot stream for heating process fluid and thus reducing equivalent requirement of energy. Reduction in Steam Consumption for process heating. Reduction in power consumption of Effluent treatment plant.\n2. 2. Condensate Recovery Utilisation of vapor condensates in place of soft water for product washing. Decrease in freshwater consumption in process washing.\n3. 3. Installation of high efficiency equipment Increasing number of stages of evaporators, thus increasing the evaporation efficiency. Increase in steam economy, thus reduction in absolute steam consumption. Replacement of old Economiser with higher Heat Transfer Area and Efficiency new Economiser to extract more heat from Gases. Increased waste heat recovery and reduction in equivalent steam consumption.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 19",
+     "date": "2022-23",
+     "score": 0.25651270151138306,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Harihar unit in our Viscose business has successfully implemented a 10 MW green power generation system that utilises waste liquor, effectively reducing coal consumption.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 10.0,
+    "unit": "MW",
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c210:856ce1b469",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 16,
+    "vagueness_score": 0.0208,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The report describes green power as utilising waste liquor as fuel to run boilers, with equivalent reduction of non-renewable fuel consumption. [report:BRSR_2022-23-f9b17d9f6b87:p19:c239]",
+    "Page 16 describes renewable energy sourcing across eight manufacturing units and pilot trials replacing coal with agro waste, biofuel, or process waste. [report:BRSR_2022-23-f9b17d9f6b87:p16:c209; report:BRSR_2022-23-f9b17d9f6b87:p16:c211]",
+    "The evidence does not mention the Harihar unit, the Viscose business, or a 10 MW green power generation capacity. [report:BRSR_2022-23-f9b17d9f6b87:p16:c209; report:BRSR_2022-23-f9b17d9f6b87:p16:c211; report:BRSR_2022-23-f9b17d9f6b87:p19:c239; report:BRSR_2022-23-f9b17d9f6b87:p19:c240]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p19:c240",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 19\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283\n\nImportant Metrics:\n- 6: 6.\n- 7: Power generation using waste steam 7.\n- 7: 7.\n- 8: 8.\n\nSource Text:\nin GHG Emission intensity.\n6. 6. Green Power Utilising waste liquor as fuel to run boilers. Equivalent reduction of NonRenewable fuel consumption.\nPower generation using waste steam\n7. 7. Waste Characterisation Identifying the characteristics of each type of waste generated and finding suitable use for each of the waste. For e.g. Successfully being able to divert effluent plant waste sludge from land fill to cement industries. Further looking for innovative solutions to reduce the waste generation at source. Circularity of waste and thus reduction in waste to landfill.\n8. 8. Zero Liquid Discharge/Minimum Liquid Discharge",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 19",
+     "date": "2022-23",
+     "score": 0.593572199344635,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p19:c239",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 19\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283\n\nImportant Metrics:\n- 4: 4.\n- 5: 5.\n- 6: 6.\n\nSource Text:\nArea and Efficiency new Economiser to extract more heat from Gases. Increased waste heat recovery and reduction in equivalent steam consumption.\nReplace old low efficiency air compressor with high energy efficient air compressor. Equipment specific power consumption reduction. Replacement of conventional lights by LED lights. Reduction in illumination power consumption. Upgradation of Conventional Ceiling fan with BLDC fans. Reduction in power consumption.\n4. 4. Power Plant Performance Monitoring and Improvement Improve Steam to Fuel ratio from of Boiler by various energy conservation measures and operational excellence. Reduction in Non-Renewable fuel consumption. Upgradation of turbine by Installing New Rotor and Diaphragms for Energy Efficiency-Boiler House. Drop in steam and power consumption.\n5. 5. RE Power Sourcing RE power in form of Solar and Wind Power. Site specific reduction in GHG Emission intensity.\n6. 6. Green Power Utilising waste liquor as fuel to run boilers. Equivalent reduction of NonRenewable fuel consumption.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 19",
+     "date": "2022-23",
+     "score": 0.5331361293792725,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p16:c209",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277\n\nImportant Metrics:\n- 1: 1.\n- 2: 2.\n- 8 units: Sourcing renewable energy by adding three more manufacturing units, taking the count to total 8 units.\n\nSource Text:\nGreen House Gas emission? If yes, then provide detail.\n\nYes, Grasim has implemented various projects aimed at reducing greenhouse gas emissions.\n1. 1. Energy efficiency initiatives: a. Increasing the efficiency of coal-based captive power plants through continuous performance monitoring and advanced process control. b. Implementing measures to reduce specific energy consumption in the process and eliminating energy-intensive steps in the operational series. c. Upgrading and optimising the generation for electrolysers through recoating/ re-membraning. d. Implementing electrolyser cell power optimiser and Life Cycle & Performance Management Systems. e. Optimisation of system & equipment efficiency throughout our operations. f. Proactively replacing conventional equipment with highly efficient latest-design equipment.\n2. 2. Renewable Energy (RE): a. Sourcing renewable energy by adding three more manufacturing units, taking the count to total 8 units. Additional sites are being evaluated for sourcing RE power. b.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 16",
+     "date": "2022-23",
+     "score": 0.10311082750558853,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p16:c211",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277\n\nImportant Metrics:\n- 4: 4.\n- 8: 8.\n- 2022, 2023, 2021, 2022, 2,361.32, 104.60, 21.10, 12,537.31, 99.79: Provide details related to waste management by the entity, in the following format: Parameter FY 2022-2023 FY 2021-2022 Total Waste generated (in metric tonnes) Plastic waste (A) 2,361.32* E-waste (B) 104.60* Bio-medical waste (C) 21.10* Construction and demolition waste (D) 12,537.31* Battery waste (E) 99.79* Radioactive waste (F) - Other Hazardous waste.\n- 2,29,316.38, 1,33,865.01: (G) 2,29,316.38* 1,33,865.01** Other Non-hazardous waste generated (H).\n- 6,54,238.62, 8,94,063.10: (Break-up by composition i.e., by materials relevant to the sector) 6,54,238.62* 8,94,063.10\n\nSource Text:\nare actively exploring additional initiatives to source power from waste steam, further enhancing our green power generation.\n4. 4. Alternate fuel:\na. Pilot trial has been successfully carried out for replacing fossil fuels like coal with low carbon fuel or renewable fuel e.g. Agro waste/ Biofuel/ process waste as a fuel source.\n\n8. Provide details related to waste management by the entity, in the following format:\n\nParameter FY 2022-2023 FY 2021-2022\n\nTotal Waste generated (in metric tonnes) Plastic waste (A) 2,361.32* E-waste (B) 104.60* Bio-medical waste (C) 21.10* Construction and demolition waste (D) 12,537.31* Battery waste (E) 99.79* Radioactive waste (F) - Other Hazardous waste. Please specify, if any. (G) 2,29,316.38* 1,33,865.01** Other Non-hazardous waste generated (H). Please specify, if any. (Break-up by composition i.e., by materials relevant to the sector)\n\n6,54,238.62* 8,94,063.10",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 16",
+     "date": "2022-23",
+     "score": 0.050472691655159,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 277",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Pilot trial has been successfully carried out for replacing fossil fuels like coal with low carbon fuel or renewable fuel e.g.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c211:ce35c07051",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 16,
+    "vagueness_score": 0.6878,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.72,
+   "rationale": [
+    "The report states that bio-sludge from ETPs is used in captive power plants to replace coal.",
+    "The report states that waste liquor is used as fuel to run boilers with equivalent reduction of non-renewable fuel consumption.",
+    "The provided evidence does not describe any pilot trial that was successfully carried out for replacing fossil fuels like coal with low carbon or renewable fuel."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p17:c217",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 279\n\nSource Text:\nto authorised recyclers, disposed of through Treatment, Storage, and Disposal Facilities (TSDF), or used as raw material by other industries.\nProper segregation and methodical inventory management of solid waste is one of the key pillars for effective solid waste management at Grasim.\n\nOrganic Waste having calorific value finds application to replace fossil fuel and inorganic waste based on composition can be used as substitute to virgin raw material for co-processing. One of the examples is gypsum generated from wastewater treatment plant can replace natural gypsum and fly ash generated from captive power plants is used in cement plants/ brick manufacturing. As well as bio-sludge from ETPs are used in captive power plant to replace coal. Solid waste management becomes important as incineration process adds to GHG emission and landfilling is cost intensive as well as sensitive to seasonal changes.\n\nP&F business levers are being devised based on above philosophy to achieve goal of zero waste.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 17",
+     "date": "2022-23",
+     "score": 0.07537675648927689,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 279",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p19:c240",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 19\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283\n\nImportant Metrics:\n- 6: 6.\n- 7: Power generation using waste steam 7.\n- 7: 7.\n- 8: 8.\n\nSource Text:\nin GHG Emission intensity.\n6. 6. Green Power Utilising waste liquor as fuel to run boilers. Equivalent reduction of NonRenewable fuel consumption.\nPower generation using waste steam\n7. 7. Waste Characterisation Identifying the characteristics of each type of waste generated and finding suitable use for each of the waste. For e.g. Successfully being able to divert effluent plant waste sludge from land fill to cement industries. Further looking for innovative solutions to reduce the waste generation at source. Circularity of waste and thus reduction in waste to landfill.\n8. 8. Zero Liquid Discharge/Minimum Liquid Discharge",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 19",
+     "date": "2022-23",
+     "score": 0.03036089614033699,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "are actively exploring additional initiatives to source power from waste steam, further enhancing our green power generation.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c211:8664f31fe3",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 16,
+    "vagueness_score": 0.6791,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.8,
+   "rationale": [
+    "The claim specifies no numerical value, scope, or date for green power generation from waste steam.",
+    "Page 19 lists \"Power generation using waste steam\" as a metric and describes green power as utilising waste liquor as fuel to run boilers for equivalent reduction of non-renewable fuel consumption.",
+    "The report contains no statement that the company is actively exploring additional initiatives to source power from waste steam."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p19:c240",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 19\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283\n\nImportant Metrics:\n- 6: 6.\n- 7: Power generation using waste steam 7.\n- 7: 7.\n- 8: 8.\n\nSource Text:\nin GHG Emission intensity.\n6. 6. Green Power Utilising waste liquor as fuel to run boilers. Equivalent reduction of NonRenewable fuel consumption.\nPower generation using waste steam\n7. 7. Waste Characterisation Identifying the characteristics of each type of waste generated and finding suitable use for each of the waste. For e.g. Successfully being able to divert effluent plant waste sludge from land fill to cement industries. Further looking for innovative solutions to reduce the waste generation at source. Circularity of waste and thus reduction in waste to landfill.\n8. 8. Zero Liquid Discharge/Minimum Liquid Discharge",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 19",
+     "date": "2022-23",
+     "score": 0.513173520565033,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p19:c239",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 19\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283\n\nImportant Metrics:\n- 4: 4.\n- 5: 5.\n- 6: 6.\n\nSource Text:\nArea and Efficiency new Economiser to extract more heat from Gases. Increased waste heat recovery and reduction in equivalent steam consumption.\nReplace old low efficiency air compressor with high energy efficient air compressor. Equipment specific power consumption reduction. Replacement of conventional lights by LED lights. Reduction in illumination power consumption. Upgradation of Conventional Ceiling fan with BLDC fans. Reduction in power consumption.\n4. 4. Power Plant Performance Monitoring and Improvement Improve Steam to Fuel ratio from of Boiler by various energy conservation measures and operational excellence. Reduction in Non-Renewable fuel consumption. Upgradation of turbine by Installing New Rotor and Diaphragms for Energy Efficiency-Boiler House. Drop in steam and power consumption.\n5. 5. RE Power Sourcing RE power in form of Solar and Wind Power. Site specific reduction in GHG Emission intensity.\n6. 6. Green Power Utilising waste liquor as fuel to run boilers. Equivalent reduction of NonRenewable fuel consumption.",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 19",
+     "date": "2022-23",
+     "score": 0.20321539044380188,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report 283",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Waste Heat Recovery With help of Pinch analysis, we have been able to carry out utilisation of low temperature waste hot stream for heating process fluid and thus reducing equivalent requirement of energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-f9b17d9f6b87:c238:02eadcceb3",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-f9b17d9f6b87",
+    "page": 19,
+    "vagueness_score": 0.8784,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.8,
+   "rationale": [
+    "Page 19 of the BRSR lists \"Waste Heat Recovery\" as an initiative undertaken and gives the outcome \"With help of Pinch analysis, we have been able to carry out utilisation of low temperature waste hot stream for heating process fluid and thus reducing equivalent requirement of energy.\" [report:BRSR_2022-23-f9b17d9f6b87:p19:c248]",
+    "The evidence contains no quantified energy saving, baseline year, or target for this initiative, and the computed facts block is empty because the claim is not numeric.",
+    "The SBTi registry shows INE047A01021 is not listed, and Climate TRACE records only CO2 emissions for two Indian assets with no mention of waste heat recovery or pinch analysis. [registry:sbti:INE047A01021; registry:climatetrace:INE047A01021:2022, :2023, :2024]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-f9b17d9f6b87:p19:c248",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-f9b17d9f6b87\n\nPage: 19\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > Business Responsibility and Sustainability Report 283\n\nSurrounding Context: 282 Business Responsibility and Sustainability Report 283 Integrated Report Statutory Reports Financial Statements Integrated Annual Report 2022-23 Grasim Industries Limited 6. No Initiative undertaken Outcome of the initiative 1. 1. 2. 2.\n\nOriginal Table:\n| Sr. No 1. 2. | Initiative undertaken Waste Heat Recovery Condensate Recovery | Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative With help of Pinch analysis, we have been able to carry out utilisation of low temperature waste hot stream for heating process fluid and thus reducing equivalent requirement of energy. Reduction in Steam Consumption for process heating. Reduction in power consumption of Effluent treatment plant. Utilisation of vapor condensates in place of soft water for product washing. Decrease in freshwater consumption in process washing. |\n| --- | --- | --- |\n| 3. | Installation of high efficiency equipment | Increasing number of stages of evaporators, thus increasing the evaporation efficiency. Increase in steam economy, thus reduction in absolute steam |\n| | | consumption. |\n| | | Replacement of old Economiser with higher Heat Transfer Area and Efficiency new Economiser to extract more heat from Gases. Increased waste heat recovery and reduction in equivalent steam consumption. |\n| | | Replace old low efficiency air compressor with high energy efficient air compressor. Equipment specific power consumption reduction. |\n| | | Replacement of conventional lights by LED lights. Reduction in illumination power |\n| | | consumption. |\n| | | Upgradation of Conventional Ceiling fan with BLDC fans. Reduction in power consumption. |\n| 4. | Power Plant Performance Monitoring and Improvement | Improve Steam to Fuel ratio from of Boiler by various energy conservation measures and operational excellence. Reduction in Non-Renewable fuel consumption. |\n| | | Upgradation of turbine by Installing New Rotor and Diaphragms for Energy Efficiency-Boiler House. Drop in steam and power consumption. |\n| 5. | RE Power | Sourcing RE power in form of Solar and Wind Power. Site specific reduction in GHG |\n| | | Emission intensity. |\n| 6. | Green Power | Utilising waste liquor as fuel to run boilers. Equivalent reduction of Non- Renewable fuel c",
+     "url_or_citation": "BRSR_2022-23-f9b17d9f6b87 page 19",
+     "date": "2022-23",
+     "score": 0.9957952499389648,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > Business Responsibility and Sustainability Report 283",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE047A01021",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "The listed company (ISIN INE047A01021) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2022",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 727,380 tCO2e to 2 Indian assets owned by the company in calendar year 2022 (largest: Vilayat Caustic power station 364,440 t; Palamau Plant power station 362,940 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 727380.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2023",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 796,620 tCO2e to 2 Indian assets owned by the company in calendar year 2023 (largest: Vilayat Caustic power station 399,130 t; Palamau Plant power station 397,490 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2023,
+      "total_t": 796620.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2024",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 813,910 tCO2e to 2 Indian assets owned by the company in calendar year 2024 (largest: Vilayat Caustic power station 407,780 t; Palamau Plant power station 406,130 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2024,
+      "total_t": 813910.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The use of high-efficiency equipment, integration of renewable energy systems where feasible, and other energy conservation projects are enabling Grasim to reduce emissions and save costs.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c26:46a5f811b4",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 5,
+    "vagueness_score": 0.8256,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.72,
+   "rationale": [
+    "The claim's exact wording appears in the company's own BRSR table on page 5, which cannot serve as independent evidence for itself.",
+    "The report states that green technologies \"can reduce\" energy, material costs and emissions, describing potential rather than achieved results.",
+    "Independent Climate TRACE data attributes 727,380 tCO2e to two Indian company assets in calendar year 2022 and 813,910 tCO2e in calendar year 2024, showing emissions rose instead of falling."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p6:c32",
+     "text": "Making calculated investments in green technologies can reduce energy, material costs and emissions, cater to changing client demands, enhance their reputations, and attract and retain talent."
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2022",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 727,380 tCO2e to 2 Indian assets owned by the company in calendar year 2022"
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2024",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 813,910 tCO2e to 2 Indian assets owned by the company in calendar year 2024"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p6:c32",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 6\n\nSection: BRSR Section A — General Disclosures > Business Responsibility & Sustainability Report (BRSR) (Contd.)\n\nGraph or Trend Interpretation From Text:\n- increase costs.\n- The transition towards a low-carbon model enables it to augment efficiency and stimulate innovation and growth.\n\nSource Text:\nincrease costs. Alongside these effects, future regulatory stipulations could further amplify regulatory risks, impacting the company's functions.\nGrasim understands the potential risks of climate change and has strategically taken steps to mitigate them and enhance the resilience of its business model. The company has woven the Task Force on Climate-related Financial Disclosures (TFCD) into its risk management structure, successfully assessing both physical and transition risks this year.\n\nNegative\n\nGrasim views climate change as a double-edged sword - a challenge and an opportunity. The transition towards a low-carbon model enables it to augment efficiency and stimulate innovation and growth. Making calculated investments in green technologies can reduce energy, material costs and emissions, cater to changing client demands, enhance their reputations, and attract and retain talent.\n\nWaste Management",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 6",
+     "date": "2023-24",
+     "score": 0.9737188220024109,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Business Responsibility & Sustainability Report (BRSR) (Contd.)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p5:c29",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 5\n\nSection: BRSR Section A — General Disclosures > VII. Transparency and Disclosures Compliances\n\nSurrounding Context: Transparency and Disclosures Compliances 25. Complaints/Grievances on any of the principles (Principles 1 to 9) under the National Guidelines on Responsible Business Conduct: FY 2023-24 FY 2022-23 Grievance Redressal Mechanism in Place (Yes/No) Number of complaints pending resolution at close of the year Number of complaints pending resolution at close of the year Stakeholder group from whom complaint is received Number of complaints filed during the year Number of complaints filed during the year (If Yes, then provide web-link for grievance redress policy) Remarks Remarks Communities Yes Nil Nil - Nil Nil Investors (other than shareholders) Yes Nil Nil - Nil Nil - Shareholders Yes 70 Nil - 60 Nil Employees and workers Yes 7 Nil - Nil Nil Customers* Yes 773 132 The pending 928 76 The pending complaints are under review complaints are under review Value Chain Partners Yes 113 Nil - Nil Nil Others* (Whistle-Blower) Yes 4 1 - 3 1 - Note: The grievance redressal policy is available on the Company's website under the Corporate Governance & Policies and Code of Conduct section, and can be accessed at: https://www.grasim.com/Upload/PDF/grasim-grievance-handlingpolicy-fy21.pdf * In some Wh\n\nOriginal Table:\n| Material Issue Identified Indicate whether risk or opportunity Energy Risk Consumption | Rationale for identifying the risk/opportunity The environmental effects and regulatory compliance obligations linked to energy | In case of risk, approach to adapt or mitigate For Grasim, energy consumption represents a substantial part of its business costs and | Financial implications of the risk or opportunity Negative |\n| --- | --- | --- | --- |\n| and GHG | usage and GHG emissions present a | environmental impact. The company is aggressively | |\n| Emissions | potential threat to Grasim. This could be due to surging energy costs, potential supply chain disruptions, and stringent | adopting measures to reduce its carbon footprint and costs by implementing energy efficiency measures. The use of high-efficiency equipment, integration of | |\n| | emission regulations, all of which can have a detrimental effect on operations and profitability. Nevertheless, Grasim can | renewable energy systems where feasible, and other energy conservation projects are enabling Grasim to reduce emissions and sav",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 5",
+     "date": "2023-24",
+     "score": 0.8174370527267456,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > VII. Transparency and Disclosures Compliances",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2022",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 727,380 tCO2e to 2 Indian assets owned by the company in calendar year 2022 (largest: Vilayat Caustic power station 364,440 t; Palamau Plant power station 362,940 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 727380.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2024",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 813,910 tCO2e to 2 Indian assets owned by the company in calendar year 2024 (largest: Vilayat Caustic power station 407,780 t; Palamau Plant power station 406,130 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2024,
+      "total_t": 813910.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    },
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The company is aggressively adopting measures to reduce its carbon footprint and costs by implementing energy efficiency measures.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c26:e50f33b690",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 5,
+    "vagueness_score": 0.6182,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 5 of the BRSR restates the claim verbatim (\"The company is aggressively adopting measures to reduce its carbon footprint and costs by implementing energy efficiency measures\") as a company statement, which is not evidence for itself [report:BRSR_2023-24-6ebc3169b0c1:p5:c29]. Climate TRACE attributes 727,380 tCO2e in 2022, 796,620 tCO2e in 2023, and 813,910 tCO2e in 2024 to two Indian assets, but these calendar-year estimates are not linked to any energy-efficiency measure or reduction target [registry:climatetrace:INE047A01021:2022][registry:climatetrace:INE047A01021:2023][registry:climatetrace:INE047A01021:2024].",
+    "confidence: 0.95}Verdict: Vague. Confidence: 0.95. Rationale: Page 5 of the BRSR restates the claim verbatim (",
+    "The company is aggressively adopting measures to reduce its carbon footprint and costs by implementing energy efficiency measures."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p5:c29",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 5\n\nSection: BRSR Section A — General Disclosures > VII. Transparency and Disclosures Compliances\n\nSurrounding Context: Transparency and Disclosures Compliances 25. Complaints/Grievances on any of the principles (Principles 1 to 9) under the National Guidelines on Responsible Business Conduct: FY 2023-24 FY 2022-23 Grievance Redressal Mechanism in Place (Yes/No) Number of complaints pending resolution at close of the year Number of complaints pending resolution at close of the year Stakeholder group from whom complaint is received Number of complaints filed during the year Number of complaints filed during the year (If Yes, then provide web-link for grievance redress policy) Remarks Remarks Communities Yes Nil Nil - Nil Nil Investors (other than shareholders) Yes Nil Nil - Nil Nil - Shareholders Yes 70 Nil - 60 Nil Employees and workers Yes 7 Nil - Nil Nil Customers* Yes 773 132 The pending 928 76 The pending complaints are under review complaints are under review Value Chain Partners Yes 113 Nil - Nil Nil Others* (Whistle-Blower) Yes 4 1 - 3 1 - Note: The grievance redressal policy is available on the Company's website under the Corporate Governance & Policies and Code of Conduct section, and can be accessed at: https://www.grasim.com/Upload/PDF/grasim-grievance-handlingpolicy-fy21.pdf * In some Wh\n\nOriginal Table:\n| Material Issue Identified Indicate whether risk or opportunity Energy Risk Consumption | Rationale for identifying the risk/opportunity The environmental effects and regulatory compliance obligations linked to energy | In case of risk, approach to adapt or mitigate For Grasim, energy consumption represents a substantial part of its business costs and | Financial implications of the risk or opportunity Negative |\n| --- | --- | --- | --- |\n| and GHG | usage and GHG emissions present a | environmental impact. The company is aggressively | |\n| Emissions | potential threat to Grasim. This could be due to surging energy costs, potential supply chain disruptions, and stringent | adopting measures to reduce its carbon footprint and costs by implementing energy efficiency measures. The use of high-efficiency equipment, integration of | |\n| | emission regulations, all of which can have a detrimental effect on operations and profitability. Nevertheless, Grasim can | renewable energy systems where feasible, and other energy conservation projects are enabling Grasim to reduce emissions and sav",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 5",
+     "date": "2023-24",
+     "score": 0.08618808537721634,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > VII. Transparency and Disclosures Compliances",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2022",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 727,380 tCO2e to 2 Indian assets owned by the company in calendar year 2022 (largest: Vilayat Caustic power station 364,440 t; Palamau Plant power station 362,940 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 727380.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2023",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 796,620 tCO2e to 2 Indian assets owned by the company in calendar year 2023 (largest: Vilayat Caustic power station 399,130 t; Palamau Plant power station 397,490 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2023,
+      "total_t": 796620.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2024",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 813,910 tCO2e to 2 Indian assets owned by the company in calendar year 2024 (largest: Vilayat Caustic power station 407,780 t; Palamau Plant power station 406,130 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2024,
+      "total_t": 813910.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Embracing innovation enables Grasim to enhance growth and create stakeholder value while reducing its carbon footprint and contributing to the sustainable development of the industry and society.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c42:0cb1eeaf71",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 7,
+    "vagueness_score": 0.8346,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 7 of the report repeats the claim's wording about reducing carbon footprint but provides no figures, scope, baseline year, or target date to verify it.",
+    "Page 5 states the company is \"aggressively adopting measures to reduce its carbon footprint and costs\" but reports no emissions data or outcomes.",
+    "Climate TRACE data shows emissions of 727,380 tCO2e in 2022, 796,620 tCO2e in 2023, and 813,910 tCO2e in 2024 for two Indian assets, but this limited calendar-year data does not establish a company-wide carbon footprint trend."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p7:c43",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Standalone Consolidated\n\nSource Text:\nvalue while reducing its carbon footprint and contributing to the sustainable development of the industry and society.\n\nPositive\n\nResource Efficiency\nOpportunity Resource efficiency offers a significant opportunity for Grasim to optimise resource usage and substantially reduce waste generation due to the scale of its operations. By using energy, water, and raw materials optimally, Grasim can enhance operational efficiency, reduce costs and minimise environmental impact. This approach aligns with the company's sustainability objectives and strengthens its competitive edge.",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 7",
+     "date": "2023-24",
+     "score": 0.9961827397346497,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Standalone Consolidated",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p5:c26",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 5\n\nSection: BRSR Section A — General Disclosures > VII. Transparency and Disclosures Compliances\n\nGraph or Trend Interpretation From Text:\n- This proactive strategy aims to decrease operating expenses while attracting investors who are environmentally conscious about the impact of the business.\n\nSource Text:\nwhether risk or opportunity\n\nMaterial Issue Identified\n\nRationale for identifying the risk/opportunity In case of risk, approach to adapt or mitigate\nFor Grasim, energy consumption represents a substantial part of its business costs and environmental impact. The company is aggressively adopting measures to reduce its carbon footprint and costs by implementing energy efficiency measures. The use of high-efficiency equipment, integration of renewable energy systems where feasible, and other energy conservation projects are enabling Grasim to reduce emissions and save costs. Grasim's objective to eradicate direct greenhouse gas emissions from its operations not only bolsters its energy supply stability but also addresses the concerns of investors who view carbon emissions as a rising risk. This proactive strategy aims to decrease operating expenses while attracting investors who are environmentally conscious about the impact of the business.\n\nEnergy Consumption and GHG Emissions",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 5",
+     "date": "2023-24",
+     "score": 0.9619935750961304,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > VII. Transparency and Disclosures Compliances",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2022",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 727,380 tCO2e to 2 Indian assets owned by the company in calendar year 2022 (largest: Vilayat Caustic power station 364,440 t; Palamau Plant power station 362,940 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 727380.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2023",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 796,620 tCO2e to 2 Indian assets owned by the company in calendar year 2023 (largest: Vilayat Caustic power station 399,130 t; Palamau Plant power station 397,490 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2023,
+      "total_t": 796620.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2024",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 813,910 tCO2e to 2 Indian assets owned by the company in calendar year 2024 (largest: Vilayat Caustic power station 407,780 t; Palamau Plant power station 406,130 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2024,
+      "total_t": 813910.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Grasim has set a goal to combat climate change through its target of achieving net zero emissions by 2050.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2050,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c52:9cae219680",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 8,
+    "vagueness_score": 0.3435,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 5 of the BRSR says Grasim's objective is to eradicate direct greenhouse gas emissions from its operations, without stating net zero or a 2050 target year. [report:BRSR_2023-24-6ebc3169b0c1:p5:c26]",
+    "The SBTi Target Dashboard snapshot does not list the company under its own name or ISIN. [registry:sbti:INE047A01021]",
+    "Climate TRACE data covers company asset emissions for calendar years 2022 to 2024 and includes no net zero target. [registry:climatetrace:INE047A01021:2022] [registry:climatetrace:INE047A01021:2023] [registry:climatetrace:INE047A01021:2024]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p5:c26",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 5\n\nSection: BRSR Section A — General Disclosures > VII. Transparency and Disclosures Compliances\n\nGraph or Trend Interpretation From Text:\n- This proactive strategy aims to decrease operating expenses while attracting investors who are environmentally conscious about the impact of the business.\n\nSource Text:\nwhether risk or opportunity\n\nMaterial Issue Identified\n\nRationale for identifying the risk/opportunity In case of risk, approach to adapt or mitigate\nFor Grasim, energy consumption represents a substantial part of its business costs and environmental impact. The company is aggressively adopting measures to reduce its carbon footprint and costs by implementing energy efficiency measures. The use of high-efficiency equipment, integration of renewable energy systems where feasible, and other energy conservation projects are enabling Grasim to reduce emissions and save costs. Grasim's objective to eradicate direct greenhouse gas emissions from its operations not only bolsters its energy supply stability but also addresses the concerns of investors who view carbon emissions as a rising risk. This proactive strategy aims to decrease operating expenses while attracting investors who are environmentally conscious about the impact of the business.\n\nEnergy Consumption and GHG Emissions",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 5",
+     "date": "2023-24",
+     "score": 0.8949894309043884,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > VII. Transparency and Disclosures Compliances",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE047A01021",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "The listed company (ISIN INE047A01021) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2022",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 727,380 tCO2e to 2 Indian assets owned by the company in calendar year 2022 (largest: Vilayat Caustic power station 364,440 t; Palamau Plant power station 362,940 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 727380.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2023",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 796,620 tCO2e to 2 Indian assets owned by the company in calendar year 2023 (largest: Vilayat Caustic power station 399,130 t; Palamau Plant power station 397,490 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2023,
+      "total_t": 796620.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2024",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 813,910 tCO2e to 2 Indian assets owned by the company in calendar year 2024 (largest: Vilayat Caustic power station 407,780 t; Palamau Plant power station 406,130 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2024,
+      "total_t": 813910.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "This strategic choice significantly contributes to reducing the company's overall carbon footprint.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c85:3b0ad1478d",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 13,
+    "vagueness_score": 0.7214,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The BRSR text on page 5 states that energy efficiency measures and renewable energy systems \"are enabling Grasim to reduce emissions and save costs,\" but reports no numeric value for the company's overall carbon footprint. [report:BRSR_2023-24-6ebc3169b0c1:p5:c26]",
+    "Climate TRACE attributes 727,380 tCO2e in calendar year 2022, 796,620 tCO2e in 2023, and 813,910 tCO2e in 2024 to only two Indian assets owned by the company, not its overall footprint. [registry:climatetrace:INE047A01021:2022][registry:climatetrace:INE047A01021:2023][registry:climatetrace:INE047A01021:2024]",
+    "The claim gives no number, scope boundary, baseline year, or date, and no overall carbon footprint figure for FY2023-24 is reported in the evidence, so the claimed reduction cannot be checked."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p5:c26",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 5\n\nSection: BRSR Section A — General Disclosures > VII. Transparency and Disclosures Compliances\n\nGraph or Trend Interpretation From Text:\n- This proactive strategy aims to decrease operating expenses while attracting investors who are environmentally conscious about the impact of the business.\n\nSource Text:\nwhether risk or opportunity\n\nMaterial Issue Identified\n\nRationale for identifying the risk/opportunity In case of risk, approach to adapt or mitigate\nFor Grasim, energy consumption represents a substantial part of its business costs and environmental impact. The company is aggressively adopting measures to reduce its carbon footprint and costs by implementing energy efficiency measures. The use of high-efficiency equipment, integration of renewable energy systems where feasible, and other energy conservation projects are enabling Grasim to reduce emissions and save costs. Grasim's objective to eradicate direct greenhouse gas emissions from its operations not only bolsters its energy supply stability but also addresses the concerns of investors who view carbon emissions as a rising risk. This proactive strategy aims to decrease operating expenses while attracting investors who are environmentally conscious about the impact of the business.\n\nEnergy Consumption and GHG Emissions",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 5",
+     "date": "2023-24",
+     "score": 0.8294862508773804,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > VII. Transparency and Disclosures Compliances",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2022",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 727,380 tCO2e to 2 Indian assets owned by the company in calendar year 2022 (largest: Vilayat Caustic power station 364,440 t; Palamau Plant power station 362,940 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 727380.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2023",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 796,620 tCO2e to 2 Indian assets owned by the company in calendar year 2023 (largest: Vilayat Caustic power station 399,130 t; Palamau Plant power station 397,490 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2023,
+      "total_t": 796620.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE047A01021:2024",
+     "source_type": "registry",
+     "company_id": "INE047A01021",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 813,910 tCO2e to 2 Indian assets owned by the company in calendar year 2024 (largest: Vilayat Caustic power station 407,780 t; Palamau Plant power station 406,130 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2024,
+      "total_t": 813910.0,
+      "n_assets": 2,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Actively participating in the Perform, Achieve and Trade (PAT) cycle as per the Bureau of Energy Efficiency (BEE), which helps in the conservation and efficient use of energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c93:1e4e1346dc",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 15,
+    "vagueness_score": 0.9349,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The BRSR page 15 lists \"Actively participating in the Perform, Achieve and Trade (PAT) cycle as per Bureau of Energy Efficiency (BEE) to conserve energy.\" [report:BRSR_2023-24-6ebc3169b0c1:p15:c94]",
+    "Page 29 reports that 14 out of 24 Grasim's sites are designated consumers under the PAT scheme with a target year of FY 2024-25 and beyond. [report:BRSR_2023-24-6ebc3169b0c1:p29:c187]",
+    "Page 29 states that all units where the PAT scheme applies are on course to achieve their respective targets set by the Bureau of Energy Efficiency. [report:BRSR_2023-24-6ebc3169b0c1:p29:c187]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p15:c94",
+     "text": "Actively participating in the Perform, Achieve and Trade (PAT) cycle as per Bureau of Energy Efficiency (BEE) to conserve energy."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p29:c187",
+     "text": "Yes, 14 out of 24 Grasim's sites are designated consumers under the PAT scheme with a target year of FY 2024-25 and beyond."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p29:c187",
+     "text": "All the units where PAT scheme is applicable are on course to achieve their respective targets set by Bureau of Energy Efficiency."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p15:c94",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 15\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. If there are any significant social or environmental concerns and/or risks arising from production or disposal of you\n\nImportant Metrics:\n- is 1: Chlor-Alkali Electricity used in the Electrolysis process leading to GHG emissions The company is 1.\n- 1: 1.\n- 2: 2.\n- 3, 2: Installing Variable Frequency Drivers (VFDs) and energy-efficient equipment IE-3 Grade motors by replacing non-IE/below IE-2 standard machines.\n- 3: 3.\n- 4: 4.\n\nGraph or Trend Interpretation From Text:\n- Linen and Wool Global Warming Potential on account of electricity consumed and steam consumption during the process The company has planned to source hybrid power to increase the share of renewable power in the energy mix.\n\nSource Text:\nin the conservation and efficient use of energy.\n\nChlor-Alkali Electricity used in the Electrolysis process leading to GHG emissions\n\nThe company is\n1. 1. Upgrading technology for using sixth generation electrolysers, timely recoating & re-membraning to optimise power consumption.\n2. 2. Installing Variable Frequency Drivers (VFDs) and energy-efficient equipment IE-3 Grade motors by replacing non-IE/below IE-2 standard machines.\n3. 3. Actively participating in the Perform, Achieve and Trade (PAT) cycle as per Bureau of Energy Efficiency (BEE) to conserve energy.\n4. 4. Increasing the share of renewable power/green energy footprint to reduce the use of fossil fuels and carbon emissions.\n\nLinen and Wool Global Warming Potential on account of electricity consumed and steam consumption during the process\n\nThe company has planned to source hybrid power to increase the share of renewable power in the energy mix.",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 15",
+     "date": "2023-24",
+     "score": 0.922227680683136,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. If there are any significant social or environmental concerns and/or risks arising from production or disposal of you",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p29:c187",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment\n\nImportant Metrics:\n- 14, 24, 2024, 25: Yes, 14 out of 24 Grasim's sites are designated consumers under the PAT scheme with a target year of FY 2024-25 and beyond.\n\nSource Text:\naction taken, if any. Yes, 14 out of 24 Grasim's sites are designated consumers under the PAT scheme with a target year of FY 2024-25 and beyond.\nAll the units where PAT scheme is applicable are on course to achieve their respective targets set by Bureau of Energy Efficiency.",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 29",
+     "date": "2023-24",
+     "score": 0.2983170449733734,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Decarbonisation and transitioning to green power and green steam required for fibre production.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c93:077a92c364",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 15,
+    "vagueness_score": 0.9111,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The claim specifies no numeric value, unit, scope, baseline year, or target year for decarbonisation or green power and steam.",
+    "[report:BRSR_2023-24-6ebc3169b0c1:p15:c95] states the company \"has planned to source hybrid power to increase the share of renewable power in the energy mix.\"",
+    "[report:BRSR_2023-24-6ebc3169b0c1:p36:c222] describes renewable energy and alternate-fuel sourcing including solar/wind power, waste liquor as boiler fuel, and bagasse, rice husk, and biomass briquettes."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p15:c95",
+     "text": "The company has planned to source hybrid power to increase the share of renewable power in the energy mix."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p36:c222",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report (BRSR) (Contd.)\n\nImportant Metrics:\n- 4: 4.\n- 5: 5.\n- 6: 6.\n\nSource Text:\nwith high energy efficient air compressor. Reduction in equipment specific power consumption. Replacement of conventional lights by LED lights.\nReduction in illumination power consumption. Upgradation of conventional ceiling fans with BLDC fans. Reduction in power consumption. 4. Power Plant Performance Monitoring and Improvement Improve 'Steam to Fuel' ratio from the Boiler through various energy conservation measures and operational excellence. Reduction in Non-Renewable fuel consumption. Upgradation of the turbine by Installing New Rotor and Diaphragms for Energy Efficiency-Boiler House. Drop in steam and power consumption. 5. Renewable Energy and Alternate Fuels Sourcing RE power in the form of Solar and Wind Power. Site specific reduction in GHG Emission intensity. Utilising waste liquor as fuel to run boilers. Reduction of Non-Renewable fuel consumption. Use of alternate fuels like bagasse, rice husk and biomass briquettes in coal power plant. Reduction in coal consumption. Power generation using waste steam. 6.",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 36",
+     "date": "2023-24",
+     "score": 0.05576562508940697,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report (BRSR) (Contd.)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p15:c95",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 15\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. If there are any significant social or environmental concerns and/or risks arising from production or disposal of you\n\nImportant Metrics:\n- 3: 3.\n- 2023, 24, 2022, 23, 4: Recycled or re-used input material to total material Indicated input Material FY 2023-24 FY 2022-23 Nil Nil 4.\n- 2023, 24, 2022, 23, 5: Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused, recycled, and safely disposed, as per the following format: FY 2023-24 FY 2022-23 Reused Recycled Safely Disposed Safely Disposed Reused Recycled Plastics (including packaging) E-waste Hazardous waste Other waste None None 5.\n\nGraph or Trend Interpretation From Text:\n- and steam consumption during the process The company has planned to source hybrid power to increase the share of renewable power in the energy mix.\n\nSource Text:\nand steam consumption during the process\n\nThe company has planned to source hybrid power to increase the share of renewable power in the energy mix.\n3. Percentage of recycled or reused input material to total material (by value) used in production (for manufacturing industry) or providing services (for service industry).\n\nRecycled or re-used input material to total material\n\nIndicated input Material\n\nFY 2023-24 FY 2022-23\n\nNil Nil\n\n4. Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused, recycled, and safely disposed, as per the following format:\n\nFY 2023-24 FY 2022-23 Reused Recycled\n\nSafely Disposed\n\nSafely Disposed\n\nReused Recycled\n\nPlastics (including packaging)\n\nE-waste Hazardous waste Other waste\n\nNone None\n\n5. Reclaimed products and their packaging materials (as percentage of products sold) for each product category.\n\nIndicate Product category Reclaimed products and their packaging materials as % of total products sold in respective category\n\nNot Applicable",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 15",
+     "date": "2023-24",
+     "score": 0.048291806131601334,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. If there are any significant social or environmental concerns and/or risks arising from production or disposal of you",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Increasing the share of renewable power/green energy footprint to reduce the use of fossil fuels and carbon emissions.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c94:32fe5d1688",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 15,
+    "vagueness_score": 0.6486,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The claim specifies no numeric value, scope, baseline year, or target year.",
+    "Page 15 states: \"The company has planned to source hybrid power to increase the share of renewable power in the energy mix.\"",
+    "Page 29 reports total energy consumed from renewable sources of 4.58 million GJ in FY2023-24 and 3.54 million GJ in FY2022-23."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p15:c95",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 15\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. If there are any significant social or environmental concerns and/or risks arising from production or disposal of you\n\nImportant Metrics:\n- 3: 3.\n- 2023, 24, 2022, 23, 4: Recycled or re-used input material to total material Indicated input Material FY 2023-24 FY 2022-23 Nil Nil 4.\n- 2023, 24, 2022, 23, 5: Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused, recycled, and safely disposed, as per the following format: FY 2023-24 FY 2022-23 Reused Recycled Safely Disposed Safely Disposed Reused Recycled Plastics (including packaging) E-waste Hazardous waste Other waste None None 5.\n\nGraph or Trend Interpretation From Text:\n- and steam consumption during the process The company has planned to source hybrid power to increase the share of renewable power in the energy mix.\n\nSource Text:\nand steam consumption during the process\n\nThe company has planned to source hybrid power to increase the share of renewable power in the energy mix.\n3. Percentage of recycled or reused input material to total material (by value) used in production (for manufacturing industry) or providing services (for service industry).\n\nRecycled or re-used input material to total material\n\nIndicated input Material\n\nFY 2023-24 FY 2022-23\n\nNil Nil\n\n4. Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused, recycled, and safely disposed, as per the following format:\n\nFY 2023-24 FY 2022-23 Reused Recycled\n\nSafely Disposed\n\nSafely Disposed\n\nReused Recycled\n\nPlastics (including packaging)\n\nE-waste Hazardous waste Other waste\n\nNone None\n\n5. Reclaimed products and their packaging materials (as percentage of products sold) for each product category.\n\nIndicate Product category Reclaimed products and their packaging materials as % of total products sold in respective category\n\nNot Applicable",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 15",
+     "date": "2023-24",
+     "score": 0.41941797733306885,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. If there are any significant social or environmental concerns and/or risks arising from production or disposal of you",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p29:c184",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment\n\nImportant Metrics:\n- 1: 1.\n- 2023, 24, 2022, 23, 1.56, 0.95, 3.02, 2.59, 4.58, 3.54, 5.98, 6.39, 57.72, 53.71, 63.71, 60.10, 68.28, 63.64, 2,641.72, 2,370.98, 6,044.26, 5,424: Details of total energy consumption (in million GJ) and energy intensity: Parameter FY 2023-24 FY 2022-23 From renewable sources Total electricity consumption (A) 1.56 0.95 Total fuel consumption (B) 3.02 2.59 Energy consumption through other sources (C) - - Total energy consumed from renewable sources (A+B+C) 4.58 3.54 From non-renewable sources Total electricity consumption (D) 5.98 6.39 Total fuel consumption (E) 57.72 53.71 Energy consumption through other sources (F) - - Total energy consumed from non-renewable sources (D+E+F) 63.71 60.10 Total energy consumed (A+B+C+D+E+F) 68.28 63.64 Energy intensity per rupee of turnover (Total energy consumed/revenue from operations) (GJ / crore INR) 2,641.72 2,370.98 Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed / Revenue from operations adjusted for PPP) (GJ/million USD) 6,044.26 5,424\n\nSource Text:\n1.\nDetails of total energy consumption (in million GJ) and energy intensity: Parameter FY 2023-24 FY 2022-23 From renewable sources Total electricity consumption (A) 1.56 0.95 Total fuel consumption (B) 3.02 2.59 Energy consumption through other sources (C) - - Total energy consumed from renewable sources (A+B+C) 4.58 3.54 From non-renewable sources Total electricity consumption (D) 5.98 6.39 Total fuel consumption (E) 57.72 53.71 Energy consumption through other sources (F) - - Total energy consumed from non-renewable sources (D+E+F) 63.71 60.10 Total energy consumed (A+B+C+D+E+F) 68.28 63.64 Energy intensity per rupee of turnover (Total energy consumed/revenue from operations) (GJ / crore INR) 2,641.72 2,370.98 Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed / Revenue from operations adjusted for PPP) (GJ/million USD) 6,044.26 5,424",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 29",
+     "date": "2023-24",
+     "score": 0.1788461059331894,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Actively participating in the Perform, Achieve and Trade (PAT) cycle as per Bureau of Energy Efficiency (BEE) to conserve energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c94:f123700de8",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 15,
+    "vagueness_score": 0.8313,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 29 states that 14 out of 24 Grasim's sites are designated consumers under the PAT scheme with a target year of FY 2024-25 and beyond. [report:BRSR_2023-24-6ebc3169b0c1:p29:c187]",
+    "Page 29 states that all units where the PAT scheme is applicable are on course to achieve their respective targets set by Bureau of Energy Efficiency. [report:BRSR_2023-24-6ebc3169b0c1:p29:c187]",
+    "Page 15 lists actively participating in the Perform, Achieve and Trade (PAT) cycle as per the Bureau of Energy Efficiency (BEE) as a measure that helps in the conservation and efficient use of energy. [report:BRSR_2023-24-6ebc3169b0c1:p15:c93]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p15:c93",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 15\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. If there are any significant social or environmental concerns and/or risks arising from production or disposal of you\n\nImportant Metrics:\n- 1: Warming Potential (GWP) is from the on-site generation of electricity and steam from the captive power plant (CPP) The company is planning for 1.\n- 1: 1.\n- 2: 2.\n- 3: 3.\n- 4: 4.\n\nSource Text:\nWarming Potential (GWP) is from the on-site generation of electricity and steam from the captive power plant (CPP)\n\nThe company is planning for\n1. 1. Decarbonisation and transitioning to green power and green steam required for fibre production.\n2. 2. Adopting more efficient coal-based steam and power generation.\n3. 3. Improving operational efficiency to achieve a reduction in steam and power consumption.\n4. 4. Actively participating in the Perform, Achieve and Trade (PAT) cycle as per the Bureau of Energy Efficiency (BEE), which helps in the conservation and efficient use of energy.\n\nChlor-Alkali Electricity used in the Electrolysis process leading to GHG emissions\n\nThe company is",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 15",
+     "date": "2023-24",
+     "score": 0.8857846260070801,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. If there are any significant social or environmental concerns and/or risks arising from production or disposal of you",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p29:c187",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment\n\nImportant Metrics:\n- 14, 24, 2024, 25: Yes, 14 out of 24 Grasim's sites are designated consumers under the PAT scheme with a target year of FY 2024-25 and beyond.\n\nSource Text:\naction taken, if any. Yes, 14 out of 24 Grasim's sites are designated consumers under the PAT scheme with a target year of FY 2024-25 and beyond.\nAll the units where PAT scheme is applicable are on course to achieve their respective targets set by Bureau of Energy Efficiency.",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 29",
+     "date": "2023-24",
+     "score": 0.3309074938297272,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The new system resulted in a significant reduction in per day power consumption.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c201:fcba0f447a",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 32,
+    "vagueness_score": 0.6153,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.92,
+   "rationale": [
+    "The report lists initiatives with outcomes such as \"Reduction in power consumption of Effluent treatment plant,\" \"Reduction in equipment specific power consumption,\" \"Reduction in illumination power consumption,\" \"Reduction in power consumption\" for BLDC fans, and \"Drop in steam and power consumption\" from a turbine upgradation.",
+    "None of the cited evidence states a \"per day\" power consumption figure, a baseline, a comparison period, or a quantified \"significant\" reduction.",
+    "The claim itself provides no number, scope, baseline year, or target year, so it is too unspecific to check against the reported figures."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p36:c225",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report (BRSR) (Contd.)\n\nSurrounding Context: 1. 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. Not Applicable 2. 4.\n\nOriginal Table:\n| S. No. 1. 2. | Initiative undertaken Waste Heat Recovery Condensate Recovery | Details of the initiative (Web-link, if any, may be provided along-with summary) With the help of Pinch analysis, we have utilised low‑temperature waste hot streams for process heating, thus reducing the equivalent requirement of energy. The utilisation of vapour condensates in place of soft water for product washing. | Outcome of the initiative Reduction in Steam Consumption for process heating. Reduction in power consumption of Effluent treatment plant. Decrease in freshwater consumption in process washing. |\n| --- | --- | --- | --- |\n| 3. | Installation of high efficiency equipment | Increasing the number of stages of evaporators, thus expanding the evaporation efficiency. | Increase in the steam economy, thus reducing absolute steam consumption. |\n| | | Replacement of an old Economiser with higher Heat Transfer Area and efficient new Economiser to extract more heat from gases. | Increased waste heat recovery and reduction in equivalent steam consumption. |\n| | | Replacing old low-efficiency air compressor with high energy efficient air compressor. | Reduction in equipment specific power consumption. |\n| | | Replacement of conventional lights by LED lights. | Reduction in illumination power consumption. |\n| | | Upgradation of conventional ceiling fans with BLDC fans. | Reduction in power consumption. |\n| 4. | Power Plant Performance Monitoring and | Improve 'Steam to Fuel' ratio from the Boiler through various energy conservation measures and operational excellence. | Reduction in Non-Renewable fuel consumption. |\n| | Improvement | Upgradation of the turbine by Installing New Rotor and Diaphragms for Energy Efficiency-Boiler House. | Drop in steam and power consumption. |\n| 5. | Renewable Energy and Alternate Fuels | Sourcing RE power in the form of Solar and Wind Power. | Site specific reduction in GHG Emission intensity. |\n| | | Utilising waste liquor as fuel to run boilers. |",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 36",
+     "date": "2023-24",
+     "score": 0.2069525420665741,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report (BRSR) (Contd.)",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We have undertaken several initiatives to improve energy efficiency across our facilities.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c201:d946fa04ed",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 32,
+    "vagueness_score": 0.5946,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 32 describes installing a Variable Frequency Drive (VFD) on the steep lye pump to match production needs, which resulted in annual energy savings: \"To optimise energy usage, a Variable Frequency Drive (VFD) was installed to adjust the speed of the pump according to production needs. This caused reduction in speed during lower production levels and resulted in annual energy savings.\" [report:BRSR_2023-24-6ebc3169b0c1:p32:c199]",
+    "Page 36 lists multiple energy efficiency initiatives including waste heat recovery, condensate recovery, high-efficiency equipment, LED lighting, and BLDC fan upgrades. [report:BRSR_2023-24-6ebc3169b0c1:p36:c225]",
+    "The page 36 table includes \"Replacing old low-efficiency air compressor with high energy efficient air compressor.\" and \"Replacement of conventional lights by LED lights.\" to reduce power consumption. [report:BRSR_2023-24-6ebc3169b0c1:p36:c225]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p32:c199",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 32\n\nSection: BRSR Section C — Principle 6: Environment > 8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide detail Energy Eff\n\nImportant Metrics:\n- 8: 8.\n\nGraph or Trend Interpretation From Text:\n- This caused reduction in speed during lower production levels and resulted in annual energy savings.\n\nSource Text:\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide detail Energy Efficiency:\n\nSteep lye pump speed optimisation for energy saving:\n\nIn our efforts to enhance energy efficiency in the lye transfer process, we addressed the operational inefficiency of the pump, which previously ran at full speed despite idle periods during circulation. To optimise energy usage, a Variable Frequency Drive (VFD) was installed to adjust the speed of the pump according to production needs. This caused reduction in speed during lower production levels and resulted in annual energy savings. By aligning the pump's operation more closely with our batch processing timeline, we have significantly reduced greenhouse gas emissions and improved overall operational sustainability.\n\nInstallation of New Air cooled two stage Air Compressor",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 32",
+     "date": "2023-24",
+     "score": 0.3311513662338257,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide detail Energy Eff",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p36:c225",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report (BRSR) (Contd.)\n\nSurrounding Context: 1. 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. Not Applicable 2. 4.\n\nOriginal Table:\n| S. No. 1. 2. | Initiative undertaken Waste Heat Recovery Condensate Recovery | Details of the initiative (Web-link, if any, may be provided along-with summary) With the help of Pinch analysis, we have utilised low‑temperature waste hot streams for process heating, thus reducing the equivalent requirement of energy. The utilisation of vapour condensates in place of soft water for product washing. | Outcome of the initiative Reduction in Steam Consumption for process heating. Reduction in power consumption of Effluent treatment plant. Decrease in freshwater consumption in process washing. |\n| --- | --- | --- | --- |\n| 3. | Installation of high efficiency equipment | Increasing the number of stages of evaporators, thus expanding the evaporation efficiency. | Increase in the steam economy, thus reducing absolute steam consumption. |\n| | | Replacement of an old Economiser with higher Heat Transfer Area and efficient new Economiser to extract more heat from gases. | Increased waste heat recovery and reduction in equivalent steam consumption. |\n| | | Replacing old low-efficiency air compressor with high energy efficient air compressor. | Reduction in equipment specific power consumption. |\n| | | Replacement of conventional lights by LED lights. | Reduction in illumination power consumption. |\n| | | Upgradation of conventional ceiling fans with BLDC fans. | Reduction in power consumption. |\n| 4. | Power Plant Performance Monitoring and | Improve 'Steam to Fuel' ratio from the Boiler through various energy conservation measures and operational excellence. | Reduction in Non-Renewable fuel consumption. |\n| | Improvement | Upgradation of the turbine by Installing New Rotor and Diaphragms for Energy Efficiency-Boiler House. | Drop in steam and power consumption. |\n| 5. | Renewable Energy and Alternate Fuels | Sourcing RE power in the form of Solar and Wind Power. | Site specific reduction in GHG Emission intensity. |\n| | | Utilising waste liquor as fuel to run boilers. |",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 36",
+     "date": "2023-24",
+     "score": 0.3106828033924103,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report (BRSR) (Contd.)",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Incorporating renewable energy sources has been pivotal in significantly reducing our reliance on non-renewable electricity.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c201:1cfe35c93a",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 32,
+    "vagueness_score": 0.8822,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "Non-renewable electricity consumption was 6.39 million GJ in FY 2022-23 and 5.98 million GJ in FY 2023-24.",
+    "Renewable electricity consumption was 0.95 million GJ in FY 2022-23 and 1.56 million GJ in FY 2023-24.",
+    "Non-renewable electricity use declined over the same period that renewable electricity use rose."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p29:c184",
+     "text": "From renewable sources Total electricity consumption (A) 1.56 0.95"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p29:c184",
+     "text": "From non-renewable sources Total electricity consumption (D) 5.98 6.39"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p29:c184",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment\n\nImportant Metrics:\n- 1: 1.\n- 2023, 24, 2022, 23, 1.56, 0.95, 3.02, 2.59, 4.58, 3.54, 5.98, 6.39, 57.72, 53.71, 63.71, 60.10, 68.28, 63.64, 2,641.72, 2,370.98, 6,044.26, 5,424: Details of total energy consumption (in million GJ) and energy intensity: Parameter FY 2023-24 FY 2022-23 From renewable sources Total electricity consumption (A) 1.56 0.95 Total fuel consumption (B) 3.02 2.59 Energy consumption through other sources (C) - - Total energy consumed from renewable sources (A+B+C) 4.58 3.54 From non-renewable sources Total electricity consumption (D) 5.98 6.39 Total fuel consumption (E) 57.72 53.71 Energy consumption through other sources (F) - - Total energy consumed from non-renewable sources (D+E+F) 63.71 60.10 Total energy consumed (A+B+C+D+E+F) 68.28 63.64 Energy intensity per rupee of turnover (Total energy consumed/revenue from operations) (GJ / crore INR) 2,641.72 2,370.98 Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed / Revenue from operations adjusted for PPP) (GJ/million USD) 6,044.26 5,424\n\nSource Text:\n1.\nDetails of total energy consumption (in million GJ) and energy intensity: Parameter FY 2023-24 FY 2022-23 From renewable sources Total electricity consumption (A) 1.56 0.95 Total fuel consumption (B) 3.02 2.59 Energy consumption through other sources (C) - - Total energy consumed from renewable sources (A+B+C) 4.58 3.54 From non-renewable sources Total electricity consumption (D) 5.98 6.39 Total fuel consumption (E) 57.72 53.71 Energy consumption through other sources (F) - - Total energy consumed from non-renewable sources (D+E+F) 63.71 60.10 Total energy consumed (A+B+C+D+E+F) 68.28 63.64 Energy intensity per rupee of turnover (Total energy consumed/revenue from operations) (GJ / crore INR) 2,641.72 2,370.98 Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed / Revenue from operations adjusted for PPP) (GJ/million USD) 6,044.26 5,424",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 29",
+     "date": "2023-24",
+     "score": 0.2879372239112854,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Bio-sludge from our Effluent Treatment Plants is used in our power plants as a substitute for coal.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c207:235f66a983",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 33,
+    "vagueness_score": 0.7869,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The report lists bagasse, rice husk and biomass briquettes as fuels used in coal power plants to reduce coal consumption, but does not mention bio-sludge from Effluent Treatment Plants. [report:BRSR_2023-24-6ebc3169b0c1:p36:c223]",
+    "The report's alternate fuels initiative mentions utilising waste liquor as fuel to run boilers, with no reference to ETP bio-sludge replacing coal. [report:BRSR_2023-24-6ebc3169b0c1:p36:c225]",
+    "None of the provided evidence states that bio-sludge from Effluent Treatment Plants is used in power plants as a substitute for coal."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p36:c223",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report (BRSR) (Contd.)\n\nImportant Metrics:\n- 6: 6.\n- 7: 7.\n- 8: 8.\n- 3: 3.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nSource Text:\nfuels like bagasse, rice husk and biomass briquettes in coal power plant. Reduction in coal consumption. Power generation using waste steam. 6.\nWaste recycling & reuse We strive to reduce waste disposal into landfill and through incineration. Characteristics of each type of waste generated is identified and suitable use for each is sought. Eg. Fly ash generated in coal power plants is diverted to cement plants for reuse. Circularity of waste and thus reduction in waste to landfill. 7. Zero Liquid Discharge Installation of zero liquid discharge plants to treat and recycle water. Reduction in freshwater consumption as well as effluent discharge. 8. Circular Fibre Utilising pre-consumer cotton waste to replace virgin wood pulp. Reduction in raw material usage.\n3. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 36",
+     "date": "2023-24",
+     "score": 0.45005473494529724,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report (BRSR) (Contd.)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p36:c225",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report (BRSR) (Contd.)\n\nSurrounding Context: 1. 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. Not Applicable 2. 4.\n\nOriginal Table:\n| S. No. 1. 2. | Initiative undertaken Waste Heat Recovery Condensate Recovery | Details of the initiative (Web-link, if any, may be provided along-with summary) With the help of Pinch analysis, we have utilised low‑temperature waste hot streams for process heating, thus reducing the equivalent requirement of energy. The utilisation of vapour condensates in place of soft water for product washing. | Outcome of the initiative Reduction in Steam Consumption for process heating. Reduction in power consumption of Effluent treatment plant. Decrease in freshwater consumption in process washing. |\n| --- | --- | --- | --- |\n| 3. | Installation of high efficiency equipment | Increasing the number of stages of evaporators, thus expanding the evaporation efficiency. | Increase in the steam economy, thus reducing absolute steam consumption. |\n| | | Replacement of an old Economiser with higher Heat Transfer Area and efficient new Economiser to extract more heat from gases. | Increased waste heat recovery and reduction in equivalent steam consumption. |\n| | | Replacing old low-efficiency air compressor with high energy efficient air compressor. | Reduction in equipment specific power consumption. |\n| | | Replacement of conventional lights by LED lights. | Reduction in illumination power consumption. |\n| | | Upgradation of conventional ceiling fans with BLDC fans. | Reduction in power consumption. |\n| 4. | Power Plant Performance Monitoring and | Improve 'Steam to Fuel' ratio from the Boiler through various energy conservation measures and operational excellence. | Reduction in Non-Renewable fuel consumption. |\n| | Improvement | Upgradation of the turbine by Installing New Rotor and Diaphragms for Energy Efficiency-Boiler House. | Drop in steam and power consumption. |\n| 5. | Renewable Energy and Alternate Fuels | Sourcing RE power in the form of Solar and Wind Power. | Site specific reduction in GHG Emission intensity. |\n| | | Utilising waste liquor as fuel to run boilers. |",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 36",
+     "date": "2023-24",
+     "score": 0.2226969599723816,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report (BRSR) (Contd.)",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "help of Pinch analysis, we have utilised low-temperature waste hot streams for process heating, thus reducing the equivalent requirement of energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6ebc3169b0c1:c221:9fca93111d",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6ebc3169b0c1",
+    "page": 36,
+    "vagueness_score": 0.8496,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The page 36 BRSR table's Waste Heat Recovery row gives the initiative details as \"With the help of Pinch analysis, we have utilised low-temperature waste hot streams for process heating, thus reducing the equivalent requirement of energy.\"",
+    "The outcome column for that same row reports \"Reduction in Steam Consumption for process heating.\"",
+    "A reported reduction in steam consumption for process heating corresponds to a reduction in the energy required for that heating."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6ebc3169b0c1:p36:c225",
+     "source_type": "report",
+     "company_id": "INE047A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-6ebc3169b0c1\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report (BRSR) (Contd.)\n\nSurrounding Context: 1. 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. Not Applicable 2. 4.\n\nOriginal Table:\n| S. No. 1. 2. | Initiative undertaken Waste Heat Recovery Condensate Recovery | Details of the initiative (Web-link, if any, may be provided along-with summary) With the help of Pinch analysis, we have utilised low‑temperature waste hot streams for process heating, thus reducing the equivalent requirement of energy. The utilisation of vapour condensates in place of soft water for product washing. | Outcome of the initiative Reduction in Steam Consumption for process heating. Reduction in power consumption of Effluent treatment plant. Decrease in freshwater consumption in process washing. |\n| --- | --- | --- | --- |\n| 3. | Installation of high efficiency equipment | Increasing the number of stages of evaporators, thus expanding the evaporation efficiency. | Increase in the steam economy, thus reducing absolute steam consumption. |\n| | | Replacement of an old Economiser with higher Heat Transfer Area and efficient new Economiser to extract more heat from gases. | Increased waste heat recovery and reduction in equivalent steam consumption. |\n| | | Replacing old low-efficiency air compressor with high energy efficient air compressor. | Reduction in equipment specific power consumption. |\n| | | Replacement of conventional lights by LED lights. | Reduction in illumination power consumption. |\n| | | Upgradation of conventional ceiling fans with BLDC fans. | Reduction in power consumption. |\n| 4. | Power Plant Performance Monitoring and | Improve 'Steam to Fuel' ratio from the Boiler through various energy conservation measures and operational excellence. | Reduction in Non-Renewable fuel consumption. |\n| | Improvement | Upgradation of the turbine by Installing New Rotor and Diaphragms for Energy Efficiency-Boiler House. | Drop in steam and power consumption. |\n| 5. | Renewable Energy and Alternate Fuels | Sourcing RE power in the form of Solar and Wind Power. | Site specific reduction in GHG Emission intensity. |\n| | | Utilising waste liquor as fuel to run boilers. |",
+     "url_or_citation": "BRSR_2023-24-6ebc3169b0c1 page 36",
+     "date": "2023-24",
+     "score": 0.9572246074676514,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report (BRSR) (Contd.)",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  }
+ ]
+}

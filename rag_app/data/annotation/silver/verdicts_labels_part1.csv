@@ -1,0 +1,76 @@
+item,claim_id,is_claim,gold_claim_type,gold_scope,gold_baseline_year,gold_target_year,gold_metric,gold_value,gold_unit,gold_is_quantified,gold_is_conditional,gold_relies_on_offsets,vague,verdict,evidence_ids,quote,confidence,notes
+1,BRSR_2022-23-226a17afe714:c142:cba7512440,y,generic,,,,,,,,,false,n,Unverifiable,report:BRSR_2022-23-226a17afe714:p9:c45;report:BRSR_2022-23-226a17afe714:p9:c44,,medium,"Only cumulative 38M trees and 47M-by-2032 target reported; no annual FY22-23 planting count. Tree planting as carbon sink, not offsets used against a target."
+2,BRSR_2022-23-bed02ae49857:c51:ca9435e84d,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-bed02ae49857:p42:c236;report:BRSR_2022-23-bed02ae49857:p42:c237,,high,"FY23 RE electricity 193,940 GJ vs non-RE 1,193,700 GJ = ~14% RE; one year cannot decide 2025 target. SBTi removal concerns a different commitment."
+3,BRSR_2022-23-226a17afe714:c141:a43073cb9a,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-226a17afe714:p26:c144,,low,"Intensity 843.64 -> 840.75 gCO2/kWh (-0.34%, within 1% tolerance, effectively flat); adoption of supercritical tech itself not independently evidenced."
+4,BRSR_2023-24-8d184771bab0:c208:0aba957e52,y,,,,,,,,,,,n,Unverifiable,,,medium,Specific policy (Rs 1 lakh EV subsidy) but no independent evidence in bundle.
+5,BRSR_2022-23-b35c15f7633d:c260:a2dc848add,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-b35c15f7633d:p38:c260,,medium,"Restatements only. FY23 Scope 1 20,165 tCO2e, Scope 2 net 0 (gross 219,650); one year cannot decide 2030 target. HUL not in SBTi."
+6,BRSR_2022-23-b35c15f7633d:c294:bd3d220dbb,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-b35c15f7633d:p41:c287,,high,Lifecycle/Scope 3 measured at Unilever group level; no HUL lifecycle figures or baseline in evidence. Baseline year not stated.
+7,BRSR_2023-24-6b2b5e03ea51:c242:db1c7a24b4,y,,,,,,,,,,,y,Vague,,,medium,"Span asserts unquantified sequestration; the 5.5 Mt figure is in the next sentence, not the span."
+8,BRSR_2022-23-ffb0897bb226:c5:a3874e32b8,y,,,,,,,,,,,y,Vague,,,high,Alignment with NDCs/Paris is not checkable.
+9,BRSR_2023-24-4968f2e090f6:c1:06687e3a0e,y,,,,,,,,,,,y,Vague,,,high,"General commitment statement, no measurable content."
+10,BRSR_2022-23-a25b8620bdb6:c99:81cfeded65,y,,,,,,,,,,,n,Unverifiable,registry:sbti:INE081A01020,,high,Only restatements in report; company not on SBTi dashboard (not evidence of absence). Target is group-level per p23.
+11,BRSR_2022-23-dbfde8b79e9f:c261:7406b0ec58,y,,,,,,,,,,,n,Supported,pdf:p27,"74,419 75,499 ... 28,974 29,233",medium,"P6 table: Scope 1+2 103,393 vs 104,732 tCO2e (-1.3%), intensity 3.55->2.90. Attribution to RE/fuel/efficiency not independently verified. Table not in bundle."
+12,BRSR_2022-23-07c09541fb7d:c152:5af0a2b5c2,y,,,,2029,,,,,,,n,Unverifiable,report:BRSR_2022-23-07c09541fb7d:p28:c185,,high,Target year from paragraph's FY2019-20 to FY2029-30 plan. Current AFR replacement 14% reported; one year cannot decide 2029 target.
+13,BRSR_2022-23-97c127369d8c:c154:23353f500d,y,,,,,,,,,,,y,Vague,,,medium,Lead-in sentence introducing a project; commits to nothing measurable (cf. Example 8).
+14,BRSR_2022-23-2e2282e6fdc2:c175:af07a12f7a,y,,,,,,,,,,,n,Unverifiable,registry:sbti:INE467B01029,,low,"Mixed registry: 1.5C near-term targets validated, but net-zero commitment Removed/Expired (Sec.7). Conflicting signals; snapshot outside time window."
+15,BRSR_2022-23-bed02ae49857:c51:f8d056b266,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-bed02ae49857:p15:c55,,high,"Only company's own progress statement (FY23 status 46% vs 2016) - a claim, not independent figure; 2016 baseline not in tables."
+16,BRSR_2022-23-f9b17d9f6b87:c211:8664f31fe3,y,,,,,,,,,,,y,Vague,,,high,"'Actively exploring' - aspirational, no quantity or date."
+17,BRSR_2022-23-dbfde8b79e9f:c290:d95de47089,y,,,,,,,,,,,n,Unverifiable,,,high,No independent logistics-emission figure; Scope 3 table not populated in evidence.
+18,BRSR_2022-23-07c09541fb7d:c82:366e08f430,n,,,,,,,,,,,,,,,high,Plastic waste co-processing; sentence makes no emissions/fuel-replacement link (Example 10).
+19,BRSR_2023-24-4968f2e090f6:c206:d7d568670b,y,,,,,,,,,,,y,Vague,,,high,"Organisational self-description, not checkable."
+20,BRSR_2022-23-72a94c4a52de:c225:4e4aa0f705,y,,,,,,,,,,,y,Vague,,,high,"Fragment stating aim of digital projects; no quantity, scope or date."
+21,BRSR_2022-23-a25b8620bdb6:c523:5bc1851eab,y,,,,,,,,,,,y,Vague,,,medium,"'Initiated partnerships' to reduce Scope 3: no quantity, supplier set or outcome; not checkable."
+22,BRSR_2022-23-7b154b38a334:c35:7eb155c85a,y,,,,,,,,,,,y,Vague,,,high,Generic 'long-term efforts' statement.
+23,BRSR_2023-24-6b2b5e03ea51:c99:55ca49f484,y,,,,,,,,,,,y,Vague,,,high,R&D vertical description; carbon-footprint reduction unquantified.
+24,BRSR_2022-23-9d4a45fb2e0e:c245:36e068a2bd,y,,,,,,,,,,,y,Vague,,,medium,"No year in span or paragraph (2030 appears only elsewhere, p30/p31, cannot be used per Sec.3); target rule makes it vague."
+25,BRSR_2022-23-49a595473f1f:c204:6a17132d7f,y,,,,,,,,,,,y,Vague,,,medium,'Undertaken initiatives' with no measurable outcome; listed initiatives are separate claims.
+26,BRSR_2022-23-142530660dcd:c184:a883c8058f,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-142530660dcd:p29:c182,,medium,"Scope 1 302,466->214,257 and Scope 2 166,247->137,627 fell, but no RE/fuel breakdown confirms the specific investments."
+27,BRSR_2022-23-dbfde8b79e9f:c290:d5174e7f24,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-dbfde8b79e9f:p14:c103,,high,"p14 repeats 20,390 tCO2e - restatement, not evidence. Avoided emissions not in any table."
+28,BRSR_2022-23-e00bf9e94ef7:c241:05d62bbff1,y,,,,,,,,,,,y,Vague,,,high,'Exploring' - aspirational.
+29,BRSR_2022-23-9d4a45fb2e0e:c34:3c03d186dd,y,,,,,,,,,,,y,Vague,,,high,'Driving decarbonization at scale' - unmeasurable self-praise.
+30,BRSR_2022-23-2e2282e6fdc2:c181:08ab73a705,y,,,,,,,,,,,n,Supported,pdf:p25;report:BRSR_2022-23-2e2282e6fdc2:p25:c165,"Total energy consumed from renewable sources (A+B+C) 830,543,637 ... non-renewable sources (D+E+F) 674,472,442",high,"830,543,637/(830,543,637+674,472,442)=55.2%. Exact match."
+31,BRSR_2022-23-a9b571a4d6cf:c186:f755616e8e,y,,,,,,,,,,,n,Unverifiable,registry:sbti:INE213A01029,,high,Only restatements (p34); ONGC not on SBTi dashboard; no registry net-zero entry.
+32,BRSR_2022-23-142530660dcd:c65:2e831114dc,y,,,,,,,,,,,n,Unverifiable,registry:sbti:INE089A01031,,high,"SBTi validated target is different definition: -80% absolute S1+2 by FY2030 from FY2023, net-zero FY2045; cannot confirm 'carbon neutral by 2030'."
+33,BRSR_2022-23-0210651a4214:c198:6b847b0bbb,y,,,,,CO2 emissions avoided via solar at WCL (subsidiary),,,,,,n,Unverifiable,,,high,Subsidiary-level figure; no WCL-specific data in evidence. Group RE table not attributable to WCL.
+34,BRSR_2022-23-b35c15f7633d:c133:2dcdb19ad6,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-b35c15f7633d:p19:c120,,medium,Climate claim because context ties it to Scope 3 footprint. p19 is a restatement; no certification/registry evidence.
+35,BRSR_2022-23-49a595473f1f:c53:63fa394d37,y,,,,,,,,,,,n,Unverifiable,registry:sbti:INE018A01030,,high,Only restatements (p10); L&T not on SBTi dashboard.
+36,BRSR_2022-23-0210651a4214:c201:cd477d74c1,y,,,,,,,,,,,n,Unverifiable,,,high,No independent plantation or sequestration figures in evidence.
+37,BRSR_2022-23-a0d32e705261:c34:a76136eb37,y,,,null,,,,,,,,n,Unverifiable,report:BRSR_2022-23-a0d32e705261:p27:c130,,medium,"Rolling YoY target, no fixed baseline; starts FY24 (2023), after this report's FY23 data, so no period to test. FY23 Scope 2 rose 68,515->72,002."
+38,BRSR_2023-24-18997138c846:c171:709669444a,y,,,,,,,,,,,n,Unverifiable,,,medium,"Code of Conduct mentions in evidence concern wages/packaging, not energy/carbon guidelines."
+39,BRSR_2022-23-b35c15f7633d:c4:334c39108d,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-b35c15f7633d:p15:c92,,high,p15 is verbatim restatement; 2008 baseline and per-tonne CO2 not in tables.
+40,BRSR_2023-24-be9df8231a8a:c252:6846dd7455,y,,,,,,,,,,,y,Vague,,,medium,"'Continuous efforts' language; the 538->510 kg/t figure is in the next sentence, not the span."
+41,BRSR_2022-23-9d4a45fb2e0e:c239:c1ef415d53,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-9d4a45fb2e0e:p31:c240,,high,"Initiative-level saving not in tables; total electricity fell 5,216,088->3,501,067 GJ but not attributable to IPM+ (13.41 GWh = ~48,276 GJ)."
+42,BRSR_2022-23-ffb0897bb226:c5:542eda8e42,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-ffb0897bb226:p10:c70,,high,Only restatements and company's own progress claim (-10.4% vs 2020); 2020 baseline not in tables; not on SBTi.
+43,BRSR_2022-23-226a17afe714:c142:efd02f2f6e,y,generic,,,,,,,,,false,n,Unverifiable,report:BRSR_2022-23-226a17afe714:p9:c45,,medium,"p9 '38 million trees planted' is a restatement. Tree planting framed as carbon sink, not offsets against a target."
+44,BRSR_2022-23-b95b7610c6a8:c80:510b41a6e5,y,,,,,,,,,,,y,Vague,,,high,"'Working towards gradually phasing out ... where possible' - aspirational, no quantity or date."
+45,BRSR_2022-23-a0d32e705261:c35:73d94a6c10,y,,1+2,null,,,,,,,,n,Unverifiable,report:BRSR_2022-23-a0d32e705261:p27:c130,,medium,Same target as item 37 (fragment). Span covers Scope 1 and 2. Rolling YoY from FY24; no data in FY23 report period.
+46,BRSR_2023-24-8d184771bab0:c207:c6acc8af67,y,,,,,,,,,,,n,Unverifiable,,,medium,Specific action but no independent evidence; Scope 3 table only mentions EV initiatives narratively.
+47,BRSR_2023-24-5a7e0f744325:c21:9ca463b73b,y,,,,,,,,,,,y,Vague,,,high,Per guideline Example 10: climate claim but no amount or period.
+48,BRSR_2022-23-72a94c4a52de:c237:d4fd51ea96,y,renewable_share,,,,,,,,,,n,Supported,pdf:p39,"Total Energy Consumed from Renewable Sources (A+B+C) 11,505 10,188",high,"11,505/10,188 = +12.9% (~13%); share 11,505/26,886=42.8% vs 10,188/24,394=41.8%. Table not in bundle."
+49,BRSR_2022-23-72a94c4a52de:c226:f99bd7602a,y,,,,,,,,,,,n,Supported,pdf:p39,"Total Electricity Consumption (A)@ 977 910 Total Fuel Consumption (B)# 10,339 9,099",medium,"Renewable electricity and renewable fuel (thermal) both rose FY22->FY23 (TJ), consistent with RE investments (cf. Example 6)."
+50,BRSR_2022-23-9d4a45fb2e0e:c231:b179fe7e31,y,,,,,,,,,,,y,Vague,,,high,"General commitment, unmeasurable."
+51,BRSR_2022-23-bed02ae49857:c219:c2040ba8ef,y,,,,,,,,,,,n,Contradicted,registry:sbti:INE742F01042,near-term status: Commitment Removed; net-zero status: Commitment Removed; status reason: Expired commitment,low,"Report cites an active SBTi commitment; registry shows it removed/expired (Sec.7 rule). Snapshot 2026, outside Sec.5.1 window; expiry date unknown."
+52,BRSR_2022-23-7022720f3954:c152:40a683c009,y,,,,,,,,,,,y,Vague,,,high,Lead-in phrase; 'greater environmental efficiency' not measurable. Listed initiatives are separate claims.
+53,BRSR_2022-23-a9b571a4d6cf:c151:393ec7a4ed,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-a9b571a4d6cf:p13:c36,,high,"Current RE capacity ~189.53 MW (company narrative); one year cannot decide 2030 capacity target. Type is a capacity, not share."
+54,BRSR_2022-23-a0d32e705261:c131:c45a4d2e5f,y,,,,,,,,,,,y,Vague,,,medium,'Various initiatives undertaken' - no measurable outcome; subsequent listed measures are separate claims.
+55,BRSR_2022-23-07c09541fb7d:c180:f459cf932c,y,,,,,,,,,,,n,Unverifiable,,,high,No TSR/AFR fuel-mix table in evidence; BRSR does not require TSR disclosure (cf. Example 9).
+56,BRSR_2022-23-e00bf9e94ef7:c77:a7da89420a,y,,,,,,,,,,,y,Vague,,,high,'Continues to respond ... develop a pathway' - no measurable content.
+57,BRSR_2023-24-be9df8231a8a:c253:d166558c61,y,,,,,expected annual CO2 reduction from shift to biomass boilers,,,,,,n,Unverifiable,report:BRSR_2023-24-be9df8231a8a:p42:c277,,high,Projected saving 'to be realized in coming years'; only company narrative (p42 ~33% GHG cut) in evidence.
+58,BRSR_2022-23-bed02ae49857:c51:030fe94eda,y,,,,,,,,,,,n,Unverifiable,registry:sbti:INE742F01042,,medium,"Company pledge, not an SBTi claim; SBTi 'Commitment Removed' does not decide it. No emissions trajectory evidence for 2025."
+59,BRSR_2022-23-b95b7610c6a8:c39:08cb25e230,y,,,,,,,,,,,y,Vague,,,high,"Generic commitment, no measure or date."
+60,BRSR_2022-23-e00bf9e94ef7:c118:24ecb7e29d,y,,,,,,,,,,,y,Vague,,,medium,Attitudinal statement ('moral responsibility'); the 2035 target is in the next sentence/other claims.
+61,BRSR_2022-23-dbfde8b79e9f:c100:021f680e58,y,,,,,,,,,,,n,Unverifiable,,,low,"Borderline climate claim (GHG hotspot assessment). LCA table on same page is the same disclosure, not independent; no external evidence."
+62,BRSR_2022-23-0210651a4214:c199:9c7ef35061,y,,,,,,,,,,,y,Vague,,,medium,3000 MW solar target has no year or baseline in paragraph; target rule (Sec.4) makes it vague.
+63,BRSR_2022-23-72a94c4a52de:c213:7e81e8c694,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-72a94c4a52de:p36:c214,,high,"PAT target achievement checkable in principle; only restatement in evidence, no PAT figures or regulator data."
+64,BRSR_2022-23-a9b571a4d6cf:c151:4e5c2ce02b,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-a9b571a4d6cf:p34:c150,,high,"FY23 Scope 1 8.55 Mt (down from 8.92), Scope 2 up; one year cannot decide 2038 target. Not on SBTi."
+65,BRSR_2022-23-142530660dcd:c209:c7beacee1a,y,,,,,,,,,,,y,Vague,,,high,"Supplier engagement programs with no scope, number or outcome."
+66,BRSR_2022-23-7022720f3954:c152:3543b7cd07,y,,,,,,,,,,,n,Unverifiable,,,high,"No capacity or RE table in evidence (energy breakdown refers back to Q1, not in bundle)."
+67,BRSR_2023-24-18997138c846:c174:ba25932b87,y,,,,,,,,,,,n,Unverifiable,,,high,Initiative-level estimated savings; no independent figure.
+68,BRSR_2023-24-3be0f35ac686:c46:5670a540f1,y,,,,,,,,,,,n,Unverifiable,registry:sbti:INE089A01031,,high,Restatements only; SBTi target is a different metric (S1+2 -80% by FY2030). One year cannot decide 2030 target.
+69,BRSR_2022-23-b95b7610c6a8:c80:b5fb766ef9,y,,,,,,,,,,,y,Vague,,,high,'Working with stakeholders to accelerate viability' - aspirational.
+70,BRSR_2022-23-a25b8620bdb6:c439:fed628a69a,y,,,,,CO2 reduction from refurbishment of spares vs FY23 (200 tCO2e); basis unclear,,,,,,n,Unverifiable,report:BRSR_2022-23-a25b8620bdb6:p80:c522,,medium,"Target for FY2023-24, after report period; p80 is a restatement. 25% basis ambiguous."
+71,BRSR_2022-23-e4e8ee34a68f:c161:114dd9a60b,y,,,,,,,,,,,y,Vague,,,medium,Lead-in sentence introducing a list; no assertion beyond 'initiatives taken'.
+72,BRSR_2022-23-0210651a4214:c197:fe8b0abd7a,y,,,,,,,,,,,n,Unverifiable,,,medium,In-progress project capacity; no independent installation data in evidence.
+73,BRSR_2023-24-18997138c846:c174:11647ab113,y,,,,,,,,,,,n,Unverifiable,pdf:p18;pdf:p20,,medium,"Listed under Nxtra (subsidiary) initiatives. Standalone table: RE electricity 5,963 GJ vs 214,882 MWh (=773,575 GJ); different boundary, cannot contradict."
+74,BRSR_2022-23-bed02ae49857:c51:1368be9b50,y,,,,,,,,,,,n,Unverifiable,report:BRSR_2022-23-bed02ae49857:p15:c56,,high,"Only company's own progress statement (FY23 status 60%); baseline (2016, elsewhere) and intensity figures not in tables."
+75,BRSR_2022-23-9d4a45fb2e0e:c247:a115af5eee,y,,,,,,,,,,,y,Vague,,,medium,Forward-looking 'will encourage' with no measure; the 48-charger MoU is the preceding sentence.

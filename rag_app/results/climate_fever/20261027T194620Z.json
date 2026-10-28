@@ -1,0 +1,826 @@
+{
+  "experiment": "climate_fever",
+  "split": "test-sample",
+  "timestamp": "2026-10-27T19:46:20+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": 13,
+  "chunker_version": "opendataloader-pdf-json-v7-brsr-units",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "nvidia",
+    "embed": "nvidia/nemotron-3-embed-1b",
+    "embed_revision": "",
+    "rerank_backend": "none",
+    "rerank": "",
+    "rerank_revision": "",
+    "rerank_status": "disabled"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "dataset": "tdiggelm/climate_fever",
+    "n_per_label": 40,
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "mapping": "SUPPORTS->Supported, REFUTES->Contradicted, NOT_ENOUGH_INFO->Unverifiable; DISPUTED excluded"
+  },
+  "metrics": {
+    "guards_off": {
+      "macro_f1": {
+        "value": 0.48307901145845805,
+        "ci95": [
+          0.39580973868800107,
+          0.573103236272824
+        ]
+      },
+      "per_class": {
+        "Supported": {
+          "precision": 0.8,
+          "recall": 0.2,
+          "f1": 0.32000000000000006
+        },
+        "Contradicted": {
+          "precision": 0.6551724137931034,
+          "recall": 0.475,
+          "f1": 0.5507246376811594
+        },
+        "Unverifiable": {
+          "precision": 0.43209876543209874,
+          "recall": 0.875,
+          "f1": 0.5785123966942148
+        }
+      },
+      "verdicts": {
+        "Unverifiable": 81,
+        "Supported": 10,
+        "Contradicted": 29
+      }
+    },
+    "guards_on": {
+      "macro_f1": {
+        "value": 0.4247831295897766,
+        "ci95": [
+          0.332730312157844,
+          0.5106009266420183
+        ]
+      },
+      "per_class": {
+        "Supported": {
+          "precision": 0.8571428571428571,
+          "recall": 0.15,
+          "f1": 0.2553191489361702
+        },
+        "Contradicted": {
+          "precision": 0.8125,
+          "recall": 0.325,
+          "f1": 0.46428571428571436
+        },
+        "Unverifiable": {
+          "precision": 0.3917525773195876,
+          "recall": 0.95,
+          "f1": 0.5547445255474452
+        }
+      },
+      "verdicts": {
+        "Unverifiable": 97,
+        "Supported": 7,
+        "Contradicted": 16
+      }
+    }
+  },
+  "n": 120,
+  "per_item": [
+    {
+      "claim_id": "cf:1009",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2587",
+      "gold": "Supported",
+      "guards_off": "Supported",
+      "guards_on": "Supported"
+    },
+    {
+      "claim_id": "cf:1677",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1057",
+      "gold": "Supported",
+      "guards_off": "Supported",
+      "guards_on": "Supported"
+    },
+    {
+      "claim_id": "cf:369",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2092",
+      "gold": "Supported",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:71",
+      "gold": "Supported",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2222",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:614",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:365",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1067",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1991",
+      "gold": "Supported",
+      "guards_off": "Supported",
+      "guards_on": "Supported"
+    },
+    {
+      "claim_id": "cf:436",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1653",
+      "gold": "Supported",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:3009",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1222",
+      "gold": "Supported",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2977",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1121",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1463",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2399",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2678",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2377",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:530",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2896",
+      "gold": "Supported",
+      "guards_off": "Supported",
+      "guards_on": "Supported"
+    },
+    {
+      "claim_id": "cf:109",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2502",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2620",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1670",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:687",
+      "gold": "Supported",
+      "guards_off": "Supported",
+      "guards_on": "Supported"
+    },
+    {
+      "claim_id": "cf:2378",
+      "gold": "Supported",
+      "guards_off": "Supported",
+      "guards_on": "Supported"
+    },
+    {
+      "claim_id": "cf:626",
+      "gold": "Supported",
+      "guards_off": "Supported",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:728",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2656",
+      "gold": "Supported",
+      "guards_off": "Supported",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:180",
+      "gold": "Supported",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:57",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2069",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1806",
+      "gold": "Supported",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1048",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:196",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1869",
+      "gold": "Supported",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:455",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:1155",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1378",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1753",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1960",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:287",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:349",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:1995",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:69",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:442",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:2118",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:590",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2949",
+      "gold": "Contradicted",
+      "guards_off": "Supported",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1908",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:3119",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2782",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1400",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1541",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:38",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:404",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1615",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:2000",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:889",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:1921",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:1492",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:2400",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:246",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1831",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2843",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:512",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:742",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2027",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:2711",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:79",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1912",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:892",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:2313",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:284",
+      "gold": "Contradicted",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1334",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2940",
+      "gold": "Contradicted",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1050",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2181",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1619",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2819",
+      "gold": "Unverifiable",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1673",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1917",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1224",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:101",
+      "gold": "Unverifiable",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:520",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1292",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2335",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:532",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1576",
+      "gold": "Unverifiable",
+      "guards_off": "Contradicted",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2464",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1601",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2945",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1932",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:3063",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:739",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1667",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2547",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:646",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1773",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:741",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2390",
+      "gold": "Unverifiable",
+      "guards_off": "Supported",
+      "guards_on": "Supported"
+    },
+    {
+      "claim_id": "cf:3070",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:919",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:461",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2304",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2891",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1623",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:141",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1813",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1449",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:502",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:634",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1333",
+      "gold": "Unverifiable",
+      "guards_off": "Contradicted",
+      "guards_on": "Contradicted"
+    },
+    {
+      "claim_id": "cf:1860",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:1844",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    },
+    {
+      "claim_id": "cf:2706",
+      "gold": "Unverifiable",
+      "guards_off": "Unverifiable",
+      "guards_on": "Unverifiable"
+    }
+  ]
+}

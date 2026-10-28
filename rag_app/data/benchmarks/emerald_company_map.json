@@ -1,0 +1,33 @@
+{
+  "_note": "Hand-checked map from EmeraldData `company` to the exact SBTi Target Dashboard company_name (snapshot 2026-10-27). null = verified absent from the SBTi export (substring search). Parent/brand mappings are marked with `via`.",
+  "map": {
+    "Amazon": {"sbti": "Amazon"},
+    "Amazon Web Services": {"sbti": "Amazon", "via": "parent"},
+    "EVgo / Amazon": {"sbti": "Amazon", "via": "named partner"},
+    "Shell": {"sbti": null},
+    "Shell Energy": {"sbti": null},
+    "Starbucks": {"sbti": "Starbucks"},
+    "Starbucks and Volvo Cars": {"sbti": "Starbucks", "via": "first named company"},
+    "Lufthansa Group": {"sbti": "Lufthansa Group"},
+    "Lufthansa": {"sbti": "Lufthansa Group"},
+    "Nestlé": {"sbti": "Nestlé"},
+    "Nestle": {"sbti": "Nestlé"},
+    "Nestlé UK": {"sbti": "Nestlé", "via": "parent"},
+    "SHEIN": {"sbti": "ROADGET BUSINESS PTE. LTD.  (owner of the SHEIN brand)", "via": "brand owner"},
+    "Keurig Dr Pepper": {"sbti": "Keurig Dr Pepper"},
+    "Keurig Dr Pepper Inc.": {"sbti": "Keurig Dr Pepper"},
+    "Delta": {"sbti": "Delta Air Lines"},
+    "Etihad Airways": {"sbti": null},
+    "HSBC UK": {"sbti": null},
+    "Zara": {"sbti": "Inditex", "via": "parent"},
+    "H&M": {"sbti": "H&M Group"},
+    "Allbirds": {"sbti": "Allbirds"},
+    "Interface": {"sbti": "Interface"},
+    "Neste": {"sbti": null},
+    "Adidas": {"sbti": "Adidas AG"},
+    "ASICS": {"sbti": "ASICS Corporation"},
+    "Airbus": {"sbti": "Airbus"},
+    "HCS Group": {"sbti": null},
+    "Cargill": {"sbti": "Cargill, Inc."}
+  }
+}

@@ -1,4 +1,4 @@
-"""Hybrid retriever: dense (FAISS, cosine via inner-product) + sparse (BM25),
+"""Hybrid retriever: dense (exact cosine via inner product) + sparse (BM25),
 fused with Reciprocal Rank Fusion. Persists to disk so re-running is instant.
 
 Why hybrid and not dense alone:
@@ -8,16 +8,25 @@ Why hybrid and not dense alone:
   perform" needs semantic matching that BM25 cannot do at all. Neither index
   answers both, so both run and the rankings are merged.
 
-Why IndexFlatIP rather than an ANN index:
-  Flat means exhaustive — every query is compared against every vector, so recall
-  is 100% by construction. HNSW and IVF exist to trade recall for speed on
-  corpora far larger than one financial report. At a few hundred to a few
-  thousand chunks there is no speed problem to buy, so approximating would cost
-  recall for nothing. In this domain a missed chunk is a wrong or refused answer.
-  Swap to IndexHNSWFlat around ~1M vectors, not before.
+Why exhaustive search rather than an ANN index:
+  Every query is compared against every vector, so recall is 100% by
+  construction. HNSW and IVF exist to trade recall for speed on corpora far
+  larger than one report. At a few hundred to a few thousand chunks there is no
+  speed problem to buy, so approximating would cost recall for nothing. Move to
+  an ANN index around ~1M vectors, not before.
 
-  IP (inner product) is cosine similarity here only because embeddings.py
+  Inner product is cosine similarity here only because embeddings.py
   L2-normalizes every vector first.
+
+Why numpy, not FAISS (changed October 2026):
+  The pip faiss-cpu wheel bundles its own libomp, and so does torch. When a
+  process with faiss loaded runs a CPU torch workload (local embeddings, the
+  local reranker, NLI), macOS aborts it outright ("OMP: Error #15") — proven by
+  encoding the same batch with and without `import faiss`. A flat inner-product
+  index is just a matrix product, so vectors are stored as vectors.npy and
+  searched with numpy (identical rankings, checked on 50 queries against
+  IndexFlatIP.search). Legacy faiss.index files are converted once by
+  scripts/migrate_faiss_indexes.py, in a process that never loads torch.
 
 Why RRF instead of blending the scores:
   Cosine similarity and BM25 scores live on different, unnormalised scales and
@@ -29,8 +38,16 @@ Why RRF instead of blending the scores:
   The raw dense/sparse scores are still carried on each Hit, because the refusal
   floor upstream needs absolute confidence, not relative rank.
 
+Section-prefixed indexing:
+  A table row reading "Total Scope 1 emissions | 12,345" means little until it
+  is known to sit in "BRSR Section C — Principle 6: Environment". index_text()
+  puts the chunk's section on the first line of what is embedded and
+  BM25-tokenised; the chunk text shown to the model and the user is unchanged.
+  INDEX_SECTION_PREFIX=false turns it off for the ablation, and also strips the
+  "Section:" line enrichment.py writes, so "off" really means no section signal.
+
 Persistence:
-  Three files per index — vectors, BM25 state, and the chunk texts they point at.
+  Three files per index — vectors.npy, BM25 state, and the chunk texts they point at.
   All three must be written together or a reload will mismatch ids to text.
 
   NOTE: bm25.pkl is loaded with pickle, which executes arbitrary code on load.
@@ -47,7 +64,8 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import List, Tuple
 
-import faiss
+import os
+
 import numpy as np
 from rank_bm25 import BM25Okapi
 
@@ -69,6 +87,22 @@ def _tokenize(text: str) -> List[str]:
     return [t.lower() for t in _TOKEN.findall(text)]
 
 
+_SECTION_LINE = re.compile(r"^Section: .*\n*", re.MULTILINE)
+
+
+def section_prefix_enabled() -> bool:
+    """INDEX_SECTION_PREFIX, default on."""
+    return os.getenv("INDEX_SECTION_PREFIX", "true").strip().lower() not in ("0", "false", "no", "off")
+
+
+def index_text(chunk: Chunk, section_prefix: bool = True) -> str:
+    """What gets embedded and BM25-indexed for a chunk (see module docstring)."""
+    text = _SECTION_LINE.sub("", chunk.text) if chunk.section else chunk.text
+    if section_prefix and chunk.section:
+        return f"{chunk.section}\n{text}"
+    return text
+
+
 @dataclass
 class Hit:
     """One retrieved chunk plus every score that produced it.
@@ -88,46 +122,46 @@ class Hit:
 class HybridRetriever:
     """Dense + sparse index pair over one set of chunks.
 
-    The three pieces (FAISS vectors, BM25 state, chunk texts) are positionally
+    The three pieces (vectors, BM25 state, chunk texts) are positionally
     aligned: row i of the index, document i of BM25 and chunks[i] are the same
     chunk. Nothing enforces that invariant, so they must always be built and
     persisted together.
     """
-    def __init__(self, chunks: List[Chunk], index: faiss.Index, bm25: BM25Okapi):
+    def __init__(self, chunks: List[Chunk], vectors: np.ndarray, bm25: BM25Okapi):
         """Wrap an already-built index triple. Use build() or load() instead."""
         self.chunks = chunks
-        self.index = index
+        self.vectors = np.ascontiguousarray(vectors, dtype=np.float32)
         self.bm25 = bm25
 
     # ---- build & persist ----
 
     @classmethod
-    def build(cls, chunks: List[Chunk]) -> "HybridRetriever":
+    def build(cls, chunks: List[Chunk], section_prefix: bool | None = None) -> "HybridRetriever":
         """Embed the chunks and construct both indexes.
 
         This is the expensive call — it embeds every chunk, so cost is linear in
         corpus size and billed per token. Callers persist the result with save()
-        and reload it rather than rebuilding.
+        and reload it rather than rebuilding. section_prefix defaults to
+        INDEX_SECTION_PREFIX.
         """
         if not chunks:
             raise ValueError("No chunks to index.")
-        texts = [c.text for c in chunks]
+        if section_prefix is None:
+            section_prefix = section_prefix_enabled()
+        texts = [index_text(c, section_prefix) for c in chunks]
         vecs = embed_documents(texts)
-        dim = vecs.shape[1]
-        index = faiss.IndexFlatIP(dim)
-        index.add(vecs)
         bm25 = BM25Okapi([_tokenize(t) for t in texts])
-        return cls(chunks=chunks, index=index, bm25=bm25)
+        return cls(chunks=chunks, vectors=vecs, bm25=bm25)
 
     def save(self, dirpath: str | Path) -> None:
         """Persist all three components into `dirpath`.
 
-        Partial writes leave the index unusable: BM25 and FAISS positions are only
+        Partial writes leave the index unusable: BM25 and vector positions are only
         meaningful against the chunks.json written in the same call.
         """
         d = Path(dirpath)
         d.mkdir(parents=True, exist_ok=True)
-        faiss.write_index(self.index, str(d / "faiss.index"))
+        np.save(d / "vectors.npy", self.vectors)
         with open(d / "bm25.pkl", "wb") as f:
             pickle.dump(self.bm25, f)
         with open(d / "chunks.json", "w", encoding="utf-8") as f:
@@ -141,31 +175,36 @@ class HybridRetriever:
         while storage/ is a trusted local directory.
         """
         d = Path(dirpath)
-        index = faiss.read_index(str(d / "faiss.index"))
+        if not (d / "vectors.npy").exists():
+            raise FileNotFoundError(f"{d}/vectors.npy missing — a legacy faiss.index? "
+                                    "Run python -m scripts.migrate_faiss_indexes")
+        vectors = np.load(d / "vectors.npy")
         with open(d / "bm25.pkl", "rb") as f:
             bm25 = pickle.load(f)
         with open(d / "chunks.json", "r", encoding="utf-8") as f:
             raw = json.load(f)
         chunks = [Chunk(**r) for r in raw]
-        return cls(chunks=chunks, index=index, bm25=bm25)
+        return cls(chunks=chunks, vectors=vectors, bm25=bm25)
 
     @staticmethod
     def index_exists(dirpath: str | Path) -> bool:
         """True when all three files are present, i.e. load() will succeed."""
         d = Path(dirpath)
-        return all((d / n).exists() for n in ("faiss.index", "bm25.pkl", "chunks.json"))
+        return all((d / n).exists() for n in ("vectors.npy", "bm25.pkl", "chunks.json"))
 
     # ---- search ----
 
     def _dense(self, query: str, k: int) -> List[Tuple[int, float]]:
-        """Top-k by cosine similarity from FAISS.
+        """Top-k by cosine similarity, computed exactly over every stored vector.
 
-        Returns (chunk_index, score) pairs. FAISS pads with -1 when the corpus has
-        fewer than k vectors, so those entries are dropped.
+        Returns (chunk_index, score) pairs (see "Why numpy, not FAISS" above).
         """
         qv = embed_query(query)
-        scores, ids = self.index.search(qv, min(k, len(self.chunks)))
-        return [(int(i), float(s)) for i, s in zip(ids[0], scores[0]) if i != -1]
+        scores = self.vectors @ qv[0]
+        k = min(k, len(scores))
+        top = np.argpartition(-scores, k - 1)[:k] if k else np.array([], dtype=int)
+        top = top[np.argsort(-scores[top], kind="stable")]
+        return [(int(i), float(scores[i])) for i in top]
 
     def _sparse(self, query: str, k: int) -> List[Tuple[int, float]]:
         """Top-k by BM25 lexical overlap.
@@ -185,11 +224,18 @@ class HybridRetriever:
         top = np.argsort(scores)[::-1][:k]
         return [(int(i), float(scores[i])) for i in top if scores[i] > 0]
 
-    def search(self, query: str, k: int = 6, candidate_k: int = 20, rrf_k: int = 60) -> List[Hit]:
-        """Return top-k chunks via RRF over dense + sparse rankings."""
+    def search(self, query: str, k: int = 6, candidate_k: int = 20, rrf_k: int = 60,
+               mode: str = "hybrid") -> List[Hit]:
+        """Return top-k chunks via RRF over dense + sparse rankings.
+
+        mode="dense" or "bm25" runs one index alone (the RQ1 baselines); RRF
+        over a single ranking preserves that ranking's order.
+        """
+        if mode not in ("hybrid", "dense", "bm25"):
+            raise ValueError(f"unknown retrieval mode: {mode}")
         started = time.perf_counter()
-        dense = self._dense(query, candidate_k)
-        sparse = self._sparse(query, candidate_k)
+        dense = self._dense(query, candidate_k) if mode != "bm25" else []
+        sparse = self._sparse(query, candidate_k) if mode != "dense" else []
 
         d_scores = {i: s for i, s in dense}
         s_scores = {i: s for i, s in sparse}

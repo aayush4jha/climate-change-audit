@@ -1,0 +1,1548 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "ITC Ltd.",
+  "isin": "INE154A01025",
+  "nse_symbol": "ITC",
+  "sector": "Fast Moving Consumer Goods"
+ },
+ "risk": {
+  "company_id": "INE154A01025",
+  "n_claims": 21,
+  "mean_vagueness": 0.42933809523809524,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.47619047619047616,
+  "cross_year_flags": 1,
+  "risk": 0.26689666666666667,
+  "components": {
+   "vagueness": 0.42933809523809524,
+   "contradicted": 0.0,
+   "unverifiable": 0.47619047619047616,
+   "cross_year": 0.3333333333333333
+  }
+ },
+ "cross_year_flags": [
+  {
+   "flag": "baseline_value_changed",
+   "metric": "scope2_emissions",
+   "fiscal_year": "2022-23",
+   "reported_in": [
+    "2022-23",
+    "2023-24"
+   ],
+   "before": 241.0,
+   "after": 231.0,
+   "relative_change": -0.04149377593360992
+  }
+ ],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "ITC has made significant investments in reducing energy consumption and, accordingly, the performance of the Company's Units covered far exceeds the energy efficiency targets",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c213:7e81e8c694",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-72a94c4a52de",
+    "page": 36,
+    "vagueness_score": 0.8385,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The page 36 text matching the claim is only the company's own restatement and gives no PAT scheme target value or actual energy efficiency performance figure.",
+    "Page 38 describes energy efficiency investments and renewable energy shares but contains no comparison of unit performance against PAT energy efficiency targets.",
+    "No evidence provides the PAT targets or a performance-versus-target result, so the claim is neither backed nor contradicted."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p36:c214",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > Essential Indicators\n\nImportant Metrics:\n- 2023: Details of the energy efficiency initiatives measures implemented during the year are included in 'Disclosure on Conservation of Energy and Technology Absorption' section of the Report of the Board of Directors & Management Discuss and Analysis in ITC Report and Accounts 2023.\n- 3: 3.\n- 2022, 23,, 34.5 million: In FY 2022-23, ITC's Total Water Intake was 34.5 million kilolitres (kl).\n\nClimate Quantities:\n- 34.5 million kilolitres [=3.45e+07 kL]\n\nSource Text:\ninvestments in reducing energy consumption and, accordingly, the performance of the Company's Units covered far exceeds the energy efficiency targets\nfixed under the PAT scheme. The Bhadrachalam Unit is the first pulp and paper mill and the second unit in the country overall, to be rated GreenCo Platinum+ by CII, as part of Green Company rating system. Additionally, Kovai Unit is also rated GreenCo Platinum+ by CII, as part of Green Company rating system.\n\nDetails of the energy efficiency initiatives measures implemented during the year are included in 'Disclosure on Conservation of Energy and Technology Absorption' section of the Report of the Board of Directors & Management Discuss and Analysis in ITC Report and Accounts 2023.\n\n3. Provide Details of the following Disclosures related to Water. In FY 2022-23, ITC's Total Water Intake was 34.5 million kilolitres (kl).",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 36",
+     "date": "2022-23",
+     "score": 0.9945493340492249,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Essential Indicators",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c224",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 1: 1.\n- 7: 7.\n- 50%, 1, 2, 2030, 2.0: ITC has undertaken a target of 50% reduction in Specific GHG Emissions (% Reduction in Scope 1 & 2 emission per Unit of Production) by 2030 as part of its Sustainability 2.0 ambitions.\n\nClimate Quantities:\n- 50%\n- Scopes: 1, 2\n- Target year: 2030\n\nSource Text:\n1. 7. Does the Entity have any Project related to reducing Green House Gas Emission? If Yes, then provide details. ITC has undertaken a target of 50% reduction in Specific GHG Emissions (% Reduction in Scope 1 & 2 emission per Unit of Production) by 2030 as part of its Sustainability 2.0 ambitions. Accordingly, actions are being undertaken to reduce greenhouse gas emissions by investing in energy efficiency and increasing share of renewable energy. Energy Efficiency: All ITC Units focus on energy efficiency through process improvements and investment in new technologies. Over the years, ITC has implemented measures like installation of Vapour Absorption Machines (VAM), Automation in tube cleaning system of Heating, Ventilation and Air Conditioning (HVAC), and installation of energy efficient equipment such as chillers, AHUs, motors, fans, pumps, and agitators.",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 38",
+     "date": "2022-23",
+     "score": 0.9264720678329468,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c226",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 22%, 45%: This initiative has led to significant improvement in renewable thermal energy share of ITC's Foods Business (from 22% to 45%).\n- 14.9 MW, 17.9 MW: Among them was capacity augmentation of offsite solar power plant at Tamil Nadu from 14.9 MW to 17.9 MW.\n- 178 MW: With investments over the years, ITC has increased its renewable energy capacity to 178 MW.\n- 43%: Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n- 2: 2.\n- 8: 8.\n\nGraph or Trend Interpretation From Text:\n- Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n\nClimate Quantities:\n- 22%\n- 45%\n- 43%\n\nSource Text:\nfor productivity and Overall Equipment Effectiveness (OEE), process capability improvement leading to reduction in defects and resource optimisation.\nRenewable Energy: ITC has invested in renewable energy projects, for both renewable electricity and renewable thermal requirements. ITC has commissioned five biomass boilers, primarily at Foods Business, in the current year thereby replacing existing fossil fuel fired boilers. This initiative has led to significant improvement in renewable thermal energy share of ITC's Foods Business (from 22% to 45%). In addition, ITC has also invested in several solar electricity projects. Among them was capacity augmentation of offsite solar power plant at Tamil Nadu from 14.9 MW to 17.9 MW. With investments over the years, ITC has increased its renewable energy capacity to 178 MW. Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n2. 8.",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 38",
+     "date": "2022-23",
+     "score": 0.9120791554450989,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "in addition to sequestering carbon",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c222:df2a58c7f1",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-72a94c4a52de",
+    "page": 37,
+    "vagueness_score": 0.856,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 37 states programmes \"have together sequestered nearly six million tonnes of CO2, which is more than two times the amount of CO2generated from ITC's operations,\" and its table reports FY 2022-23 Scope 1 of 1,355 kilotonnes CO2e and Scope 2 of 241 kilotonnes CO2e.",
+    "The claim \"in addition to sequestering carbon\" gives no amount, boundary, or year, so it is too unspecific to check against any reported figure."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p37:c223",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 1, 2: ITC's GHG emissions (Scope 1 and Scope 2) data has been assured at the 'Reasonable Level' by an independent third-party assurance provider.\n- 2023: For more details, refer to 'Climate Change' section of ITC Sustainability & Integrated Report 2023.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nprogrammes have together sequestered nearly six million tonnes of CO2, which is more than two times the amount of CO2generated from ITC's operations.\nITC's GHG emissions (Scope 1 and Scope 2) data has been assured at the 'Reasonable Level' by an independent third-party assurance provider. For more details, refer to 'Climate Change' section of ITC Sustainability & Integrated Report 2023.\n\nXXXV",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 37",
+     "date": "2022-23",
+     "score": 0.24145054817199707,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p37:c221",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nSurrounding Context: The coverage of this programme currently extends to 45 Districts of 16 States in India. During the year, ITC's watershed development projects covering over 1.47 million acres of land created a total rainwater harvesting potential (RWH) of nearly 50 million kl (cumulative), which is over three times the net water consumed by ITC's operations. For more details, refer to 'Water Security' section of ITC Sustainability & Integrated Report 2023. 1. 4.\n\nStructured Table Relationships:\n- Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2022-23: 1,355\n- Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2021-22: 1,258\n- Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2022-23: 241\n- Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2021-22: 193\n- Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR | FY 2022-23: 23\n- Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR | FY 2021-22: 25\n\nKey Values:\n- FY 2022-23: 1,355 (Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2021-22: 1,258 (Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2022-23: 241 (Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2021-22: 193 (Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2022-23: 23 (Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR)\n- FY 2021-22: 25 (Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR)\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| Parameter | Please Specify Unit | FY 2022-23 | FY 2021-22 |\n| --- | --- | --- | --- |\n| Total Scope 1 Emissions (Break-up of the GHG into CO2,",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 37",
+     "date": "2022-23",
+     "score": 0.012228602543473244,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "the farm and social forestry programmes have together sequestered nearly six million tonnes of CO2",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 6.0,
+    "unit": "million tonnes of CO2",
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c222:c320b7a63e",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-72a94c4a52de",
+    "page": 37,
+    "vagueness_score": 0.0586,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 37 of the report states that programmes have together sequestered nearly six million tonnes of CO2.",
+    "The same page states that ITC's Scope 1 and Scope 2 GHG emissions data has been assured at the reasonable level by an independent third-party assurance provider, but this assurance covers emissions, not sequestration.",
+    "The page 37 table reports FY 2022-23 Scope 1 emissions of 1,355 kilotonnes and Scope 2 emissions of 241 kilotonnes of CO2 equivalent, which are emissions figures rather than sequestration figures.",
+    "The evidence contains no separate reported or assured figure for CO2 sequestration by farm and social forestry programmes beyond the company's own statement repeating the claim."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p37:c223",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 1, 2: ITC's GHG emissions (Scope 1 and Scope 2) data has been assured at the 'Reasonable Level' by an independent third-party assurance provider.\n- 2023: For more details, refer to 'Climate Change' section of ITC Sustainability & Integrated Report 2023.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nprogrammes have together sequestered nearly six million tonnes of CO2, which is more than two times the amount of CO2generated from ITC's operations.\nITC's GHG emissions (Scope 1 and Scope 2) data has been assured at the 'Reasonable Level' by an independent third-party assurance provider. For more details, refer to 'Climate Change' section of ITC Sustainability & Integrated Report 2023.\n\nXXXV",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 37",
+     "date": "2022-23",
+     "score": 0.9711862802505493,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p37:c221",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nSurrounding Context: The coverage of this programme currently extends to 45 Districts of 16 States in India. During the year, ITC's watershed development projects covering over 1.47 million acres of land created a total rainwater harvesting potential (RWH) of nearly 50 million kl (cumulative), which is over three times the net water consumed by ITC's operations. For more details, refer to 'Water Security' section of ITC Sustainability & Integrated Report 2023. 1. 4.\n\nStructured Table Relationships:\n- Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2022-23: 1,355\n- Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2021-22: 1,258\n- Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2022-23: 241\n- Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2021-22: 193\n- Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR | FY 2022-23: 23\n- Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR | FY 2021-22: 25\n\nKey Values:\n- FY 2022-23: 1,355 (Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2021-22: 1,258 (Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2022-23: 241 (Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2021-22: 193 (Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2022-23: 23 (Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR)\n- FY 2021-22: 25 (Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR)\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| Parameter | Please Specify Unit | FY 2022-23 | FY 2021-22 |\n| --- | --- | --- | --- |\n| Total Scope 1 Emissions (Break-up of the GHG into CO2,",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 37",
+     "date": "2022-23",
+     "score": 0.08341804146766663,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "more than two times the amount of CO2generated from ITC's operations",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 2.0,
+    "unit": "times",
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c222:5fd5422ed8",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-72a94c4a52de",
+    "page": 37,
+    "vagueness_score": 0.1056,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.97,
+   "rationale": [
+    "Page 37 reports FY 2022-23 Total Scope 1 emissions of 1,355 kilotonnes of CO2 equivalent and Total Scope 2 emissions of 241 kilotonnes of CO2 equivalent.",
+    "The surrounding text on page 37 compares rainwater harvesting potential of nearly 50 million kl to net water consumed, stating it is over three times, and does not state any CO2 sequestration figure.",
+    "No provided evidence page reports a quantity of CO2 sequestered by ITC, so the claimed ratio of sequestered CO2 to operational CO2 cannot be computed or checked."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p37:c221",
+     "text": "created a total rainwater harvesting potential (RWH) of nearly 50 million kl (cumulative), which is over three times the net water consumed by ITC's operations."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p37:c221",
+     "text": "1,355"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p37:c221",
+     "text": "241"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p37:c221",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nSurrounding Context: The coverage of this programme currently extends to 45 Districts of 16 States in India. During the year, ITC's watershed development projects covering over 1.47 million acres of land created a total rainwater harvesting potential (RWH) of nearly 50 million kl (cumulative), which is over three times the net water consumed by ITC's operations. For more details, refer to 'Water Security' section of ITC Sustainability & Integrated Report 2023. 1. 4.\n\nStructured Table Relationships:\n- Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2022-23: 1,355\n- Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2021-22: 1,258\n- Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2022-23: 241\n- Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2021-22: 193\n- Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR | FY 2022-23: 23\n- Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR | FY 2021-22: 25\n\nKey Values:\n- FY 2022-23: 1,355 (Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2021-22: 1,258 (Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2022-23: 241 (Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2021-22: 193 (Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2022-23: 23 (Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR)\n- FY 2021-22: 25 (Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR)\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| Parameter | Please Specify Unit | FY 2022-23 | FY 2021-22 |\n| --- | --- | --- | --- |\n| Total Scope 1 Emissions (Break-up of the GHG into CO2,",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 37",
+     "date": "2022-23",
+     "score": 0.8663914203643799,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c225",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 2022, 23,, 200, 24,000: In FY 2022-23, the investments in energy conservation equipment have resulted in energy savings of more than 200 TJ, which is equivalent to over 24,000 tonnes of GHG emissions.\n- 4.0: In line with ITC's focus on accelerating digitalisation across Businesses, ITC's Paperboards and Specialty Papers Business is implementing several transformative projects leveraging Industry 4.0 technologies across key business areas, to enhance productivity, reduce carbon footprint, achieve strategic cost efficiencies and superior product performance.\n\nClimate Quantities:\n- 200 TJ [=2e+05 GJ]\n\nSource Text:\nVentilation and Air Conditioning (HVAC), and installation of energy efficient equipment such as chillers, AHUs, motors, fans, pumps, and agitators.\nIn FY 2022-23, the investments in energy conservation equipment have resulted in energy savings of more than 200 TJ, which is equivalent to over 24,000 tonnes of GHG emissions. In line with ITC's focus on accelerating digitalisation across Businesses, ITC's Paperboards and Specialty Papers Business is implementing several transformative projects leveraging Industry 4.0 technologies across key business areas, to enhance productivity, reduce carbon footprint, achieve strategic cost efficiencies and superior product performance. Some of the major projects undertaken by ITC's Paperboards and Specialty Papers Business as part of its Digital Transformation Programme include process debottlenecking and throughput improvement for productivity and Overall Equipment Effectiveness (OEE), process capability improvement leading to reduction in defects and resource optimisation.",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 38",
+     "date": "2022-23",
+     "score": 0.6043387651443481,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p41:c243",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nSurrounding Context: | REPORT AND ACCOUNTS 2023 | Business Responsibility and Sustainability Report | | --- | --- | | 4. Please Provide Details of Total Scope 3 Emissions & its | Intensity | | Parameter | Unit | FY 2022-23 | FY 2021-22 | | --- | --- | --- | --- | | Total Scope 3 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Kilo tonnes of CO2 equivalent | 295 | 318 | | Total Scope 3 Emissions Per Rupee of Turnover | | - | - | The Company has been progressively increasing the coverage of its Scope 3 emissions by including more Supply Chain partners in its reporting boundary. The scope of coverage for Scope 3 emission is mentioned in 'Climate Change' section of ITC Sustainability & Integrated Report 2023. ITC's Greenhouse Gas emissions (Scope 3) have been assured at the'Reasonable Level' by an independent third-party assurance provider. For more details, refer to 'Climate Change' section of ITC Sustainability & Integrated Report 2023.\n\nStructured Table Relationships:\n- Total Scope 3 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2022-23: 295\n- Total Scope 3 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2021-22: 318\n\nKey Values:\n- FY 2022-23: 295 (Total Scope 3 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2021-22: 318 (Total Scope 3 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n\nClimate Quantities:\n- Scopes: 3\n\nOriginal Table:\n| Parameter | Unit | FY 2022-23 | FY 2021-22 |\n| --- | --- | --- | --- |\n| Total Scope 3 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Kilo tonnes of CO2 equivalent | 295 | 318 |\n| Total Scope 3 Emissions Per Rupee of Turnover | | - | - |",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 41",
+     "date": "2022-23",
+     "score": 0.4918569326400757,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Accordingly, actions are being undertaken to reduce greenhouse gas emissions by investing in energy efficiency and increasing share of renewable energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c224:dc76dd616d",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-72a94c4a52de",
+    "page": 38,
+    "vagueness_score": 0.6833,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "Investments in energy conservation equipment in FY 2022-23 saved more than 200 TJ, equivalent to over 24,000 tonnes of GHG emissions.",
+    "ITC commissioned five biomass boilers replacing fossil fuel fired boilers, raising renewable thermal energy share in its Foods Business from 22% to 45%.",
+    "Investments in renewable electricity and thermal projects increased ITC's renewable energy share to 43% and capacity to 178 MW.",
+    "ITC's overall renewable energy share rose to 43% from 42% in the previous year."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c225",
+     "text": "In FY 2022-23, the investments in energy conservation equipment have resulted in energy savings of more than 200 TJ, which is equivalent to over 24,000 tonnes of GHG emissions."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c226",
+     "text": "ITC has commissioned five biomass boilers, primarily at Foods Business, in the current year thereby replacing existing fossil fuel fired boilers."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c226",
+     "text": "Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c237",
+     "text": "ITC's overall consumption of renewable energy has increased by 13%, taking up the overall share of renewable energy to 43% as compared to 42% in previous year despite significant increase in production footprint."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c226",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 22%, 45%: This initiative has led to significant improvement in renewable thermal energy share of ITC's Foods Business (from 22% to 45%).\n- 14.9 MW, 17.9 MW: Among them was capacity augmentation of offsite solar power plant at Tamil Nadu from 14.9 MW to 17.9 MW.\n- 178 MW: With investments over the years, ITC has increased its renewable energy capacity to 178 MW.\n- 43%: Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n- 2: 2.\n- 8: 8.\n\nGraph or Trend Interpretation From Text:\n- Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n\nClimate Quantities:\n- 22%\n- 45%\n- 43%\n\nSource Text:\nfor productivity and Overall Equipment Effectiveness (OEE), process capability improvement leading to reduction in defects and resource optimisation.\nRenewable Energy: ITC has invested in renewable energy projects, for both renewable electricity and renewable thermal requirements. ITC has commissioned five biomass boilers, primarily at Foods Business, in the current year thereby replacing existing fossil fuel fired boilers. This initiative has led to significant improvement in renewable thermal energy share of ITC's Foods Business (from 22% to 45%). In addition, ITC has also invested in several solar electricity projects. Among them was capacity augmentation of offsite solar power plant at Tamil Nadu from 14.9 MW to 17.9 MW. With investments over the years, ITC has increased its renewable energy capacity to 178 MW. Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n2. 8.",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 38",
+     "date": "2022-23",
+     "score": 0.8320841193199158,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c237",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 39\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nImportant Metrics:\n- 2023: For more details, refer to 'Climate Change' section of ITC Sustainability & Integrated Report 2023.\n- 13%, 43%, 42%: ITC's overall consumption of renewable energy has increased by 13%, taking up the overall share of renewable energy to 43% as compared to 42% in previous year despite significant increase in production footprint.\n\nGraph or Trend Interpretation From Text:\n- ITC's overall consumption of renewable energy has increased by 13%, taking up the overall share of renewable energy to 43% as compared to 42% in previous year despite significant increase in production footprint.\n\nClimate Quantities:\n- 13%\n- 43%\n- 42%\n\nSource Text:\n@This includes electricity from own wind or solar power plants, and purchased electricity. #This includes all fuels used within the premises including for onsite electricity generation. $This includes purchased steam.\n\n** In Terra Joules (TJ) ITC's Energy performance has been assured at the 'Reasonable Level' by an independent third-party assurance provider. For more details, refer to 'Climate Change' section of ITC Sustainability & Integrated Report 2023.\n\nITC's overall consumption of renewable energy has increased by 13%, taking up the overall share of renewable energy to 43% as compared to 42% in previous year despite significant increase in production footprint.\n\nXXXVII",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 39",
+     "date": "2022-23",
+     "score": 0.8143483996391296,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c225",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 2022, 23,, 200, 24,000: In FY 2022-23, the investments in energy conservation equipment have resulted in energy savings of more than 200 TJ, which is equivalent to over 24,000 tonnes of GHG emissions.\n- 4.0: In line with ITC's focus on accelerating digitalisation across Businesses, ITC's Paperboards and Specialty Papers Business is implementing several transformative projects leveraging Industry 4.0 technologies across key business areas, to enhance productivity, reduce carbon footprint, achieve strategic cost efficiencies and superior product performance.\n\nClimate Quantities:\n- 200 TJ [=2e+05 GJ]\n\nSource Text:\nVentilation and Air Conditioning (HVAC), and installation of energy efficient equipment such as chillers, AHUs, motors, fans, pumps, and agitators.\nIn FY 2022-23, the investments in energy conservation equipment have resulted in energy savings of more than 200 TJ, which is equivalent to over 24,000 tonnes of GHG emissions. In line with ITC's focus on accelerating digitalisation across Businesses, ITC's Paperboards and Specialty Papers Business is implementing several transformative projects leveraging Industry 4.0 technologies across key business areas, to enhance productivity, reduce carbon footprint, achieve strategic cost efficiencies and superior product performance. Some of the major projects undertaken by ITC's Paperboards and Specialty Papers Business as part of its Digital Transformation Programme include process debottlenecking and throughput improvement for productivity and Overall Equipment Effectiveness (OEE), process capability improvement leading to reduction in defects and resource optimisation.",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 38",
+     "date": "2022-23",
+     "score": 0.6859259605407715,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "ITC has undertaken a target of 50% reduction in Specific GHG Emissions (% Reduction in Scope 1 & 2 emission per Unit of Production) by 2030 as part of its Sustainability 2.0 ambitions.",
+    "claim_type": "intensity",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": 50.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c224:067d88299e",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-72a94c4a52de",
+    "page": 38,
+    "vagueness_score": 0.003,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.92,
+   "rationale": [
+    "The BRSR report states that ITC set short-to-medium targets under its Sustainability 2.0 agenda for priority areas including climate change and specific greenhouse gas emissions, but it does not state any 50% figure and instead points to the 'Sustainability 2.0 Ambitions: 2030 Targets' section of a separate report for details.",
+    "The report's own emissions table gives Scope 1 and Scope 2 intensity per rupee of turnover (25 tonnes CO2/lakh INR in FY2021-22 and 23 in FY2022-23), not per unit of production, and contains no 50% reduction target or baseline year.",
+    "The computed facts list the scope 1-2 intensity series with baseline_value null and reason 'baseline or target year not stated.'"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p15:c60",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 15\n\nSection: Business Responsibility\n\nSurrounding Context: | 5. | In line with its Sustainability 2.0 agenda, ITC has set short to medium targets for key priority areas like climate change, water stewardship, plastic waste and circular economy, sustainable agriculture, biodiversity conservation and sustainable livelihoods. For more information on annual performance against the Sustainability 2.0 targets, refer to 'Sustainability 2.0 Ambitions: 2030 Targets' section of ITC Sustainability & Integrated Report 2023. | | --- | --- | | 6. | | | Governance, Leadership and Oversight | | | 7.\n\nOriginal Table:\n| 5. Specific Commitments, Goals and Targets set by the Entity with defined Timelines, if any. | In line with its Sustainability 2.0 agenda, ITC has set short to medium targets for key priority areas like climate change, water stewardship, plastic waste and circular economy, sustainable agriculture, biodiversity conservation and sustainable livelihoods. In line with the above, ITC's Businesses have targets for Key Performance Indicators (KPIs) like specific energy consumption, specific greenhouse gas emissions, specific water intake and specific waste generation. In order to achieve these targets, all ITC Units have established management systems which entail regular monitoring of environmental KPIs, development of an environmental management plan, and reviewing progress on a regular basis to ensure that Businesses are on track with respect to the agreed roadmap. For more information on annual performance against the Sustainability 2.0 targets, refer to 'Sustainability 2.0 Ambitions: 2030 Targets' section of ITC Sustainability & Integrated Report 2023. |\n| --- | --- |\n| 6. Performance of the Entity against the Specific Commitments, Goals and Targets along with reasons in case the same are not met. | |\n| Governance, Leadership and Oversight | |\n| 7. Statement by Director Responsible for the Business Responsibility Report, Highlighting ESG Related Challenges, Targets and Achievements(listed entity has flexibility regarding the placement of this disclosure) Please refer to the 'Chairman's Statement' section in ITC Sustainability & Integrated Report 2023. | |",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 15",
+     "date": "2022-23",
+     "score": 0.9972444772720337,
+     "direction": "supporting",
+     "meta": {
+      "section": "Business Responsibility",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p37:c221",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nSurrounding Context: The coverage of this programme currently extends to 45 Districts of 16 States in India. During the year, ITC's watershed development projects covering over 1.47 million acres of land created a total rainwater harvesting potential (RWH) of nearly 50 million kl (cumulative), which is over three times the net water consumed by ITC's operations. For more details, refer to 'Water Security' section of ITC Sustainability & Integrated Report 2023. 1. 4.\n\nStructured Table Relationships:\n- Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2022-23: 1,355\n- Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2021-22: 1,258\n- Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2022-23: 241\n- Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2021-22: 193\n- Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR | FY 2022-23: 23\n- Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR | FY 2021-22: 25\n\nKey Values:\n- FY 2022-23: 1,355 (Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2021-22: 1,258 (Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2022-23: 241 (Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2021-22: 193 (Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2022-23: 23 (Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR)\n- FY 2021-22: 25 (Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR)\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| Parameter | Please Specify Unit | FY 2022-23 | FY 2021-22 |\n| --- | --- | --- | --- |\n| Total Scope 1 Emissions (Break-up of the GHG into CO2,",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 37",
+     "date": "2022-23",
+     "score": 0.9492154717445374,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c224:067d88299e",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1_2_intensity",
+    "unit": "tCO2/₹ crore",
+    "target_reduction": 0.5,
+    "baseline_year": null,
+    "target_year": 2030,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 2300.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.07999999999999996,
+    "values": {
+     "2021": 2500.0,
+     "2022": 2300.0
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2021-22",
+      "page": 37,
+      "doc_id": "BRSR_2022-23-72a94c4a52de"
+     },
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2022-23",
+      "page": 37,
+      "doc_id": "BRSR_2022-23-72a94c4a52de"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "In FY 2022-23, the investments in energy conservation equipment have resulted in energy savings of more than 200 TJ, which is equivalent to over 24,000 tonnes of GHG emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 200.0,
+    "unit": "TJ",
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c225:17e80897c1",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-72a94c4a52de",
+    "page": 38,
+    "vagueness_score": 0.0472,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim cites page 38, but the provided evidence does not include any content from page 38 of the report.",
+    "The available evidence from pages 36, 37, 39, 41, and 42 contains no figures for energy savings of 200 TJ or GHG emissions of 24,000 tonnes from energy conservation equipment investments.",
+    "Reported FY 2022-23 emissions data covers Scope 1 (1,355 kilotonnes CO2e), Scope 2 (241 kilotonnes CO2e), and Scope 3 (295 kilotonnes CO2e), but does not break out savings from conservation equipment."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p37:c221",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nSurrounding Context: The coverage of this programme currently extends to 45 Districts of 16 States in India. During the year, ITC's watershed development projects covering over 1.47 million acres of land created a total rainwater harvesting potential (RWH) of nearly 50 million kl (cumulative), which is over three times the net water consumed by ITC's operations. For more details, refer to 'Water Security' section of ITC Sustainability & Integrated Report 2023. 1. 4.\n\nStructured Table Relationships:\n- Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2022-23: 1,355\n- Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2021-22: 1,258\n- Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2022-23: 241\n- Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2021-22: 193\n- Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR | FY 2022-23: 23\n- Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR | FY 2021-22: 25\n\nKey Values:\n- FY 2022-23: 1,355 (Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2021-22: 1,258 (Total Scope 1 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2022-23: 241 (Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2021-22: 193 (Total Scope 2 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2022-23: 23 (Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR)\n- FY 2021-22: 25 (Total Scope 1 and Scope 2 Emissions Per Rupee of Turnover / Tonnes of CO2/Lakh INR)\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| Parameter | Please Specify Unit | FY 2022-23 | FY 2021-22 |\n| --- | --- | --- | --- |\n| Total Scope 1 Emissions (Break-up of the GHG into CO2,",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 37",
+     "date": "2022-23",
+     "score": 0.9635004997253418,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p41:c243",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nSurrounding Context: | REPORT AND ACCOUNTS 2023 | Business Responsibility and Sustainability Report | | --- | --- | | 4. Please Provide Details of Total Scope 3 Emissions & its | Intensity | | Parameter | Unit | FY 2022-23 | FY 2021-22 | | --- | --- | --- | --- | | Total Scope 3 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Kilo tonnes of CO2 equivalent | 295 | 318 | | Total Scope 3 Emissions Per Rupee of Turnover | | - | - | The Company has been progressively increasing the coverage of its Scope 3 emissions by including more Supply Chain partners in its reporting boundary. The scope of coverage for Scope 3 emission is mentioned in 'Climate Change' section of ITC Sustainability & Integrated Report 2023. ITC's Greenhouse Gas emissions (Scope 3) have been assured at the'Reasonable Level' by an independent third-party assurance provider. For more details, refer to 'Climate Change' section of ITC Sustainability & Integrated Report 2023.\n\nStructured Table Relationships:\n- Total Scope 3 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2022-23: 295\n- Total Scope 3 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent | FY 2021-22: 318\n\nKey Values:\n- FY 2022-23: 295 (Total Scope 3 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n- FY 2021-22: 318 (Total Scope 3 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Kilo tonnes of CO2 equivalent)\n\nClimate Quantities:\n- Scopes: 3\n\nOriginal Table:\n| Parameter | Unit | FY 2022-23 | FY 2021-22 |\n| --- | --- | --- | --- |\n| Total Scope 3 Emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Kilo tonnes of CO2 equivalent | 295 | 318 |\n| Total Scope 3 Emissions Per Rupee of Turnover | | - | - |",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 41",
+     "date": "2022-23",
+     "score": 0.9329291582107544,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p36:c214",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > Essential Indicators\n\nImportant Metrics:\n- 2023: Details of the energy efficiency initiatives measures implemented during the year are included in 'Disclosure on Conservation of Energy and Technology Absorption' section of the Report of the Board of Directors & Management Discuss and Analysis in ITC Report and Accounts 2023.\n- 3: 3.\n- 2022, 23,, 34.5 million: In FY 2022-23, ITC's Total Water Intake was 34.5 million kilolitres (kl).\n\nClimate Quantities:\n- 34.5 million kilolitres [=3.45e+07 kL]\n\nSource Text:\ninvestments in reducing energy consumption and, accordingly, the performance of the Company's Units covered far exceeds the energy efficiency targets\nfixed under the PAT scheme. The Bhadrachalam Unit is the first pulp and paper mill and the second unit in the country overall, to be rated GreenCo Platinum+ by CII, as part of Green Company rating system. Additionally, Kovai Unit is also rated GreenCo Platinum+ by CII, as part of Green Company rating system.\n\nDetails of the energy efficiency initiatives measures implemented during the year are included in 'Disclosure on Conservation of Energy and Technology Absorption' section of the Report of the Board of Directors & Management Discuss and Analysis in ITC Report and Accounts 2023.\n\n3. Provide Details of the following Disclosures related to Water. In FY 2022-23, ITC's Total Water Intake was 34.5 million kilolitres (kl).",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 36",
+     "date": "2022-23",
+     "score": 0.8354701399803162,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Essential Indicators",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c235",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 39\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nImportant Metrics:\n- 1: Leadership Indicators 1.\n\nSource Text:\nand Control of Pollution) Act, Environment protection act and rules thereunder (Y/N). If not, provide details of all such Non-compliances.\nITC's existing operations/offices comply with applicable environmental regulations of the Country, and operate as per CTO conditions from the Central and State Pollution Control Boards.\n\nLeadership Indicators\n\n1. Provide Break-up of the Total Energy Consumed (in Joules or Multiples) from Renewable and Non-renewable Sources",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 39",
+     "date": "2022-23",
+     "score": 0.03087511658668518,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p42:c250",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 42\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 9001,, 14001,, 18001: practices detailed under International Standards such as ISO 9001, ISO 14001, OHSAS 18001 and ITC's Environment, Health and Safety (EHS) Guidelines.\n- 2.0: ITC's leading Agri value chains are assessed for certification standards such as, Forest Stewardship Council® (FSC)®, Rainforest Alliance, Sustainable Tobacco Programme (STP 2.0), GAP, etc.\n- 1: Additionally, ITC has initiated a third-party desktop assessment of its Critical* Tier 1 suppliers which includes key aspects on Environmental compliance and management practices.\n\nSource Text:\npractices detailed under International Standards such as ISO 9001, ISO 14001, OHSAS 18001 and ITC's Environment, Health and Safety (EHS) Guidelines. Contract manufacturing agreements also include aspects of EHS. Systems are in place for monitoring and reporting on key Third-Party Manufacturers' (TPMs) environmental performance, including energy, water and waste management.\n\nITC's leading Agri value chains are assessed for certification standards such as, Forest Stewardship Council® (FSC)®, Rainforest Alliance, Sustainable\n\nTobacco Programme (STP 2.0), GAP, etc. These standards, among others, also include environmental criteria. Additionally, ITC has initiated a third-party desktop assessment of its Critical* Tier 1 suppliers which includes key aspects on Environmental compliance and management practices.",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 42",
+     "date": "2022-23",
+     "score": 0.020959509536623955,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c234",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 39\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nImportant Metrics:\n- 3: Not applicable 3.\n- 12: 12.\n\nSource Text:\nEnvironmental Impact Assessments of Projects Undertaken by the Entity based on Applicable Laws, in the Current Financial Year. Not applicable\n3. 12.\nIs the Entity Compliant with the Applicable Environmental Law/Regulations/Guidelines in India; such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder (Y/N). If not, provide details of all such Non-compliances.",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 39",
+     "date": "2022-23",
+     "score": 0.018796686083078384,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "reduce carbon footprint",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c225:4e4aa0f705",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-72a94c4a52de",
+    "page": 38,
+    "vagueness_score": 0.8404,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim \"reduce carbon footprint\" provides no number, scope, or date, so it is too unspecific to check.",
+    "Page 38 states a specific target of 50% reduction in Specific GHG Emissions (Scope 1 & 2 per Unit of Production) by 2030 [c224].",
+    "Page 37 reports FY 2022-23 farm and social forestry programmes sequestered nearly six million tonnes of CO2, more than twice the CO2 generated from ITC's operations [c222]."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c224",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 1: 1.\n- 7: 7.\n- 50%, 1, 2, 2030, 2.0: ITC has undertaken a target of 50% reduction in Specific GHG Emissions (% Reduction in Scope 1 & 2 emission per Unit of Production) by 2030 as part of its Sustainability 2.0 ambitions.\n\nClimate Quantities:\n- 50%\n- Scopes: 1, 2\n- Target year: 2030\n\nSource Text:\n1. 7. Does the Entity have any Project related to reducing Green House Gas Emission? If Yes, then provide details. ITC has undertaken a target of 50% reduction in Specific GHG Emissions (% Reduction in Scope 1 & 2 emission per Unit of Production) by 2030 as part of its Sustainability 2.0 ambitions. Accordingly, actions are being undertaken to reduce greenhouse gas emissions by investing in energy efficiency and increasing share of renewable energy. Energy Efficiency: All ITC Units focus on energy efficiency through process improvements and investment in new technologies. Over the years, ITC has implemented measures like installation of Vapour Absorption Machines (VAM), Automation in tube cleaning system of Heating, Ventilation and Air Conditioning (HVAC), and installation of energy efficient equipment such as chillers, AHUs, motors, fans, pumps, and agitators.",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 38",
+     "date": "2022-23",
+     "score": 0.1114685907959938,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p37:c222",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 2022, 23,: During FY 2022-23, the farm and social forestry programmes have together sequestered nearly six million tonnes of CO2, which is more than two times the amount of CO2generated from ITC's operations.\n\nSource Text:\nITC's Paperboards & Specialty Papers Business has large-scale farm forestry programmes promoting sustainable forest management with primary aim of securing pulpwood requirement for Business continuity. ITC also has a large-scale Social Forestry programme, which, in addition to sequestering carbon, also benefits the stakeholders by improving productivity of wasteland, and de-risking poor rural households by diversifying farm portfolios through promotion of tree-based farming. During FY 2022-23, the farm and social forestry programmes have together sequestered nearly six million tonnes of CO2, which is more than two times the amount of CO2generated from ITC's operations.",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 37",
+     "date": "2022-23",
+     "score": 0.03700045123696327,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Renewable Energy: ITC has invested in renewable energy projects, for both renewable electricity and renewable thermal requirements.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c226:f99bd7602a",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-72a94c4a52de",
+    "page": 38,
+    "vagueness_score": 0.5077,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.7,
+   "rationale": [
+    "Page 38 references \"renewable thermal projects\" in connection with ITC raising its renewable energy share to 43%: \"and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\"",
+    "Page 39 defines the renewable electricity component as including \"electricity from own wind or solar power plants, and purchased electricity\": \"@This includes electricity from own wind or solar power plants, and purchased electricity.\"",
+    "Page 39 reports the overall renewable energy share reached 43%, up from 42% the prior year: \"ITC's overall consumption of renewable energy has increased by 13%, taking up the overall share of renewable energy to 43% as compared to 42% in previous year despite significant increase in production footprint.\""
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c227",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 43%: and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n- 2: 2.\n- 8: 8.\n\nGraph or Trend Interpretation From Text:\n- and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n\nClimate Quantities:\n- 43%\n\nSource Text:\nand renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n2. 8.\nProvide details Related to Waste Management by the Entity. Total waste generated is mentioned in rows (A) to (H)",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 38",
+     "date": "2022-23",
+     "score": 0.9440313577651978,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c237",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 39\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nImportant Metrics:\n- 2023: For more details, refer to 'Climate Change' section of ITC Sustainability & Integrated Report 2023.\n- 13%, 43%, 42%: ITC's overall consumption of renewable energy has increased by 13%, taking up the overall share of renewable energy to 43% as compared to 42% in previous year despite significant increase in production footprint.\n\nGraph or Trend Interpretation From Text:\n- ITC's overall consumption of renewable energy has increased by 13%, taking up the overall share of renewable energy to 43% as compared to 42% in previous year despite significant increase in production footprint.\n\nClimate Quantities:\n- 13%\n- 43%\n- 42%\n\nSource Text:\n@This includes electricity from own wind or solar power plants, and purchased electricity. #This includes all fuels used within the premises including for onsite electricity generation. $This includes purchased steam.\n\n** In Terra Joules (TJ) ITC's Energy performance has been assured at the 'Reasonable Level' by an independent third-party assurance provider. For more details, refer to 'Climate Change' section of ITC Sustainability & Integrated Report 2023.\n\nITC's overall consumption of renewable energy has increased by 13%, taking up the overall share of renewable energy to 43% as compared to 42% in previous year despite significant increase in production footprint.\n\nXXXVII",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 39",
+     "date": "2022-23",
+     "score": 0.9225713014602661,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "This initiative has led to significant improvement in renewable thermal energy share of ITC's Foods Business (from 22% to 45%).",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 45.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c226:ad8fbc2077",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-72a94c4a52de",
+    "page": 38,
+    "vagueness_score": 0.0202,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 38 states renewable thermal projects increased ITC's renewable energy share to 43% overall.",
+    "Page 39 states ITC's overall renewable energy share rose from 42% to 43% in FY 2022-23.",
+    "Neither page reports a Foods Business-specific renewable thermal energy share or a change from 22% to 45%."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c227",
+     "text": "and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c237",
+     "text": "ITC's overall consumption of renewable energy has increased by 13%, taking up the overall share of renewable energy to 43% as compared to 42% in previous year despite significant increase in production footprint."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c227",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 43%: and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n- 2: 2.\n- 8: 8.\n\nGraph or Trend Interpretation From Text:\n- and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n\nClimate Quantities:\n- 43%\n\nSource Text:\nand renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n2. 8.\nProvide details Related to Waste Management by the Entity. Total waste generated is mentioned in rows (A) to (H)",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 38",
+     "date": "2022-23",
+     "score": 0.9592930674552917,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c237",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 39\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nImportant Metrics:\n- 2023: For more details, refer to 'Climate Change' section of ITC Sustainability & Integrated Report 2023.\n- 13%, 43%, 42%: ITC's overall consumption of renewable energy has increased by 13%, taking up the overall share of renewable energy to 43% as compared to 42% in previous year despite significant increase in production footprint.\n\nGraph or Trend Interpretation From Text:\n- ITC's overall consumption of renewable energy has increased by 13%, taking up the overall share of renewable energy to 43% as compared to 42% in previous year despite significant increase in production footprint.\n\nClimate Quantities:\n- 13%\n- 43%\n- 42%\n\nSource Text:\n@This includes electricity from own wind or solar power plants, and purchased electricity. #This includes all fuels used within the premises including for onsite electricity generation. $This includes purchased steam.\n\n** In Terra Joules (TJ) ITC's Energy performance has been assured at the 'Reasonable Level' by an independent third-party assurance provider. For more details, refer to 'Climate Change' section of ITC Sustainability & Integrated Report 2023.\n\nITC's overall consumption of renewable energy has increased by 13%, taking up the overall share of renewable energy to 43% as compared to 42% in previous year despite significant increase in production footprint.\n\nXXXVII",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 39",
+     "date": "2022-23",
+     "score": 0.9052338004112244,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "ITC's overall consumption of renewable energy has increased by 13%",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 13.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c237:d4fd51ea96",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-72a94c4a52de",
+    "page": 39,
+    "vagueness_score": 0.0914,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The report table lists \"Total Energy Consumed from Renewable Sources (A+B+C) | FY 2021-22: 10,188\" and \"Total Energy Consumed from Renewable Sources (A+B+C) | FY 2022-23: 11,505\". [report:BRSR_2022-23-72a94c4a52de:p39:c236]",
+    "Rising from 10,188 to 11,505 is a 12.9% increase, i.e. 13% when rounded, matching the claim. [report:BRSR_2022-23-72a94c4a52de:p39:c236]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c236",
+     "text": "Total Energy Consumed from Renewable Sources (A+B+C) | FY 2021-22: 10,188"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c236",
+     "text": "Total Energy Consumed from Renewable Sources (A+B+C) | FY 2022-23: 11,505"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c236",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 39\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nSurrounding Context: In FY 2022-23, the Company continued to recycle over 99% of solid waste from its operations. In addition to this, the Company's Paperboards & Specialty Papers Business recycled nearly 84,000 tonnes of externally sourced post-consumer waste paper, thereby creating a positive environmental footprint. The Company also collected and sustainably managed more than 100% of its post-consumer plastic packaging waste. For more details, refer to 'Towards Circularity' section of ITC Sustainability & Integrated Report 2023 1. 9.\n\nStructured Table Relationships:\n- Total Electricity Consumption (A)@ | FY 2022-23: 977\n- Total Electricity Consumption (A)@ | FY 2021-22: 910\n- Total Fuel Consumption (B)# | FY 2022-23: 10,339\n- Total Fuel Consumption (B)# | FY 2021-22: 9,099\n- Energy Consumption Through other Sources (C)$ | FY 2022-23: 189\n- Energy Consumption Through other Sources (C)$ | FY 2021-22: 179\n- Total Energy Consumed from Renewable Sources (A+B+C) | FY 2022-23: 11,505\n- Total Energy Consumed from Renewable Sources (A+B+C) | FY 2021-22: 10,188\n- Total Electricity Consumption (D)@ | FY 2022-23: 1,085\n- Total Electricity Consumption (D)@ | FY 2021-22: 898\n- Total Fuel Consumption (E)# | FY 2022-23: 14,296\n- Total Fuel Consumption (E)# | FY 2021-22: 13,308\n- Energy Consumption Through other Sources (F)$ | FY 2022-23: 0\n- Energy Consumption Through other Sources (F)$ | FY 2021-22: 0\n- Total Energy Consumed from Non-renewable Sources (D+E+F) | FY 2022-23: 15,381\n- Total Energy Consumed from Non-renewable Sources (D+E+F) | FY 2021-22: 14,206\n\nKey Values:\n- FY 2022-23: 977 (Total Electricity Consumption (A)@)\n- FY 2021-22: 910 (Total Electricity Consumption (A)@)\n- FY 2022-23: 10,339 (Total Fuel Consumption (B)#)\n- FY 2021-22: 9,099 (Total Fuel Consumption (B)#)\n- FY 2022-23: 189 (Energy Consumption Through other Sources (C)$)\n- FY 2021-22: 179 (Energy Consumption Through other Sources (C)$)\n- FY 2022-23: 11,505 (Total Energy Consumed from Renewable Sources (A+B+C))\n- FY 2021-22: 10,188 (Total Energy Consumed from Renewable Sources (A+B+C))\n- FY 2022-23: 1,085 (Total Electricity Consumption (D)@)\n- FY 2021-22: 898 (Total Electricity Consumption (D)@)\n- FY 2022-23: 14,296 (Total Fuel Consumption (E)#)\n- FY 2021-22: 13,308 (Total Fuel Consumption (E)#)\n- FY 2022-23: 0 (Energy Consumption Through other Sources (F)",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 39",
+     "date": "2022-23",
+     "score": 0.7576438188552856,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "taking up the overall share of renewable energy to 43% as compared to 42% in previous year",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 43.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-72a94c4a52de:c237:c476731e3b",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-72a94c4a52de",
+    "page": 39,
+    "vagueness_score": 0.033,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The BRSR text states ITC \"has been able to its increase its renewable energy share to 43%\" (page 38).",
+    "The page 39 table reports FY 2022-23 renewable energy consumed of 11,505 and non-renewable of 15,381.",
+    "The same table reports FY 2021-22 renewable energy consumed of 10,188 and non-renewable of 14,206."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c226",
+     "text": "ITC has been able to its increase its renewable energy share to 43%"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c236",
+     "text": "FY 2022-23: 11,505 (Total Energy Consumed from Renewable Sources (A+B+C))"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c236",
+     "text": "FY 2021-22: 10,188 (Total Energy Consumed from Renewable Sources (A+B+C))"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p38:c226",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 22%, 45%: This initiative has led to significant improvement in renewable thermal energy share of ITC's Foods Business (from 22% to 45%).\n- 14.9 MW, 17.9 MW: Among them was capacity augmentation of offsite solar power plant at Tamil Nadu from 14.9 MW to 17.9 MW.\n- 178 MW: With investments over the years, ITC has increased its renewable energy capacity to 178 MW.\n- 43%: Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n- 2: 2.\n- 8: 8.\n\nGraph or Trend Interpretation From Text:\n- Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n\nClimate Quantities:\n- 22%\n- 45%\n- 43%\n\nSource Text:\nfor productivity and Overall Equipment Effectiveness (OEE), process capability improvement leading to reduction in defects and resource optimisation.\nRenewable Energy: ITC has invested in renewable energy projects, for both renewable electricity and renewable thermal requirements. ITC has commissioned five biomass boilers, primarily at Foods Business, in the current year thereby replacing existing fossil fuel fired boilers. This initiative has led to significant improvement in renewable thermal energy share of ITC's Foods Business (from 22% to 45%). In addition, ITC has also invested in several solar electricity projects. Among them was capacity augmentation of offsite solar power plant at Tamil Nadu from 14.9 MW to 17.9 MW. With investments over the years, ITC has increased its renewable energy capacity to 178 MW. Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to its increase its renewable energy share to 43% despite significant expansion in scale.\n2. 8.",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 38",
+     "date": "2022-23",
+     "score": 0.9392056465148926,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-72a94c4a52de:p39:c236",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-72a94c4a52de\n\nPage: 39\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nSurrounding Context: In FY 2022-23, the Company continued to recycle over 99% of solid waste from its operations. In addition to this, the Company's Paperboards & Specialty Papers Business recycled nearly 84,000 tonnes of externally sourced post-consumer waste paper, thereby creating a positive environmental footprint. The Company also collected and sustainably managed more than 100% of its post-consumer plastic packaging waste. For more details, refer to 'Towards Circularity' section of ITC Sustainability & Integrated Report 2023 1. 9.\n\nStructured Table Relationships:\n- Total Electricity Consumption (A)@ | FY 2022-23: 977\n- Total Electricity Consumption (A)@ | FY 2021-22: 910\n- Total Fuel Consumption (B)# | FY 2022-23: 10,339\n- Total Fuel Consumption (B)# | FY 2021-22: 9,099\n- Energy Consumption Through other Sources (C)$ | FY 2022-23: 189\n- Energy Consumption Through other Sources (C)$ | FY 2021-22: 179\n- Total Energy Consumed from Renewable Sources (A+B+C) | FY 2022-23: 11,505\n- Total Energy Consumed from Renewable Sources (A+B+C) | FY 2021-22: 10,188\n- Total Electricity Consumption (D)@ | FY 2022-23: 1,085\n- Total Electricity Consumption (D)@ | FY 2021-22: 898\n- Total Fuel Consumption (E)# | FY 2022-23: 14,296\n- Total Fuel Consumption (E)# | FY 2021-22: 13,308\n- Energy Consumption Through other Sources (F)$ | FY 2022-23: 0\n- Energy Consumption Through other Sources (F)$ | FY 2021-22: 0\n- Total Energy Consumed from Non-renewable Sources (D+E+F) | FY 2022-23: 15,381\n- Total Energy Consumed from Non-renewable Sources (D+E+F) | FY 2021-22: 14,206\n\nKey Values:\n- FY 2022-23: 977 (Total Electricity Consumption (A)@)\n- FY 2021-22: 910 (Total Electricity Consumption (A)@)\n- FY 2022-23: 10,339 (Total Fuel Consumption (B)#)\n- FY 2021-22: 9,099 (Total Fuel Consumption (B)#)\n- FY 2022-23: 189 (Energy Consumption Through other Sources (C)$)\n- FY 2021-22: 179 (Energy Consumption Through other Sources (C)$)\n- FY 2022-23: 11,505 (Total Energy Consumed from Renewable Sources (A+B+C))\n- FY 2021-22: 10,188 (Total Energy Consumed from Renewable Sources (A+B+C))\n- FY 2022-23: 1,085 (Total Electricity Consumption (D)@)\n- FY 2021-22: 898 (Total Electricity Consumption (D)@)\n- FY 2022-23: 14,296 (Total Fuel Consumption (E)#)\n- FY 2021-22: 13,308 (Total Fuel Consumption (E)#)\n- FY 2022-23: 0 (Energy Consumption Through other Sources (F)",
+     "url_or_citation": "BRSR_2022-23-72a94c4a52de page 39",
+     "date": "2022-23",
+     "score": 0.053602639585733414,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Sustainable Packaging & Material Sciences: This vertical works on reducing the impact of single-use plastics and plastic packaging by focusing on suitable alternatives, improving recyclability of multi-layered plastic packaging, and increasing the use of recycled content, thereby reducing the carbon footprint of packaging.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6b2b5e03ea51:c99:55ca49f484",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6b2b5e03ea51",
+    "page": 22,
+    "vagueness_score": 0.8477,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The BRSR material-issue table for Product and Plastic Packaging lists actions matching the claim: offering sustainable alternatives to single-use plastics, developing viable recycling options for Multi-Layered Plastic (MLP) packaging, and increasing recycled content in plastic packaging [report:BRSR_2023-24-6b2b5e03ea51:p13:c53].",
+    "The company reported collecting and sustainably managing more than 70,000 tonnes of plastic waste in FY 2023-24 and sustaining plastic neutrality for a third consecutive year [report:BRSR_2023-24-6b2b5e03ea51:p25:c117].",
+    "The evidence reports plastic waste tonnage, recycling, disposal, and packaging initiatives, but contains no figure for the carbon footprint of packaging or any reduction in it, so the claimed outcome is not established."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p13:c53",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 13\n\nSection: BRSR Section A — General Disclosures > Business Responsibility\n\nSurrounding Context: | Material Issue Identified | Indicate whether Risk or Opportunity (R/O) | Rationale for Identifying the Risk/ Opportunity | In case of Risk, Approach to Adapt or Mitigate | Financial Implications of the Risk or Opportunity (Indicate Positive or Negative Implications) | | --- | --- | --- | --- | --- | --- | | 2.\n\nOriginal Table:\n| S. No. 2. | Material Issue Identified Product and Plastic Packaging | Indicate whether Risk or Opportunity (R/O) Risk | Rationale for Iden- tifying the Risk/ Opportunity Difficulty in complying with current or future regulation on plastic packaging and/or failure to meet commitments on packaging and the environment. | In case of Risk, Approach to Adapt or Mitigate Risk Mitigation Strategy • Going beyond compliance wherever possible: - Ensuring plastic neutrality ahead of regulatory targets through source segregation programmes, creating replicable, scalable and sustainable models of solid waste management, and developing viable recycling options for Multi-Layered Plastic (MLP) packaging. Additionally undertaking third party assurance of underlying data related to plastic waste generation and collection; - Ensuring a robust compliance management system supported by internal and external process review; • Partnering with upstream players and suppliers for ensuring supply of recycled plastic for meeting regulatory/ market demand for increasing recycled content in plastic packaging; • Harnessing the enterprise strengths of ITC (Life Sciences and Technology Centre, Paperboards & Specialty Paper Division and Packaging and Printing Division) in driving cutting-edge innovation to offer sustainable alternatives to single use plastics. Pursue sustainable packaging initiatives like reduction in plastic packaging intensity and improving recyclability of plastic packaging. | Financial Implications of the Risk or Opportunity (Indicate Positive or Negative Implications) Potential impact •Non-compliance with plastic waste management regulations could lead to imposition of environmental compensation, that may negatively impact Company's reputation. Additionally, stricter government laws around usage of plastics including bans may give rise to multiple challenges such as redesign of product packaging, shelf life- and product distribution related issues; •Disruptions in the supply chain fo",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 13",
+     "date": "2023-24",
+     "score": 0.9285928606987,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Business Responsibility",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p25:c117",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 25\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Principle 3\n\nImportant Metrics:\n- 1: 1.\n- 4: 4.\n- 2023, 24,, 70,000: During FY 2023-24, the Company collected and sustainably managed more than 70,000 tonnes of plastic waste across the Country.\n- 2023, 24, 2022, 23, 31,000, 39,000, 27,500, 32,500, 2: FY 2023-24 FY 2022-23 Re-used Recycled Safely Disposed Re-used Recycled Safely Disposed Plastics (including packaging) - ~ 31,000 tonnes ~39,000 tonnes - ~ 27,500 tonnes ~ 32,500 tonnes E-waste NA NA NA NA NA NA Hazardous waste NA NA NA NA NA NA Other waste NA NA NA NA NA NA NA: Not applicable 2.\n- 5: 5.\n\nSource Text:\n1. 4. Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused, recycled, and safely disposed. During FY 2023-24, the Company collected and sustainably managed more than 70,000 tonnes of plastic waste across the Country. The amount of plastic waste managed exceeded the amount of plastic packaging utilised by ITC during the year, enabling the Company to sustain its plastic neutrality status for the third year in a row. FY 2023-24 FY 2022-23 Re-used Recycled Safely Disposed Re-used Recycled Safely Disposed Plastics (including packaging) - ~ 31,000 tonnes ~39,000 tonnes - ~ 27,500 tonnes ~ 32,500 tonnes E-waste NA NA NA NA NA NA Hazardous waste NA NA NA NA NA NA Other waste NA NA NA NA NA NA NA: Not applicable\n2. 5. Reclaimed products and their packaging materials (as percentage of products sold) for each product category.",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 25",
+     "date": "2023-24",
+     "score": 0.8479433059692383,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Principle 3",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "ITC also has a large-scale Social Forestry programme, which, in addition to sequestering carbon, also benefits the stakeholders by improving productivity of wasteland, and de-risking poor rural households by diversifying farm portfolios through promotion of tree-based farming.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6b2b5e03ea51:c242:db1c7a24b4",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6b2b5e03ea51",
+    "page": 41,
+    "vagueness_score": 0.6255,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report's page 34 describes a Crop Residue Management programme in Kapurthala district of Punjab running since 2018, not a Social Forestry programme. [report:BRSR_2023-24-6b2b5e03ea51:p34:c191]",
+    "Page 22 describes agroforestry tree-clone work for Eucalyptus, Casuarina, Corymbia, and Subabul, with 12.8 million clones distributed to farmers for the paper business. [report:BRSR_2023-24-6b2b5e03ea51:p22:c98]",
+    "No provided evidence excerpt mentions a Social Forestry programme or its claimed carbon sequestration, wasteland productivity, or poor-household de-risking benefits."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p34:c191",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 34\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > Business Responsibility\n\nImportant Metrics:\n- 2,200, 3,000: Approximately 2,200 poor households were benefited covering 3,000 acres, who could save their rabi crop, ensure survival of their animals and also had income generation opportunities in the village itself.\n- 4: 4.\n- 2018,: • In Kapurthala district of Punjab, ITC has been implementing Crop Residue Management programme since 2018, to help farmers not to burn paddy crop residue and to incorporate stubble into soil in order to improve soil health.\n- in 2022, 23, 10, 73, in 2023, 24: Considering this need, a small pilot was taken up in 2022-23 with 10 rural entrepreneurs which was extended to 73 entrepreneurs in 2023-24.\n- 1,900: These entrepreneurs handled 1,900 tons of residue which was sold for fodder and ethanol purposes.\n\nSource Text:\nusing rain guns, liquid fertiliser application through drones, renovation of open wells and water bodies, and fodder support to feed the animals.\nApproximately 2,200 poor households were benefited covering 3,000 acres, who could save their rabi crop, ensure survival of their animals and also had income generation opportunities in the village itself.\n4. • In Kapurthala district of Punjab, ITC has been implementing Crop Residue Management programme since 2018, to help farmers not to burn paddy crop residue and to incorporate stubble into soil in order to improve soil health. However, over a period of time, farmers realised that in addition to adding stubble into soil, there is also a need for options to sell stubble (ex-situ solutions) and generate income. Considering this need, a small pilot was taken up in 2022-23 with 10 rural entrepreneurs which was extended to 73 entrepreneurs in 2023-24. These entrepreneurs handled 1,900 tons of residue which was sold for fodder and ethanol purposes.",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 34",
+     "date": "2023-24",
+     "score": 0.8475311994552612,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p22:c98",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 22\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Principle 2\n\nImportant Metrics:\n- 12.8 million: Last year, 12.8 million new clones with improved productivity were distributed to farmers.\n\nSource Text:\ndeliver superior differentiated value to consumers but also improvements in environmental and social impacts, some of which are summarised below -\nAgroforestry and Crop Sciences: Agroforestry, one of LSTC's key expertise, involves working on productivity improvement of trees by using contemporary research tools for Eucalyptus, Casuarina, Corymbia, and Subabul species. LSTC has released several new clones for all the four species, aimed at improving productivity and catering to the sourcing needs of ITC's paper business. Last year, 12.8 million new clones with improved productivity were distributed to farmers. Crop sciences team is involved in development of crops such as Tobacco, Wheat and Potato that would help in meeting\n\ntargets of climate resilience and farmer profitability with enhanced yield and quality.",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 22",
+     "date": "2023-24",
+     "score": 0.6935723423957825,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Principle 2",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Accordingly, actions are being undertaken to reduce greenhouse gas emissions by investing in energy efficiency and increasing share of renewable energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6b2b5e03ea51:c244:2add5263bd",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6b2b5e03ea51",
+    "page": 41,
+    "vagueness_score": 0.6833,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "In FY 2023-24, investments in energy conservation equipment resulted in energy savings of about 500 TJ, equivalent to over 50,000 tonnes of GHG emissions.",
+    "ITC commissioned two offsite solar power plants of 13.5 MW in Uttar Pradesh and 14.5 MW in Karnataka.",
+    "ITC increased its renewable energy capacity to over 200 MW and its renewable energy share to 50%."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p41:c245",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 2023, 24,, 500, 50,000: In FY 2023-24, the investments in energy conservation equipment have resulted in energy savings of about 500 TJ, which is equivalent to over 50,000 tonnes of GHG emissions.\n- 4.0: In line with ITC's focus on accelerating digitalisation across Businesses, ITC's PSPD is implementing several transformative projects leveraging Industry 4.0 technologies across key business areas, to enhance productivity, reduce carbon footprint, achieve strategic cost efficiencies and superior product performance.\n\nClimate Quantities:\n- 500 TJ [=5e+05 GJ]\n\nSource Text:\nbeing undertaken to reduce greenhouse gas emissions by investing in energy efficiency and increasing share of renewable energy.\n\nEnergy efficiency:\nAll ITC Units focus on energy efficiency through process improvements and investment in new technologies. Over the years, ITC has implemented measures like installation of Vapour Absorption Machines (VAM), Automation in tube cleaning system of Heating, Ventilation and Air Conditioning (HVAC), and installation of energy efficient equipment such as chillers, AHUs, motors, fans, pumps, and agitators. In FY 2023-24, the investments in energy conservation equipment have resulted in energy savings of about 500 TJ, which is equivalent to over 50,000 tonnes of GHG emissions. In line with ITC's focus on accelerating digitalisation across Businesses, ITC's PSPD is implementing several transformative projects leveraging Industry 4.0 technologies across key business areas, to enhance productivity, reduce carbon footprint, achieve strategic cost efficiencies and superior product performance.",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 41",
+     "date": "2023-24",
+     "score": 0.9935194849967957,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p42:c250",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 42\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 13.5 MW, 14.5 MW: Augmentation of Renewable Energy assets with commissioning of two offsite solar power plants, of capacity 13.5 MW in Uttar Pradesh and 14.5 MW in Karnataka.\n- 200 MW: With investments over the years, ITC has increased its renewable energy capacity to over 200 MW.\n- 50%, 2030: Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to increase its renewable energy share to 50%, seven years ahead of its 2030 target.\n\nGraph or Trend Interpretation From Text:\n- Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to increase its renewable energy share to 50%, seven years ahead of its 2030 target.\n\nClimate Quantities:\n- 50%\n\nSource Text:\ndebottlenecking and throughput improvement for productivity and Overall Equipment Effectiveness (OEE), process capability improvement leading to reduction in defects and resource optimisation.\n\nRenewable energy:\n\nITC has invested in renewable energy projects, for both renewable electricity and renewable thermal requirements. ITC has invested in several solar electricity projects during the year. Augmentation of Renewable Energy assets with commissioning of two offsite solar power plants, of capacity 13.5 MW in Uttar Pradesh and 14.5 MW in Karnataka. With investments over the years, ITC has increased its renewable energy capacity to over 200 MW. Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to increase its renewable energy share to 50%, seven years ahead of its 2030 target.",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 42",
+     "date": "2023-24",
+     "score": 0.8817443251609802,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "ITC has undertaken a target of 50% reduction in Specific GHG Emissions (% Reduction in Scope 1 & 2 emission per Unit of Production) by 2030 as part of its Sustainability 2.0 ambitions.",
+    "claim_type": "intensity",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": 50.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-6b2b5e03ea51:c244:2598ce0956",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6b2b5e03ea51",
+    "page": 41,
+    "vagueness_score": 0.003,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The BRSR page 17 disclosure says ITC set short-to-medium Sustainability 2.0 targets including specific greenhouse gas emissions but refers readers to the ITC Sustainability Report 2024 for performance details and does not state a 50% reduction target by 2030. [report:BRSR_2023-24-6b2b5e03ea51:p17:c63]",
+    "The page 41 table reports Scope 1 and Scope 2 emission intensity in physical output of 1.29 tonnes CO2e/tonne of production for FY 2022-23 and 1.10 for FY 2023-24, limited to PSPD, with no baseline year or 2030 target stated. [report:BRSR_2023-24-6b2b5e03ea51:p41:c249]",
+    "The page 42 text about reaching a 50% share seven years ahead of a 2030 target concerns renewable energy share, not Scope 1 and 2 GHG emission intensity. [report:BRSR_2023-24-6b2b5e03ea51:p42:c250]",
+    "The SBTi dashboard snapshot does not list INE154A01025 under its own name or ISIN. [registry:sbti:INE154A01025]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p17:c63",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 17\n\nSection: BRSR Section B — Management and Process Disclosures > Business Responsibility\n\nSurrounding Context: | 5. | In line with its Sustainability 2.0 agenda, ITC has set short to medium targets for key priority areas like climate change, water stewardship, plastic waste and circular economy, sustainable agriculture, biodiversity conservation and sustainable livelihoods. For more information on annual performance against the Sustainability 2.0 targets, refer to 'Sustainability 2.0 Ambitions' section of ITC Sustainability Report 2024. | | --- | --- | | 6. | | | Governance, Leadership and Oversight | | | 7.\n\nOriginal Table:\n| 5. Specific commitments, goals and targets set by the entity with defined timelines, if any. | In line with its Sustainability 2.0 agenda, ITC has set short to medium targets for key priority areas like climate change, water stewardship, plastic waste and circular economy, sustainable agriculture, biodiversity conservation and sustainable livelihoods. In line with the above, ITC's Businesses have targets for Key Performance Indicators (KPIs) like specific energy consumption, specific greenhouse gas emissions, specific water intake and specific waste generation. In order to achieve these targets, all ITC Units have established management systems which entail regular monitoring of environmental KPIs, development of an environmental management plan, and reviewing progress on a regular basis to ensure that Businesses are on track with respect to the agreed roadmap. For more information on annual performance against the Sustainability 2.0 targets, refer to 'Sustainability 2.0 Ambitions' section of ITC Sustainability Report 2024. |\n| --- | --- |\n| 6. Performance of the entity against the specific commitments, goals and targets along with reasons in case the same are not met. | |\n| Governance, Leadership and Oversight | |\n| 7. Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and achievements(listed entity has flexibility regarding the placement of this disclosure) Please refer to the 'Chairman's Message' section in ITC Sustainability Report 2024. | |",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 17",
+     "date": "2023-24",
+     "score": 0.9951475262641907,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Business Responsibility",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p42:c250",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 42\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 13.5 MW, 14.5 MW: Augmentation of Renewable Energy assets with commissioning of two offsite solar power plants, of capacity 13.5 MW in Uttar Pradesh and 14.5 MW in Karnataka.\n- 200 MW: With investments over the years, ITC has increased its renewable energy capacity to over 200 MW.\n- 50%, 2030: Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to increase its renewable energy share to 50%, seven years ahead of its 2030 target.\n\nGraph or Trend Interpretation From Text:\n- Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to increase its renewable energy share to 50%, seven years ahead of its 2030 target.\n\nClimate Quantities:\n- 50%\n\nSource Text:\ndebottlenecking and throughput improvement for productivity and Overall Equipment Effectiveness (OEE), process capability improvement leading to reduction in defects and resource optimisation.\n\nRenewable energy:\n\nITC has invested in renewable energy projects, for both renewable electricity and renewable thermal requirements. ITC has invested in several solar electricity projects during the year. Augmentation of Renewable Energy assets with commissioning of two offsite solar power plants, of capacity 13.5 MW in Uttar Pradesh and 14.5 MW in Karnataka. With investments over the years, ITC has increased its renewable energy capacity to over 200 MW. Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to increase its renewable energy share to 50%, seven years ahead of its 2030 target.",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 42",
+     "date": "2023-24",
+     "score": 0.9786431193351746,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p41:c249",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nSurrounding Context: 1. 5. 35 Units of ITC including 13 hotels have achieved zero effluent discharge. 2. 6.\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / kilo tonnes of CO2 equivalent | FY 2023-24: 1,141\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / kilo tonnes of CO2 equivalent | FY 2022-23: 1,350\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / kilo tonnes of CO2 equivalent | FY 2023-24: 231\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / kilo tonnes of CO2 equivalent | FY 2022-23: 231\n- Total Scope 1 and Scope 2 emissions per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions/Revenue from operations) / tonnes of CO2 equivalent/ Crore INR | FY 2023-24: 20\n- Total Scope 1 and Scope 2 emissions per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions/Revenue from operations) / tonnes of CO2 equivalent/ Crore INR | FY 2022-23: 22\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover ad- justed for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions/Revenue from operations adjusted for PPP) / tonnes of CO2 equivalent/ Million USD | FY 2023-24: 45\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover ad- justed for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions/Revenue from operations adjusted for PPP) / tonnes of CO2 equivalent/ Million USD | FY 2022-23: 51\n- Total Scope 1 and Scope 2 emission intensity in terms of physical output* / tonnes of CO2 equivalent/ tonne of production | FY 2023-24: 1.10\n- Total Scope 1 and Scope 2 emission intensity in terms of physical output* / tonnes of CO2 equivalent/ tonne of production | FY 2022-23: 1.29\n\nKey Values:\n- FY 2023-24: 1,141 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / kilo tonnes of CO2 equivalent)\n- FY 2022-23: 1,350 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / kilo tonnes of CO2 equivalent)\n- FY 2023-24: 231 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 41",
+     "date": "2023-24",
+     "score": 0.9711586236953735,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE154A01025",
+     "source_type": "registry",
+     "company_id": "INE154A01025",
+     "text": "The listed company (ISIN INE154A01025) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-6b2b5e03ea51:c244:2598ce0956",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1_2_intensity_physical",
+    "unit": null,
+    "target_reduction": 0.5,
+    "baseline_year": null,
+    "target_year": 2030,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 1.1,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.14728682170542629,
+    "values": {
+     "2022": 1.29,
+     "2023": 1.1
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2022-23",
+      "page": 41,
+      "doc_id": "BRSR_2023-24-6b2b5e03ea51"
+     },
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2023-24",
+      "page": 41,
+      "doc_id": "BRSR_2023-24-6b2b5e03ea51"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "being undertaken to reduce greenhouse gas emissions by investing in energy efficiency and increasing share of renewable energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6b2b5e03ea51:c245:5174eda9ce",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6b2b5e03ea51",
+    "page": 41,
+    "vagueness_score": 0.6485,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.8,
+   "rationale": [
+    "ITC commissioned two offsite solar power plants of 13.5 MW in Uttar Pradesh and 14.5 MW in Karnataka, increased renewable energy capacity to over 200 MW, and raised its renewable energy share to 50%, seven years ahead of its 2030 target.",
+    "The claim specifies no number, scope, baseline year, or target year, so there is no quantifiable commitment, boundary, or timeframe to verify against the evidence."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p42:c250",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 42\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 13.5 MW, 14.5 MW: Augmentation of Renewable Energy assets with commissioning of two offsite solar power plants, of capacity 13.5 MW in Uttar Pradesh and 14.5 MW in Karnataka.\n- 200 MW: With investments over the years, ITC has increased its renewable energy capacity to over 200 MW.\n- 50%, 2030: Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to increase its renewable energy share to 50%, seven years ahead of its 2030 target.\n\nGraph or Trend Interpretation From Text:\n- Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to increase its renewable energy share to 50%, seven years ahead of its 2030 target.\n\nClimate Quantities:\n- 50%\n\nSource Text:\ndebottlenecking and throughput improvement for productivity and Overall Equipment Effectiveness (OEE), process capability improvement leading to reduction in defects and resource optimisation.\n\nRenewable energy:\n\nITC has invested in renewable energy projects, for both renewable electricity and renewable thermal requirements. ITC has invested in several solar electricity projects during the year. Augmentation of Renewable Energy assets with commissioning of two offsite solar power plants, of capacity 13.5 MW in Uttar Pradesh and 14.5 MW in Karnataka. With investments over the years, ITC has increased its renewable energy capacity to over 200 MW. Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to increase its renewable energy share to 50%, seven years ahead of its 2030 target.",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 42",
+     "date": "2023-24",
+     "score": 0.8529003262519836,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "In line with ITC's focus on accelerating digitalisation across Businesses, ITC's PSPD is implementing several transformative projects leveraging Industry 4.0 technologies across key business areas, to enhance productivity, reduce carbon footprint, achieve strategic cost efficiencies and superior product performance.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6b2b5e03ea51:c245:ebae1ed3da",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6b2b5e03ea51",
+    "page": 41,
+    "vagueness_score": 0.7339,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The only report text connecting PSPD's digitalisation/Industry 4.0 projects to carbon footprint reduction is the claim's own wording on page 41, which cannot be used as evidence for itself.",
+    "The page 41 metrics state that PSPD accounts for more than 75% of ITC's Scope 1 and Scope 2 emissions and that farm and social forestry sequestered over 5.5 million tonnes of CO2 in FY 2023-24, but neither metric mentions digitalisation or Industry 4.0 projects.",
+    "No other report table, registry entry, or third-party evidence in the provided materials corroborates that these projects reduce carbon footprint."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p41:c246",
+     "text": "across key business areas, to enhance productivity, reduce carbon footprint, achieve strategic cost efficiencies and superior product performance."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p41:c242",
+     "text": "of physical output (tonnes of production) is reported only for PSPD which accounts for more than 75% of ITC's total Scope 1 and Scope 2 emissions."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p41:c242",
+     "text": "During FY 2023-24, the Farm and Social Forestry programmes have together sequestered over 5.5 million tonnes of CO2."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p41:c246",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nSource Text:\nacross key business areas, to enhance productivity, reduce carbon footprint, achieve strategic cost efficiencies and superior product performance.\nSome of the major projects undertaken by ITC's PSPD as part of its Digital Transformation Programme include process",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 41",
+     "date": "2023-24",
+     "score": 0.9854902029037476,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p41:c242",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 75%, 1, 2: of physical output (tonnes of production) is reported only for PSPD which accounts for more than 75% of ITC's total Scope 1 and Scope 2 emissions.\n- 2024: For data of other Divisions, refer to 'Climate Change' section of ITC's Sustainability Report 2024.\n- 1, 2: ITC's GHG emissions (Scope 1 and Scope 2) data has been assured at the 'Reasonable Level' by an independent third-party assurance provider.\n- 2023, 24,, 5.5 million: During FY 2023-24, the Farm and Social Forestry programmes have together sequestered over 5.5 million tonnes of CO2.\n- 4: 4.\n- 8: 8.\n\nClimate Quantities:\n- 75%\n- 5.5 million tonnes of CO2 [=5.5e+06 tCO2]\n- Scopes: 1, 2\n\nSource Text:\nof physical output (tonnes of production) is reported only for PSPD which accounts for more than 75% of ITC's total Scope 1 and Scope 2 emissions.\nFor data of other Divisions, refer to 'Climate Change' section of ITC's Sustainability Report 2024. ITC's GHG emissions (Scope 1 and Scope 2) data has been assured at the 'Reasonable Level' by an independent third-party assurance provider. ITC's PSPD has large-scale Farm Forestry programmes promoting sustainable forest management with primary aim of securing pulpwood requirement for Business continuity. ITC also has a large-scale Social Forestry programme, which, in addition to sequestering carbon, also benefits the stakeholders by improving productivity of wasteland, and de-risking poor rural households by diversifying farm portfolios through promotion of tree-based farming. During FY 2023-24, the Farm and Social Forestry programmes have together sequestered over 5.5 million tonnes of CO2.\n4. 8. Does the entity have any project related to reducing Green House Gas emission?",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 41",
+     "date": "2023-24",
+     "score": 0.8756275177001953,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "In FY 2023-24, the investments in energy conservation equipment have resulted in energy savings of about 500 TJ, which is equivalent to over 50,000 tonnes of GHG emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": 2023,
+    "target_year": null,
+    "value": 500.0,
+    "unit": "TJ",
+    "claim_id": "BRSR_2023-24-6b2b5e03ea51:c245:3934963134",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6b2b5e03ea51",
+    "page": 41,
+    "vagueness_score": 0.0464,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The page 41 BRSR table reports FY 2023-24 Total Scope 1 emissions of 1,141 kilo tonnes of CO2 equivalent and Total Scope 2 emissions of 231 kilo tonnes of CO2 equivalent.",
+    "Page 41 also states that during FY 2023-24 the Farm and Social Forestry programmes sequestered over 5.5 million tonnes of CO2.",
+    "The provided evidence does not report investments in energy conservation equipment, energy savings of 500 TJ, or GHG savings of over 50,000 tonnes."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p41:c249",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nSurrounding Context: 1. 5. 35 Units of ITC including 13 hotels have achieved zero effluent discharge. 2. 6.\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / kilo tonnes of CO2 equivalent | FY 2023-24: 1,141\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / kilo tonnes of CO2 equivalent | FY 2022-23: 1,350\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / kilo tonnes of CO2 equivalent | FY 2023-24: 231\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / kilo tonnes of CO2 equivalent | FY 2022-23: 231\n- Total Scope 1 and Scope 2 emissions per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions/Revenue from operations) / tonnes of CO2 equivalent/ Crore INR | FY 2023-24: 20\n- Total Scope 1 and Scope 2 emissions per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions/Revenue from operations) / tonnes of CO2 equivalent/ Crore INR | FY 2022-23: 22\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover ad- justed for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions/Revenue from operations adjusted for PPP) / tonnes of CO2 equivalent/ Million USD | FY 2023-24: 45\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover ad- justed for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions/Revenue from operations adjusted for PPP) / tonnes of CO2 equivalent/ Million USD | FY 2022-23: 51\n- Total Scope 1 and Scope 2 emission intensity in terms of physical output* / tonnes of CO2 equivalent/ tonne of production | FY 2023-24: 1.10\n- Total Scope 1 and Scope 2 emission intensity in terms of physical output* / tonnes of CO2 equivalent/ tonne of production | FY 2022-23: 1.29\n\nKey Values:\n- FY 2023-24: 1,141 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / kilo tonnes of CO2 equivalent)\n- FY 2022-23: 1,350 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / kilo tonnes of CO2 equivalent)\n- FY 2023-24: 231 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 41",
+     "date": "2023-24",
+     "score": 0.9546391367912292,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p41:c242",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 75%, 1, 2: of physical output (tonnes of production) is reported only for PSPD which accounts for more than 75% of ITC's total Scope 1 and Scope 2 emissions.\n- 2024: For data of other Divisions, refer to 'Climate Change' section of ITC's Sustainability Report 2024.\n- 1, 2: ITC's GHG emissions (Scope 1 and Scope 2) data has been assured at the 'Reasonable Level' by an independent third-party assurance provider.\n- 2023, 24,, 5.5 million: During FY 2023-24, the Farm and Social Forestry programmes have together sequestered over 5.5 million tonnes of CO2.\n- 4: 4.\n- 8: 8.\n\nClimate Quantities:\n- 75%\n- 5.5 million tonnes of CO2 [=5.5e+06 tCO2]\n- Scopes: 1, 2\n\nSource Text:\nof physical output (tonnes of production) is reported only for PSPD which accounts for more than 75% of ITC's total Scope 1 and Scope 2 emissions.\nFor data of other Divisions, refer to 'Climate Change' section of ITC's Sustainability Report 2024. ITC's GHG emissions (Scope 1 and Scope 2) data has been assured at the 'Reasonable Level' by an independent third-party assurance provider. ITC's PSPD has large-scale Farm Forestry programmes promoting sustainable forest management with primary aim of securing pulpwood requirement for Business continuity. ITC also has a large-scale Social Forestry programme, which, in addition to sequestering carbon, also benefits the stakeholders by improving productivity of wasteland, and de-risking poor rural households by diversifying farm portfolios through promotion of tree-based farming. During FY 2023-24, the Farm and Social Forestry programmes have together sequestered over 5.5 million tonnes of CO2.\n4. 8. Does the entity have any project related to reducing Green House Gas emission?",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 41",
+     "date": "2023-24",
+     "score": 0.9160192012786865,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "reduce carbon footprint",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6b2b5e03ea51:c246:a615b7f63b",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6b2b5e03ea51",
+    "page": 41,
+    "vagueness_score": 0.8404,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "ITC has undertaken a target of 50% reduction in Specific GHG Emissions (% Reduction in Scope 1 & 2 emission per Unit of Production) by 2030 as part of its Sustainability 2.0 ambitions.",
+    "Actions are being undertaken to reduce greenhouse gas emissions by investing in energy efficiency and increasing share of renewable energy.",
+    "During FY 2023-24, the Farm and Social Forestry programmes have together sequestered over 5.5 million tonnes of CO2."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p41:c244",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 50%, 1, 2, 2030, 2.0: ITC has undertaken a target of 50% reduction in Specific GHG Emissions (% Reduction in Scope 1 & 2 emission per Unit of Production) by 2030 as part of its Sustainability 2.0 ambitions.\n\nClimate Quantities:\n- 50%\n- Scopes: 1, 2\n- Target year: 2030\n\nSource Text:\nYes, then provide details.\nITC has undertaken a target of 50% reduction in Specific GHG Emissions (% Reduction in Scope 1 & 2 emission per Unit of Production) by 2030 as part of its Sustainability 2.0 ambitions. Accordingly, actions are being undertaken to reduce greenhouse gas emissions by investing in energy efficiency and increasing share of renewable energy.\n\nEnergy efficiency:",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 41",
+     "date": "2023-24",
+     "score": 0.17466233670711517,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p41:c242",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nImportant Metrics:\n- 75%, 1, 2: of physical output (tonnes of production) is reported only for PSPD which accounts for more than 75% of ITC's total Scope 1 and Scope 2 emissions.\n- 2024: For data of other Divisions, refer to 'Climate Change' section of ITC's Sustainability Report 2024.\n- 1, 2: ITC's GHG emissions (Scope 1 and Scope 2) data has been assured at the 'Reasonable Level' by an independent third-party assurance provider.\n- 2023, 24,, 5.5 million: During FY 2023-24, the Farm and Social Forestry programmes have together sequestered over 5.5 million tonnes of CO2.\n- 4: 4.\n- 8: 8.\n\nClimate Quantities:\n- 75%\n- 5.5 million tonnes of CO2 [=5.5e+06 tCO2]\n- Scopes: 1, 2\n\nSource Text:\nof physical output (tonnes of production) is reported only for PSPD which accounts for more than 75% of ITC's total Scope 1 and Scope 2 emissions.\nFor data of other Divisions, refer to 'Climate Change' section of ITC's Sustainability Report 2024. ITC's GHG emissions (Scope 1 and Scope 2) data has been assured at the 'Reasonable Level' by an independent third-party assurance provider. ITC's PSPD has large-scale Farm Forestry programmes promoting sustainable forest management with primary aim of securing pulpwood requirement for Business continuity. ITC also has a large-scale Social Forestry programme, which, in addition to sequestering carbon, also benefits the stakeholders by improving productivity of wasteland, and de-risking poor rural households by diversifying farm portfolios through promotion of tree-based farming. During FY 2023-24, the Farm and Social Forestry programmes have together sequestered over 5.5 million tonnes of CO2.\n4. 8. Does the entity have any project related to reducing Green House Gas emission?",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 41",
+     "date": "2023-24",
+     "score": 0.06282740831375122,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "ITC has invested in renewable energy projects, for both renewable electricity and renewable thermal requirements.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-6b2b5e03ea51:c250:8a9da641cd",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-6b2b5e03ea51",
+    "page": 42,
+    "vagueness_score": 0.5025,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "ITC made investments in renewable electricity and renewable thermal projects — “Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to increase its renewable energy share to 50%, seven years ahead of its 2030 target.” [report:BRSR_2023-24-6b2b5e03ea51:p42:c252]",
+    "ITC commissioned two offsite solar power plants of 13.5 MW in Uttar Pradesh and 14.5 MW in Karnataka — “Augmentation of Renewable Energy assets with commissioning of two offsite solar power plants, of capacity 13.5 MW in Uttar Pradesh and 14.5 MW in Karnataka.” [report:BRSR_2023-24-6b2b5e03ea51:p42:c252]",
+    "ITC increased its renewable energy capacity to over 200 MW through investments over the years — “With investments over the years, ITC has increased its renewable energy capacity to over 200 MW.” [report:BRSR_2023-24-6b2b5e03ea51:p42:c252]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-6b2b5e03ea51:p42:c252",
+     "source_type": "report",
+     "company_id": "INE154A01025",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-6b2b5e03ea51\n\nPage: 42\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility\n\nSurrounding Context: Augmentation of Renewable Energy assets with commissioning of two offsite solar power plants, of capacity 13.5 MW in Uttar Pradesh and 14.5 MW in Karnataka. With investments over the years, ITC has increased its renewable energy capacity to over 200 MW. Based on the investments in renewable electricity and renewable thermal projects, ITC has been able to increase its renewable energy share to 50%, seven years ahead of its 2030 target. 9. Provide details related to waste management by the entity, in the following format: Total waste generated is mentioned in rows (A) to (H) | Parameter (in kilo tonnes) | FY 2023-24 | FY 2022-23 | | --- | --- | --- | | Plastic waste (A)* | - | - | | E-waste (B) | 0.09 | 0.11 | | Bio-medical waste (C) | 0.01 | 0.01 | | Construction and demolition waste (D)# | 12 | 6 | | Battery waste (E) | 0.13 | 0.15 | | Radioactive waste (F) | -** | 0.001 | | Other Hazardous waste.\n\nStructured Table Relationships:\n- E-waste (B) | FY 2023-24: 0.09\n- E-waste (B) | FY 2022-23: 0.11\n- Bio-medical waste (C) | FY 2023-24: 0.01\n- Bio-medical waste (C) | FY 2022-23: 0.01\n- Construction and demolition waste (D)# | FY 2023-24: 12\n- Construction and demolition waste (D)# | FY 2022-23: 6\n- Battery waste (E) | FY 2023-24: 0.13\n- Battery waste (E) | FY 2022-23: 0.15\n- Radioactive waste (F) | FY 2022-23: 0.001\n- Other Hazardous waste. Please specify, if any. (G) | FY 2023-24: 22\n- Other Hazardous waste. Please specify, if any. (G) | FY 2022-23: 18\n- Other Non-hazardous waste generated (H). Please specify, if any. (Break-up by composition i.e. by materials relevant to the sector) | FY 2023-24: 696\n- Other Non-hazardous waste generated (H). Please specify, if any. (Break-up by composition i.e. by materials relevant to the sector) | FY 2022-23: 682\n- Total (A+B + C + D + E + F + G + H) | FY 2023-24: 730\n- Total (A+B + C + D + E + F + G + H) | FY 2022-23: 706\n- Waste intensity per rupee of turnover (Total waste generated/Revenue from operations) | FY 2023-24: 10\n- Waste intensity per rupee of turnover (Total waste generated/Revenue from operations) | FY 2022-23: 10\n- Waste intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total waste generated/Revenue from operations adjusted for PPP) | FY 2023-24: 24\n- Waste intensity per rupee of turnover adjusted for Purchasing Power",
+     "url_or_citation": "BRSR_2023-24-6b2b5e03ea51 page 42",
+     "date": "2023-24",
+     "score": 0.9644089937210083,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2488 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Tata Consultancy Services Ltd.",
+  "isin": "INE467B01029",
+  "nse_symbol": "TCS",
+  "sector": "Information Technology"
+ },
+ "risk": {
+  "company_id": "INE467B01029",
+  "n_claims": 35,
+  "mean_vagueness": 0.3902085714285714,
+  "share_contradicted": 0.02857142857142857,
+  "share_unverifiable": 0.5142857142857142,
+  "cross_year_flags": 1,
+  "risk": 0.27087209523809525,
+  "components": {
+   "vagueness": 0.3902085714285714,
+   "contradicted": 0.02857142857142857,
+   "unverifiable": 0.5142857142857142,
+   "cross_year": 0.3333333333333333
+  }
+ },
+ "cross_year_flags": [
+  {
+   "company_id": "INE467B01029",
+   "claim_type": "net_zero",
+   "scope": [
+    "1",
+    "2"
+   ],
+   "from_fy": "2022-23",
+   "to_fy": "2023-24",
+   "claim_ids": [
+    "BRSR_2022-23-2e2282e6fdc2:c181:99bf47dc63",
+    "BRSR_2023-24-4523ab6b222a:c185:318d5c94e2"
+   ],
+   "flag": "target_year_moved",
+   "before": 2022,
+   "after": 2023
+  }
+ ],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "All of this, along with greater use of renewable energy has helped TCS bring down its carbon footprint by 71% versus base year 2016.",
+    "claim_type": "pct_reduction",
+    "scope": null,
+    "baseline_year": 2016,
+    "target_year": null,
+    "value": 71.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c72:d4afc858a1",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 12,
+    "vagueness_score": 0.0233,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The report states \"71% Reduction in Scope 1 and 2 emissions (vs base year 2016) and renewable energy use at 55.2% in FY 2023.\" [report:BRSR_2022-23-2e2282e6fdc2:p8:c41]",
+    "The report says the absolute Scope 1 and Scope 2 emissions reduction target was achieved in FY 2023 \"through a combination of green infrastructure, green IT, energy efficiency and renewable energy.\" [report:BRSR_2022-23-2e2282e6fdc2:p27:c173]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p8:c41",
+     "text": "71% Reduction in Scope 1 and 2 emissions (vs base year 2016) and renewable energy use at 55.2% in FY 2023"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c173",
+     "text": "The first part was achieved in FY 2023 through a combination of green infrastructure, green IT, energy efficiency and renewable energy."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p8:c41",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 8\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > P8 Businesses should support inclusive growth and equitable development\n\nImportant Metrics:\n- 50001, 2018, 8: Management System Standard ISO 50001:2018 8.\n- 27, 2006: 27 TCS is aligned with international laws, principles, and norms, including those contained in the Unive rsal Declaration of Human Rights, ILO Declaration on Fundamental Principles and Rights at Work, United Nations Guiding Principles on Business and Human Rights and are a signatory to the UN Global Compact (UNGC) since 2006.\n- 9: 9.\n- 28, 14001, 2015,, 50001, 2018, 10: 28 ISO 14001:2015, ISO 50001:2018 10.\n- 29, 3, 3, 11: 29 GRI 3-3 11.\n- 30, 70%, 1, 2, 2016, 2030, 12: 30 70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030 12.\n- 31, 71%, 1, 2, 2016, 55.2%, 2023: 31 71% Reduction in Scope 1 and 2 emissions (vs base year 2016) and renewable energy use at 55.2% in FY 2023\n\nClimate Quantities:\n- 70%\n- 71%\n- 55.2%\n- Scopes: 1, 2\n- Baseline year: 2016\n- Target year: 2030\n\nSource Text:\nManagement System Standard ISO 50001:2018\n8. 27 TCS is aligned with international laws, principles, and norms, including those contained in the Unive\nrsal Declaration of Human Rights, ILO Declaration on Fundamental Principles and Rights at Work, United Nations Guiding Principles on Business and Human Rights and are a signatory to the UN Global Compact (UNGC) since 2006.\n9. 28 ISO 14001:2015, ISO 50001:2018\n10. 29 GRI 3-3\n11. 30 70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030\n12. 31 71% Reduction in Scope 1 and 2 emissions (vs base year 2016) and renewable energy use at 55.2% in FY 2023",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 8",
+     "date": "2022-23",
+     "score": 0.9933964014053345,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > P8 Businesses should support inclusive growth and equitable development",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c173",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2022-2381 FY 2021-22\n\nSurrounding Context: | Parameter | Unit | FY 2022-2381 | FY 2021-22 | | --- | --- | --- | --- | | Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Metric tonnes of CO2 | 20,972 | 16,68482 | | - CO2 | tCO2e | 4,780 | 2,813 | | - CH4 | tCO2e | 2.73 | 1.38 | | - N20 | tCO2e | 39.8 | 28.3 | | - HFC | tCO2e | 16,150 | 13,841 | | Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Metric tonnes of CO2 equivalent | 117,265 | 141,045 | | Total Scope 1 and Scope 2 emissions per rupee of Turnover | tCO2e/Million INR | 0.05 | 0.08 | Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? 1. 7. TCS had set a target to reduce its absolute Scope 1 and Scope 2 emissions by 70% by 2025 and become net zero by 2030. The first part was achieved in FY 2023 through a combination of green infrastructure, green IT, energy efficiency and renewable energy.\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2 | FY 2022-2381: 20,972\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2 | FY 2021-22: 16,68482\n- - CO2 / tCO2e | FY 2022-2381: 4,780\n- - CO2 / tCO2e | FY 2021-22: 2,813\n- - CH4 / tCO2e | FY 2022-2381: 2.73\n- - CH4 / tCO2e | FY 2021-22: 1.38\n- - N20 / tCO2e | FY 2022-2381: 39.8\n- - N20 / tCO2e | FY 2021-22: 28.3\n- - HFC / tCO2e | FY 2022-2381: 16,150\n- - HFC / tCO2e | FY 2021-22: 13,841\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2 equivalent | FY 2022-2381: 117,265\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2 equivalent | FY 2021-22: 141,045\n- Total Scope 1 and Scope 2 emissions per rupee of Turnover / tCO2e/Million INR | FY 2022-2381: 0.05\n- Total Scope 1 and Scope 2 emissions per rupee of Turnover / tCO2e/Million INR | FY 2021-22: 0.08\n\nKey Values:\n- FY 2022-2381: 20,972 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2)\n- FY 2021-22: 16,68482 (Tota",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 27",
+     "date": "2022-23",
+     "score": 0.8401563167572021,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2022-2381 FY 2021-22",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c72:d4afc858a1",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1+scope2_emissions",
+    "unit": "tCO2",
+    "target_reduction": 0.71,
+    "baseline_year": 2016,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 138237.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.12357905014296677,
+    "values": {
+     "2021": 157729.0,
+     "2022": 138237.0
+    },
+    "sources": [
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2021-22",
+      "page": 27,
+      "doc_id": "BRSR_2022-23-2e2282e6fdc2"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2021-22",
+      "page": 27,
+      "doc_id": "BRSR_2022-23-2e2282e6fdc2"
+     },
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2022-23",
+      "page": 27,
+      "doc_id": "BRSR_2022-23-2e2282e6fdc2"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2022-23",
+      "page": 27,
+      "doc_id": "BRSR_2022-23-2e2282e6fdc2"
+     }
+    ]
+   },
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The RE consumption as a % of total energy consumption has increased from 37.2% in FY 2022 to 55.2% in FY 2023.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": 2022,
+    "target_year": 2023,
+    "value": 55.2,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c158:b81f83f14e",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 25,
+    "vagueness_score": 0.0187,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Electricity consumption across TCS operations increased by 33.3% y-o-y due to increased resumption of operations (compared to FY 2022) and inclusion of additional offices.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": 2022,
+    "target_year": null,
+    "value": 33.3,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c158:83c10d2bfc",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 25,
+    "vagueness_score": 0.0769,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report states that electricity consumption across TCS operations increased by 33.3% year-on-year compared to FY 2022.",
+    "The report attributes this increase to increased resumption of operations and the inclusion of additional offices.",
+    "The 33.3% figure, the FY 2022 comparison, and the stated reasons match the claim exactly."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p25:c159",
+     "text": "across TCS operations increased by 33.3% y-o-y due to increased resumption of operations (compared to FY 2022) and inclusion of additional offices."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p25:c159",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > Essential Indicators\n\nImportant Metrics:\n- 33.3%, 2022: across TCS operations increased by 33.3% y-o-y due to increased resumption of operations (compared to FY 2022) and inclusion of additional offices.\n\nClimate Quantities:\n- 33.3%\n\nSource Text:\nacross TCS operations increased by 33.3% y-o-y due to increased resumption of operations (compared to FY 2022) and inclusion of additional offices.\nOther sources of energy include natural gas (mainly used for space heating/cooling), district heating and cooling, fuel used in company owned vehicles, cooking gas used in cafeteria and diesel used in diesel generators (mainly used as a back-up source for power shortages).",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 25",
+     "date": "2022-23",
+     "score": 0.9994578957557678,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Essential Indicators",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "reduce its absolute Scope 1 and Scope 2 emissions by 70% by 2025",
+    "claim_type": "pct_reduction",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": 2025,
+    "value": 70.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c174:a1e9b4047d",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 27,
+    "vagueness_score": 0.003,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.95,
+   "rationale": [
+    "The report states \"70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030\" [report:BRSR_2022-23-2e2282e6fdc2:p8:c41].",
+    "The report's climate quantities list baseline year 2016 and target year 2030 for this reduction, not 2025 [report:BRSR_2022-23-2e2282e6fdc2:p8:c41].",
+    "The SBTi registry lists the validated near-term target as a 90% reduction by FY2030 from a FY2016 base year [registry:sbti:INE467B01029]."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p8:c41",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 8\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > P8 Businesses should support inclusive growth and equitable development\n\nImportant Metrics:\n- 50001, 2018, 8: Management System Standard ISO 50001:2018 8.\n- 27, 2006: 27 TCS is aligned with international laws, principles, and norms, including those contained in the Unive rsal Declaration of Human Rights, ILO Declaration on Fundamental Principles and Rights at Work, United Nations Guiding Principles on Business and Human Rights and are a signatory to the UN Global Compact (UNGC) since 2006.\n- 9: 9.\n- 28, 14001, 2015,, 50001, 2018, 10: 28 ISO 14001:2015, ISO 50001:2018 10.\n- 29, 3, 3, 11: 29 GRI 3-3 11.\n- 30, 70%, 1, 2, 2016, 2030, 12: 30 70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030 12.\n- 31, 71%, 1, 2, 2016, 55.2%, 2023: 31 71% Reduction in Scope 1 and 2 emissions (vs base year 2016) and renewable energy use at 55.2% in FY 2023\n\nClimate Quantities:\n- 70%\n- 71%\n- 55.2%\n- Scopes: 1, 2\n- Baseline year: 2016\n- Target year: 2030\n\nSource Text:\nManagement System Standard ISO 50001:2018\n8. 27 TCS is aligned with international laws, principles, and norms, including those contained in the Unive\nrsal Declaration of Human Rights, ILO Declaration on Fundamental Principles and Rights at Work, United Nations Guiding Principles on Business and Human Rights and are a signatory to the UN Global Compact (UNGC) since 2006.\n9. 28 ISO 14001:2015, ISO 50001:2018\n10. 29 GRI 3-3\n11. 30 70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030\n12. 31 71% Reduction in Scope 1 and 2 emissions (vs base year 2016) and renewable energy use at 55.2% in FY 2023",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 8",
+     "date": "2022-23",
+     "score": 0.9804100394248962,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > P8 Businesses should support inclusive growth and equitable development",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "source_type": "registry",
+     "company_id": "INE467B01029",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tata Consultancy Services Limited; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2034; net-zero status: Commitment Removed; status reason: Expired commitment; target language: Near-Term Targets: Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year. Tata Consultancy Services Limited also commits to reduce absolute scope 3 emissions 35% by FY2034 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c174:a1e9b4047d",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1+scope2_emissions",
+    "unit": "tCO2",
+    "target_reduction": 0.7,
+    "baseline_year": null,
+    "target_year": 2025,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 138237.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.12357905014296677,
+    "values": {
+     "2021": 157729.0,
+     "2022": 138237.0
+    },
+    "sources": [
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2021-22",
+      "page": 27,
+      "doc_id": "BRSR_2022-23-2e2282e6fdc2"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2021-22",
+      "page": 27,
+      "doc_id": "BRSR_2022-23-2e2282e6fdc2"
+     },
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2022-23",
+      "page": 27,
+      "doc_id": "BRSR_2022-23-2e2282e6fdc2"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2022-23",
+      "page": 27,
+      "doc_id": "BRSR_2022-23-2e2282e6fdc2"
+     }
+    ]
+   },
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "become net zero by 2030",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c174:bf4a8aed44",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 27,
+    "vagueness_score": 0.3595,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Commitment to Science Based Targets initiative (SBTi)",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c174:ecdcec7a4f",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 27,
+    "vagueness_score": 0.7529,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.8,
+   "rationale": [
+    "The SBTi Target Dashboard lists Tata Consultancy Services Limited (INE467B01029) with near-term status \"Validated Targets\" and near-term classification 1.5°C.",
+    "The registry target language states Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year and scope 3 emissions 35% by FY2034 from a FY2020 base year.",
+    "Validated near-term SBTi targets are direct evidence that the company has committed to the Science Based Targets initiative."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "text": "near-term status: Validated Targets; near-term classification 1.5°C"
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "text": "Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "source_type": "registry",
+     "company_id": "INE467B01029",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tata Consultancy Services Limited; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2034; net-zero status: Commitment Removed; status reason: Expired commitment; target language: Near-Term Targets: Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year. Tata Consultancy Services Limited also commits to reduce absolute scope 3 emissions 35% by FY2034 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "All new campuses owned by TCS are designed according to green building standards for energy and resource efficiency.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c175:c310fd0f09",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 27,
+    "vagueness_score": 0.5844,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states that all new campuses have been designed for higher water efficiencies, 100% treatment and recycling of sewage, and rainwater harvesting. [report:BRSR_2022-23-2e2282e6fdc2:p25:c162]",
+    "Page 26 repeats that all new campuses have been designed for 100% treatment and recycling of sewage, and rainwater harvesting. [report:BRSR_2022-23-2e2282e6fdc2:p26:c168]",
+    "The cited evidence addresses water design only and does not mention green building standards or energy efficiency for new campuses."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p26:c168",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If \n\nImportant Metrics:\n- 4: 4.\n- 100%: All new campuses have been designed for 100% treatment and recycling of sewage, and rainwater harvesting.\n- 5: 5.\n\nClimate Quantities:\n- 100%\n\nSource Text:\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency.\n\nYes. This data has been subject to independent assurance by Ernst & Young Associates LLP (EY).\n\n4. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and implementation79.\n\nYes, TCS has achieved zero liquid discharge across all the campuses. TCS optimizes water consumption through conservation, sewage treatment and reuse, and rainwater harvesting. All new campuses have been designed for 100% treatment and recycling of sewage, and rainwater harvesting.\n\n5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 26",
+     "date": "2022-23",
+     "score": 0.9282057285308838,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If ",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p25:c162",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > Essential Indicators\n\nImportant Metrics:\n- 3: 3.\n- 90%, 7.6%, 2.5%: Provide details of the following disclosures related to water78, in the following format: The sources of freshwater at TCS include third party water (90%), groundwater (7.6%) and rainwater harvested (2.5%).\n- 100%: All new campuses have been designed for higher water efficiencies, 100% treatment and recycling of sewage, and rainwater harvesting.\n\nGraph or Trend Interpretation From Text:\n- All new campuses have been designed for higher water efficiencies, 100% treatment and recycling of sewage, and rainwater harvesting.\n\nClimate Quantities:\n- 90%\n- 7.6%\n- 2.5%\n- 100%\n\nSource Text:\nremedial action taken, if any. Not Applicable to TCS.\n3. 3. Provide details of the following disclosures related to water78, in the following format:\nThe sources of freshwater at TCS include third party water (90%), groundwater (7.6%) and rainwater harvested (2.5%). TCS optimizes water consumption through conservation, sewage treatment and reuse, and rainwater harvesting. All new campuses have been designed for higher water efficiencies, 100% treatment and recycling of sewage, and rainwater harvesting. The detailed break up is given below.",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 25",
+     "date": "2022-23",
+     "score": 0.8975954055786133,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Essential Indicators",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "In June 2022, TCS has responded to SBTi's urgent call for corporate climate action by committing to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1.5,
+    "unit": "°C",
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c175:af07a12f7a",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 27,
+    "vagueness_score": 0.0411,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The FY2022-23 report's SBTi section states TCS targeted a 70% reduction in absolute Scope 1 and Scope 2 emissions by 2025 and net zero by 2030, but it does not mention June 2022 or the Business Ambition for 1.5°C campaign.",
+    "The SBTi registry snapshot lists TCS's net-zero status as Commitment Removed with reason Expired commitment and gives no June 2022 commitment date.",
+    "No provided evidence mentions the Business Ambition for 1.5°C campaign or a TCS commitment made in June 2022."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c174",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)\n\nImportant Metrics:\n- 1: 1.\n- 7: 7.\n- 1, 2, 70%, 2025, 2030: TCS had set a target to reduce its absolute Scope 1 and Scope 2 emissions by 70% by 2025 and become net zero by 2030.\n- 2023: The first part was achieved in FY 2023 through a combination of green infrastructure, green IT, energy efficiency and renewable energy.\n\nClimate Quantities:\n- 70%\n- Scopes: 1, 2\n- Target year: 2025\n\nSource Text:\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes. This data has been subject to independent assurance by Ernst & Young Associates LLP (EY).\n\n1. 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details83.\n\nYes. TCS had set a target to reduce its absolute Scope 1 and Scope 2 emissions by 70% by 2025 and become net zero by 2030. The first part was achieved in FY 2023 through a combination of green infrastructure, green IT, energy efficiency and renewable energy.\n\nCommitment to Science Based Targets initiative (SBTi)",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 27",
+     "date": "2022-23",
+     "score": 0.86590975522995,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "source_type": "registry",
+     "company_id": "INE467B01029",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tata Consultancy Services Limited; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2034; net-zero status: Commitment Removed; status reason: Expired commitment; target language: Near-Term Targets: Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year. Tata Consultancy Services Limited also commits to reduce absolute scope 3 emissions 35% by FY2034 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Currently, 36 TCS offices, with over 23.68 million sq. ft of office area, are certified green buildings by Indian Green Building Council (IGBC).",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 36.0,
+    "unit": "offices",
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c175:9b67505a0e",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 27,
+    "vagueness_score": 0.0226,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.96,
+   "rationale": [
+    "The page 27 report text confirms offices \"are certified green buildings by Indian Green Building Council (IGBC)\" and that these make up over 64.6% of TCS' total real estate portfolio in India.",
+    "The provided text does not state 36 offices or over 23.68 million sq. ft of office area, and no other provided evidence contains those figures."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c176",
+     "text": "are certified green buildings by Indian Green Building Council (IGBC). These make up over 64.6% of TCS' total real estate portfolio in India."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c176",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)\n\nImportant Metrics:\n- 64.6%: These make up over 64.6% of TCS' total real estate portfolio in India.\n\nClimate Quantities:\n- 64.6%\n\nSource Text:\narea, are certified green buildings by Indian Green Building Council (IGBC). These make up over 64.6% of TCS' total real estate portfolio in India.\nDuring the year, several initiatives were aligned to achieve the carbon targets which included those in building and IT infrastructure. Initiatives in building infrastructure included energy efficiencies in HVAC systems, Uninterrupted Power Supply (UPS), LEDs, motors, and chillers.",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 27",
+     "date": "2022-23",
+     "score": 0.9820095896720886,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "They have roof-top solar photovoltaic installations to reduce the carbon footprint.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c175:6e4d1d0ec5",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 27,
+    "vagueness_score": 0.557,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The report states the company's roof top solar photo voltaic installations remained at 10.2 MWp in FY 2023.",
+    "These installations contributed 3.4% of total electricity use in FY 2023.",
+    "Greater use of renewable energy helped TCS bring down its carbon footprint by 71% versus base year 2016."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p28:c181",
+     "text": "The roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3.4% of total electricity use in FY 2023."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p28:c181",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 10.2 MW, 3.4%, 2023: Renewable Energy: The roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3.4% of total electricity use in FY 2023.\n- 1 MW, 12 MW: The company increased its renewable energy procurement through a) switch over to green tariffs for its operations in Hyderabad, Bengaluru, Indore, Bhubaneshwar, Pune, and Thane, b) 1 MWp open access power purchase agreements (PPA) signed at Siruseri (as an extension to the previous 12 MWp PPA).\n- 55.2%: The renewable energy procurement has resulted in an increase in renewable energy use to 55.2% of total energy use.\n- 1, 2, 2023: Carbon Neutrality: The company became carbon neutral across Scope 1 and Scope 2 emissions in North America, UK and Ireland (except Diligenta), Europe, Asia Pacific (excluding Japan), Latin America, and Middle East & Africa in FY 2023.\n- 8: 8.\n\nGraph or Trend Interpretation From Text:\n- The renewable energy procurement has resulted in an increase in renewable energy use to 55.2% of total energy use.\n\nClimate Quantities:\n- 3.4%\n- 55.2%\n- Scopes: 1, 2\n\nSource Text:\nwhich forms the backbone enabling visualization of data acquired from various locations and facilities' energy meters and sensors.\n\nRenewable Energy:\nThe roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3.4% of total electricity use in FY 2023. The company increased its renewable energy procurement through a) switch over to green tariffs for its operations in Hyderabad, Bengaluru, Indore, Bhubaneshwar, Pune, and Thane, b) 1 MWp open access power purchase agreements (PPA) signed at Siruseri (as an extension to the previous 12 MWp PPA). The renewable energy procurement has resulted in an increase in renewable energy use to 55.2% of total energy use.\n\nCarbon Neutrality:\n\nThe company became carbon neutral across Scope 1 and Scope 2 emissions in North America, UK and Ireland (except Diligenta), Europe, Asia Pacific (excluding Japan), Latin America, and Middle East & Africa in FY 2023.\n\n8. Provide details related to waste management by the entity, in the following format85:",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 28",
+     "date": "2022-23",
+     "score": 0.6477432250976562,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p12:c77",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 12\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Essential Indicators\n\nSurrounding Context: 1. PRINCIPLE 2 Businesses should provide goods and services in a manner that is sustainable and safe Essential Indicators 1. 1. Amount in ₹ crore FY 2022-23 FY 2021-22 Details of improvements in environmental and social impacts42 R&D 2,500 (1.1% of Turnover) 2,242 (1.2% of Turnover) TCS' investments in research and innovation have resulted in solutions like Envirozone™, Clever Energy and IP2™. All of this, along with greater use of renewable energy has helped TCS bring down its carbon footprint by 71% versus base year 2016.\n\nStructured Table Relationships:\n- R&D | FY 2022-23: 2,500 (1.1% of Turnover)\n- R&D | FY 2021-22: 2,242 (1.2% of Turnover)\n- R&D | Details of improvements in environmental and social impacts42: TCS' investments in research and innovation have resulted in solutions like Envirozone™, Clever Energy and IP2™. TCS has been using Clever Energy for the last few years to reduce its energy consumption, and is now commercially selling it and the other two solutions to clients to help them achieve their sustainability goals. All of this, along with greater use of renewable energy has helped TCS bring down its carbon footprint by 71% versus base year 2016. 43\n- Capex | FY 2022-23: 3,063 (1.4% of Turnover)\n- Capex | FY 2021-22: 2,964 (1.5% of Turnover)\n\nKey Values:\n- FY 2022-23: 2,500 (1.1% of Turnover) (R&D)\n- FY 2021-22: 2,242 (1.2% of Turnover) (R&D)\n- Details of improvements in environmental and social impacts42: TCS' investments in research and innovation have resulted in solutions like Envirozone™, Clever Energy and IP2™. TCS has been using Clever Energy for the last few years to reduce its energy consumption, and is now commercially selling it and the other two solutions to clients to help them achieve their sustainability goals. All of this, along with greater use of renewable energy has helped TCS bring down its carbon footprint by 71% versus base year 2016. 43 (R&D)\n- FY 2022-23: 3,063 (1.4% of Turnover) (Capex)\n- FY 2021-22: 2,964 (1.5% of Turnover) (Capex)\n\nClimate Quantities:\n- 1.1%\n- 1.2%\n- 71%\n- 1.4%\n- 1.5%\n- Baseline year: 2016\n\nOriginal Table:\n| Amount in ₹ crore | FY 2022-23 | FY 2021-22 | Details of improvements in environmental and social impacts42 |\n| --- | --- | --- | --- |\n| R&D | 2,500 (1.1% of Turnover) | 2,242 (1.2% of Turnover) | TCS'",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 12",
+     "date": "2022-23",
+     "score": 0.14566658437252045,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Essential Indicators",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "During the year, several initiatives were aligned to achieve the carbon targets which included those in building and IT infrastructure.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c176:4b0817784b",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 27,
+    "vagueness_score": 0.6271,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "TCS set a target to reduce absolute Scope 1 and Scope 2 emissions by 70% by 2025 and become net zero by 2030, and stated the first part was achieved in FY 2023 through a combination of green infrastructure, green IT, energy efficiency and renewable energy. [report:BRSR_2022-23-2e2282e6fdc2:p27:c174]",
+    "The report lists building infrastructure initiatives including energy efficiencies in HVAC systems, UPS, LEDs, motors, and chillers. [report:BRSR_2022-23-2e2282e6fdc2:p27:c177]",
+    "It also reports 36 TCS offices covering over 23.68 million sq. ft are certified green buildings, over 64.6% of its India real estate portfolio. [report:BRSR_2022-23-2e2282e6fdc2:p27:c175]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c174",
+     "text": "TCS had set a target to reduce its absolute Scope 1 and Scope 2 emissions by 70% by 2025 and become net zero by 2030. The first part was achieved in FY 2023 through a combination of green infrastructure, green IT, energy efficiency and renewable energy."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c177",
+     "text": "Initiatives in building infrastructure included energy efficiencies in HVAC systems, Uninterrupted Power Supply (UPS), LEDs, motors, and chillers."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c175",
+     "text": "Currently, 36 TCS offices, with over 23.68 million sq. ft of office area, are certified green buildings by Indian Green Building Council (IGBC). These make up over 64.6% of TCS' total real estate portfolio in India."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c175",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)\n\nImportant Metrics:\n- 2022,, 1.5, 1.5: Commitment to Science Based Targets initiative (SBTi) In June 2022, TCS has responded to SBTi's urgent call for corporate climate action by committing to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign.\n- 36, 23.68 million: Currently, 36 TCS offices, with over 23.68 million sq.\n- 64.6%: These make up over 64.6% of TCS' total real estate portfolio in India.\n\nClimate Quantities:\n- 64.6%\n\nSource Text:\na combination of green infrastructure, green IT, energy efficiency and renewable energy.\n\nCommitment to Science Based Targets initiative (SBTi)\nIn June 2022, TCS has responded to SBTi's urgent call for corporate climate action by committing to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign. This is published on SBTi website and can be viewed at Companies taking action - Science Based Targets. TCS is working on the next steps to developing company targets for validation by SBTi.\n\nGreen Infrastructure and IT enabled operational efficiency:\n\nAll new campuses owned by TCS are designed according to green building standards for energy and resource efficiency. They have roof-top solar photovoltaic installations to reduce the carbon footprint. Currently, 36 TCS offices, with over 23.68 million sq. ft of office area, are certified green buildings by Indian Green Building Council (IGBC). These make up over 64.6% of TCS' total real estate portfolio in India.",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 27",
+     "date": "2022-23",
+     "score": 0.47947412729263306,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c177",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)\n\nImportant Metrics:\n- 1: 1.\n- 24X: • HVAC system upgradation included deployment of energy efficient fans for Air handling units (AHUs), Variable Refrigerant Flow (VRF) systems for 24X7 on variable load, oilless centrifugal chillers like magnetic or ceramic bearing chillers and chiller plant manager.\n- 2: 2.\n- 3: 3.\n- 11, 11: • Other energy efficiency initiatives included LED lighting with advanced controls, EFF1/IE3 rated high efficiency motors, 11KV power distribution from sub-station to different buildings, use of 11 kV centrifugal chillers and elevators with energy efficient and gearless motors.\n\nSource Text:\nInitiatives in building infrastructure included energy efficiencies in HVAC systems, Uninterrupted Power Supply (UPS), LEDs, motors, and chillers.\n1. • HVAC system upgradation included deployment of energy efficient fans for Air handling units (AHUs), Variable Refrigerant Flow (VRF) systems for 24X7 on variable load, oilless centrifugal chillers like magnetic or ceramic bearing chillers and chiller plant manager.\n2. • Energy efficient UPS included Insulated Gate Bipolar Transistors (IGBT) based UPS with high efficiency and modular UPS.\n3. • Other energy efficiency initiatives included LED lighting with advanced controls, EFF1/IE3 rated high efficiency motors, 11KV power distribution from sub-station to different buildings, use of 11 kV centrifugal chillers and elevators with energy efficient and gearless motors.",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 27",
+     "date": "2022-23",
+     "score": 0.2826921343803406,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c174",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)\n\nImportant Metrics:\n- 1: 1.\n- 7: 7.\n- 1, 2, 70%, 2025, 2030: TCS had set a target to reduce its absolute Scope 1 and Scope 2 emissions by 70% by 2025 and become net zero by 2030.\n- 2023: The first part was achieved in FY 2023 through a combination of green infrastructure, green IT, energy efficiency and renewable energy.\n\nClimate Quantities:\n- 70%\n- Scopes: 1, 2\n- Target year: 2025\n\nSource Text:\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes. This data has been subject to independent assurance by Ernst & Young Associates LLP (EY).\n\n1. 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details83.\n\nYes. TCS had set a target to reduce its absolute Scope 1 and Scope 2 emissions by 70% by 2025 and become net zero by 2030. The first part was achieved in FY 2023 through a combination of green infrastructure, green IT, energy efficiency and renewable energy.\n\nCommitment to Science Based Targets initiative (SBTi)",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 27",
+     "date": "2022-23",
+     "score": 0.18872885406017303,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Green IT: Initiatives in green IT focused on data center and IT device consolidation and optimization to reduce the carbon footprint.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c180:e0703126da",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 28,
+    "vagueness_score": 0.7405,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.85,
+   "rationale": [
+    "The report says emissions targets were met through a combination of green infrastructure, green IT, energy efficiency and renewable energy.",
+    "The report describes building and IT infrastructure initiatives but only details building measures such as HVAC, UPS, LEDs, motors and chillers.",
+    "No evidence mentions data center consolidation or IT device consolidation as a focus of green IT."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c175",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)\n\nImportant Metrics:\n- 2022,, 1.5, 1.5: Commitment to Science Based Targets initiative (SBTi) In June 2022, TCS has responded to SBTi's urgent call for corporate climate action by committing to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign.\n- 36, 23.68 million: Currently, 36 TCS offices, with over 23.68 million sq.\n- 64.6%: These make up over 64.6% of TCS' total real estate portfolio in India.\n\nClimate Quantities:\n- 64.6%\n\nSource Text:\na combination of green infrastructure, green IT, energy efficiency and renewable energy.\n\nCommitment to Science Based Targets initiative (SBTi)\nIn June 2022, TCS has responded to SBTi's urgent call for corporate climate action by committing to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign. This is published on SBTi website and can be viewed at Companies taking action - Science Based Targets. TCS is working on the next steps to developing company targets for validation by SBTi.\n\nGreen Infrastructure and IT enabled operational efficiency:\n\nAll new campuses owned by TCS are designed according to green building standards for energy and resource efficiency. They have roof-top solar photovoltaic installations to reduce the carbon footprint. Currently, 36 TCS offices, with over 23.68 million sq. ft of office area, are certified green buildings by Indian Green Building Council (IGBC). These make up over 64.6% of TCS' total real estate portfolio in India.",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 27",
+     "date": "2022-23",
+     "score": 0.8217986226081848,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c174",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)\n\nImportant Metrics:\n- 1: 1.\n- 7: 7.\n- 1, 2, 70%, 2025, 2030: TCS had set a target to reduce its absolute Scope 1 and Scope 2 emissions by 70% by 2025 and become net zero by 2030.\n- 2023: The first part was achieved in FY 2023 through a combination of green infrastructure, green IT, energy efficiency and renewable energy.\n\nClimate Quantities:\n- 70%\n- Scopes: 1, 2\n- Target year: 2025\n\nSource Text:\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes. This data has been subject to independent assurance by Ernst & Young Associates LLP (EY).\n\n1. 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details83.\n\nYes. TCS had set a target to reduce its absolute Scope 1 and Scope 2 emissions by 70% by 2025 and become net zero by 2030. The first part was achieved in FY 2023 through a combination of green infrastructure, green IT, energy efficiency and renewable energy.\n\nCommitment to Science Based Targets initiative (SBTi)",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 27",
+     "date": "2022-23",
+     "score": 0.5434573292732239,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c176",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)\n\nImportant Metrics:\n- 64.6%: These make up over 64.6% of TCS' total real estate portfolio in India.\n\nClimate Quantities:\n- 64.6%\n\nSource Text:\narea, are certified green buildings by Indian Green Building Council (IGBC). These make up over 64.6% of TCS' total real estate portfolio in India.\nDuring the year, several initiatives were aligned to achieve the carbon targets which included those in building and IT infrastructure. Initiatives in building infrastructure included energy efficiencies in HVAC systems, Uninterrupted Power Supply (UPS), LEDs, motors, and chillers.",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 27",
+     "date": "2022-23",
+     "score": 0.4143107533454895,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "TCS' IoT-based Real-time Energy Management System (TCS Clever Energy™)84 initiative involves real time monitoring to optimize the operational energy efficiency across all offices.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c180:4785dc6ffe",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 28,
+    "vagueness_score": 0.9337,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.85,
+   "rationale": [
+    "Page 33 lists \"Energy Monitoring and Analytics (Clever Energy + Resource Optimization Center)\" as an initiative with 3.38 Mn kWh energy savings, confirming the initiative exists and relates to energy monitoring.",
+    "No evidence states that Clever Energy uses real-time monitoring.",
+    "Page 27 reports that 36 offices covering 23.68 million sq. ft make up 64.6% of TCS' India real estate portfolio, and no evidence shows Clever Energy covers all offices."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c175",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)\n\nImportant Metrics:\n- 2022,, 1.5, 1.5: Commitment to Science Based Targets initiative (SBTi) In June 2022, TCS has responded to SBTi's urgent call for corporate climate action by committing to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign.\n- 36, 23.68 million: Currently, 36 TCS offices, with over 23.68 million sq.\n- 64.6%: These make up over 64.6% of TCS' total real estate portfolio in India.\n\nClimate Quantities:\n- 64.6%\n\nSource Text:\na combination of green infrastructure, green IT, energy efficiency and renewable energy.\n\nCommitment to Science Based Targets initiative (SBTi)\nIn June 2022, TCS has responded to SBTi's urgent call for corporate climate action by committing to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign. This is published on SBTi website and can be viewed at Companies taking action - Science Based Targets. TCS is working on the next steps to developing company targets for validation by SBTi.\n\nGreen Infrastructure and IT enabled operational efficiency:\n\nAll new campuses owned by TCS are designed according to green building standards for energy and resource efficiency. They have roof-top solar photovoltaic installations to reduce the carbon footprint. Currently, 36 TCS offices, with over 23.68 million sq. ft of office area, are certified green buildings by Indian Green Building Council (IGBC). These make up over 64.6% of TCS' total real estate portfolio in India.",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 27",
+     "date": "2022-23",
+     "score": 0.7455392479896545,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Commitment to Science Based Targets initiative (SBTi)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p33:c211",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai\n\nSurrounding Context: 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities95. No | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along-with summary) | Outcome of the initiative | | --- | --- | --- | --- | | 1 | Chandaka Wildlife sanctuary authority has developed the trench followed by 5 feet wall with fencing along the border of the sanctuary so that the possibility of elephants crossing the trench is eliminated hence, any impact of TCS operations on wildlife is not expected. High mast lights in TCS parking area are switched off after 11 pm. • 100% treatment and recycling of wastewater inside the premises.\n\nStructured Table Relationships:\n- 1 | Details of the initiative (Web-link, if any, may be provided along-with summary): • Energy efficient fans driven AHU's • VRF systems for 24x7 systems on variable load • Oilless Centrifugal Chillers like Magnetic or Ceramic Bearing chillers • Chiller plant manager\n- 1 | Outcome of the initiative: 505,266 kWh energy savings\n- 2 | Outcome of the initiative: 333,448kWh energy savings\n- 3 | Initiative undertaken: Energy Monitoring and Analytics (Clever Energy + Resource Optimization Center)96\n- 3 | Outcome of the initiative: 3.38 Mn kWh energy savings\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): • Energy efficient fans driven AHU's • VRF systems for 24x7 systems on variable load • Oilless Centrifugal Chillers like Magnetic or Ceramic Bearing chillers • Chiller plant manager (1)\n- Outcome of the initiative: 505,266 kWh energy savings (1)\n- Outcome of the initiative: 333,448kWh energy savings (2)\n- Initiative undertaken: Energy Monitoring and Analytics (Clever Energy + Resource Optimization Center)96 (3)\n- Outcome of the initiative: 3.38 Mn kWh energy savings (3)\n\nClimate Quantities:\n- 505,266 kWh [=1,819 GJ]\n- 333,448kWh [=1,200 GJ]\n- 3.38 Mn kWh [=1.217e+04 GJ]\n\nOriginal Table:\n| Sr. No | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along-with summary) | O",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 33",
+     "date": "2022-23",
+     "score": 0.7140329480171204,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The company became carbon neutral across Scope 1 and Scope 2 emissions in North America, UK and Ireland (except Diligenta), Europe, Asia Pacific (excluding Japan), Latin America, and Middle East & Africa in FY 2023.",
+    "claim_type": "net_zero",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": 2022,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c181:99bf47dc63",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 28,
+    "vagueness_score": 0.1345,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.85,
+   "rationale": [
+    "The FY 2022-23 BRSR table reports global Scope 1 emissions of 20,972 tonnes CO2 and global Scope 2 emissions of 117,265 tonnes CO2 equivalent, with no regional breakdown. [report:BRSR_2022-23-2e2282e6fdc2:p27:c173]",
+    "The report states TCS achieved a 71% reduction in Scope 1 and 2 emissions versus base year 2016 and renewable energy use of 55.2% in FY 2023, not carbon neutrality. [report:BRSR_2022-23-2e2282e6fdc2:p8:c41]",
+    "The SBTi registry lists TCS's net-zero commitment as removed due to an expired commitment, with no regional carbon-neutrality statement for FY 2023. [registry:sbti:INE467B01029]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p27:c173",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2022-2381 FY 2021-22\n\nSurrounding Context: | Parameter | Unit | FY 2022-2381 | FY 2021-22 | | --- | --- | --- | --- | | Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Metric tonnes of CO2 | 20,972 | 16,68482 | | - CO2 | tCO2e | 4,780 | 2,813 | | - CH4 | tCO2e | 2.73 | 1.38 | | - N20 | tCO2e | 39.8 | 28.3 | | - HFC | tCO2e | 16,150 | 13,841 | | Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Metric tonnes of CO2 equivalent | 117,265 | 141,045 | | Total Scope 1 and Scope 2 emissions per rupee of Turnover | tCO2e/Million INR | 0.05 | 0.08 | Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? 1. 7. TCS had set a target to reduce its absolute Scope 1 and Scope 2 emissions by 70% by 2025 and become net zero by 2030. The first part was achieved in FY 2023 through a combination of green infrastructure, green IT, energy efficiency and renewable energy.\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2 | FY 2022-2381: 20,972\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2 | FY 2021-22: 16,68482\n- - CO2 / tCO2e | FY 2022-2381: 4,780\n- - CO2 / tCO2e | FY 2021-22: 2,813\n- - CH4 / tCO2e | FY 2022-2381: 2.73\n- - CH4 / tCO2e | FY 2021-22: 1.38\n- - N20 / tCO2e | FY 2022-2381: 39.8\n- - N20 / tCO2e | FY 2021-22: 28.3\n- - HFC / tCO2e | FY 2022-2381: 16,150\n- - HFC / tCO2e | FY 2021-22: 13,841\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2 equivalent | FY 2022-2381: 117,265\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2 equivalent | FY 2021-22: 141,045\n- Total Scope 1 and Scope 2 emissions per rupee of Turnover / tCO2e/Million INR | FY 2022-2381: 0.05\n- Total Scope 1 and Scope 2 emissions per rupee of Turnover / tCO2e/Million INR | FY 2021-22: 0.08\n\nKey Values:\n- FY 2022-2381: 20,972 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2)\n- FY 2021-22: 16,68482 (Tota",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 27",
+     "date": "2022-23",
+     "score": 0.9217181205749512,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2022-2381 FY 2021-22",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p8:c41",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 8\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > P8 Businesses should support inclusive growth and equitable development\n\nImportant Metrics:\n- 50001, 2018, 8: Management System Standard ISO 50001:2018 8.\n- 27, 2006: 27 TCS is aligned with international laws, principles, and norms, including those contained in the Unive rsal Declaration of Human Rights, ILO Declaration on Fundamental Principles and Rights at Work, United Nations Guiding Principles on Business and Human Rights and are a signatory to the UN Global Compact (UNGC) since 2006.\n- 9: 9.\n- 28, 14001, 2015,, 50001, 2018, 10: 28 ISO 14001:2015, ISO 50001:2018 10.\n- 29, 3, 3, 11: 29 GRI 3-3 11.\n- 30, 70%, 1, 2, 2016, 2030, 12: 30 70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030 12.\n- 31, 71%, 1, 2, 2016, 55.2%, 2023: 31 71% Reduction in Scope 1 and 2 emissions (vs base year 2016) and renewable energy use at 55.2% in FY 2023\n\nClimate Quantities:\n- 70%\n- 71%\n- 55.2%\n- Scopes: 1, 2\n- Baseline year: 2016\n- Target year: 2030\n\nSource Text:\nManagement System Standard ISO 50001:2018\n8. 27 TCS is aligned with international laws, principles, and norms, including those contained in the Unive\nrsal Declaration of Human Rights, ILO Declaration on Fundamental Principles and Rights at Work, United Nations Guiding Principles on Business and Human Rights and are a signatory to the UN Global Compact (UNGC) since 2006.\n9. 28 ISO 14001:2015, ISO 50001:2018\n10. 29 GRI 3-3\n11. 30 70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030\n12. 31 71% Reduction in Scope 1 and 2 emissions (vs base year 2016) and renewable energy use at 55.2% in FY 2023",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 8",
+     "date": "2022-23",
+     "score": 0.7635328769683838,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > P8 Businesses should support inclusive growth and equitable development",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "source_type": "registry",
+     "company_id": "INE467B01029",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tata Consultancy Services Limited; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2034; net-zero status: Commitment Removed; status reason: Expired commitment; target language: Near-Term Targets: Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year. Tata Consultancy Services Limited also commits to reduce absolute scope 3 emissions 35% by FY2034 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The renewable energy procurement has resulted in an increase in renewable energy use to 55.2% of total energy use.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 55.2,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-2e2282e6fdc2:c181:08ab73a705",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-2e2282e6fdc2",
+    "page": 28,
+    "vagueness_score": 0.078,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The BRSR report states that RE consumption as a % of total energy consumption increased from 37.2% in FY 2022 to 55.2% in FY 2023.",
+    "The energy table reports total energy consumed from renewable sources of 830,543,637 and non-renewable sources of 674,472,442 for FY 2022-23.",
+    "The reported 55.2% renewable share matches the claim's value and the stated increase."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p25:c158",
+     "text": "The RE consumption as a % of total energy consumption has increased from 37.2% in FY 2022 to 55.2% in FY 2023."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p25:c158",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > Essential Indicators\n\nImportant Metrics:\n- 6, 1: PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators 1.\n- 1: 1.\n- 37.2%, 2022, 55.2%, 2023: The RE consumption as a % of total energy consumption has increased from 37.2% in FY 2022 to 55.2% in FY 2023.\n- 33.3%, 2022: Electricity consumption across TCS operations increased by 33.3% y-o-y due to increased resumption of operations (compared to FY 2022) and inclusion of additional offices.\n\nClimate Quantities:\n- 37.2%\n- 55.2%\n- 33.3%\n\nSource Text:\nPRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators\n1. 1. Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format76: Much of the electricity that TCS uses comes from the grid but over the years, TCS has increased the share of renewable electricity (RE) through onsite rooftop solar generation, procurement from third party producers and purchase of Energy Attribute Certificate (EAC) in certain countries. The RE consumption as a % of total energy consumption has increased from 37.2% in FY 2022 to 55.2% in FY 2023. Electricity consumption across TCS operations increased by 33.3% y-o-y due to increased resumption of operations (compared to FY 2022) and inclusion of additional offices.",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 25",
+     "date": "2022-23",
+     "score": 0.9800770878791809,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Essential Indicators",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-2e2282e6fdc2:p25:c165",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-2e2282e6fdc2\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > Essential Indicators\n\nSurrounding Context: 1. PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators 1. 1. The RE consumption as a % of total energy consumption has increased from 37.2% in FY 2022 to 55.2% in FY 2023. Electricity consumption across TCS operations increased by 33.3% y-o-y due to increased resumption of operations (compared to FY 2022) and inclusion of additional offices.\n\nStructured Table Relationships:\n- Total electricity consumption (A) | FY 2022-23: 830,388,643\n- Total electricity consumption (A) | FY 2021-22: 401,662,127\n- Energy consumption through other sources (C) | FY 2022-23: 154,994\n- Energy consumption through other sources (C) | FY 2021-22: 8,482,654\n- Total energy consumed from renewable sources (A+B+C) | FY 2022-23: 830,543,637\n- Total energy consumed from renewable sources (A+B+C) | FY 2021-22: 410,144,781\n- Total electricity consumption (D) | FY 2022-23: 602,410,331\n- Total electricity consumption (D) | FY 2021-22: 672,917,518\n- Total fuel consumption (E)77 | FY 2022-23: 72,062,111\n- Total fuel consumption (E)77 | FY 2021-22: 41,303,253\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2022-23: 674,472,442\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2021-22: 714,220,770\n- Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees) | FY 2022-23: 0.0007\n- Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees) | FY 2021-22: 0.0006\n\nKey Values:\n- FY 2022-23: 830,388,643 (Total electricity consumption (A))\n- FY 2021-22: 401,662,127 (Total electricity consumption (A))\n- FY 2022-23: 154,994 (Energy consumption through other sources (C))\n- FY 2021-22: 8,482,654 (Energy consumption through other sources (C))\n- FY 2022-23: 830,543,637 (Total energy consumed from renewable sources (A+B+C))\n- FY 2021-22: 410,144,781 (Total energy consumed from renewable sources (A+B+C))\n- FY 2022-23: 602,410,331 (Total electricity consumption (D))\n- FY 2021-22: 672,917,518 (Total electricity consumption (D))\n- FY 2022-23: 72,062,111 (Total fuel consumption (E)77)\n- FY 2021-22: 41,303,253 (Total fuel consumption (E)77)\n- FY 2022-23: 674,472,442 (Total energy consumed from non-renewable sources (D+E+F))\n- FY 2021-22: 714,220,770 (Total energy consumed from non-renewable sources (D+E+F))\n- ",
+     "url_or_citation": "BRSR_2022-23-2e2282e6fdc2 page 25",
+     "date": "2022-23",
+     "score": 0.9703502655029297,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Essential Indicators",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "In certain countries, Energy Attribute Certificates (EAC) have been procured to meet out carbon neutrality objectives in those geographies.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c151:ab0c3a8bcb",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 24,
+    "vagueness_score": 0.5414,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.97,
+   "rationale": [
+    "The company became carbon neutral across Scope 1 and Scope 2 emissions in North America, UK and Ireland, Europe, Asia Pacific (including Japan), Latin America, and Middle East & Africa in FY 2023-24. [report:BRSR_2023-24-4523ab6b222a:p29:c185]",
+    "The report contains no mention of Energy Attribute Certificates (EAC) or their procurement."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p29:c185",
+     "text": "The company became carbon neutral across Scope 1 and Scope 2 emissions in North America, UK and Ireland, Europe, Asia Pacific (including Japan), Latin America, and Middle East & Africa in FY 2023-24."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p29:c185",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Carbon Neutrality:\n\nImportant Metrics:\n- 1, 2, 2023, 24: Carbon Neutrality: The company became carbon neutral across Scope 1 and Scope 2 emissions in North America, UK and Ireland, Europe, Asia Pacific (including Japan), Latin America, and Middle East & Africa in FY 2023-24.\n- 9: 9.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nCarbon Neutrality:\n\nThe company became carbon neutral across Scope 1 and Scope 2 emissions in North America, UK and Ireland, Europe, Asia Pacific (including Japan), Latin America, and Middle East & Africa in FY 2023-24.\n\n9. Provide details related to waste management by the entity, in the following format77:",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 29",
+     "date": "2023-24",
+     "score": 0.01939850114285946,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Carbon Neutrality:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The RE consumption as a percentage of total energy consumption has increased from 55.2% in FY 2022-23 to 74% in FY 2023-24.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": 2022,
+    "target_year": null,
+    "value": 74.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c151:bb44803a2d",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 24,
+    "vagueness_score": 0.0608,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.98,
+   "rationale": [
+    "The report states that renewable energy procurement resulted in an increase in renewable energy use to 74 percent of total energy use.",
+    "The energy table shows renewable sources supplied 83,05,43,637 MJ out of 1,50,50,16,079 MJ total in FY 2022-23, which is 55.2%.",
+    "The same table shows renewable sources supplied 1,26,62,88,297 MJ out of 1,70,91,82,976 MJ total in FY 2023-24, which is 74%."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c184",
+     "text": "The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c184",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 10.2 MW, 3, 2023, 24: perforated tiles, partitioning to reduce cooling area, cold aisle containment, blanking panel, active tiles and soft partitioning Renewable Energy: The roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3 percent of total electricity use in FY 2023-24.\n- 260, 2024, 25: A rooftop solar PV of 260 KWp has been planned for implementation in early FY 2024-25.\n- 6.5 million: Ambattur and Chennai One, Magnum, which cumulatively added about 6.5 million green units to the renewable energy portfolio).\n- 74: The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.\n\nGraph or Trend Interpretation From Text:\n- The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.\n\nSource Text:\nperforated tiles, partitioning to reduce cooling area, cold aisle containment, blanking panel, active tiles and soft partitioning\n\nRenewable Energy:\nThe roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3 percent of total electricity use in FY 2023-24. A rooftop solar PV of 260 KWp has been planned for implementation in early FY 2024-25. The Company increased its renewable energy procurement through a) switch over to green tariffs for its operations in Ahmedabad, Kolkata, Chennai, Kochi and Trivandrum branches, b) Green energy units procurement through Power Purchase Agreements (PPA) at two locations in Chennai viz. Ambattur and Chennai One, Magnum, which cumulatively added about 6.5 million green units to the renewable energy portfolio). The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.9786971211433411,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p25:c156",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > From renewable sources\n\nSurrounding Context: Details of total energy consumption [(in Mega Joules (MJ)] and energy intensity are provided below: | Parameter From renewable sources | FY 2023-24 | FY 2022-23# | | --- | --- | --- | | Total electricity consumption (A) | 1,26,61,08,110 | 83,03,88,643 | | Total fuel consumption (B) | NIL | NIL | | Energy consumption through other sources (C) | 1,80,187 | 1,54,994 | | Total energy consumed from renewable sources (A+B+C) | 1,26,62,88,297 | 83,05,43,637 | | From non-renewable sources | | | | Total electricity consumption (D) | 37,58,00,721 | 60,24,10,331 | | Total fuel consumption (E)72 | 6,70,93,957 | 7,20,62,111 | | Energy consumption through other sources (F) | NIL | NIL | | Total energy consumed from non-renewable sources (D+E+F) | 44,28,94,678 | 67,44,72,442 | | Total energy consumed (A+B+C+D+E+F) | 1,70,91,82,976 | 1,50,50,16,079 | | Energy intensity per rupee of turnover (Total energy consumed (MJ) / Revenue from operations) | 0.000710 | 0.000668 | | Energy intensity per rupee turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed (MJ) / Revenue from operations adjusted for PPP)* | 0.016234 | 0.015273 | | Energy intensity in terms of physical output [(MJ)/ F\n\nStructured Table Relationships:\n- Total electricity consumption (A) | FY 2023-24: 1,26,61,08,110\n- Total electricity consumption (A) | FY 2022-23#: 83,03,88,643\n- Energy consumption through other sources (C) | FY 2023-24: 1,80,187\n- Energy consumption through other sources (C) | FY 2022-23#: 1,54,994\n- Total energy consumed from renewable sources (A+B+C) | FY 2023-24: 1,26,62,88,297\n- Total energy consumed from renewable sources (A+B+C) | FY 2022-23#: 83,05,43,637\n- Total electricity consumption (D) | FY 2023-24: 37,58,00,721\n- Total electricity consumption (D) | FY 2022-23#: 60,24,10,331\n- Total fuel consumption (E)72 | FY 2023-24: 6,70,93,957\n- Total fuel consumption (E)72 | FY 2022-23#: 7,20,62,111\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2023-24: 44,28,94,678\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2022-23#: 67,44,72,442\n- Total energy consumed (A+B+C+D+E+F) | FY 2023-24: 1,70,91,82,976\n- Total energy consumed (A+B+C+D+E+F) | FY 2022-23#: 1,50,50,16,079\n- Energy intensity per rupee of turnover (Total energy consumed (MJ) / Revenue from operations) | FY 2023-24: 0.0",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 25",
+     "date": "2023-24",
+     "score": 0.9432125687599182,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > From renewable sources",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Over the years, TCS has increased the share of Renewable Electricity (RE) through \"green-tariff\" schemes offered by the state electricity providers, onsite rooftop solar generation and procurement from third party producers in India.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c151:4c0a0e996a",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 24,
+    "vagueness_score": 0.5101,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states TCS increased renewable energy procurement by switching to green tariffs for operations in Ahmedabad, Kolkata, Chennai, Kochi and Trivandrum branches.",
+    "The report states rooftop solar PV installations remained at 10.2 MWp contributing 3 percent of total electricity use in FY 2023-24.",
+    "The report states green energy was procured through Power Purchase Agreements at Ambattur and Chennai One, Magnum in Chennai, adding about 6.5 million green units to the renewable energy portfolio.",
+    "The report states renewable energy procurement resulted in an increase in renewable energy use to 74 percent of total energy use."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c184",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 10.2 MW, 3, 2023, 24: perforated tiles, partitioning to reduce cooling area, cold aisle containment, blanking panel, active tiles and soft partitioning Renewable Energy: The roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3 percent of total electricity use in FY 2023-24.\n- 260, 2024, 25: A rooftop solar PV of 260 KWp has been planned for implementation in early FY 2024-25.\n- 6.5 million: Ambattur and Chennai One, Magnum, which cumulatively added about 6.5 million green units to the renewable energy portfolio).\n- 74: The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.\n\nGraph or Trend Interpretation From Text:\n- The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.\n\nSource Text:\nperforated tiles, partitioning to reduce cooling area, cold aisle containment, blanking panel, active tiles and soft partitioning\n\nRenewable Energy:\nThe roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3 percent of total electricity use in FY 2023-24. A rooftop solar PV of 260 KWp has been planned for implementation in early FY 2024-25. The Company increased its renewable energy procurement through a) switch over to green tariffs for its operations in Ahmedabad, Kolkata, Chennai, Kochi and Trivandrum branches, b) Green energy units procurement through Power Purchase Agreements (PPA) at two locations in Chennai viz. Ambattur and Chennai One, Magnum, which cumulatively added about 6.5 million green units to the renewable energy portfolio). The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.9161711931228638,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "TCS has taken up the target to reduce its absolute Scope 1 and Scope 2 carbon footprint by 70% by 2025",
+    "claim_type": "pct_reduction",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": 2025,
+    "value": 70.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c173:6e8291ac48",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 27,
+    "vagueness_score": 0.0028,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Contradicted",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.97,
+   "rationale": [
+    "The report lists \"70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030,\" tying the 70% figure to a 2016 baseline and a 2030/net-zero timeframe rather than 2025.",
+    "The SBTi registry target language states TCS \"commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year.\"",
+    "No evidence states a 70% absolute Scope 1 and 2 reduction target with a 2025 target year."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p6:c32",
+     "text": "70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030"
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "text": "Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p6:c32",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 6\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > Business Responsibility & Sustainability Report 131\n\nImportant Metrics:\n- 45001, 2018, 13485: ISO 45001:2018; as well as industry domain specific standards such as AS9100 (Aerospace), TL9000 (Telecom) and ISO 13485 (Medical Devices).\n- 12: 12.\n- 25, 45001, 2018, 13: 25 ISO 45001:2018 13.\n- 26, 2006: 26 TCS is aligned with international laws, principles, and norms, including those contained in the Universal Declaration of Human Rights, ILO Declaration on Fundamental Principles and Rights at Work, United Nations Guiding Principles on Business and Human Rights and are a signatory to the UN Global Compact (UNGC) since 2006.\n- 14: 14.\n- 27, 14001, 2015, 129, 84.9%, 50001, 2018, 22, 15: 27 ISO 14001:2015 at 129 locations representing 84.9% of TCS office footprint, ISO 50001:2018 at 22 campuses and large offices in India 15.\n- 28, 3, 3, 16: 28 GRI 3-3 16.\n- 29, 8, 3, 17: 29 TCS's OHS targets and performance are detailed in Section 8 (a) of Principle 3 17.\n- 30, 70%, 1, 2, 2016, 2030, 18: 30 70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030 18.\n- 31, 80%, 2016, 1, 2, 74%, 2023, 24: 31 80% Reduction from FY 2016 for scope 1 and 2 emissions and Renewable energy use at 74% in FY 2023-24\n\nClimate Quantities:\n- 84.9%\n- 70%\n- 80%\n- 74%\n- Scopes: 1, 2\n- Baseline year: 2016\n- Target year: 2030\n\nSource Text:\nISO 45001:2018; as well as industry domain specific standards such as AS9100 (Aerospace), TL9000 (Telecom) and ISO 13485 (Medical Devices).\n12.\n25 ISO 45001:2018\n13. 26 TCS is aligned with international laws, principles, and norms, including those contained in the Universal Declaration of Human Rights, ILO Declaration on Fundamental Principles and Rights at Work, United Nations Guiding Principles on Business and Human Rights and are a signatory to the UN Global Compact (UNGC) since 2006.\n14. 27 ISO 14001:2015 at 129 locations representing 84.9% of TCS office footprint, ISO 50001:2018 at 22 campuses and large offices in India\n15. 28 GRI 3-3\n16. 29 TCS's OHS targets and performance are detailed in Section 8 (a) of Principle 3\n17. 30 70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030\n18. 31 80% Reduction from FY 2016 for scope 1 and 2 emissions and Renewable energy use at 74% in FY 2023-24",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 6",
+     "date": "2023-24",
+     "score": 0.9931387305259705,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > Business Responsibility & Sustainability Report 131",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "source_type": "registry",
+     "company_id": "INE467B01029",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tata Consultancy Services Limited; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2034; net-zero status: Commitment Removed; status reason: Expired commitment; target language: Near-Term Targets: Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year. Tata Consultancy Services Limited also commits to reduce absolute scope 3 emissions 35% by FY2034 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c173:6e8291ac48",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1+scope2_emissions",
+    "unit": "tCO2e",
+    "target_reduction": 0.7,
+    "baseline_year": null,
+    "target_year": 2025,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 95671.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.3079204554496987,
+    "values": {
+     "2022": 138237.0,
+     "2023": 95671.0
+    },
+    "sources": [
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2022-23",
+      "page": 27,
+      "doc_id": "BRSR_2023-24-4523ab6b222a"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2022-23",
+      "page": 27,
+      "doc_id": "BRSR_2023-24-4523ab6b222a"
+     },
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2023-24",
+      "page": 27,
+      "doc_id": "BRSR_2023-24-4523ab6b222a"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2023-24",
+      "page": 27,
+      "doc_id": "BRSR_2023-24-4523ab6b222a"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "become net zero by 2030",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c173:2bc2df5fcb",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 27,
+    "vagueness_score": 0.3595,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.92,
+   "rationale": [
+    "The report lists \"70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030\" as a TCS target.",
+    "The SBTi registry records Tata Consultancy Services Limited's net-zero status as \"Commitment Removed\" with the reason \"Expired commitment\".",
+    "An expired and removed net-zero commitment conflicts with an operative net zero by 2030 target."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p6:c32",
+     "text": "70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030"
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "text": "net-zero status: Commitment Removed; status reason: Expired commitment"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p6:c32",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 6\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > Business Responsibility & Sustainability Report 131\n\nImportant Metrics:\n- 45001, 2018, 13485: ISO 45001:2018; as well as industry domain specific standards such as AS9100 (Aerospace), TL9000 (Telecom) and ISO 13485 (Medical Devices).\n- 12: 12.\n- 25, 45001, 2018, 13: 25 ISO 45001:2018 13.\n- 26, 2006: 26 TCS is aligned with international laws, principles, and norms, including those contained in the Universal Declaration of Human Rights, ILO Declaration on Fundamental Principles and Rights at Work, United Nations Guiding Principles on Business and Human Rights and are a signatory to the UN Global Compact (UNGC) since 2006.\n- 14: 14.\n- 27, 14001, 2015, 129, 84.9%, 50001, 2018, 22, 15: 27 ISO 14001:2015 at 129 locations representing 84.9% of TCS office footprint, ISO 50001:2018 at 22 campuses and large offices in India 15.\n- 28, 3, 3, 16: 28 GRI 3-3 16.\n- 29, 8, 3, 17: 29 TCS's OHS targets and performance are detailed in Section 8 (a) of Principle 3 17.\n- 30, 70%, 1, 2, 2016, 2030, 18: 30 70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030 18.\n- 31, 80%, 2016, 1, 2, 74%, 2023, 24: 31 80% Reduction from FY 2016 for scope 1 and 2 emissions and Renewable energy use at 74% in FY 2023-24\n\nClimate Quantities:\n- 84.9%\n- 70%\n- 80%\n- 74%\n- Scopes: 1, 2\n- Baseline year: 2016\n- Target year: 2030\n\nSource Text:\nISO 45001:2018; as well as industry domain specific standards such as AS9100 (Aerospace), TL9000 (Telecom) and ISO 13485 (Medical Devices).\n12.\n25 ISO 45001:2018\n13. 26 TCS is aligned with international laws, principles, and norms, including those contained in the Universal Declaration of Human Rights, ILO Declaration on Fundamental Principles and Rights at Work, United Nations Guiding Principles on Business and Human Rights and are a signatory to the UN Global Compact (UNGC) since 2006.\n14. 27 ISO 14001:2015 at 129 locations representing 84.9% of TCS office footprint, ISO 50001:2018 at 22 campuses and large offices in India\n15. 28 GRI 3-3\n16. 29 TCS's OHS targets and performance are detailed in Section 8 (a) of Principle 3\n17. 30 70% Reduction in absolute Scope 1 + Scope 2 emissions (vs base year 2016), Net zero by 2030\n18. 31 80% Reduction from FY 2016 for scope 1 and 2 emissions and Renewable energy use at 74% in FY 2023-24",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 6",
+     "date": "2023-24",
+     "score": 0.7985641360282898,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > Business Responsibility & Sustainability Report 131",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "source_type": "registry",
+     "company_id": "INE467B01029",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tata Consultancy Services Limited; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2034; net-zero status: Commitment Removed; status reason: Expired commitment; target language: Near-Term Targets: Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year. Tata Consultancy Services Limited also commits to reduce absolute scope 3 emissions 35% by FY2034 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Commitment to Science Based Targets initiative (SBTi)",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c173:1492e36f37",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 27,
+    "vagueness_score": 0.7529,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The SBTi dashboard lists Tata Consultancy Services Limited (INE467B01029) with near-term status Validated Targets and a 1.5°C classification for target year FY2034.",
+    "The validated near-term target language commits the company to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year and scope 3 emissions 35% by FY2034 from FY2020.",
+    "Although the net-zero commitment was removed as expired, the validated near-term SBTi targets confirm an active SBTi commitment."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "text": "near-term status: Validated Targets; near-term classification 1.5°C, target year FY2034"
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "text": "target language: Near-Term Targets: Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year. Tata Consultancy Services Limited also commits to reduce absolute scope 3 emissions 35% by FY2034 from a FY2020 base year."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "source_type": "registry",
+     "company_id": "INE467B01029",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tata Consultancy Services Limited; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2034; net-zero status: Commitment Removed; status reason: Expired commitment; target language: Near-Term Targets: Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year. Tata Consultancy Services Limited also commits to reduce absolute scope 3 emissions 35% by FY2034 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "To achieve these targets, the green-house gas management approach has four key levers – green infrastructure, green IT, IT-enabled operational efficiencies, and renewable energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c173:a15fd565e0",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 27,
+    "vagueness_score": 0.7641,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.98,
+   "rationale": [
+    "Page 27 of the BRSR report lists the four levers as \"– green infrastructure, green IT, IT-enabled operational efficiencies, and renewable energy.\" [report:BRSR_2023-24-4523ab6b222a:p27:c174]",
+    "This list appears in the page-27 section covering greenhouse gas emissions (Scope 1 and Scope 2) and intensity. [report:BRSR_2023-24-4523ab6b222a:p27:c174]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p27:c174",
+     "text": "– green infrastructure, green IT, IT-enabled operational efficiencies, and renewable energy."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p27:c174",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7\n\nImportant Metrics:\n- 2022,, 1.5, 1.5: Commitment to Science Based Targets initiative (SBTi) In June 2022, TCS has responded to SBTi's urgent call for corporate climate action by committing to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign.\n\nSource Text:\n– green infrastructure, green IT, IT-enabled operational efficiencies, and renewable energy.\n\nCommitment to Science Based Targets initiative (SBTi)\nIn June 2022, TCS has responded to SBTi's urgent call for corporate climate action by committing to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign. This is published on SBTi website and can be viewed at Companies taking action - https://sciencebasedtargets.org/companies-taking-action. TCS is working on the next steps to developing company targets for validation by SBTi.\n\nGreen Infrastructure and IT enabled operational efficiency:",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 27",
+     "date": "2023-24",
+     "score": 0.978357195854187,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "committing to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c174:daa4748c75",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 27,
+    "vagueness_score": 0.7111,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.8,
+   "rationale": [
+    "The SBTi registry lists TCS's net-zero status as \"Commitment Removed\" with status reason \"Expired commitment,\" directly undercutting a net-zero commitment.",
+    "The registry's only validated target is a near-term 1.5°C scope 1+2 target (90% by FY2030 from FY2016), not a net-zero commitment.",
+    "In the FY2023-24 report, TCS said it was \"working on the next steps to developing company targets for validation by SBTi,\" showing the SBTi alignment was pending, not committed through the named campaign.",
+    "No evidence mentions the \"Business Ambition for 1.5°C campaign.\""
+   ],
+   "quotes": [
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "text": "net-zero status: Commitment Removed; status reason: Expired commitment"
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "text": "Near-Term Targets: Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p27:c175",
+     "text": "TCS is working on the next steps to developing company targets for validation by SBTi."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p27:c175",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7\n\nImportant Metrics:\n- 36.6 Mn, 38.23 million: The total Built Up Area occupied by TCS has increased YoY from 36.6 Mn to 38.23 million sq.ft.\n- 2023, 24: in FY 2023-24.\n- 2023, 24,, 2: In FY 2023-24, TCS got Platinum IGBC certification for 2 additional existing buildings namely Sholinganallur, Chennai and Deccan Park, Hyderabad.\n- 64.6%, 2022, 23, 67.3%: The % green certified area over built up area was 64.6% in FY 2022-23 and has increased to 67.3% this year.\n- 39, 25.74 million: This accounts for 39 TCS offices and campuses with over 25.74 million sq.ft of area under certified green building by Indian Green Building Council.\n\nClimate Quantities:\n- 64.6%\n- 67.3%\n\nSource Text:\nTCS is working on the next steps to developing company targets for validation by SBTi.\n\nGreen Infrastructure and IT enabled operational efficiency:\nAll new campuses owned by TCS are designed according to green building standards for energy and resource efficiency. They have roof-top solar photovoltaic installations to reduce the carbon footprint. The total Built Up Area occupied by TCS has increased YoY from 36.6 Mn to 38.23 million sq.ft. in FY 2023-24. With the increasing footprint, TCS is committed to expand consciously its green footprint, to align with its sustainability goals. In FY 2023-24, TCS got Platinum IGBC certification for 2 additional existing buildings namely Sholinganallur, Chennai and Deccan Park, Hyderabad. The % green certified area over built up area was 64.6% in FY 2022-23 and has increased to 67.3% this year. This accounts for 39 TCS offices and campuses with over 25.74 million sq.ft of area under certified green building by Indian Green Building Council.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 27",
+     "date": "2023-24",
+     "score": 0.006713331677019596,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "source_type": "registry",
+     "company_id": "INE467B01029",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tata Consultancy Services Limited; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2034; net-zero status: Commitment Removed; status reason: Expired commitment; target language: Near-Term Targets: Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year. Tata Consultancy Services Limited also commits to reduce absolute scope 3 emissions 35% by FY2034 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "4 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "All new campuses owned by TCS are designed according to green building standards for energy and resource efficiency.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c175:ed412b1563",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 27,
+    "vagueness_score": 0.5844,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.8,
+   "rationale": [
+    "The report states that all newer campuses have been designed for treatment and recycling of sewage and rainwater harvesting.",
+    "The report states that 22 campuses across TCS India are certified to ISO 50001:2018 energy management standards.",
+    "No evidence states that all new campuses are designed according to green building standards covering both energy and resource efficiency."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p26:c166",
+     "text": "All newer campuses have been designed for treatment and recycling of sewage and rainwater harvesting."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c180",
+     "text": "India were certified to ISO 50001:2018 standards for Energy Management Systems (EnMS) in FY 2023-24, making it to a total of 22 campuses certified to ISO 50001:2018 across TCS India."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p26:c166",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 151\n\nImportant Metrics:\n- 2: 2.\n- 5: 5.\n- 3: 3.\n- 6: 6.\n\nSource Text:\nhas been carried out by an external agency?\n(Y/N) If yes, name of the external agency. Yes. Independent assurance has been carried out by KPMG.\n2. 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and implementation74. Yes, TCS has achieved zero liquid discharge across most of its owned campuses, except those where there are operational constraints. TCS optimizes water consumption through conservation, sewage treatment and reuse, and rainwater harvesting. All newer campuses have been designed for treatment and recycling of sewage and rainwater harvesting.\n3. 6. Please provide details of air emissions (other than GHG emissions) by the entity:",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 26",
+     "date": "2023-24",
+     "score": 0.8589956760406494,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 151",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c180",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 50001, 2018, 2023, 24,, 22, 50001, 2018: India were certified to ISO 50001:2018 standards for Energy Management Systems (EnMS) in FY 2023-24, making it to a total of 22 campuses certified to ISO 50001:2018 across TCS India.\n\nSource Text:\nIndia were certified to ISO 50001:2018 standards for Energy Management Systems (EnMS) in FY 2023-24, making it to a total of 22 campuses certified to\nISO 50001:2018 across TCS India.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.42502379417419434,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "This accounts for 39 TCS offices and campuses with over 25.74 million sq.ft of area under certified green building by Indian Green Building Council.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 39.0,
+    "unit": "offices and campuses",
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c175:58616bbdba",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 27,
+    "vagueness_score": 0.0214,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 28 states that a total of 22 campuses across TCS India were certified to ISO 50001:2018 in FY 2023-24, an energy management certification rather than an Indian Green Building Council green building certification. [report:BRSR_2023-24-4523ab6b222a:p28:c180]",
+    "Page 14 states that certified locations constitute 84.9% of office footprint and 89.6% of people footprint within the employee well-being and occupational health and safety section. [report:BRSR_2023-24-4523ab6b222a:p14:c89]",
+    "The provided evidence contains no mention of 39 offices and campuses, 25.74 million sq.ft, or Indian Green Building Council certification."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p14:c89",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 14\n\nSection: BRSR Section C — Principle 3: Employee Well-being > Business Responsibility & Sustainability Report 139\n\nImportant Metrics:\n- 2023, 24: in FY 2023-24.\n- 84.9%, 89.6%: These certified locations constitute 84.9% of office footprint and 89.6% of people footprint operating from these locations.* TCS has a well-defined OHS policy and supporting processes to ensure the safety and well-being of its employees.\n- 89.6%: Over 89.6% of the workforce is represented in joint management-employee health and safety committees that monitor, advise and drive occupational, health and safety initiatives.\n- 1: 1.\n- 50, 403, 5,, 404, 1,, 404, 2, 2: 50 GRI 403-5, GRI 404-1, GRI 404-2 2.\n- 51, 404, 3, 3: 51 GRI 404-3 3.\n- 52, 403, 1: 52 GRI 403-1 *TCS has offices that are spread across various geographies.\n- 200, 50: Delivery centers with >200 seats from India and >50 seats from overseas were considered as a criteria for certification.\n\nClimate Quantities:\n- 84.9%\n- 89.6%\n\nSource Text:\nin FY 2023-24. These certified locations constitute 84.9% of office footprint and 89.6% of people footprint operating from these locations.*\nTCS has a well-defined OHS policy and supporting processes to ensure the safety and well-being of its employees. Safety lead and lag indicators are measured across the organization and reported (refer table below for targets and performance). The board-level Stakeholders' Relationship Committee reviews the Company's health and safety performance on a half yearly basis. Over 89.6% of the workforce is represented in joint management-employee health and safety committees that monitor, advise and drive occupational, health and safety initiatives.\n\n1. 50 GRI 403-5, GRI 404-1, GRI 404-2\n2. 51 GRI 404-3\n3. 52 GRI 403-1\n\n*TCS has offices that are spread across various geographies. Delivery centers with >200 seats from India and >50 seats from overseas were considered as a criteria for certification.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 14",
+     "date": "2023-24",
+     "score": 0.34435805678367615,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 3: Employee Well-being > Business Responsibility & Sustainability Report 139",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c180",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 50001, 2018, 2023, 24,, 22, 50001, 2018: India were certified to ISO 50001:2018 standards for Energy Management Systems (EnMS) in FY 2023-24, making it to a total of 22 campuses certified to ISO 50001:2018 across TCS India.\n\nSource Text:\nIndia were certified to ISO 50001:2018 standards for Energy Management Systems (EnMS) in FY 2023-24, making it to a total of 22 campuses certified to\nISO 50001:2018 across TCS India.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.2543455958366394,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "They have roof-top solar photovoltaic installations to reduce the carbon footprint.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c175:21ad9bdb77",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 27,
+    "vagueness_score": 0.557,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "Rooftop solar photovoltaic installations remained at 10.2 MWp in FY 2023-24, contributing 3 percent of total electricity use.",
+    "The report lists renewable energy as one of four key levers to reduce absolute Scope 1 and Scope 2 carbon footprint by 70 percent by 2025."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c184",
+     "text": "The roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3 percent of total electricity use in FY 2023-24."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p27:c173",
+     "text": "To achieve these targets, the green-house gas management approach has four key levers – green infrastructure, green IT, IT-enabled operational efficiencies, and renewable energy."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c184",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 10.2 MW, 3, 2023, 24: perforated tiles, partitioning to reduce cooling area, cold aisle containment, blanking panel, active tiles and soft partitioning Renewable Energy: The roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3 percent of total electricity use in FY 2023-24.\n- 260, 2024, 25: A rooftop solar PV of 260 KWp has been planned for implementation in early FY 2024-25.\n- 6.5 million: Ambattur and Chennai One, Magnum, which cumulatively added about 6.5 million green units to the renewable energy portfolio).\n- 74: The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.\n\nGraph or Trend Interpretation From Text:\n- The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.\n\nSource Text:\nperforated tiles, partitioning to reduce cooling area, cold aisle containment, blanking panel, active tiles and soft partitioning\n\nRenewable Energy:\nThe roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3 percent of total electricity use in FY 2023-24. A rooftop solar PV of 260 KWp has been planned for implementation in early FY 2024-25. The Company increased its renewable energy procurement through a) switch over to green tariffs for its operations in Ahmedabad, Kolkata, Chennai, Kochi and Trivandrum branches, b) Green energy units procurement through Power Purchase Agreements (PPA) at two locations in Chennai viz. Ambattur and Chennai One, Magnum, which cumulatively added about 6.5 million green units to the renewable energy portfolio). The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.5336583256721497,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p27:c173",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7\n\nImportant Metrics:\n- 2%: #Data excludes accounting for <2% headcount, where TCS does not have operational control.\n- 8: 8.\n- 1, 2, 70%, 2025, 2030: TCS has taken up the target to reduce its absolute Scope 1 and Scope 2 carbon footprint by 70% by 2025 and become net zero by 2030.\n\nClimate Quantities:\n- 2%\n- 70%\n- Scopes: 1, 2\n- Target year: 2025\n\nSource Text:\n#Data excludes accounting for <2% headcount, where TCS does not have operational control. Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes. Independent assurance has been carried out by KPMG.\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details76.\n\nYes. TCS has taken up the target to reduce its absolute Scope 1 and Scope 2 carbon footprint by 70% by 2025 and become net zero by 2030. To achieve these targets, the green-house gas management approach has four key levers – green infrastructure, green IT, IT-enabled operational efficiencies, and renewable energy.\n\nCommitment to Science Based Targets initiative (SBTi)",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 27",
+     "date": "2023-24",
+     "score": 0.1156267523765564,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The % green certified area over built up area was 64.6% in FY 2022-23 and has increased to 67.3% this year.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 67.3,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c175:b9d9544f92",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 27,
+    "vagueness_score": 0.0212,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 1.0,
+   "rationale": [
+    "The BRSR report excerpt on page 24 reports renewable energy consumption as 55.2% of total energy in FY 2022-23 and 74% in FY 2023-24.",
+    "The BRSR report excerpt on page 28 reports weighted average PUE of 1.88 in FY 2022-23 and 1.76 in FY 2023-24 for equipment rooms.",
+    "No provided evidence item reports the percentage of green certified area over built up area for FY 2022-23 or FY 2023-24."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p24:c151",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 24\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 149\n\nImportant Metrics:\n- 1: environment Essential Indicators 1.\n- 1: 1.\n- 55.2%, 2022, 23, 74%, 2023, 24: The RE consumption as a percentage of total energy consumption has increased from 55.2% in FY 2022-23 to 74% in FY 2023-24.\n- 14.6%, 2023, 24: Electricity consumption across TCS operations increased by 14.6% y-o-y on account of increased scale of operations in FY 2023-24 compared to previous year, due to more associates returning to office.\n\nClimate Quantities:\n- 55.2%\n- 74%\n- 14.6%\n\nSource Text:\nenvironment Essential Indicators\n\n1. 1. Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format72:\nElectricity from the grid is the most significant form of energy for TCS. Over the years, TCS has increased the share of Renewable Electricity (RE) through \"green-tariff\" schemes offered by the state electricity providers, onsite rooftop solar generation and procurement from third party producers in India. In certain countries, Energy Attribute Certificates (EAC) have been procured to meet out carbon neutrality objectives in those geographies. The RE consumption as a percentage of total energy consumption has increased from 55.2% in FY 2022-23 to 74% in FY 2023-24. Electricity consumption across TCS operations increased by 14.6% y-o-y on account of increased scale of operations in FY 2023-24 compared to previous year, due to more associates returning to office.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 24",
+     "date": "2023-24",
+     "score": 0.4087614417076111,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 149",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c182",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 1.88, 2022, 23, 1.76, 2023, 24: equipment rooms for business as usual (BAU) activities, wherein the weighted average PUE has reduced from 1.88 in FY 2022-23 to 1.76 in FY 2023-24.\n- 100%, 73%: The data centre at Yantra Park uses 100% Renewable Energy (RE) while the one at Siruseri uses 73% RE.\n- 5.52 MW, 1.65 MW, 2023, 24: The power consumed by the data centers at Yantra Park and Siruseri were 5.52 MWh and 1.65 MWh respectively during the reporting year FY 2023-24.\n\nClimate Quantities:\n- 100%\n- 73%\n- 5.52 MWh [=19.87 GJ]\n- 1.65 MWh [=5.94 GJ]\n\nSource Text:\nequipment rooms for business as usual (BAU) activities, wherein the weighted average PUE has reduced from 1.88 in FY 2022-23 to 1.76 in FY 2023-24.\nThe data centre at Yantra Park uses 100% Renewable Energy (RE) while the one at Siruseri uses 73% RE. The power consumed by the data centers at Yantra Park and Siruseri were 5.52 MWh and 1.65 MWh respectively during the reporting year FY 2023-24. In addition to the above, green attributes are considered in every IT asset procurement.\n\nTCS' IoT-based Real-time Energy Management System (TCS Clever Energy™) initiative involves real time monitoring to optimize the operational energy efficiency across all offices. The smart, scalable, analytics driven IoT solution uses TCS Connected Universe Platform (TCUP) IoT platform, which forms the backbone, enabling visualization of data acquired from various locations and facilities' energy meters and sensors. Other energy optimization initiatives include:",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.3396199345588684,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c181",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 50001, 2018: 50001:2018 across TCS India.\n- 1.7: TCS' data centers at Yantra Park (Thane) and Siruseri (Chennai) have a weighted average PUE of 1.7.\n- 54, 1.88, 2022, 23, 1.76, 2023, 24: Apart from the two main data centers, TCS also has 54 equipment rooms for business as usual (BAU) activities, wherein the weighted average PUE has reduced from 1.88 in FY 2022-23 to 1.76 in FY 2023-24.\n\nSource Text:\n50001:2018 across TCS India.\nGreen IT:\n\nInitiatives in green Information Technology (IT) focused on data center and IT device consolidation and optimization to reduce the carbon footprint. The areas covered under green IT initiatives include IT energy optimization in data centers and equipment rooms. TCS' data centers at Yantra Park (Thane) and Siruseri (Chennai) have a weighted average PUE of 1.7. Apart from the two main data centers, TCS also has 54 equipment rooms for business as usual (BAU) activities, wherein the weighted average PUE has reduced from 1.88 in FY 2022-23 to 1.76 in FY 2023-24.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.15639753639698029,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p31:c195",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > All necessary environmental clearances have been obtained for the campus.\n\nImportant Metrics:\n- 1: 1 TCS Kalinga Park, Chandaka Industrial Estate, Bhubanewar, Odisha Software Consultancy Services Yes, the conditions of Environmental Clearance have been complied with.\n- 2: 2.\n- 12: 12.\n- 2023, 24: Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year80: There were no Environmental Impact Assessments (EIAs) conducted in the FY 2023-24.\n- 3: 3.\n- 13: 13.\n\nSource Text:\ncampus. S/N Location of operations/offices Type of operations Whether the conditions of environmental approval / clearance are being complied with?\n(Y/N) If no, the reasons thereof and corrective action taken, if any. 1 TCS Kalinga Park, Chandaka Industrial Estate, Bhubanewar, Odisha Software Consultancy Services Yes, the conditions of Environmental Clearance have been complied with.\n2. 12. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year80: There were no Environmental Impact Assessments (EIAs) conducted in the FY 2023-24.\n3. 13. Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India; such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder (Y/N). If not, provide details of all such non-compliances, in the following format81:",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 31",
+     "date": "2023-24",
+     "score": 0.008471742272377014,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > All necessary environmental clearances have been obtained for the campus.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p9:c51",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 9\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 133\n\nImportant Metrics:\n- 6: Principle 6: Environmental Awareness – Overview- noise pollution, energy conservation, waste disposal and air pollution.\n- 2: 2.\n\nSource Text:\nHealth and Safety (OH&S) monitoring, HSE legal requirement, lock-out and tag-out, permit to work, road topics (including induction). safety etc,.\nPrinciple 6: Environmental Awareness – Overview- noise pollution, energy conservation, waste disposal and air pollution.\n2. 2. Does the entity have processes in place to avoid / manage conflict of interests involving members of the Board? (Yes/No) If Yes, provide details of the same.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 9",
+     "date": "2023-24",
+     "score": 0.0036376058124005795,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 133",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p31:c194",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > All necessary environmental clearances have been obtained for the campus.\n\nImportant Metrics:\n- 1: 1.\n- 11: 11.\n\nSource Text:\n1. 11. If the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctuaries, biosphere reserves, wetlands, biodiversity hotspots, forests, coastal regulation zones etc.) where environmental approvals / clearances are required, please specify details in the following format79: TCS has its campus - Kalinga Park, Bhubaneswar, Odisha which is located near Chandakka Wildlife Sanctuary. This is located in the Special Economic Zone (SEZ) developed by the Odisha Industrial Infrastructure Development Corporation (IDCO). All necessary environmental clearances have been obtained for the campus. All necessary environmental clearances have been obtained for the campus. S/N Location of operations/offices Type of operations Whether the conditions of environmental approval / clearance are being complied with?",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 31",
+     "date": "2023-24",
+     "score": 0.0015160924522206187,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > All necessary environmental clearances have been obtained for the campus.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "source_type": "registry",
+     "company_id": "INE467B01029",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tata Consultancy Services Limited; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2034; net-zero status: Commitment Removed; status reason: Expired commitment; target language: Near-Term Targets: Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year. Tata Consultancy Services Limited also commits to reduce absolute scope 3 emissions 35% by FY2034 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "With the increasing footprint, TCS is committed to expand consciously its green footprint, to align with its sustainability goals.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c175:3f6ec906f1",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 27,
+    "vagueness_score": 0.7125,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.92,
+   "rationale": [
+    "TCS has taken up the target to reduce its absolute Scope 1 and Scope 2 carbon footprint by 70% by 2025 and become net zero by 2030.",
+    "In June 2022, TCS committed to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p27:c173",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7\n\nImportant Metrics:\n- 2%: #Data excludes accounting for <2% headcount, where TCS does not have operational control.\n- 8: 8.\n- 1, 2, 70%, 2025, 2030: TCS has taken up the target to reduce its absolute Scope 1 and Scope 2 carbon footprint by 70% by 2025 and become net zero by 2030.\n\nClimate Quantities:\n- 2%\n- 70%\n- Scopes: 1, 2\n- Target year: 2025\n\nSource Text:\n#Data excludes accounting for <2% headcount, where TCS does not have operational control. Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes. Independent assurance has been carried out by KPMG.\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details76.\n\nYes. TCS has taken up the target to reduce its absolute Scope 1 and Scope 2 carbon footprint by 70% by 2025 and become net zero by 2030. To achieve these targets, the green-house gas management approach has four key levers – green infrastructure, green IT, IT-enabled operational efficiencies, and renewable energy.\n\nCommitment to Science Based Targets initiative (SBTi)",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 27",
+     "date": "2023-24",
+     "score": 0.882444441318512,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p27:c174",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7\n\nImportant Metrics:\n- 2022,, 1.5, 1.5: Commitment to Science Based Targets initiative (SBTi) In June 2022, TCS has responded to SBTi's urgent call for corporate climate action by committing to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign.\n\nSource Text:\n– green infrastructure, green IT, IT-enabled operational efficiencies, and renewable energy.\n\nCommitment to Science Based Targets initiative (SBTi)\nIn June 2022, TCS has responded to SBTi's urgent call for corporate climate action by committing to align with 1.5°C and net-zero through the Business Ambition for 1.5°C campaign. This is published on SBTi website and can be viewed at Companies taking action - https://sciencebasedtargets.org/companies-taking-action. TCS is working on the next steps to developing company targets for validation by SBTi.\n\nGreen Infrastructure and IT enabled operational efficiency:",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 27",
+     "date": "2023-24",
+     "score": 0.8675351738929749,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "During the year, several initiatives were aligned to achieve the carbon targets which included those in building and IT infrastructure.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c178:a15e252d02",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 28,
+    "vagueness_score": 0.6271,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "TCS committed to reduce absolute Scope 1 and Scope 2 carbon footprint by 70% by 2025 and become net zero by 2030. \"TCS has taken up the target to reduce its absolute Scope 1 and Scope 2 carbon footprint by 70% by 2025 and become net zero by 2030.\" [report:BRSR_2023-24-4523ab6b222a:p27:c175]",
+    "To achieve these targets, the greenhouse gas management approach has four key levers including green infrastructure and green IT. \"To achieve these targets, the green-house gas management approach has four key levers – green infrastructure, green IT, IT-enabled operational efficiencies, and renewable energy.\" [report:BRSR_2023-24-4523ab6b222a:p27:c175]",
+    "Initiatives in building infrastructure included energy efficiencies in HVAC systems, Uninterrupted Power Supply (UPS), and chillers. \"Initiatives in building infrastructure included energy efficiencies in HVAC systems, Uninterrupted Power Supply (UPS), and chillers.\" [report:BRSR_2023-24-4523ab6b222a:p28:c179]",
+    "Green IT initiatives included modular UPS, IoT-based energy optimization, and ISO 50001:2018 certification of campuses. \"Modular UPS which can modulate its capacity based on load and helps provide 90-95% efficiency, even at lower loads.\" \"Energy optimization in our operations through iOT based solutions, remote monitoring, analytics and automated feedback mechanism\" \"2 additional campuses in India were certified to ISO 50001:2018 standards for Energy Management Systems (EnMS) in FY 2023-24\" [report:BRSR_2023-24-4523ab6b222a:p28:c179]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c179",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 1: 1.\n- 2: 2.\n- 3: 3.\n- R-22, 4: • Replacement of R-22 based & fixed compressor-based HVAC equipment with inverter technology-based equipment 4.\n- 90, 95%: • Modular UPS which can modulate its capacity based on load and helps provide 90-95% efficiency, even at lower loads.\n- 5: 5.\n- 6: 6.\n- 7: • Energy optimization in our operations through iOT based solutions, remote monitoring, analytics and automated feedback mechanism 7.\n- 2, 50001, 2018, 2023, 24,, 22: • As our commitment to energy conservation and management, 2 additional campuses in India were certified to ISO 50001:2018 standards for Energy Management Systems (EnMS) in FY 2023-24, making it to a total of 22 campuses certified to\n\nGraph or Trend Interpretation From Text:\n- • Modular UPS which can modulate its capacity based on load and helps provide 90-95% efficiency, even at lower loads.\n\nClimate Quantities:\n- 95%\n\nSource Text:\ninfrastructure. Initiatives in building infrastructure included energy efficiencies in HVAC systems, Uninterrupted Power Supply (UPS), and chillers.\n1. • HVAC system upgradation by installation of latest technology VRF systems which works on inverter technology.\n2. • Use of High Efficiency VFD based chillers.\n3. • Replacement of R-22 based & fixed compressor-based HVAC equipment with inverter technology-based equipment\n4. • Modular UPS which can modulate its capacity based on load and helps provide 90-95% efficiency, even at lower loads.\n5. • Life cycle based replacement of HVAC equipment like chillers, pumps and cooling towers has helped reduce our energy consumption.\n6. • Energy optimization in our operations through iOT based solutions, remote monitoring, analytics and automated feedback mechanism\n7. • As our commitment to energy conservation and management, 2 additional campuses in India were certified to ISO 50001:2018 standards for Energy Management Systems (EnMS) in FY 2023-24, making it to a total of 22 campuses certified to",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.9168375730514526,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p27:c175",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7\n\nImportant Metrics:\n- 36.6 Mn, 38.23 million: The total Built Up Area occupied by TCS has increased YoY from 36.6 Mn to 38.23 million sq.ft.\n- 2023, 24: in FY 2023-24.\n- 2023, 24,, 2: In FY 2023-24, TCS got Platinum IGBC certification for 2 additional existing buildings namely Sholinganallur, Chennai and Deccan Park, Hyderabad.\n- 64.6%, 2022, 23, 67.3%: The % green certified area over built up area was 64.6% in FY 2022-23 and has increased to 67.3% this year.\n- 39, 25.74 million: This accounts for 39 TCS offices and campuses with over 25.74 million sq.ft of area under certified green building by Indian Green Building Council.\n\nClimate Quantities:\n- 64.6%\n- 67.3%\n\nSource Text:\nTCS is working on the next steps to developing company targets for validation by SBTi.\n\nGreen Infrastructure and IT enabled operational efficiency:\nAll new campuses owned by TCS are designed according to green building standards for energy and resource efficiency. They have roof-top solar photovoltaic installations to reduce the carbon footprint. The total Built Up Area occupied by TCS has increased YoY from 36.6 Mn to 38.23 million sq.ft. in FY 2023-24. With the increasing footprint, TCS is committed to expand consciously its green footprint, to align with its sustainability goals. In FY 2023-24, TCS got Platinum IGBC certification for 2 additional existing buildings namely Sholinganallur, Chennai and Deccan Park, Hyderabad. The % green certified area over built up area was 64.6% in FY 2022-23 and has increased to 67.3% this year. This accounts for 39 TCS offices and campuses with over 25.74 million sq.ft of area under certified green building by Indian Green Building Council.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 27",
+     "date": "2023-24",
+     "score": 0.5013361573219299,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Green IT: Initiatives in green Information Technology (IT) focused on data center and IT device consolidation and optimization to reduce the carbon footprint.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c181:e88654a3eb",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 28,
+    "vagueness_score": 0.7996,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The Green IT section lists IT Equipment optimization covering \"rack consolidation, server consolidation and procurement of energy efficient devices.\" [report:BRSR_2023-24-4523ab6b222a:p28:c183]",
+    "It also describes UPS optimization via \"right sizing of UPS, replacement of old technology UPS with modular UPS\" plus cooling optimization. [report:BRSR_2023-24-4523ab6b222a:p28:c183]",
+    "The report states these initiatives \"were aligned to achieve the carbon targets which included those in building and IT infrastructure.\" [report:BRSR_2023-24-4523ab6b222a:p28:c178]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c183",
+     "text": "rack consolidation, server consolidation and procurement of energy efficient devices"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c183",
+     "text": "right sizing of UPS, replacement of old technology UPS with modular UPS"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c178",
+     "text": "were aligned to achieve the carbon targets which included those in building and IT infrastructure"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c183",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 1: Other energy optimization initiatives include: 1.\n- 2: • IT Equipment optimization (rack consolidation, server consolidation and procurement of energy efficient devices) 2.\n- 3: • UPS optimization (right sizing of UPS, replacement of old technology UPS with modular UPS) 3.\n- 24, 1, 4: • Cooling optimization (switching off excess capacity cooling units, maintaining return set temperature at 24 +/- 1 deg C, replacing old with new technology cooling units) 4.\n\nSource Text:\nvisualization of data acquired from various locations and facilities' energy meters and sensors. Other energy optimization initiatives include:\n1. • IT Equipment optimization (rack consolidation, server consolidation and procurement of energy efficient devices)\n2. • UPS optimization (right sizing of UPS, replacement of old technology UPS with modular UPS)\n3. • Cooling optimization (switching off excess capacity cooling units, maintaining return set temperature at 24 +/- 1 deg C, replacing old with new technology cooling units)\n4. • Leakage reduction (proper alignment of racks and perforated tiles, partitioning to reduce cooling area, cold aisle containment, blanking panel, active tiles and soft partitioning\n\nRenewable Energy:",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.9895038604736328,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c182",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 1.88, 2022, 23, 1.76, 2023, 24: equipment rooms for business as usual (BAU) activities, wherein the weighted average PUE has reduced from 1.88 in FY 2022-23 to 1.76 in FY 2023-24.\n- 100%, 73%: The data centre at Yantra Park uses 100% Renewable Energy (RE) while the one at Siruseri uses 73% RE.\n- 5.52 MW, 1.65 MW, 2023, 24: The power consumed by the data centers at Yantra Park and Siruseri were 5.52 MWh and 1.65 MWh respectively during the reporting year FY 2023-24.\n\nClimate Quantities:\n- 100%\n- 73%\n- 5.52 MWh [=19.87 GJ]\n- 1.65 MWh [=5.94 GJ]\n\nSource Text:\nequipment rooms for business as usual (BAU) activities, wherein the weighted average PUE has reduced from 1.88 in FY 2022-23 to 1.76 in FY 2023-24.\nThe data centre at Yantra Park uses 100% Renewable Energy (RE) while the one at Siruseri uses 73% RE. The power consumed by the data centers at Yantra Park and Siruseri were 5.52 MWh and 1.65 MWh respectively during the reporting year FY 2023-24. In addition to the above, green attributes are considered in every IT asset procurement.\n\nTCS' IoT-based Real-time Energy Management System (TCS Clever Energy™) initiative involves real time monitoring to optimize the operational energy efficiency across all offices. The smart, scalable, analytics driven IoT solution uses TCS Connected Universe Platform (TCUP) IoT platform, which forms the backbone, enabling visualization of data acquired from various locations and facilities' energy meters and sensors. Other energy optimization initiatives include:",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.9738513231277466,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c178",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nSource Text:\nDuring the year, several initiatives were aligned to achieve the carbon targets which included those in building and IT infrastructure. Initiatives in building infrastructure included energy efficiencies in HVAC systems, Uninterrupted Power Supply (UPS), and chillers.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.9575750231742859,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The data centre at Yantra Park uses 100% Renewable Energy (RE)",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 100.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c182:6d85eb8f3b",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 28,
+    "vagueness_score": 0.0346,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The report states TCS' data centers at Yantra Park (Thane) and Siruseri (Chennai) have a weighted average PUE of 1.7, with no renewable energy share stated for either site. [report:BRSR_2023-24-4523ab6b222a:p28:c181]",
+    "Renewable energy use was 74 percent of total energy use across TCS operations in FY 2023-24. [report:BRSR_2023-24-4523ab6b222a:p28:c184]",
+    "Rooftop solar contributed 3 percent of total electricity use in FY 2023-24. [report:BRSR_2023-24-4523ab6b222a:p28:c184]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c181",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 50001, 2018: 50001:2018 across TCS India.\n- 1.7: TCS' data centers at Yantra Park (Thane) and Siruseri (Chennai) have a weighted average PUE of 1.7.\n- 54, 1.88, 2022, 23, 1.76, 2023, 24: Apart from the two main data centers, TCS also has 54 equipment rooms for business as usual (BAU) activities, wherein the weighted average PUE has reduced from 1.88 in FY 2022-23 to 1.76 in FY 2023-24.\n\nSource Text:\n50001:2018 across TCS India.\nGreen IT:\n\nInitiatives in green Information Technology (IT) focused on data center and IT device consolidation and optimization to reduce the carbon footprint. The areas covered under green IT initiatives include IT energy optimization in data centers and equipment rooms. TCS' data centers at Yantra Park (Thane) and Siruseri (Chennai) have a weighted average PUE of 1.7. Apart from the two main data centers, TCS also has 54 equipment rooms for business as usual (BAU) activities, wherein the weighted average PUE has reduced from 1.88 in FY 2022-23 to 1.76 in FY 2023-24.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.4261763393878937,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c184",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 10.2 MW, 3, 2023, 24: perforated tiles, partitioning to reduce cooling area, cold aisle containment, blanking panel, active tiles and soft partitioning Renewable Energy: The roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3 percent of total electricity use in FY 2023-24.\n- 260, 2024, 25: A rooftop solar PV of 260 KWp has been planned for implementation in early FY 2024-25.\n- 6.5 million: Ambattur and Chennai One, Magnum, which cumulatively added about 6.5 million green units to the renewable energy portfolio).\n- 74: The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.\n\nGraph or Trend Interpretation From Text:\n- The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.\n\nSource Text:\nperforated tiles, partitioning to reduce cooling area, cold aisle containment, blanking panel, active tiles and soft partitioning\n\nRenewable Energy:\nThe roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3 percent of total electricity use in FY 2023-24. A rooftop solar PV of 260 KWp has been planned for implementation in early FY 2024-25. The Company increased its renewable energy procurement through a) switch over to green tariffs for its operations in Ahmedabad, Kolkata, Chennai, Kochi and Trivandrum branches, b) Green energy units procurement through Power Purchase Agreements (PPA) at two locations in Chennai viz. Ambattur and Chennai One, Magnum, which cumulatively added about 6.5 million green units to the renewable energy portfolio). The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.016493581235408783,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "the one at Siruseri uses 73% RE",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 73.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c182:622b367ef0",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 28,
+    "vagueness_score": 0.0694,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The report states that renewable energy use reached 74 percent of total energy use company-wide in FY 2023-24, not at any specific site."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c184",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 10.2 MW, 3, 2023, 24: perforated tiles, partitioning to reduce cooling area, cold aisle containment, blanking panel, active tiles and soft partitioning Renewable Energy: The roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3 percent of total electricity use in FY 2023-24.\n- 260, 2024, 25: A rooftop solar PV of 260 KWp has been planned for implementation in early FY 2024-25.\n- 6.5 million: Ambattur and Chennai One, Magnum, which cumulatively added about 6.5 million green units to the renewable energy portfolio).\n- 74: The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.\n\nGraph or Trend Interpretation From Text:\n- The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.\n\nSource Text:\nperforated tiles, partitioning to reduce cooling area, cold aisle containment, blanking panel, active tiles and soft partitioning\n\nRenewable Energy:\nThe roof top solar photo voltaic installations this year remained at 10.2 MWp contributing to 3 percent of total electricity use in FY 2023-24. A rooftop solar PV of 260 KWp has been planned for implementation in early FY 2024-25. The Company increased its renewable energy procurement through a) switch over to green tariffs for its operations in Ahmedabad, Kolkata, Chennai, Kochi and Trivandrum branches, b) Green energy units procurement through Power Purchase Agreements (PPA) at two locations in Chennai viz. Ambattur and Chennai One, Magnum, which cumulatively added about 6.5 million green units to the renewable energy portfolio). The renewable energy procurement has resulted in an increase in renewable energy use to 74 percent of total energy use.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.08086645603179932,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p24:c151",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 24\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 149\n\nImportant Metrics:\n- 1: environment Essential Indicators 1.\n- 1: 1.\n- 55.2%, 2022, 23, 74%, 2023, 24: The RE consumption as a percentage of total energy consumption has increased from 55.2% in FY 2022-23 to 74% in FY 2023-24.\n- 14.6%, 2023, 24: Electricity consumption across TCS operations increased by 14.6% y-o-y on account of increased scale of operations in FY 2023-24 compared to previous year, due to more associates returning to office.\n\nClimate Quantities:\n- 55.2%\n- 74%\n- 14.6%\n\nSource Text:\nenvironment Essential Indicators\n\n1. 1. Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format72:\nElectricity from the grid is the most significant form of energy for TCS. Over the years, TCS has increased the share of Renewable Electricity (RE) through \"green-tariff\" schemes offered by the state electricity providers, onsite rooftop solar generation and procurement from third party producers in India. In certain countries, Energy Attribute Certificates (EAC) have been procured to meet out carbon neutrality objectives in those geographies. The RE consumption as a percentage of total energy consumption has increased from 55.2% in FY 2022-23 to 74% in FY 2023-24. Electricity consumption across TCS operations increased by 14.6% y-o-y on account of increased scale of operations in FY 2023-24 compared to previous year, due to more associates returning to office.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 24",
+     "date": "2023-24",
+     "score": 0.07032810151576996,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 149",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p28:c181",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Green IT:\n\nImportant Metrics:\n- 50001, 2018: 50001:2018 across TCS India.\n- 1.7: TCS' data centers at Yantra Park (Thane) and Siruseri (Chennai) have a weighted average PUE of 1.7.\n- 54, 1.88, 2022, 23, 1.76, 2023, 24: Apart from the two main data centers, TCS also has 54 equipment rooms for business as usual (BAU) activities, wherein the weighted average PUE has reduced from 1.88 in FY 2022-23 to 1.76 in FY 2023-24.\n\nSource Text:\n50001:2018 across TCS India.\nGreen IT:\n\nInitiatives in green Information Technology (IT) focused on data center and IT device consolidation and optimization to reduce the carbon footprint. The areas covered under green IT initiatives include IT energy optimization in data centers and equipment rooms. TCS' data centers at Yantra Park (Thane) and Siruseri (Chennai) have a weighted average PUE of 1.7. Apart from the two main data centers, TCS also has 54 equipment rooms for business as usual (BAU) activities, wherein the weighted average PUE has reduced from 1.88 in FY 2022-23 to 1.76 in FY 2023-24.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 28",
+     "date": "2023-24",
+     "score": 0.0401986800134182,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Green IT:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "TCS' IoT-based Real-time Energy Management System (TCS Clever Energy™) initiative involves real time monitoring to optimize the operational energy efficiency across all offices.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c182:93f0f46cd2",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 28,
+    "vagueness_score": 0.9347,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states TCS has been using Clever Energy for several years to monitor and help reduce its energy consumption.",
+    "The report states TCS is commercially selling Clever Energy to clients to help them achieve sustainability goals.",
+    "The report does not state that Clever Energy provides real-time monitoring, is IoT-based, or covers all offices."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p10:c56",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 10\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Business Responsibility & Sustainability Report 135\n\nImportant Metrics:\n- 2, 1: PRINCIPLE 2 : Businesses should provide goods and services in a manner that is sustainable and safe Essential Indicators 1.\n- 1: 1.\n- 2023, 24, 2022, 23, 2,751, 1.1%, 2,500, 1.1%: FY 2023-24 (` crore) FY 2022-23 (` crore) Details of improvements in environmental and social impacts Total R&D Expenditure 2,751 (1.1% of Turnover) 2,500 (1.1% of Turnover) TCS' investments in research and innovation have resulted in solutions like Envirozone™, Clever Energy and IP2™.\n\nClimate Quantities:\n- 1.1%\n\nSource Text:\nPRINCIPLE 2 : Businesses should provide goods and services in a manner that is sustainable and safe Essential Indicators\n1. 1. Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes to total R&D and capex investments made by the entity, respectively. FY 2023-24 (` crore) FY 2022-23 (` crore) Details of improvements in environmental and social impacts Total R&D Expenditure 2,751 (1.1% of Turnover) 2,500 (1.1% of Turnover) TCS' investments in research and innovation have resulted in solutions like Envirozone™, Clever Energy and IP2™. TCS has been using Clever Energy for the last several years to monitor and help reduce its energy consumption and is now commercially selling it and the other two solutions to clients to help them achieve their sustainability goals.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 10",
+     "date": "2023-24",
+     "score": 0.841995358467102,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Business Responsibility & Sustainability Report 135",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company increased its renewable energy procurement through a) switch over to green tariffs for its operations in Ahmedabad, Kolkata, Chennai, Kochi and Trivandrum branches, b) Green energy units procurement through Power Purchase Agreements (PPA) at two locations in Chennai viz.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c184:7414cac9e7",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 28,
+    "vagueness_score": 0.503,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states RE consumption as a percentage of total energy consumption rose from 55.2% in FY 2022-23 to 74% in FY 2023-24.",
+    "The report attributes the increased RE share to green-tariff schemes, rooftop solar, and third-party procurement in India generally.",
+    "No evidence names the Ahmedabad, Kolkata, Kochi, or Trivandrum branches or PPAs at two Chennai locations.",
+    "The claim's specific branch and PPA details are not confirmed by any cited evidence."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p24:c151",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 24\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 149\n\nImportant Metrics:\n- 1: environment Essential Indicators 1.\n- 1: 1.\n- 55.2%, 2022, 23, 74%, 2023, 24: The RE consumption as a percentage of total energy consumption has increased from 55.2% in FY 2022-23 to 74% in FY 2023-24.\n- 14.6%, 2023, 24: Electricity consumption across TCS operations increased by 14.6% y-o-y on account of increased scale of operations in FY 2023-24 compared to previous year, due to more associates returning to office.\n\nClimate Quantities:\n- 55.2%\n- 74%\n- 14.6%\n\nSource Text:\nenvironment Essential Indicators\n\n1. 1. Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format72:\nElectricity from the grid is the most significant form of energy for TCS. Over the years, TCS has increased the share of Renewable Electricity (RE) through \"green-tariff\" schemes offered by the state electricity providers, onsite rooftop solar generation and procurement from third party producers in India. In certain countries, Energy Attribute Certificates (EAC) have been procured to meet out carbon neutrality objectives in those geographies. The RE consumption as a percentage of total energy consumption has increased from 55.2% in FY 2022-23 to 74% in FY 2023-24. Electricity consumption across TCS operations increased by 14.6% y-o-y on account of increased scale of operations in FY 2023-24 compared to previous year, due to more associates returning to office.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 24",
+     "date": "2023-24",
+     "score": 0.8295312523841858,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report 149",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The company became carbon neutral across Scope 1 and Scope 2 emissions in North America, UK and Ireland, Europe, Asia Pacific (including Japan), Latin America, and Middle East & Africa in FY 2023-24.",
+    "claim_type": "net_zero",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": 2023,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4523ab6b222a:c185:318d5c94e2",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4523ab6b222a",
+    "page": 29,
+    "vagueness_score": 0.1365,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.85,
+   "rationale": [
+    "The page 29 source text is only \"Latin America, and Middle East & Africa in FY 2023-24,\" which repeats the claim's own words rather than providing independent evidence.",
+    "The emissions table reports Scope 1 emissions of 21,949 tCO2e and Scope 2 emissions of 73,722 tCO2e in FY 2023-24, with no mention of offsets, carbon credits, or any carbon neutrality mechanism.",
+    "The SBTi registry lists the company's net-zero status as \"Commitment Removed\" with reason \"Expired commitment,\" and the report describes only a future net zero by 2030 target rather than achieved carbon neutrality."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p27:c172",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7\n\nSurrounding Context: 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format75: The Scope 1 emissions are from direct GHG sources like fuel used in company owned vehicles, diesel generators and cafeteria, fugitive emissions of refrigerants, and fuel used for space heating. Scope 1 accounts for about 23% of the Scope 1 + Scope 2 carbon footprint in FY 2023-24. The balance 77% are from indirect emissions, referred to as Scope 2 emissions, associated with purchased electricity. The breakup is provided as required in the table below.\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2 equivalent | FY 2023-24: 21,949.0\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2 equivalent | FY 2022-23#: 20,972.0\n- - CO2 / tCO2e | FY 2023-24: 6,600.0\n- - CO2 / tCO2e | FY 2022-23#: 4,780.0\n- - CH4 / tCO2e | FY 2023-24: 5.4\n- - CH4 / tCO2e | FY 2022-23#: 2.7\n- - N2O / tCO2e | FY 2023-24: 34.5\n- - N2O / tCO2e | FY 2022-23#: 39.8\n- - HFC / tCO2e | FY 2023-24: 15,309.0\n- - HFC / tCO2e | FY 2022-23#: 16,150.0\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2 equivalent | FY 2023-24: 73,722.0\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2 equivalent | FY 2022-23#: 1,17,265.0\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions (tCO2e) / Revenue from operations) / tCO2e/rupee turnover | FY 2023-24: 0.00000004\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions (tCO2e) / Revenue from operations) / tCO2e/rupee turnover | FY 2022-23#: 0.00000006\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions (tCO2e) / Revenue from operations adjusted for PPP) / tCO2e/rupee turnover adjusted for PPP | FY 2023-24: 0.00000091\n- Total Scope 1 and Scope 2",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 27",
+     "date": "2023-24",
+     "score": 0.9326779246330261,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format7",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4523ab6b222a:p29:c186",
+     "source_type": "report",
+     "company_id": "INE467B01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4523ab6b222a\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Carbon Neutrality:\n\nImportant Metrics:\n- 2023, 24: Latin America, and Middle East & Africa in FY 2023-24.\n- 9: 9.\n\nSource Text:\nLatin America, and Middle East & Africa in FY 2023-24.\n\n9. Provide details related to waste management by the entity, in the following format77:\nTCS being an IT services and consulting organization, TCS does not manufacture physical products and therefore do not use any hazardous or toxic chemicals in core processes. The Company have office or facility operations, and the waste is generated from the auxiliary processes used to run these facilities. Based on the nature of its services, TCS' facilities mostly generate electronic, electrical, and municipal solid waste. Potentially hazardous and regulated wastes such as lead-acid batteries and waste lube oil are generated in relatively smaller proportions which are disposed through government-approved recyclers as per regulations. E-waste is disposed to government approved e-waste recyclers.",
+     "url_or_citation": "BRSR_2023-24-4523ab6b222a page 29",
+     "date": "2023-24",
+     "score": 0.850147545337677,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Carbon Neutrality:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE467B01029",
+     "source_type": "registry",
+     "company_id": "INE467B01029",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tata Consultancy Services Limited; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2034; net-zero status: Commitment Removed; status reason: Expired commitment; target language: Near-Term Targets: Tata Consultancy Services Limited commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2030 from a FY2016 base year. Tata Consultancy Services Limited also commits to reduce absolute scope 3 emissions 35% by FY2034 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

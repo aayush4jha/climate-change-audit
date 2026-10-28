@@ -1,0 +1,1020 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Power Grid Corporation of India Ltd.",
+  "isin": "INE752E01010",
+  "nse_symbol": "POWERGRID",
+  "sector": "Power"
+ },
+ "risk": {
+  "company_id": "INE752E01010",
+  "n_claims": 14,
+  "mean_vagueness": 0.41740000000000005,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.35714285714285715,
+  "cross_year_flags": 1,
+  "risk": 0.24545809523809523,
+  "components": {
+   "vagueness": 0.41740000000000005,
+   "contradicted": 0.0,
+   "unverifiable": 0.35714285714285715,
+   "cross_year": 0.3333333333333333
+  }
+ },
+ "cross_year_flags": [
+  {
+   "flag": "baseline_value_changed",
+   "metric": "scope1_emissions",
+   "fiscal_year": "2022-23",
+   "reported_in": [
+    "2022-23",
+    "2023-24"
+   ],
+   "before": 119517.0,
+   "after": 123830.0,
+   "relative_change": 0.036086916505601696
+  }
+ ],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "Usage of alternative to SF6 gas is being explored to minimise GHG emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-97c127369d8c:c69:061175bc76",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-97c127369d8c",
+    "page": 9,
+    "vagueness_score": 0.9117,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The GHG emissions table lists SF6 only within a break-up described as \"if available\" and reports only aggregate Scope 1 and Scope 2 totals, with no SF6-specific figure or statement about alternatives.",
+    "The page 15 project description concerns eliminating polluting and GHG emitting DG sets for powering telecom antennas, reducing future GHG emission of around 40-50 t CO2/year at each location, and does not mention SF6 gas alternatives.",
+    "Page 4 identifies climate change as a material risk and references achieving net-zero status by 2047, but contains no reference to exploring alternatives to SF6 gas."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-97c127369d8c:p15:c153",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-97c127369d8c\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > Total fuel consumption (B) 1,81,717 GJ 1,92,281 GJ\n\nImportant Metrics:\n- 2: No 2.\n- 6: 6.\n- 1, 2, 2022, 23, 2021, 22, 1, N2, 1,19,517, 1,21,026, 2, N2, 2,37,554, 2,35,954, 1, 2, 7.83, 8.57: Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity: Parameter Unit FY 2022-23 FY 2021-22 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 1,19,517 1,21,026 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 2,37,554 2,35,954 Total Scope 1 and Scope 2 emissions per rupee of turnover 7.83 tCO2 eq/ Rs Crore 8.57 tCO2 eq/ Rs Crore Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n- 3: NO 3.\n- 7: 7.\n\nClimate Quantities:\n- 7.83 tCO2 eq\n- 8.57 tCO2 eq\n- Scopes: 1, 2\n\nSource Text:\nif any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. No\n2. 6.\nProvide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity: Parameter Unit FY 2022-23 FY 2021-22 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 1,19,517 1,21,026 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 2,37,554 2,35,954 Total Scope 1 and Scope 2 emissions per rupee of turnover 7.83 tCO2 eq/ Rs Crore 8.57 tCO2 eq/ Rs Crore Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. NO\n3. 7. Does the entity have any project related to reducing greenhouse gas emissions? If Yes, then provide details.",
+     "url_or_citation": "BRSR_2022-23-97c127369d8c page 15",
+     "date": "2022-23",
+     "score": 0.4726639986038208,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Total fuel consumption (B) 1,81,717 GJ 1,92,281 GJ",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-97c127369d8c:p15:c156",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-97c127369d8c\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > Total fuel consumption (B) 1,81,717 GJ 1,92,281 GJ\n\nSurrounding Context: 1. 5. Please provide details of air emissions (other than GHG emissions) by the entity: Parameter Unit FY 2022-23 FY 2021-22 NOx Not Applicable. SOx Particulate matter (PM) Persistent organic pollutants (POP) Volatile organic compounds (VOC) Hazardous air pollutants (HAP) Others – ozone-depleting substances (HCFC - 22 or R-22) Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? No 2.\n\nStructured Table Relationships:\n- 5. | Description: As discussed earlier, this technological innovation eliminates the use of polluting and GHG emitting DG sets for powering of telecom antennas. By doing so, it reduces the future GHG emission of around 40-50 t CO2/year at each location.\n- 6. | Description: At each location, installation of this technological innovation is estimated to cost around Rs 19-20 lakhs. The model is self-sustainable through replacement / eliminating the requirement of new telecom towers along with DG sets.\n- 7. | Description: Advantages accrued as a result of the intervention: Saving of future GHG emission to the tune of 40-50 t CO2/year/location. Significant saving for telecom service providers in terms of capital and operational cost of DG sets including the cost of manpower. Better rapport with stakeholders including Regulatory agencies, Policy makers and funding agencies. Challenges faced: Addressing technological roadblocks through focused R&D approach. Bringing team members from different departments on the same footing through proper co-ordination and handholding. Getting approval from the Regulator for commercial application. Future challenge is convincing the telecom service providers about the usefulness of the technology in the form of win-win situation it creates for all stakeholders both in terms of economic as well as environmental benefits.\n\nKey Values:\n- Description: As discussed earlier, this technological innovation eliminates the use of polluting and GHG emitting DG sets for powering of telecom antennas. By doing so, it reduces the future GHG emission of around 40-50 t CO2/year at each location. (5.)\n- Description: At each location, installation of this technological innovation is estimated to cost around Rs 19-20 lakhs. The model is self-sustainable through replacement / eliminating",
+     "url_or_citation": "BRSR_2022-23-97c127369d8c page 15",
+     "date": "2022-23",
+     "score": 0.23895330727100372,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Total fuel consumption (B) 1,81,717 GJ 1,92,281 GJ",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-97c127369d8c:p4:c28",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-97c127369d8c\n\nPage: 4\n\nSection: 24. Overview of the entity's material responsible business conduct issues\n\nSurrounding Context: 24. Overview of the entity's material responsible business conduct issues Please indicate material responsible business conduct and sustainability issues pertaining to environmental and social matters that present a risk or an opportunity to your business, rationale for identifying the same, approach to adapt or mitigate the risk along-with its financial implications. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk / opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) | | --- | --- | --- | --- | --- | --- | | 1 | Climate change | Risk |  Extreme weather events such as enhanced intensity and frequency of Hurricanes, wind, floods and Rainfall caused by Climate Change may adversely impact our physical infrastructure. | Negative | | 2 | Biodiversity/ Environment Protection | Opportunity |  Avoidance / minimization of Forest/Biodiversity rich areas result in timely project completion.  Avoidance of financial levies such as NPV, CA, Cost of medicinal plantation, payment of part project cost etc by avoiding/minimizing Fo\n\nOriginal Table:\n| S. No. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk / opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 1 | Climate change | Risk |  Extreme weather events such as enhanced intensity and frequency of Hurricanes, wind, floods and Rainfall caused by Climate Change may adversely impact our physical infrastructure.  Increasing ambient temperature is likely to reduce the current carrying capacity of conductors.  Climate Change leading to dryer weather and increased ambient temperature causes increased incidents of forest fires, which, in turn, poses additional risk to transmission lines passing through Forest area.  This phenomena will also have direct or indirect impact on the health of the workforce such as working in extreme climatic conditions would be detrimental to the health and could lead to loss in productivity | Adaptation:  Identify climate risks in the Risk Management ",
+     "url_or_citation": "BRSR_2022-23-97c127369d8c page 4",
+     "date": "2022-23",
+     "score": 0.0023458416108042,
+     "direction": "refuting",
+     "meta": {
+      "section": "24. Overview of the entity's material responsible business conduct issues",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Yes, following is one of our major projects to reduce GHG emissions and lesson our carbon footprint-",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-97c127369d8c:c154:23353f500d",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-97c127369d8c",
+    "page": 15,
+    "vagueness_score": 0.5744,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.92,
+   "rationale": [
+    "The report describes an in-house technological innovation that eliminates the use of polluting and GHG-emitting DG sets for powering telecom antennas. [report:BRSR_2022-23-97c127369d8c:p15:c156]",
+    "The innovation is estimated to reduce future GHG emissions by around 40-50 t CO2/year at each location. [report:BRSR_2022-23-97c127369d8c:p15:c156]",
+    "The claim specifies no number, unit, scope, baseline year, or target year, so it is too unspecific to check as a quantified claim."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-97c127369d8c:p15:c160",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-97c127369d8c\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > Total fuel consumption (B) 1,81,717 GJ 1,92,281 GJ\n\nSurrounding Context: 1. 5. Please provide details of air emissions (other than GHG emissions) by the entity: Parameter Unit FY 2022-23 FY 2021-22 NOx Not Applicable. SOx Particulate matter (PM) Persistent organic pollutants (POP) Volatile organic compounds (VOC) Hazardous air pollutants (HAP) Others – ozone-depleting substances (HCFC - 22 or R-22) Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? No 2.\n\nStructured Table Relationships:\n- 5. | Description This innovative technology of reduction of future CO2 emanating from use of DG sets is a complete in-house initiative guided by our long-term Sustainability Goals as a result of collective efforts and outstanding teamwork of professionals from Telecom, Engineering, Environment & Social management department and Technology Development departments under the guidance of top Management of POWERGRID. This new technical initiative has been successfully implemented and mobile connectivity was demonstrated. The connectivity was improved at nearby sites without any interference. Currently, this initiative is planned to be implemented at various remote locations having low availability of power supply, with plan in place to suitably expand it in future.: As discussed earlier, this technological innovation eliminates the use of polluting and GHG emitting DG sets for powering of telecom antennas. By doing so, it reduces the future GHG emission of around 40-50 t CO2/year at each location.\n- 6. | Description This innovative technology of reduction of future CO2 emanating from use of DG sets is a complete in-house initiative guided by our long-term Sustainability Goals as a result of collective efforts and outstanding teamwork of professionals from Telecom, Engineering, Environment & Social management department and Technology Development departments under the guidance of top Management of POWERGRID. This new technical initiative has been successfully implemented and mobile connectivity was demonstrated. The connectivity was improved at nearby sites without any interference. Currently, this initiative is planned to be implemented at various remote locations having low availability of power supply, with plan in place to suitably expand it in future.: At each location, installation of this tech",
+     "url_or_citation": "BRSR_2022-23-97c127369d8c page 15",
+     "date": "2022-23",
+     "score": 0.29640015959739685,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Total fuel consumption (B) 1,81,717 GJ 1,92,281 GJ",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-97c127369d8c:p15:c156",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-97c127369d8c\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > Total fuel consumption (B) 1,81,717 GJ 1,92,281 GJ\n\nSurrounding Context: 1. 5. Please provide details of air emissions (other than GHG emissions) by the entity: Parameter Unit FY 2022-23 FY 2021-22 NOx Not Applicable. SOx Particulate matter (PM) Persistent organic pollutants (POP) Volatile organic compounds (VOC) Hazardous air pollutants (HAP) Others – ozone-depleting substances (HCFC - 22 or R-22) Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? No 2.\n\nStructured Table Relationships:\n- 5. | Description: As discussed earlier, this technological innovation eliminates the use of polluting and GHG emitting DG sets for powering of telecom antennas. By doing so, it reduces the future GHG emission of around 40-50 t CO2/year at each location.\n- 6. | Description: At each location, installation of this technological innovation is estimated to cost around Rs 19-20 lakhs. The model is self-sustainable through replacement / eliminating the requirement of new telecom towers along with DG sets.\n- 7. | Description: Advantages accrued as a result of the intervention: Saving of future GHG emission to the tune of 40-50 t CO2/year/location. Significant saving for telecom service providers in terms of capital and operational cost of DG sets including the cost of manpower. Better rapport with stakeholders including Regulatory agencies, Policy makers and funding agencies. Challenges faced: Addressing technological roadblocks through focused R&D approach. Bringing team members from different departments on the same footing through proper co-ordination and handholding. Getting approval from the Regulator for commercial application. Future challenge is convincing the telecom service providers about the usefulness of the technology in the form of win-win situation it creates for all stakeholders both in terms of economic as well as environmental benefits.\n\nKey Values:\n- Description: As discussed earlier, this technological innovation eliminates the use of polluting and GHG emitting DG sets for powering of telecom antennas. By doing so, it reduces the future GHG emission of around 40-50 t CO2/year at each location. (5.)\n- Description: At each location, installation of this technological innovation is estimated to cost around Rs 19-20 lakhs. The model is self-sustainable through replacement / eliminating",
+     "url_or_citation": "BRSR_2022-23-97c127369d8c page 15",
+     "date": "2022-23",
+     "score": 0.15506944060325623,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Total fuel consumption (B) 1,81,717 GJ 1,92,281 GJ",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Guided by our ambitious Goal of becoming a Net Zero Emission organization as mandated by our Board approved ESG Policy, we have started many initiatives towards reducing our Green House Gas emission:",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-c82b975332b1:c177:0dd6fbf36e",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-c82b975332b1",
+    "page": 17,
+    "vagueness_score": 0.6427,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.75,
+   "rationale": [
+    "The BRSR materiality table identifies GHG Emissions as an opportunity whose rationale is \"Achieving net-zero status by 2047.\" [report:BRSR_2023-24-c82b975332b1:p5:c33]",
+    "The report states that in FY 2023-24, SF6 leakage reduced by almost 44.65% under a tight inventory and leakage management system. [report:BRSR_2023-24-c82b975332b1:p17:c178]",
+    "The report states POWERGRID is committed to derive 50% of its power requirements from non-fossil sources by 2025. [report:BRSR_2023-24-c82b975332b1:p17:c179]",
+    "The report states its green cover offsets 5.23% of total emissions. [report:BRSR_2023-24-c82b975332b1:p18:c184]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p5:c33",
+     "text": "Achieving net-zero status by 2047"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c178",
+     "text": "In FY 2023-24, our SF6 leakage has reduced by almost 44.65%."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c179",
+     "text": "POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c178",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:\n\nImportant Metrics:\n- 1: Emission organization as mandated by our Board approved ESG Policy, we have started many initiatives towards reducing our Green House Gas emission: 1.\n- 1: ● Management of SF6: SF6 gas, which is a highly potent Green Huse gas forms the bulk of our Scope-1 emissions.\n- 1%, 0.5%: Due to a tight inventory management and leakage management system being practiced in POWERGRID, the leakage rate of SF6 remains well below the acceptable limits (1% for AIS and 0.5% for GIS).\n- 2023, 24,, 44.65%: In FY 2023-24, our SF6 leakage has reduced by almost 44.65%.\n\nClimate Quantities:\n- 1%\n- 0.5%\n- 44.65%\n- Scopes: 1\n\nSource Text:\nEmission organization as mandated by our Board approved ESG Policy, we have started many initiatives towards reducing our Green House Gas emission:\n1. ● Management of SF6: SF6 gas, which is a highly potent Green Huse gas forms the bulk of our Scope-1 emissions. Due to a tight inventory management and leakage management system being practiced in POWERGRID, the leakage rate of SF6 remains well below the acceptable limits (1% for AIS and 0.5% for GIS). In FY 2023-24, our SF6 leakage has reduced by almost 44.65%. However, POWERGRID is also seriously considering replacing it with other technically feasible and economically viable alternatives. With the fast-paced technological developments around SF6, we are hopeful about staggered phase out of the same. In fact, we have started the process of replacing SF6 in two of our substations located at Imphal and Badarpur on a pilot basis.",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 17",
+     "date": "2023-24",
+     "score": 0.9822388887405396,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c179",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:\n\nImportant Metrics:\n- 2: 2.\n- 2, 66%: ● Reducing dependence on Grid Electricity by adopting Renewable sources of Energy:Our Scpe-2 emissions, which results from purchase of Grid electricity forms around 66% of our total emissions.\n- 50%, 2025: POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025.\n\nGraph or Trend Interpretation From Text:\n- Depending upon the results of these trials as well as availability of suitable technology in the form of viable alternatives, we will plan SF6 phase out at higher voltage level substations.\n\nClimate Quantities:\n- 66%\n- 50%\n- Target year: 2025\n\nSource Text:\nout of the same. In fact, we have started the process of replacing SF6 in two of our substations located at Imphal and Badarpur on a pilot basis.\nDepending upon the results of these trials as well as availability of suitable technology in the form of viable alternatives, we will plan SF6 phase out at higher voltage level substations.\n2. ● Reducing dependence on Grid Electricity by adopting Renewable sources of Energy:Our Scpe-2 emissions, which results from purchase of Grid electricity forms around 66% of our total emissions. POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025. Accordingly, we are taking every effort to enhance our Solar PV capacity. Currently, at our various locations, the total solar",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 17",
+     "date": "2023-24",
+     "score": 0.4227578938007355,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c184",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 18\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nImportant Metrics:\n- 2: consumption mix, thus substantially reducing our Scope-2 emissions.\n- 80 MW: Additionally, around 80 MW of dedicated solar plants are in the planning stage.\n- 202324,, 53885, 7,53,153: During FY 202324, 53885 trees were planted in addition to already existing trees, resulting in a green cover consisting of total number of standing trees at 7,53,153 in our premises located across the length and breadth of the country.\n- 10, 73,549: Additionally, during last 10 years 73,549 trees were planted under our CSR initiatives.\n- 5.23%: In total the Green cover developed by us is responsible for an offset of 5.23% of our total emissions.\n\nClimate Quantities:\n- 5.23%\n- Scopes: 2\n\nSource Text:\nconsumption mix, thus substantially reducing our Scope-2 emissions. Additionally, around 80 MW of dedicated solar plants are in the planning stage.\n● Focus on developing Green Cover: POWERGRID is aware that trees/Forests play an important role in fighting climate change by absorbing atmospheric Carbon Dioxide apart from providing several other benefits such as preventing soil erosion, flooding and urban heat island phenomena. Accordingly, we have set an ambitious target for ourselves of developing a green cover at our premises. During FY 202324, 53885 trees were planted in addition to already existing trees, resulting in a green cover consisting of total number of standing trees at 7,53,153 in our premises located across the length and breadth of the country. Additionally, during last 10 years 73,549 trees were planted under our CSR initiatives. In total the Green cover developed by us is responsible for an offset of 5.23% of our total emissions.",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 18",
+     "date": "2023-24",
+     "score": 0.19811087846755981,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p5:c33",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 5\n\nSection: Management consumption will lead to Benefit Plan employees and provides\n\nSurrounding Context: | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk / opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) | | --- | --- | --- | --- | --- | --- | | 4 | Energy Management | Opportunity |  Reduction in Energy consumption will lead to reduced financial liability. | | Positive | | 5 | GHG Emissions | Opportunity |  Achieving net-zero status by 2047  Access to funds and loans at competitive rates  Greening of supply chain  Better stakeholder relations and public image | | Positive | | 6 | Waste Management | Risk |  Non-compliance with the applicable regulatory framework may attract penal action from regulatory bodies/Pollution control Boards  Failure to manage Hazardous waste properly pose a risk to our own establishment, property, manpower & environment.  Increased financial cost towards disposal of both Hazardous and Nonhazardous waste. | Negative | | 7 | Freedom of Association & Collective Bargain | Opportunity | POWERGRID exercises Freedom of Association and Collective Bargain which fosters positive employee relat\n\nStructured Table Relationships:\n- 5 | Rationale for identifying the risk / opportunity:  Achieving net-zero status by 2047  Access to funds and loans at competitive rates  Greening of supply chain  Better stakeholder relations and public image\n\nKey Values:\n- Rationale for identifying the risk / opportunity:  Achieving net-zero status by 2047  Access to funds and loans at competitive rates  Greening of supply chain  Better stakeholder relations and public image (5)\n\nClimate Quantities:\n- Scopes: 1, 2\n- Target year: 2047\n\nOriginal Table:\n| S. No. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk / opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 4 | Energy Management | Opportunity |  Reduction in Energy consumption will lead to reduced financial liability.  Demand side management of energy will also lead to reduction in both Scope-I and Scope-II emissions.  On supply side, increased share of ren",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 5",
+     "date": "2023-24",
+     "score": 0.17313334345817566,
+     "direction": "refuting",
+     "meta": {
+      "section": "Management consumption will lead to Benefit Plan employees and provides",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2025,
+    "value": 50.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-c82b975332b1:c179:5cb72bac15",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-c82b975332b1",
+    "page": 17,
+    "vagueness_score": 0.0059,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The BRSR table of specific commitments lists “50% of electricity consumption from non-fossil sources by 2025” as a P1 target with a defined timeline.",
+    "The director’s statement on the same page says POWERGRID “have set an ambitious target of achieving 50% renewable energy consumption by 2025.”",
+    "These figures match the claim’s 50% value, non-fossil/renewable scope, and 2025 target year."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p7:c40",
+     "text": "50% of electricity consumption from non-fossil sources by 2025"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p7:c41",
+     "text": "have set an ambitious target of achieving 50% renewable energy consumption by 2025."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p7:c41",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 7\n\nSection: BRSR Section B — Management and Process Disclosures > Policy and management processes Governance, Leadership and Oversight\n\nSurrounding Context: | Disclosure Requirements Policy and management processes | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 | P9 | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 1. (https://www.powergrid.in/index.php/ policies) | | | | | | | | | | 2. (Yes / No) | Yes | Yes | Yes | Yes | Yes | Yes | NA | Yes | Yes | | 3. (Yes/ No) | Yes | Yes | Yes | Yes | Yes | Yes | NA | Yes | Yes | | 4. SA 8000, OHSAS, ISO, BIS) adopted by your entity and mapped to each principle.\n\nClimate Quantities:\n- 50%\n- Target year: 2025\n\nOriginal Table:\n| Disclosure Requirements Governance, Leadership and Oversight | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 | P9 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 7. Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure) I am pleased to announce the publication of POWERGRID's latest Business Responsibility & Sustainability Report (BRSR). This report offers a comprehensive overview of our commitment to environmental stewardship, social responsibility, and good governance practices. At POWERGRID, we understand the critical role we play in building a sustainable future. We are not just a power transmission Company; we are a responsible corporate citizen dedicated to minimizing our environmental footprint and contributing positively to society. This year's BRSR highlights the significant progress we've made in several key areas: ● Reduced Emissions: Our multi-pronged approach to emission reduction, including SF6 leak detection, exploring greener alternatives, and adopting electric vehicles, is making a tangible difference. ● Energy Efficiency Leadership: As a BEE Grade-I ESCO, we are actively promoting energy conservation within our operations and have set an ambitious target of achieving 50% renewable energy consumption by 2025. ● Sustainable Practices: We prioritize responsible water management, minimize material consumption, and manage waste responsibly, striving for \"Zero Waste to Landfill\" by 2030. ● Biodiversity Conservation:Through careful route selection, environmental assessments, and collaboration with experts, we minimize the impact of our infrastructur",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 7",
+     "date": "2023-24",
+     "score": 0.9185800552368164,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Policy and management processes Governance, Leadership and Oversight",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p7:c40",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 7\n\nSection: BRSR Section B — Management and Process Disclosures > Policy and management processes Governance, Leadership and Oversight\n\nSurrounding Context: | Disclosure Requirements Policy and management processes | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 | P9 | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 1. (https://www.powergrid.in/index.php/ policies) | | | | | | | | | | 2. (Yes / No) | Yes | Yes | Yes | Yes | Yes | Yes | NA | Yes | Yes | | 3. (Yes/ No) | Yes | Yes | Yes | Yes | Yes | Yes | NA | Yes | Yes | | 4. SA 8000, OHSAS, ISO, BIS) adopted by your entity and mapped to each principle.\n\nStructured Table Relationships:\n- 4. Name of the national and international codes/ certifications/labels/ standards (e.g. Forest Stewardship Council, Fairtrade, Rainforest Alliance, Trustea) standards (e.g. SA 8000, OHSAS, ISO, BIS) adopted by your entity and mapped to each principle. | P1: POWERGRID has framed various policies that conform to different applicable statutes/guidelines/rules/policies etc., issued by the Government of India from time to time. Some key certifications / standards adopted widely across the Company are listed below: ● ISO9001:2015 - Quality Management System ● PAS 99:2012 - Integrated Management System ● ISO 45001:2018 - Occupational Health & Safety Management System ● SA 8000:2014 - Social Accountability Standard ● ISO 50001:2018 - Energy Management System ● ISO14001:2015 - Environment Management System ● ISO 27001:2013 - Information Security Management System ● ISO 37001:2016 – Anti-Bribery Management Systems ● ISO 55001:2014 – Asset Management Systems\n- 5. Specific commitments, goals and targets set by the entity with defined timelines, if any. | P1: 1. 50% of electricity consumption from non-fossil sources by 2025 2. Strive to become a net zero emission Company by 2047. 3. Goal of becoming a Net Water Positive organization by 2030 4. Aspire to achieve and maintain 'A Zero Waste to Landfill Corporate' status by 2030 5. Aim to achieve and maintain \"Zero Fatality\" status\n\nKey Values:\n- P1: POWERGRID has framed various policies that conform to different applicable statutes/guidelines/rules/policies etc., issued by the Government of India from time to time. Some key certifications / standards adopted widely across the Company are listed below: ● ISO9001:2015 - Quality Management System ● PAS 99:2012 - Integrated Management System ● ISO 45001:2018 - Occupationa",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 7",
+     "date": "2023-24",
+     "score": 0.5261998772621155,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Policy and management processes Governance, Leadership and Oversight",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Our Scpe-2 emissions, which results from purchase of Grid electricity forms around 66% of our total emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 66.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-c82b975332b1:c179:40b305c217",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-c82b975332b1",
+    "page": 17,
+    "vagueness_score": 0.093,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 17 states SF6 gas forms the bulk of Scope-1 emissions and FY 2023-24 SF6 leakage reduced by 44.65%. [report:BRSR_2023-24-c82b975332b1:p17:c178]",
+    "Page 18 states installed PV fulfills around 2.6% of total electricity requirements. [report:BRSR_2023-24-c82b975332b1:p18:c183]",
+    "Page 18 states green cover offsets 5.23% of total emissions. [report:BRSR_2023-24-c82b975332b1:p18:c184]",
+    "No cited evidence reports Scope 2 emissions as a share of total emissions or a 66% figure."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c184",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 18\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nImportant Metrics:\n- 2: consumption mix, thus substantially reducing our Scope-2 emissions.\n- 80 MW: Additionally, around 80 MW of dedicated solar plants are in the planning stage.\n- 202324,, 53885, 7,53,153: During FY 202324, 53885 trees were planted in addition to already existing trees, resulting in a green cover consisting of total number of standing trees at 7,53,153 in our premises located across the length and breadth of the country.\n- 10, 73,549: Additionally, during last 10 years 73,549 trees were planted under our CSR initiatives.\n- 5.23%: In total the Green cover developed by us is responsible for an offset of 5.23% of our total emissions.\n\nClimate Quantities:\n- 5.23%\n- Scopes: 2\n\nSource Text:\nconsumption mix, thus substantially reducing our Scope-2 emissions. Additionally, around 80 MW of dedicated solar plants are in the planning stage.\n● Focus on developing Green Cover: POWERGRID is aware that trees/Forests play an important role in fighting climate change by absorbing atmospheric Carbon Dioxide apart from providing several other benefits such as preventing soil erosion, flooding and urban heat island phenomena. Accordingly, we have set an ambitious target for ourselves of developing a green cover at our premises. During FY 202324, 53885 trees were planted in addition to already existing trees, resulting in a green cover consisting of total number of standing trees at 7,53,153 in our premises located across the length and breadth of the country. Additionally, during last 10 years 73,549 trees were planted under our CSR initiatives. In total the Green cover developed by us is responsible for an offset of 5.23% of our total emissions.",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 18",
+     "date": "2023-24",
+     "score": 0.7617784738540649,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c183",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 18\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nImportant Metrics:\n- 10.2 MW, 2.6%: PV installed is around 10.2 MW, which is fulfilling around 2.6% of our total electricity requirements.\n- 85 MW, 2: Further, 85 MW of dedicated solar plant is under installation at Nagda (MP), which is expected to significantly enhance the percentage of renewables in our power consumption mix, thus substantially reducing our Scope-2 emissions.\n- 80 MW: Additionally, around 80 MW of dedicated solar plants are in the planning stage.\n\nClimate Quantities:\n- 2.6%\n- Scopes: 2\n\nSource Text:\nPV installed is around 10.2 MW, which is fulfilling around 2.6% of our total electricity requirements. Further, 85 MW of dedicated solar plant is under installation at Nagda (MP), which is expected to significantly enhance the percentage of renewables in our power consumption mix, thus substantially reducing our Scope-2 emissions. Additionally, around 80 MW of dedicated solar plants are in the planning stage.",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 18",
+     "date": "2023-24",
+     "score": 0.691771388053894,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c178",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:\n\nImportant Metrics:\n- 1: Emission organization as mandated by our Board approved ESG Policy, we have started many initiatives towards reducing our Green House Gas emission: 1.\n- 1: ● Management of SF6: SF6 gas, which is a highly potent Green Huse gas forms the bulk of our Scope-1 emissions.\n- 1%, 0.5%: Due to a tight inventory management and leakage management system being practiced in POWERGRID, the leakage rate of SF6 remains well below the acceptable limits (1% for AIS and 0.5% for GIS).\n- 2023, 24,, 44.65%: In FY 2023-24, our SF6 leakage has reduced by almost 44.65%.\n\nClimate Quantities:\n- 1%\n- 0.5%\n- 44.65%\n- Scopes: 1\n\nSource Text:\nEmission organization as mandated by our Board approved ESG Policy, we have started many initiatives towards reducing our Green House Gas emission:\n1. ● Management of SF6: SF6 gas, which is a highly potent Green Huse gas forms the bulk of our Scope-1 emissions. Due to a tight inventory management and leakage management system being practiced in POWERGRID, the leakage rate of SF6 remains well below the acceptable limits (1% for AIS and 0.5% for GIS). In FY 2023-24, our SF6 leakage has reduced by almost 44.65%. However, POWERGRID is also seriously considering replacing it with other technically feasible and economically viable alternatives. With the fast-paced technological developments around SF6, we are hopeful about staggered phase out of the same. In fact, we have started the process of replacing SF6 in two of our substations located at Imphal and Badarpur on a pilot basis.",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 17",
+     "date": "2023-24",
+     "score": 0.5132474303245544,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Depending upon the results of these trials as well as availability of suitable technology in the form of viable alternatives, we will plan SF6 phase out at higher voltage level substations.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-c82b975332b1:c179:cd3641e658",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-c82b975332b1",
+    "page": 17,
+    "vagueness_score": 0.8528,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "The report states POWERGRID is \"seriously considering replacing it with other technically feasible and economically viable alternatives.\" [report:BRSR_2023-24-c82b975332b1:p17:c178]",
+    "The report says the company is \"hopeful about staggered phase out of the same.\" [report:BRSR_2023-24-c82b975332b1:p17:c178]",
+    "The report says it \"have started the process of replacing SF6 in two of our substations located at Imphal and Badarpur on a pilot basis.\" [report:BRSR_2023-24-c82b975332b1:p17:c178]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c178",
+     "text": "seriously considering replacing it with other technically feasible and economically viable alternatives"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c178",
+     "text": "hopeful about staggered phase out of the same"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c178",
+     "text": "have started the process of replacing SF6 in two of our substations located at Imphal and Badarpur on a pilot basis"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c178",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:\n\nImportant Metrics:\n- 1: Emission organization as mandated by our Board approved ESG Policy, we have started many initiatives towards reducing our Green House Gas emission: 1.\n- 1: ● Management of SF6: SF6 gas, which is a highly potent Green Huse gas forms the bulk of our Scope-1 emissions.\n- 1%, 0.5%: Due to a tight inventory management and leakage management system being practiced in POWERGRID, the leakage rate of SF6 remains well below the acceptable limits (1% for AIS and 0.5% for GIS).\n- 2023, 24,, 44.65%: In FY 2023-24, our SF6 leakage has reduced by almost 44.65%.\n\nClimate Quantities:\n- 1%\n- 0.5%\n- 44.65%\n- Scopes: 1\n\nSource Text:\nEmission organization as mandated by our Board approved ESG Policy, we have started many initiatives towards reducing our Green House Gas emission:\n1. ● Management of SF6: SF6 gas, which is a highly potent Green Huse gas forms the bulk of our Scope-1 emissions. Due to a tight inventory management and leakage management system being practiced in POWERGRID, the leakage rate of SF6 remains well below the acceptable limits (1% for AIS and 0.5% for GIS). In FY 2023-24, our SF6 leakage has reduced by almost 44.65%. However, POWERGRID is also seriously considering replacing it with other technically feasible and economically viable alternatives. With the fast-paced technological developments around SF6, we are hopeful about staggered phase out of the same. In fact, we have started the process of replacing SF6 in two of our substations located at Imphal and Badarpur on a pilot basis.",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 17",
+     "date": "2023-24",
+     "score": 0.9163792729377747,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Accordingly, we are taking every effort to enhance our Solar PV capacity.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-c82b975332b1:c180:8bc74aea2b",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-c82b975332b1",
+    "page": 17,
+    "vagueness_score": 0.5727,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.75,
+   "rationale": [
+    "The report states PV installed is around 10.2 MW, fulfilling around 2.6% of total electricity requirements.",
+    "It also states 85 MW of dedicated solar plant is under installation at Nagda (MP), expected to significantly enhance the renewable share in the power consumption mix.",
+    "Additionally, around 80 MW of dedicated solar plants are in the planning stage.",
+    "These installed, under-installation, and planned solar capacities directly demonstrate efforts to enhance Solar PV capacity."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c183",
+     "text": "PV installed is around 10.2 MW, which is fulfilling around 2.6% of our total electricity requirements."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c183",
+     "text": "Further, 85 MW of dedicated solar plant is under installation at Nagda (MP), which is expected to significantly enhance the percentage of renewables in our power consumption mix, thus substantially reducing our Scope-2 emissions."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c183",
+     "text": "Additionally, around 80 MW of dedicated solar plants are in the planning stage."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c183",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 18\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nImportant Metrics:\n- 10.2 MW, 2.6%: PV installed is around 10.2 MW, which is fulfilling around 2.6% of our total electricity requirements.\n- 85 MW, 2: Further, 85 MW of dedicated solar plant is under installation at Nagda (MP), which is expected to significantly enhance the percentage of renewables in our power consumption mix, thus substantially reducing our Scope-2 emissions.\n- 80 MW: Additionally, around 80 MW of dedicated solar plants are in the planning stage.\n\nClimate Quantities:\n- 2.6%\n- Scopes: 2\n\nSource Text:\nPV installed is around 10.2 MW, which is fulfilling around 2.6% of our total electricity requirements. Further, 85 MW of dedicated solar plant is under installation at Nagda (MP), which is expected to significantly enhance the percentage of renewables in our power consumption mix, thus substantially reducing our Scope-2 emissions. Additionally, around 80 MW of dedicated solar plants are in the planning stage.",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 18",
+     "date": "2023-24",
+     "score": 0.27987349033355713,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "85 MW of dedicated solar plant is under installation at Nagda (MP)",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 85.0,
+    "unit": "MW",
+    "claim_id": "BRSR_2023-24-c82b975332b1:c183:f6deaf68da",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-c82b975332b1",
+    "page": 18,
+    "vagueness_score": 0.0238,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.85,
+   "rationale": [
+    "The report states that around 80 MW of dedicated solar plants are in the planning stage. [report:BRSR_2023-24-c82b975332b1:p18:c184]",
+    "No text on the cited page mentions Nagda (MP) or an 85 MW plant under installation; it reports around 80 MW at the planning stage. [report:BRSR_2023-24-c82b975332b1:p18:c184]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c184",
+     "text": "Additionally, around 80 MW of dedicated solar plants are in the planning stage."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c184",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 18\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nImportant Metrics:\n- 2: consumption mix, thus substantially reducing our Scope-2 emissions.\n- 80 MW: Additionally, around 80 MW of dedicated solar plants are in the planning stage.\n- 202324,, 53885, 7,53,153: During FY 202324, 53885 trees were planted in addition to already existing trees, resulting in a green cover consisting of total number of standing trees at 7,53,153 in our premises located across the length and breadth of the country.\n- 10, 73,549: Additionally, during last 10 years 73,549 trees were planted under our CSR initiatives.\n- 5.23%: In total the Green cover developed by us is responsible for an offset of 5.23% of our total emissions.\n\nClimate Quantities:\n- 5.23%\n- Scopes: 2\n\nSource Text:\nconsumption mix, thus substantially reducing our Scope-2 emissions. Additionally, around 80 MW of dedicated solar plants are in the planning stage.\n● Focus on developing Green Cover: POWERGRID is aware that trees/Forests play an important role in fighting climate change by absorbing atmospheric Carbon Dioxide apart from providing several other benefits such as preventing soil erosion, flooding and urban heat island phenomena. Accordingly, we have set an ambitious target for ourselves of developing a green cover at our premises. During FY 202324, 53885 trees were planted in addition to already existing trees, resulting in a green cover consisting of total number of standing trees at 7,53,153 in our premises located across the length and breadth of the country. Additionally, during last 10 years 73,549 trees were planted under our CSR initiatives. In total the Green cover developed by us is responsible for an offset of 5.23% of our total emissions.",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 18",
+     "date": "2023-24",
+     "score": 0.10800717771053314,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "which is expected to significantly enhance the percentage of renewables in our power consumption mix",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-c82b975332b1:c183:6f1f297f49",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-c82b975332b1",
+    "page": 18,
+    "vagueness_score": 0.8968,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025. [report:BRSR_2023-24-c82b975332b1:p17:c179]",
+    "Around 80 MW of dedicated solar plants are in the planning stage. [report:BRSR_2023-24-c82b975332b1:p18:c184]",
+    "The claim states an expected increase in the renewable share of the power consumption mix with no figure, baseline, scope, or date."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c179",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:\n\nImportant Metrics:\n- 2: 2.\n- 2, 66%: ● Reducing dependence on Grid Electricity by adopting Renewable sources of Energy:Our Scpe-2 emissions, which results from purchase of Grid electricity forms around 66% of our total emissions.\n- 50%, 2025: POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025.\n\nGraph or Trend Interpretation From Text:\n- Depending upon the results of these trials as well as availability of suitable technology in the form of viable alternatives, we will plan SF6 phase out at higher voltage level substations.\n\nClimate Quantities:\n- 66%\n- 50%\n- Target year: 2025\n\nSource Text:\nout of the same. In fact, we have started the process of replacing SF6 in two of our substations located at Imphal and Badarpur on a pilot basis.\nDepending upon the results of these trials as well as availability of suitable technology in the form of viable alternatives, we will plan SF6 phase out at higher voltage level substations.\n2. ● Reducing dependence on Grid Electricity by adopting Renewable sources of Energy:Our Scpe-2 emissions, which results from purchase of Grid electricity forms around 66% of our total emissions. POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025. Accordingly, we are taking every effort to enhance our Solar PV capacity. Currently, at our various locations, the total solar",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 17",
+     "date": "2023-24",
+     "score": 0.052058760076761246,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c184",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 18\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nImportant Metrics:\n- 2: consumption mix, thus substantially reducing our Scope-2 emissions.\n- 80 MW: Additionally, around 80 MW of dedicated solar plants are in the planning stage.\n- 202324,, 53885, 7,53,153: During FY 202324, 53885 trees were planted in addition to already existing trees, resulting in a green cover consisting of total number of standing trees at 7,53,153 in our premises located across the length and breadth of the country.\n- 10, 73,549: Additionally, during last 10 years 73,549 trees were planted under our CSR initiatives.\n- 5.23%: In total the Green cover developed by us is responsible for an offset of 5.23% of our total emissions.\n\nClimate Quantities:\n- 5.23%\n- Scopes: 2\n\nSource Text:\nconsumption mix, thus substantially reducing our Scope-2 emissions. Additionally, around 80 MW of dedicated solar plants are in the planning stage.\n● Focus on developing Green Cover: POWERGRID is aware that trees/Forests play an important role in fighting climate change by absorbing atmospheric Carbon Dioxide apart from providing several other benefits such as preventing soil erosion, flooding and urban heat island phenomena. Accordingly, we have set an ambitious target for ourselves of developing a green cover at our premises. During FY 202324, 53885 trees were planted in addition to already existing trees, resulting in a green cover consisting of total number of standing trees at 7,53,153 in our premises located across the length and breadth of the country. Additionally, during last 10 years 73,549 trees were planted under our CSR initiatives. In total the Green cover developed by us is responsible for an offset of 5.23% of our total emissions.",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 18",
+     "date": "2023-24",
+     "score": 0.042184583842754364,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "thus substantially reducing our Scope-2 emissions",
+    "claim_type": "generic",
+    "scope": [
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-c82b975332b1:c183:8446b3e026",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-c82b975332b1",
+    "page": 18,
+    "vagueness_score": 0.6652,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The evidence states that Scope-2 emissions from grid electricity form around 66% of total emissions but provides no absolute Scope-2 emission values for any year.",
+    "The only related figure is a future commitment to derive 50% of power from non-fossil sources by 2025, which is a target, not evidence of past emissions reduction.",
+    "No year-over-year Scope-2 emissions data or reduction figures appear in the provided report excerpts, so the claim of substantial reduction cannot be checked."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c178",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:\n\nImportant Metrics:\n- 1: Emission organization as mandated by our Board approved ESG Policy, we have started many initiatives towards reducing our Green House Gas emission: 1.\n- 1: ● Management of SF6: SF6 gas, which is a highly potent Green Huse gas forms the bulk of our Scope-1 emissions.\n- 1%, 0.5%: Due to a tight inventory management and leakage management system being practiced in POWERGRID, the leakage rate of SF6 remains well below the acceptable limits (1% for AIS and 0.5% for GIS).\n- 2023, 24,, 44.65%: In FY 2023-24, our SF6 leakage has reduced by almost 44.65%.\n\nClimate Quantities:\n- 1%\n- 0.5%\n- 44.65%\n- Scopes: 1\n\nSource Text:\nEmission organization as mandated by our Board approved ESG Policy, we have started many initiatives towards reducing our Green House Gas emission:\n1. ● Management of SF6: SF6 gas, which is a highly potent Green Huse gas forms the bulk of our Scope-1 emissions. Due to a tight inventory management and leakage management system being practiced in POWERGRID, the leakage rate of SF6 remains well below the acceptable limits (1% for AIS and 0.5% for GIS). In FY 2023-24, our SF6 leakage has reduced by almost 44.65%. However, POWERGRID is also seriously considering replacing it with other technically feasible and economically viable alternatives. With the fast-paced technological developments around SF6, we are hopeful about staggered phase out of the same. In fact, we have started the process of replacing SF6 in two of our substations located at Imphal and Badarpur on a pilot basis.",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 17",
+     "date": "2023-24",
+     "score": 0.8706949949264526,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c179",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:\n\nImportant Metrics:\n- 2: 2.\n- 2, 66%: ● Reducing dependence on Grid Electricity by adopting Renewable sources of Energy:Our Scpe-2 emissions, which results from purchase of Grid electricity forms around 66% of our total emissions.\n- 50%, 2025: POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025.\n\nGraph or Trend Interpretation From Text:\n- Depending upon the results of these trials as well as availability of suitable technology in the form of viable alternatives, we will plan SF6 phase out at higher voltage level substations.\n\nClimate Quantities:\n- 66%\n- 50%\n- Target year: 2025\n\nSource Text:\nout of the same. In fact, we have started the process of replacing SF6 in two of our substations located at Imphal and Badarpur on a pilot basis.\nDepending upon the results of these trials as well as availability of suitable technology in the form of viable alternatives, we will plan SF6 phase out at higher voltage level substations.\n2. ● Reducing dependence on Grid Electricity by adopting Renewable sources of Energy:Our Scpe-2 emissions, which results from purchase of Grid electricity forms around 66% of our total emissions. POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025. Accordingly, we are taking every effort to enhance our Solar PV capacity. Currently, at our various locations, the total solar",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 17",
+     "date": "2023-24",
+     "score": 0.7483813166618347,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p5:c33",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 5\n\nSection: Management consumption will lead to Benefit Plan employees and provides\n\nSurrounding Context: | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk / opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) | | --- | --- | --- | --- | --- | --- | | 4 | Energy Management | Opportunity |  Reduction in Energy consumption will lead to reduced financial liability. | | Positive | | 5 | GHG Emissions | Opportunity |  Achieving net-zero status by 2047  Access to funds and loans at competitive rates  Greening of supply chain  Better stakeholder relations and public image | | Positive | | 6 | Waste Management | Risk |  Non-compliance with the applicable regulatory framework may attract penal action from regulatory bodies/Pollution control Boards  Failure to manage Hazardous waste properly pose a risk to our own establishment, property, manpower & environment.  Increased financial cost towards disposal of both Hazardous and Nonhazardous waste. | Negative | | 7 | Freedom of Association & Collective Bargain | Opportunity | POWERGRID exercises Freedom of Association and Collective Bargain which fosters positive employee relat\n\nStructured Table Relationships:\n- 5 | Rationale for identifying the risk / opportunity:  Achieving net-zero status by 2047  Access to funds and loans at competitive rates  Greening of supply chain  Better stakeholder relations and public image\n\nKey Values:\n- Rationale for identifying the risk / opportunity:  Achieving net-zero status by 2047  Access to funds and loans at competitive rates  Greening of supply chain  Better stakeholder relations and public image (5)\n\nClimate Quantities:\n- Scopes: 1, 2\n- Target year: 2047\n\nOriginal Table:\n| S. No. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk / opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 4 | Energy Management | Opportunity |  Reduction in Energy consumption will lead to reduced financial liability.  Demand side management of energy will also lead to reduction in both Scope-I and Scope-II emissions.  On supply side, increased share of ren",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 5",
+     "date": "2023-24",
+     "score": 0.009797356091439724,
+     "direction": "refuting",
+     "meta": {
+      "section": "Management consumption will lead to Benefit Plan employees and provides",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Accordingly, we have set an ambitious target for ourselves of developing a green cover at our premises.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-c82b975332b1:c184:9b272602fa",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-c82b975332b1",
+    "page": 18,
+    "vagueness_score": 0.535,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.92,
+   "rationale": [
+    "The claim provides no numeric value, scope, baseline year, or target year for the green cover target (all are null).",
+    "Page 18 evidence reports 53,885 trees planted in FY 2023-24 and total standing trees of 7,53,153 across the company's premises.",
+    "That same evidence describes trees planted and standing trees but does not state a specific green cover target or target year for premises.",
+    "Without a number, scope, or date, the claim is too unspecific to check as met or unmet."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c193",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 18\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nSurrounding Context: PV installed is around 10.2 MW, which is fulfilling around 2.6% of our total electricity requirements. Further, 85 MW of dedicated solar plant is under installation at Nagda (MP), which is expected to significantly enhance the percentage of renewables in our power consumption mix, thus substantially reducing our Scope-2 emissions. Additionally, around 80 MW of dedicated solar plants are in the planning stage. During FY 202324, 53885 trees were planted in addition to already existing trees, resulting in a green cover consisting of total number of standing trees at 7,53,153 in our premises located across the length and breadth of the country. Additionally, during last 10 years 73,549 trees were planted under our CSR initiatives.\n\nStructured Table Relationships:\n- (i) Recycled | FY 23-24 Plastic Waste, E-Waste, Battery Waste, Other Hazardous Waste (Except STP Sludge), Metal Scrap & Insulator Waste: 6,692.457\n- (i) Recycled | FY 22-23: 9,659.911\n- Total | FY 23-24 Plastic Waste, E-Waste, Battery Waste, Other Hazardous Waste (Except STP Sludge), Metal Scrap & Insulator Waste: 6692.457\n- Total | FY 22-23: 9,659.911\n- (ii) Re-used | FY 23-24 Plastic Waste, E-Waste, Battery Waste, Other Hazardous Waste (Except STP Sludge), Metal Scrap & Insulator Waste: 2,539.059\n- (ii) Re-used | FY 22-23: 1,660.52\n- Total | FY 23-24 Plastic Waste, E-Waste, Battery Waste, Other Hazardous Waste (Except STP Sludge), Metal Scrap & Insulator Waste: 2,539.059\n- Total | FY 22-23: 1,660.52\n- (iii) Other disposal operations | FY 23-24 Plastic Waste, E-Waste, Battery Waste, Other Hazardous Waste (Except STP Sludge), Metal Scrap & Insulator Waste: 74 (Handed over to Authorized agencies for Environmentally sound disposal)\n- (iii) Other disposal operations | FY 22-23: 7.58 (Handed over to Authorized agencies for Environmentally sound disposal)\n- Total | FY 23-24 Plastic Waste, E-Waste, Battery Waste, Other Hazardous Waste (Except STP Sludge), Metal Scrap & Insulator Waste: 74\n- Total | FY 22-23: 7.58\n\nKey Values:\n- FY 23-24 Plastic Waste, E-Waste, Battery Waste, Other Hazardous Waste (Except STP Sludge), Metal Scrap & Insulator Waste: 6,692.457 ((i) Recycled)\n- FY 22-23: 9,659.911 ((i) Recycled)\n- FY 23-24 Plastic Waste, E-Waste, Battery Waste, Other Hazardous Waste ",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 18",
+     "date": "2023-24",
+     "score": 0.23620694875717163,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "In total the Green cover developed by us is responsible for an offset of 5.23% of our total emissions.",
+    "claim_type": "offset_based",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 5.23,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-c82b975332b1:c184:ae371ac930",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-c82b975332b1",
+    "page": 18,
+    "vagueness_score": 0.0286,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.97,
+   "rationale": [
+    "The report states that 53,885 trees were planted in FY 2023-24, resulting in 7,53,153 standing trees across the company's premises. [report:BRSR_2023-24-c82b975332b1:p18:c188]",
+    "The report states that Scope-2 emissions from purchased grid electricity form around 66% of total emissions. [report:BRSR_2023-24-c82b975332b1:p17:c179]",
+    "The provided evidence contains no reported percentage of total emissions offset by green cover, and no figure of 5.23% appears anywhere in the evidence."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c188",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 18\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nSurrounding Context: PV installed is around 10.2 MW, which is fulfilling around 2.6% of our total electricity requirements. Further, 85 MW of dedicated solar plant is under installation at Nagda (MP), which is expected to significantly enhance the percentage of renewables in our power consumption mix, thus substantially reducing our Scope-2 emissions. Additionally, around 80 MW of dedicated solar plants are in the planning stage. During FY 202324, 53885 trees were planted in addition to already existing trees, resulting in a green cover consisting of total number of standing trees at 7,53,153 in our premises located across the length and breadth of the country. Additionally, during last 10 years 73,549 trees were planted under our CSR initiatives.\n\nStructured Table Relationships:\n- (i) Recycled | FY 23-24: 6,692.457\n- (i) Recycled | FY 22-23: 9,659.911\n- Total | FY 23-24: 6692.457\n- Total | FY 22-23: 9,659.911\n- (ii) Re-used | FY 23-24: 2,539.059\n- (ii) Re-used | FY 22-23: 1,660.52\n- Total | FY 23-24: 2,539.059\n- Total | FY 22-23: 1,660.52\n- (iii) Other disposal operations | FY 23-24: 74 (Handed over to Authorized agencies for Environmentally sound disposal)\n- (iii) Other disposal operations | FY 22-23: 7.58 (Handed over to Authorized agencies for Environmentally sound disposal)\n- Total | FY 23-24: 74\n- Total | FY 22-23: 7.58\n\nKey Values:\n- FY 23-24: 6,692.457 ((i) Recycled)\n- FY 22-23: 9,659.911 ((i) Recycled)\n- FY 23-24: 6692.457 (Total)\n- FY 22-23: 9,659.911 (Total)\n- FY 23-24: 2,539.059 ((ii) Re-used)\n- FY 22-23: 1,660.52 ((ii) Re-used)\n- FY 23-24: 2,539.059 (Total)\n- FY 22-23: 1,660.52 (Total)\n- FY 23-24: 74 (Handed over to Authorized agencies for Environmentally sound disposal) ((iii) Other disposal operations)\n- FY 22-23: 7.58 (Handed over to Authorized agencies for Environmentally sound disposal) ((iii) Other disposal operations)\n- FY 23-24: 74 (Total)\n- FY 22-23: 7.58 (Total)\n\nOriginal Table:\n| Parameter | FY 23-24 | FY 22-23 |\n| --- | --- | --- |\n| Category of waste | Plastic Waste, E-Waste, Battery Waste, Other Hazardous Waste (Except STP Sludge), Metal Scrap & Insulator Waste | |\n| (i) Recycled | 6,692.457 | 9,659.911 |\n| (ii) Re-used | Nil | Nil |\n| (iii) Other recovery operations | Nil | Nil |\n| Total | 6692.457 | 9,659.911 |\n| Category ",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 18",
+     "date": "2023-24",
+     "score": 0.3521111309528351,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c179",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:\n\nImportant Metrics:\n- 2: 2.\n- 2, 66%: ● Reducing dependence on Grid Electricity by adopting Renewable sources of Energy:Our Scpe-2 emissions, which results from purchase of Grid electricity forms around 66% of our total emissions.\n- 50%, 2025: POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025.\n\nGraph or Trend Interpretation From Text:\n- Depending upon the results of these trials as well as availability of suitable technology in the form of viable alternatives, we will plan SF6 phase out at higher voltage level substations.\n\nClimate Quantities:\n- 66%\n- 50%\n- Target year: 2025\n\nSource Text:\nout of the same. In fact, we have started the process of replacing SF6 in two of our substations located at Imphal and Badarpur on a pilot basis.\nDepending upon the results of these trials as well as availability of suitable technology in the form of viable alternatives, we will plan SF6 phase out at higher voltage level substations.\n2. ● Reducing dependence on Grid Electricity by adopting Renewable sources of Energy:Our Scpe-2 emissions, which results from purchase of Grid electricity forms around 66% of our total emissions. POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025. Accordingly, we are taking every effort to enhance our Solar PV capacity. Currently, at our various locations, the total solar",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 17",
+     "date": "2023-24",
+     "score": 0.028259210288524628,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Additionally, around 80 MW of dedicated solar plants are in the planning stage.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 80.0,
+    "unit": "MW",
+    "claim_id": "BRSR_2023-24-c82b975332b1:c184:c11def1b17",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-c82b975332b1",
+    "page": 18,
+    "vagueness_score": 0.0202,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The claim states that around 80 MW of dedicated solar plants are in the planning stage, but none of the provided evidence mentions 80 MW or a planning-stage solar capacity.",
+    "The available report text on page 17 discusses enhancing Solar PV capacity and a 50% non-fossil power target by 2025, but the relevant passage is cut off and does not state the claimed figure or status.",
+    "No evidence from page 18 of the report is provided, so the claim cannot be confirmed or contradicted."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c179",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:\n\nImportant Metrics:\n- 2: 2.\n- 2, 66%: ● Reducing dependence on Grid Electricity by adopting Renewable sources of Energy:Our Scpe-2 emissions, which results from purchase of Grid electricity forms around 66% of our total emissions.\n- 50%, 2025: POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025.\n\nGraph or Trend Interpretation From Text:\n- Depending upon the results of these trials as well as availability of suitable technology in the form of viable alternatives, we will plan SF6 phase out at higher voltage level substations.\n\nClimate Quantities:\n- 66%\n- 50%\n- Target year: 2025\n\nSource Text:\nout of the same. In fact, we have started the process of replacing SF6 in two of our substations located at Imphal and Badarpur on a pilot basis.\nDepending upon the results of these trials as well as availability of suitable technology in the form of viable alternatives, we will plan SF6 phase out at higher voltage level substations.\n2. ● Reducing dependence on Grid Electricity by adopting Renewable sources of Energy:Our Scpe-2 emissions, which results from purchase of Grid electricity forms around 66% of our total emissions. POWERGRID is committed to derive 50% of its power requirements from Non fossil sources by 2025. Accordingly, we are taking every effort to enhance our Solar PV capacity. Currently, at our various locations, the total solar",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 17",
+     "date": "2023-24",
+     "score": 0.0511661171913147,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c180",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:\n\nImportant Metrics:\n- 2025: sources by 2025.\n- 260, 23, 24, 23, 24, 261: Currently, at our various locations, the total solar 260 INTEGRATED ANNUAL REPORT (FY 23-24) INTEGRATED ANNUAL REPORT (FY 23-24) 261\n\nClimate Quantities:\n- Target year: 2025\n\nSource Text:\nsources by 2025. Accordingly, we are taking every effort to enhance our Solar PV capacity. Currently, at our various locations, the total solar\n260 INTEGRATED ANNUAL REPORT (FY 23-24) INTEGRATED ANNUAL REPORT (FY 23-24) 261",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 17",
+     "date": "2023-24",
+     "score": 0.045035235583782196,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p16:c158",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > 10. Assessments of the year\n\nSurrounding Context: 10. Assessments of the year | | % of your plants and offices that were assessed (by the entity or statutory authorities or third parties) | | --- | --- | | Child labour | The Company is certified under SA8000:2014, a globally recognized social accountability standard. | | Forced/involuntary labour | | | Sexual harassment | | | Discrimination at workplace | | | Wages | | | Others – please specify | | 11. Provide details of any corrective actions taken or underway to address significant risks/concerns arising from the assessments at Question 9 above. Principle 6: Businesses should respect and make efforts to protect and restore the environment ESSENTIAL INDICATORS 1.\n\nStructured Table Relationships:\n- Total electricity consumption (A) GJ | FY 2023-24: 36,190\n- Total electricity consumption (A) GJ | FY 2022-23: 30,841\n- Total energy consumed from renewable sources (A+B+C) GJ | FY 2023-24: 36,190\n- Total energy consumed from renewable sources (A+B+C) GJ | FY 2022-23: 30,841\n- Total electricity consumption (D) GJ | FY 2023-24: 13,61,928\n- Total electricity consumption (D) GJ | FY 2022-23: 12,09,701\n- Total fuel consumption (E) GJ | FY 2023-24: 1,51,250\n- Total fuel consumption (E) GJ | FY 2022-23: 1,69,622\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2023-24: 15,13,178\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2022-23: 13,79,323\n- Total energy consumed (A+B+C+D+E+F) | FY 2023-24: 15,49,368\n- Total energy consumed (A+B+C+D+E+F) | FY 2022-23: 14,10,164\n- Energy intensity per rupee of turnover (Total energy consumed/Revenue from operations) GJ/Rs Crore | FY 2023-24: 33.79\n- Energy intensity per rupee of turnover (Total energy consumed/Revenue from operations) GJ/Rs Crore | FY 2022-23: 30.92\n- Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (Total energy consumed/ Revenue from operations adjusted for PPP) GJ/Rs Crore | FY 2023-24: 683.38\n- Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (Total energy consumed/ Revenue from operations adjusted for PPP) GJ/Rs Crore | FY 2022-23: 625.25\n- Energy intensity (optional) – the relevant metric may be selected by the entity GJ/MVA | FY 2023-24: 2.94\n- Energy intensity (optional) – the relevant metric may be selected by the entity GJ/MVA | FY 2022-23: 2.78\n\nKey V",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 16",
+     "date": "2023-24",
+     "score": 0.018920887261629105,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 10. Assessments of the year",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p16:c161",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > 10. Assessments of the year\n\nImportant Metrics:\n- 2: 2.\n- 3: 3.\n- 2023, 24, 2022, 23, 68,707, 71,034, 23,91,200, 23,60,841, 4,03,524, 3,45,793, 28,63,430, 27,77,668, 28,63,430, 27,77,668, 62.46, 60.91, 1,262.97, 1,231.59: Provide details of the following disclosures related to water, in the following format: Parameter FY 2023-24 FY 2022-23 Water withdrawal by source (in kilolitres) (i) Surface water 68,707 71,034 (ii) Groundwater 23,91,200 23,60,841 (iii) Third-party water (municipal water supplies) 4,03,524 3,45,793 (iv) Seawater / desalinated water Nil Nil (v) Others Nil Nil Total volume of water withdrawal (in kilolitres) (i + ii + iii + iv + v) 28,63,430 27,77,668 Total volume of water consumption (in kilolitres) 28,63,430 27,77,668 Water intensity per rupee of turnover (water consumed / turnover) KL/Rs Crore 62.46 60.91 Water intensity per rupee of Turnover adjusted for Purchasing Power Parity (PPP) (Total Water consumption/ Revenue from operations adjusted for PPP) KL/Rs Crore 1,262.97 1,231.59 Water intensity in terms of physical output Not Applicable Not Applicable Water intensity (optional) – the\n\nSource Text:\nthe remedial action taken if any. Not Applicable. Power Transmission projects/systems are not covered under PAT schemes of Government of India.\n2. 3.\nProvide details of the following disclosures related to water, in the following format: Parameter FY 2023-24 FY 2022-23 Water withdrawal by source (in kilolitres) (i) Surface water 68,707 71,034 (ii) Groundwater 23,91,200 23,60,841 (iii) Third-party water (municipal water supplies) 4,03,524 3,45,793 (iv) Seawater / desalinated water Nil Nil (v) Others Nil Nil Total volume of water withdrawal (in kilolitres) (i + ii + iii + iv + v) 28,63,430 27,77,668 Total volume of water consumption (in kilolitres) 28,63,430 27,77,668 Water intensity per rupee of turnover (water consumed / turnover) KL/Rs Crore 62.46 60.91 Water intensity per rupee of Turnover adjusted for Purchasing Power Parity (PPP) (Total Water consumption/ Revenue from operations adjusted for PPP) KL/Rs Crore 1,262.97 1,231.59 Water intensity in terms of physical output Not Applicable Not Applicable Water intensity (optional) – the",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 16",
+     "date": "2023-24",
+     "score": 0.013869653455913067,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 10. Assessments of the year",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p21:c220",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 21\n\nSection: BRSR Section C — Principle 8: Inclusive Growth and Equitable Development > 3. Describe the mechanisms to receive and redress grievances of the community.\n\nSurrounding Context: of project affected families (PAFs) | % of PAFs covered by R&R | Amounts paid to PAFs in the FY (In ₹) | | --- | --- | --- | --- | --- | --- | --- | 3. All written and verbal complaints received by Project level GRC are to be resolved within 20 days of receipt of complaint. If the complainant is not satisfied with the outcome of the project level GRC, he/she can approach the Corporate Level GRC, which in turn, has to resolve the complaint/grievance within 45 days. Notice regarding Corporate Level GRC is publicly available and can be accessed at: https://www.powergrid.in/sites/default/files/inline-files/Notice-regarding-Corporate-Level-GRC.pdf Moreover, members of public can also directly raise their queries/questions/concerns with POWERGRID at: https://www.powergrid.in/public-complaints-0 4. Percentage of input material (inputs to total inputs by value) sourced from suppliers: | | FY 2023-24 | FY 2022-23 | | --- | --- | --- | | Directly sourced from MSMEs/ small producers * | 57.52% | 53.34% | | Directly from within India | 100% | 100% | *Of the Total Eligible Procurement 5.\n\nStructured Table Relationships:\n- Rural | FY 2023-24: 47.54%\n- Rural | FY 2022-23: 47.09%\n- Semi-Urban | FY 2023-24: 8.07%\n- Semi-Urban | FY 2022-23: 8.04%\n- Urban | FY 2023-24: 30.16%\n- Urban | FY 2022-23: 30.30%\n- Metropolitan | FY 2023-24: 13.91%\n- Metropolitan | FY 2022-23: 14.23%\n\nKey Values:\n- FY 2023-24: 47.54% (Rural)\n- FY 2022-23: 47.09% (Rural)\n- FY 2023-24: 8.07% (Semi-Urban)\n- FY 2022-23: 8.04% (Semi-Urban)\n- FY 2023-24: 30.16% (Urban)\n- FY 2022-23: 30.30% (Urban)\n- FY 2023-24: 13.91% (Metropolitan)\n- FY 2022-23: 14.23% (Metropolitan)\n\nClimate Quantities:\n- 47.54%\n- 47.09%\n- 8.07%\n- 8.04%\n- 30.16%\n- 30.30%\n- 13.91%\n- 14.23%\n\nOriginal Table:\n| Location | FY 2023-24 | FY 2022-23 |\n| --- | --- | --- |\n| Rural | 47.54% | 47.09% |\n| Semi-Urban | 8.07% | 8.04% |\n| Urban | 30.16% | 30.30% |\n| Metropolitan | 13.91% | 14.23% |",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 21",
+     "date": "2023-24",
+     "score": 0.008834131062030792,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 8: Inclusive Growth and Equitable Development > 3. Describe the mechanisms to receive and redress grievances of the community.",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p17:c182",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:\n\nSurrounding Context: | Parameter - No treatment | FY 2023-24 Nil | FY 2022-23 | | --- | --- | --- | | - With treatment – please specify level of treatment | 100% wastewater discharged to Ground Water is treated through Soak pits. | | | (iii) To Seawater | Nil | | | - No treatment | | | | - With treatment – please specify level of treatment | | | | (iv) Sent to third-parties | 1,38,997 | | | - No treatment | 1,38,997 is sent to municipal sewage | | | - With treatment – please specify level of treatment | 1,29,835 | | | (v) Others | Wastewater treated through STPs and reused within the campus | | | - No treatment | | | | - With treatment – please specify level of treatment | Sewage treated through STPs. | | | Total water discharged (in kilolitres) | 13,67,639 | | It may be noted that in POWERGRID establishments, water is mainly used for domestic purpose (except for a small quantity of water which is used as a makeup water for cooling purpose). Yes, M/s Grant Thornton Bharat LLP 1. 5.\n\nOriginal Table:\n| Parameter NOx Sox | Unit Not Applicable. It is pertinent to mention that in electric power substations, no chemical processes are involved, resulting in non-generation of any air pollutants in our operations/establishments. The only sources of air pollution in our substations is Diesel Generators, which are used only as a backup arrangement and occasionally run mainly for testing purpose for very short duration, as our substations have two very stable source of auxiliary power i.e. Dedicated feeder from Discoms and a separate reliable power source from Grid Transformers. | FY 2023-24 | FY 2022-23 |\n| --- | --- | --- | --- |\n| Particulate matter (PM) | | | |\n| Persistent organic pollutants (POP) | | | |\n| Volatile organic compounds (VOC) | | | |\n| Hazardous air pollutants (HAP) | | | |\n| Others – ozone-depleting substances (HCFC - 22 or R-22) | | | |",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 17",
+     "date": "2023-24",
+     "score": 0.006516967434436083,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity:",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE752E01010",
+     "source_type": "registry",
+     "company_id": "INE752E01010",
+     "text": "The listed company (ISIN INE752E01010) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Additionally, during last 10 years 73,549 trees were planted under our CSR initiatives.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 73549.0,
+    "unit": "trees",
+    "claim_id": "BRSR_2023-24-c82b975332b1:c184:c7aa46eff5",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-c82b975332b1",
+    "page": 18,
+    "vagueness_score": 0.0208,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The page 18 report text contains the phrase \"trees were planted under our CSR initiatives\" but the number preceding \"trees\" is not included in the evidence.",
+    "No provided evidence states the figure 73,549 trees or a ten-year planting total.",
+    "The claim's own wording cannot serve as evidence for itself, and no other report figure or registry entry confirms the number."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c185",
+     "text": "trees were planted under our CSR initiatives."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-c82b975332b1:p18:c185",
+     "source_type": "report",
+     "company_id": "INE752E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-c82b975332b1\n\nPage: 18\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nImportant Metrics:\n- 5.23%: In total the Green cover developed by us is responsible for an offset of 5.23% of our total emissions.\n\nClimate Quantities:\n- 5.23%\n\nSource Text:\ntrees were planted under our CSR initiatives. In total the Green cover developed by us is responsible for an offset of 5.23% of our total emissions.\nFurthermore, POWERGRID has planned to participate in Green Credit Program of Government of India, which focuses on rejuvenation of degraded forest land of the country.",
+     "url_or_citation": "BRSR_2023-24-c82b975332b1 page 18",
+     "date": "2023-24",
+     "score": 0.7149190306663513,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

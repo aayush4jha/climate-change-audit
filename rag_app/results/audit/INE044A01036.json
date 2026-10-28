@@ -1,0 +1,1439 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Sun Pharmaceutical Industries Ltd.",
+  "isin": "INE044A01036",
+  "nse_symbol": "SUNPHARMA",
+  "sector": "Healthcare"
+ },
+ "risk": {
+  "company_id": "INE044A01036",
+  "n_claims": 19,
+  "mean_vagueness": 0.5079526315789473,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.2631578947368421,
+  "cross_year_flags": 0,
+  "risk": 0.19185947368421052,
+  "components": {
+   "vagueness": 0.5079526315789473,
+   "contradicted": 0.0,
+   "unverifiable": 0.2631578947368421,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "With 2020 as the baseline year, we have set targets for reducing Scope 1 and Scope 2 emissions by 35% by 2030",
+    "claim_type": "pct_reduction",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": 2020,
+    "target_year": 2030,
+    "value": 35.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-ffb0897bb226:c5:542eda8e42",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-ffb0897bb226",
+    "page": 1,
+    "vagueness_score": 0.0021,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report states a target to reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of 2020.",
+    "This matches the claim's scope (Scope 1 and 2), reduction value (35%), target year (2030), and baseline year (2020).",
+    "A separate disclosure confirms the company took a GHG reduction target to reduce 35% of GHG emissions covering scope 1 and scope 2 by 2030."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p10:c69",
+     "text": "To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of 2020."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p7:c46",
+     "text": "The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p10:c69",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 10\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Statutory Reports Financial Statements\n\nImportant Metrics:\n- 1: P1 P2 P3 P4 P5 P6 P7 P8 P9 1.\n- 5: 5.\n- 10%, 2025,, 2020, 1, 2, 35%, 2030, 2020: P6: a) To reduce water consumption by 10% by 2025, considering baseline of 2020 b) To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of 2020.\n- 30%, 2025, 2: c) To dispose 30% of hazardous waste through co-processing by 2025 2.\n- 6: 6.\n\nClimate Quantities:\n- 10%\n- 35%\n- 30%\n- Scopes: 1, 2\n- Baseline year: 2020\n- Target year: 2025\n\nSource Text:\nP1 P2 P3 P4 P5 P6 P7 P8 P9\n1. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any. P6: a) To reduce water consumption by 10% by 2025, considering baseline of 2020 b) To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of 2020. c) To dispose 30% of hazardous waste through co-processing by 2025\n2. 6. Performance of the entity against the specific commitments, goals, and targets along-with reasons in case the same are not met.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 10",
+     "date": "2022-23",
+     "score": 0.9944580793380737,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p7:c46",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23\n\nImportant Metrics:\n- 1: Material issue Identified 1.\n- 8: 8.\n- 1: 1.\n- 35%, 1, 2, 2030: The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030.\n- 2: 2.\n- 3: 3.\n\nClimate Quantities:\n- 35%\n- Scopes: 1, 2\n- Target year: 2030\n\nSource Text:\nNo.\n\nMaterial issue Identified\n1. 8. Climate Change Risk and Opportunity Risk: Ineffective management of greenhouse gas (GHG) emissions may expose the company to climate related physical and transition risks which might lead to disruption of operations and affect business continuity. Opportunity: Adapting new low carbon technologies may unlock opportunities for more efficient manufacturing processes and will contribute towards business resilience. 1. The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030. 2. We are also conducting climate risk assessment across our operations to evaluate physical and transitionary risks. 3.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 7",
+     "date": "2022-23",
+     "score": 0.9874488711357117,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-ffb0897bb226:c5:542eda8e42",
+    "status": "insufficient_data",
+    "reason": "baseline FY2020-21 not reported (reported: FY2021-22, FY2022-23)",
+    "series": "scope1+scope2_emissions",
+    "unit": "tCO2e",
+    "target_reduction": 0.35,
+    "baseline_year": 2020,
+    "target_year": 2030,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 302977.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": 0.002780195739018998,
+    "values": {
+     "2021": 302137.0,
+     "2022": 302977.0
+    },
+    "sources": [
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2021-22",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-ffb0897bb226"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2021-22",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-ffb0897bb226"
+     },
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2022-23",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-ffb0897bb226"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2022-23",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-ffb0897bb226"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We are committed to addressing the impact of climate change through strategic actions to manage and mitigate carbon emissions associated with our operations and by assessing climate risk exposure.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-ffb0897bb226:c5:d120d54998",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-ffb0897bb226",
+    "page": 1,
+    "vagueness_score": 0.9067,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The company has taken a GHG reduction target to reduce 35% GHG emissions covering scope 1 and scope 2 by 2030, which is a strategic action to manage and mitigate carbon emissions from operations.",
+    "The company is conducting climate risk assessment across its operations to evaluate physical and transitionary risks, which is assessing climate risk exposure.",
+    "The company is also exploring avenues to reduce reliance on fossil fuels by increasing the share of biomass, procuring renewable energy, and implementing energy efficiency initiatives."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p7:c46",
+     "text": "The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p7:c46",
+     "text": "We are also conducting climate risk assessment across our operations to evaluate physical and transitionary risks."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p7:c46",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23\n\nImportant Metrics:\n- 1: Material issue Identified 1.\n- 8: 8.\n- 1: 1.\n- 35%, 1, 2, 2030: The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030.\n- 2: 2.\n- 3: 3.\n\nClimate Quantities:\n- 35%\n- Scopes: 1, 2\n- Target year: 2030\n\nSource Text:\nNo.\n\nMaterial issue Identified\n1. 8. Climate Change Risk and Opportunity Risk: Ineffective management of greenhouse gas (GHG) emissions may expose the company to climate related physical and transition risks which might lead to disruption of operations and affect business continuity. Opportunity: Adapting new low carbon technologies may unlock opportunities for more efficient manufacturing processes and will contribute towards business resilience. 1. The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030. 2. We are also conducting climate risk assessment across our operations to evaluate physical and transitionary risks. 3.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 7",
+     "date": "2022-23",
+     "score": 0.9296913743019104,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p7:c47",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23\n\nImportant Metrics:\n- 1, 2, 2030: 1 and scope 2) by 2030.\n- 2: 2.\n- 3: 3.\n\nGraph or Trend Interpretation From Text:\n- The transition risks associated with climate change could also result in more stringent regulations in the countries of our operations and exports, leading to higher compliance costs or investment costs in newer technologies.\n\nClimate Quantities:\n- Scopes: 2\n- Target year: 2030\n\nSource Text:\n1 and scope 2) by 2030. 2. We are also conducting climate risk assessment across our operations to evaluate physical and transitionary risks. 3.\nWe are continuously exploring avenues to reduce our reliance on fossil fuels in our operations by increasing the share of biomass, procurement of renewable energy and implementing energy efficiency initiatives to optimise our energy consumption. Negative: Potential immediate physical risks to our operations may damage our assets, which in turn, could lead to business interruptions and increased expenses for repairs and restoration of damaged sites. The transition risks associated with climate change could also result in more stringent regulations in the countries of our operations and exports, leading to higher compliance costs or investment costs in newer technologies. Failure to adapt to adverse impacts of climate can also lead to loss of reputation and stakeholder trust.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 7",
+     "date": "2022-23",
+     "score": 0.8503818511962891,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p7:c53",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23\n\nSurrounding Context: Material issue Identified 1. 8. 1. The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030. 2.\n\nStructured Table Relationships:\n- 10. | In case of risk, approach to adapt or mitigate 1. \u0007The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030. 2. \u0007We are also conducting climate risk assessment across our operations to evaluate physical and transitionary risks. 3. \u0007We are continuously exploring avenues to reduce our reliance on fossil fuels in our operations by increasing the share of biomass, procurement of renewable energy and implementing energy efficiency initiatives to optimise our energy consumption.: 1. \u0007We are continuously exploring opportunities to de-risk the supply chain by evaluating alternate suppliers for critical or non-substitutable raw materials.\n- | In case of risk, approach to adapt or mitigate 1. \u0007The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030. 2. \u0007We are also conducting climate risk assessment across our operations to evaluate physical and transitionary risks. 3. \u0007We are continuously exploring avenues to reduce our reliance on fossil fuels in our operations by increasing the share of biomass, procurement of renewable energy and implementing energy efficiency initiatives to optimise our energy consumption.: 2. \u0007As part of the Company's Supplier Code of Conduct, the suppliers are expected to adhere to the Company's ESG standards. 3. \u0007The Company has a high focus on developing quality products and safety of consumers. The quality of raw materials for our production process is ensured by conducting periodic supplier audits.\n\nKey Values:\n- In case of risk, approach to adapt or mitigate 1. \u0007The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030. 2. \u0007We are also conducting climate risk assessment across our operations to evaluate physical and transitionary risks. 3. \u0007We are continuously exploring avenues to reduce our reliance on fossil fuels in our operations by increasing the share of biomass, procurement of renewable energy and implementing energy efficiency initiatives to optimise our energy consumption.: 1. \u0007We are ",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 7",
+     "date": "2022-23",
+     "score": 0.7442899346351624,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Our climate change action plans are in line with Nationally Determined Contributions (NDCs) and Paris Agreement.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-ffb0897bb226:c5:a3874e32b8",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-ffb0897bb226",
+    "page": 1,
+    "vagueness_score": 0.834,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.85,
+   "rationale": [
+    "The BRSR reports a 10.4% reduction in Scope 1 and Scope 2 carbon emissions in FY 2022-23 compared with the 2020 baseline. [report:BRSR_2022-23-ffb0897bb226:p10:c70]",
+    "The company states it is exploring biomass, renewable energy procurement, and energy efficiency to reduce reliance on fossil fuels, with a scope-2 reference to 2030. [report:BRSR_2022-23-ffb0897bb226:p7:c47]",
+    "The SBTi Target Dashboard snapshot does not list the company under its own name or ISIN INE044A01036. [registry:sbti:INE044A01036]",
+    "None of the provided report evidence refers to Nationally Determined Contributions or the Paris Agreement."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p10:c70",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 10\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Statutory Reports Financial Statements\n\nImportant Metrics:\n- 2025, 2: by 2025 2.\n- 6: 6.\n- 17.7%, 2022, 23,, 2020, 1, 2, 10.4%, 2022, 23, 2020: By implementing out several ESG initiatives at different levels, the Company has been able to achieve: a) Reduction in overall water consumption by 17.7% in FY 2022-23, as compared to baseline of 2020 b) Reduction in carbon emissions (Scope 1 and Scope 2) by 10.4% in FY 2022-23 as compared to the baseline of 2020.\n- 21.8%, 2022, 23, 3: c) 21.8% of hazardous waste has been disposed of through co-processing in FY 2022-23 Governance, Leadership, and Oversight 3.\n- 7: 7.\n- 4: 4.\n- 8: 8.\n- 00005443, 5: Sailesh Desai Designation: Wholetime Director DIN number: 00005443 5.\n- 9: 9.\n\nClimate Quantities:\n- 17.7%\n- 10.4%\n- 21.8%\n- Scopes: 1, 2\n- Baseline year: 2020\n- Target year: 2025\n\nSource Text:\nby 2025\n2. 6. Performance of the entity against the specific commitments, goals, and targets along-with reasons in case the same are not met.\nBy implementing out several ESG initiatives at different levels, the Company has been able to achieve: a) Reduction in overall water consumption by 17.7% in FY 2022-23, as compared to baseline of 2020 b) Reduction in carbon emissions (Scope 1 and Scope 2) by 10.4% in FY 2022-23 as compared to the baseline of 2020. c) 21.8% of hazardous waste has been disposed of through co-processing in FY 2022-23 Governance, Leadership, and Oversight\n3. 7. Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets, and achievements – Director's Message at the beginning of this Business Responsibility and Sustainability Report.\n4. 8. Details of the highest authority responsible for implementation and oversight of the Business Responsibility policy (ies). Name: Mr. Sailesh Desai Designation: Wholetime Director DIN number: 00005443\n5. 9.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 10",
+     "date": "2022-23",
+     "score": 0.02648586966097355,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p7:c47",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23\n\nImportant Metrics:\n- 1, 2, 2030: 1 and scope 2) by 2030.\n- 2: 2.\n- 3: 3.\n\nGraph or Trend Interpretation From Text:\n- The transition risks associated with climate change could also result in more stringent regulations in the countries of our operations and exports, leading to higher compliance costs or investment costs in newer technologies.\n\nClimate Quantities:\n- Scopes: 2\n- Target year: 2030\n\nSource Text:\n1 and scope 2) by 2030. 2. We are also conducting climate risk assessment across our operations to evaluate physical and transitionary risks. 3.\nWe are continuously exploring avenues to reduce our reliance on fossil fuels in our operations by increasing the share of biomass, procurement of renewable energy and implementing energy efficiency initiatives to optimise our energy consumption. Negative: Potential immediate physical risks to our operations may damage our assets, which in turn, could lead to business interruptions and increased expenses for repairs and restoration of damaged sites. The transition risks associated with climate change could also result in more stringent regulations in the countries of our operations and exports, leading to higher compliance costs or investment costs in newer technologies. Failure to adapt to adverse impacts of climate can also lead to loss of reputation and stakeholder trust.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 7",
+     "date": "2022-23",
+     "score": 0.024585891515016556,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE044A01036",
+     "source_type": "registry",
+     "company_id": "INE044A01036",
+     "text": "The listed company (ISIN INE044A01036) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Scope 2 emissions by 35% by 2030",
+    "claim_type": "pct_reduction",
+    "scope": [
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": 35.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-ffb0897bb226:c6:878a0e29cd",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-ffb0897bb226",
+    "page": 1,
+    "vagueness_score": 0.0108,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.9,
+   "rationale": [
+    "The company's stated target is to reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of 2020.",
+    "The report describes the 35% GHG reduction target as covering scope 1 and scope 2 together by 2030.",
+    "The claim specifies Scope 2 only with no baseline year, which conflicts with the reported combined Scope 1 and 2 target using a 2020 baseline."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p10:c69",
+     "text": "To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of 2020."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p7:c46",
+     "text": "The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p7:c46",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23\n\nImportant Metrics:\n- 1: Material issue Identified 1.\n- 8: 8.\n- 1: 1.\n- 35%, 1, 2, 2030: The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030.\n- 2: 2.\n- 3: 3.\n\nClimate Quantities:\n- 35%\n- Scopes: 1, 2\n- Target year: 2030\n\nSource Text:\nNo.\n\nMaterial issue Identified\n1. 8. Climate Change Risk and Opportunity Risk: Ineffective management of greenhouse gas (GHG) emissions may expose the company to climate related physical and transition risks which might lead to disruption of operations and affect business continuity. Opportunity: Adapting new low carbon technologies may unlock opportunities for more efficient manufacturing processes and will contribute towards business resilience. 1. The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030. 2. We are also conducting climate risk assessment across our operations to evaluate physical and transitionary risks. 3.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 7",
+     "date": "2022-23",
+     "score": 0.9866791367530823,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p10:c69",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 10\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Statutory Reports Financial Statements\n\nImportant Metrics:\n- 1: P1 P2 P3 P4 P5 P6 P7 P8 P9 1.\n- 5: 5.\n- 10%, 2025,, 2020, 1, 2, 35%, 2030, 2020: P6: a) To reduce water consumption by 10% by 2025, considering baseline of 2020 b) To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of 2020.\n- 30%, 2025, 2: c) To dispose 30% of hazardous waste through co-processing by 2025 2.\n- 6: 6.\n\nClimate Quantities:\n- 10%\n- 35%\n- 30%\n- Scopes: 1, 2\n- Baseline year: 2020\n- Target year: 2025\n\nSource Text:\nP1 P2 P3 P4 P5 P6 P7 P8 P9\n1. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any. P6: a) To reduce water consumption by 10% by 2025, considering baseline of 2020 b) To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of 2020. c) To dispose 30% of hazardous waste through co-processing by 2025\n2. 6. Performance of the entity against the specific commitments, goals, and targets along-with reasons in case the same are not met.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 10",
+     "date": "2022-23",
+     "score": 0.9667860269546509,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-ffb0897bb226:c6:878a0e29cd",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope2_emissions",
+    "unit": "tCO2e",
+    "target_reduction": 0.35,
+    "baseline_year": null,
+    "target_year": 2030,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 261803.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": 0.029124114562450343,
+    "values": {
+     "2021": 254394.0,
+     "2022": 261803.0
+    },
+    "sources": [
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2021-22",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-ffb0897bb226"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2022-23",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-ffb0897bb226"
+     }
+    ]
+   },
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030.",
+    "claim_type": "pct_reduction",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": 35.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-ffb0897bb226:c46:e0754f0c58",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-ffb0897bb226",
+    "page": 7,
+    "vagueness_score": 0.0029,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "With 2020 as the baseline year, the company committed to \"reducing Scope 1 and Scope 2 emissions by 35% by 2030.\" [report:BRSR_2022-23-ffb0897bb226:p1:c5]",
+    "The Principle 6 target table repeats \"To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of 2020.\" [report:BRSR_2022-23-ffb0897bb226:p10:c69]",
+    "Reported performance shows a 10.4% reduction in Scope 1 and Scope 2 emissions in FY 2022-23 versus the 2020 baseline. [report:BRSR_2022-23-ffb0897bb226:p10:c74]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p1:c5",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 1\n\nSection: Business Responsibility and Sustainability Report\n\nImportant Metrics:\n- 100, 1,000: medical products through our global presence in over 100 countries and a portfolio of 1,000+ products spanning across multiple therapeutic segments.\n- 2020, 1, 2, 35%, 2030,, 10%, 2025,, 30%, 2025: With 2020 as the baseline year, we have set targets for reducing Scope 1 and Scope 2 emissions by 35% by 2030, reducing water consumption by 10% by 2025, and disposing of 30% of hazardous waste through co-processing by 2025.\n\nClimate Quantities:\n- 35%\n- 10%\n- 30%\n- Scopes: 1, 2\n- Target year: 2030\n\nSource Text:\nmedical products through our global presence in over 100 countries and a portfolio of 1,000+ products spanning across multiple therapeutic segments.\nWe are committed to addressing the impact of climate change through strategic actions to manage and mitigate carbon emissions associated with our operations and by assessing climate risk exposure. Our climate change action plans are in line with Nationally Determined Contributions (NDCs) and Paris Agreement. We are also signatory to India CEO forum on Climate Change. In the near future, we plan to initiate a climate risk assessment as per the Task Force on Climate-related Financial Disclosures (TCFD) protocol. We are also planning to carry out Biodiversity assessment for some of our manufacturing locations. With 2020 as the baseline year, we have set targets for reducing Scope 1 and Scope 2 emissions by 35% by 2030, reducing water consumption by 10% by 2025, and disposing of 30% of hazardous waste through co-processing by 2025.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 1",
+     "date": "2022-23",
+     "score": 0.9885082840919495,
+     "direction": "both",
+     "meta": {
+      "section": "Business Responsibility and Sustainability Report",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p10:c69",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 10\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Statutory Reports Financial Statements\n\nImportant Metrics:\n- 1: P1 P2 P3 P4 P5 P6 P7 P8 P9 1.\n- 5: 5.\n- 10%, 2025,, 2020, 1, 2, 35%, 2030, 2020: P6: a) To reduce water consumption by 10% by 2025, considering baseline of 2020 b) To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of 2020.\n- 30%, 2025, 2: c) To dispose 30% of hazardous waste through co-processing by 2025 2.\n- 6: 6.\n\nClimate Quantities:\n- 10%\n- 35%\n- 30%\n- Scopes: 1, 2\n- Baseline year: 2020\n- Target year: 2025\n\nSource Text:\nP1 P2 P3 P4 P5 P6 P7 P8 P9\n1. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any. P6: a) To reduce water consumption by 10% by 2025, considering baseline of 2020 b) To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of 2020. c) To dispose 30% of hazardous waste through co-processing by 2025\n2. 6. Performance of the entity against the specific commitments, goals, and targets along-with reasons in case the same are not met.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 10",
+     "date": "2022-23",
+     "score": 0.9600436687469482,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p10:c74",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 10\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Statutory Reports Financial Statements\n\nSurrounding Context: Disclosure P1 P2 P3 P4 P5 P6 P7 P8 P9 1. 5. P6: a) To reduce water consumption by 10% by 2025, considering baseline of 2020 b) To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of 2020. c) To dispose 30% of hazardous waste through co-processing by 2025 2. 6.\n\nStructured Table Relationships:\n- | P1 P2 P3 P4 P5 P6 P7 P6: a) \u0007To reduce water consumption by 10% by 2025, considering baseline of 2020 b) \u0007To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of: c) \u0007To dispose 30% of hazardous waste through co-processing by 2025\n- | P1 P2 P3 P4 P5 P6 P7 P6: a) \u0007To reduce water consumption by 10% by 2025, considering baseline of 2020 b) \u0007To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of: a) \u0007Reduction in overall water consumption by 17.7% in FY 2022-23, as compared to baseline of 2020 b) \u0007Reduction in carbon emissions (Scope 1 and Scope 2) by 10.4% in FY 2022-23 as compared to the baseline of 2020.\n- | P1 P2 P3 P4 P5 P6 P7 P6: a) \u0007To reduce water consumption by 10% by 2025, considering baseline of 2020 b) \u0007To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of: c) \u000721.8% of hazardous waste has been disposed of through co-processing in FY 2022-23\n- 8. | P1 P2 P3 P4 P5 P6 P7 P6: a) \u0007To reduce water consumption by 10% by 2025, considering baseline of 2020 b) \u0007To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of: Name: Mr. Sailesh Desai Designation: Wholetime Director DIN number: 00005443\n\nKey Values:\n- P1 P2 P3 P4 P5 P6 P7 P6: a) \u0007To reduce water consumption by 10% by 2025, considering baseline of 2020 b) \u0007To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of: c) \u0007To dispose 30% of hazardous waste through co-processing by 2025 ()\n- P1 P2 P3 P4 P5 P6 P7 P6: a) \u0007To reduce water consumption by 10% by 2025, considering baseline of 2020 b) \u0007To reduce carbon emissions (Scope 1 and 2) by 35% by 2030 considering the baseline of: a) \u0007Reduction in overall water consumption by 17.7% in FY 2022-23, as compared to baseline of 2020 b) \u0007Reduction in carbon emissions (Scope 1 and Scope 2) by 10.4% in FY 2022-23 as compared to the baseline of 2020. ()\n- P1 P2 P3 P4 P5 P6 P7 P6: a) \u0007To",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 10",
+     "date": "2022-23",
+     "score": 0.9333632588386536,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Statutory Reports Financial Statements",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-ffb0897bb226:c46:e0754f0c58",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1+scope2_emissions",
+    "unit": "tCO2e",
+    "target_reduction": 0.35,
+    "baseline_year": null,
+    "target_year": 2030,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 302977.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": 0.002780195739018998,
+    "values": {
+     "2021": 302137.0,
+     "2022": 302977.0
+    },
+    "sources": [
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2021-22",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-ffb0897bb226"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2021-22",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-ffb0897bb226"
+     },
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2022-23",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-ffb0897bb226"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2022-23",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-ffb0897bb226"
+     }
+    ]
+   },
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "We are continuously exploring avenues to reduce our reliance on fossil fuels in our operations by increasing the share of biomass, procurement of renewable energy and implementing energy efficiency initiatives to optimise our energy consumption.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-ffb0897bb226:c47:6cfd20ad0b",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-ffb0897bb226",
+    "page": 7,
+    "vagueness_score": 0.7525,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Total fuel consumption fell from 1,040,498 GJ in FY 2021-22 to 1,019,551 GJ in FY 2022-23.",
+    "Total energy consumption fell from 3,277,386 GJ in FY 2021-22 to 3,206,853 GJ in FY 2022-23.",
+    "The reported energy data does not break down consumption by biomass, renewable energy, or fossil fuel, and does not describe specific energy efficiency initiatives."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p25:c172",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > Environment Principle 6: Businesses should respect and make efforts to protect and restore the environment Essential Ind\n\nSurrounding Context: Environment Principle 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators 1. Details of total energy consumption (in Joules or multiples) and energy intensity: Parameter FY 2022-23 FY 2021-22 Total electricity consumption (A) 1,489,233 GJ 1,464,919 GJ Total fuel consumption (B) 1,019,551 GJ 1,040,498 GJ Energy consumption through other sources - Steam (C) 698,069 GJ 771,969 GJ Total energy consumption (A+B+C) 3,206,853 GJ 3,277,386 GJ Energy intensity per rupee of turnover (Total energy consumption/ turnover in ₹ Million) 15.7 21.1 An independent assurance has been carried out by an external agency, DNV Business Assurance towards environmental and social parameters as per GRI standards based on the scope defined for the Sustainability Report. Further, DNV has also reviewed company's policies mapped with BRSR principles especially policies related to requirements of Principle 6. 2. 3.\n\nStructured Table Relationships:\n- Total electricity consumption (A) | FY 2022-23: 1,489,233 GJ\n- Total fuel consumption (B) | FY 2022-23: 1,019,551 GJ\n- Energy consumption through other sources - Steam (C) | FY 2022-23: 698,069 GJ\n- Total energy consumption (A+B+C) | FY 2022-23: 3,206,853 GJ\n- Energy intensity per rupee of turnover (Total energy consumption/ turnover in ₹ Million) | FY 2022-23: 15.7\n\nKey Values:\n- FY 2022-23: 1,489,233 GJ (Total electricity consumption (A))\n- FY 2022-23: 1,019,551 GJ (Total fuel consumption (B))\n- FY 2022-23: 698,069 GJ (Energy consumption through other sources - Steam (C))\n- FY 2022-23: 3,206,853 GJ (Total energy consumption (A+B+C))\n- FY 2022-23: 15.7 (Energy intensity per rupee of turnover (Total energy consumption/ turnover in ₹ Million))\n\nClimate Quantities:\n- 1,489,233 GJ\n- 1,019,551 GJ\n- 698,069 GJ\n- 3,206,853 GJ\n\nOriginal Table:\n| Parameter | FY 2022-23 |\n| --- | --- |\n| Total electricity consumption (A) | 1,489,233 GJ |\n| Total fuel consumption (B) | 1,019,551 GJ |\n| Energy consumption through other sources - Steam (C) | 698,069 GJ |\n| Total energy consumption (A+B+C) | 3,206,853 GJ |\n| Energy intensity per rupee of turnover (Total energy consumption/ turnover in ₹ Million) | 15.7 |",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 25",
+     "date": "2022-23",
+     "score": 0.33806249499320984,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Environment Principle 6: Businesses should respect and make efforts to protect and restore the environment Essential Ind",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Capex* 15.60% 6.98% These projects pertain to improving environment footprint, i.e., energy conservation, water conservation, increasing renewable energy adoption, etc.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 15.6,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-ffb0897bb226:c92:60c8f20bd9",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-ffb0897bb226",
+    "page": 13,
+    "vagueness_score": 0.0926,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.92,
+   "rationale": [
+    "The claim points to page 13, but the available evidence is only from report pages 1, 26, 28, and 33, none of which is page 13.",
+    "Page 33's 15% and 8% figures refer to input material sourced from MSMEs/small producers in FY2022-23 and FY2021-22, not capex for environment footprint projects.",
+    "Page 26 lists GHG-reduction projects such as hybrid wind-solar and solar rooftop installation but reports no capex percentage.",
+    "No provided evidence states a capex share of 15.60% or 6.98% for environment footprint projects."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p33:c217",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 33\n\nSection: BRSR Section C — Principle 8: Inclusive Growth and Equitable Development > Community Upliftment Principle 8: Businesses should promote inclusive growth and equitable development. Essential Indica\n\nImportant Metrics:\n- 4: 4.\n- 2022, 23, 2021, 22, 15%, 8%, 1: Percentage of input material (inputs to total inputs by value) sourced from suppliers: FY 2022-23 FY 2021-22 Directly sourced from MSMEs/ small producers 15% 8% Sourced directly from within the district and neighbouring districts - - Leadership Indicators 1.\n- 1: 1.\n- 1: Provide details of actions taken to mitigate any negative social impacts identified in the Social Impact Assessments (Reference: Question 1 of Essential Indicators above): Not Applicable.\n- 2: 2.\n- 3: 3.\n\nClimate Quantities:\n- 15%\n- 8%\n\nSource Text:\nissues are adequately monitored and resolved on time.\n4. 4. Percentage of input material (inputs to total inputs by value) sourced from suppliers:\nFY 2022-23 FY 2021-22\n\nDirectly sourced from MSMEs/ small producers 15% 8% Sourced directly from within the district and neighbouring districts - -\n\nLeadership Indicators\n\n1. 1. Provide details of actions taken to mitigate any negative social impacts identified in the Social Impact Assessments (Reference: Question 1 of Essential Indicators above): Not Applicable.\n2. 2. Provide the following information on CSR projects undertaken by your entity in designated aspirational districts as identified by government bodies: For the reporting year, the Company did not undertake any CSR projects in the designated aspirational districts.\n3. 3. Do you have a preferential procurement policy where you give preference to purchase from suppliers comprising marginalised /vulnerable groups? (Yes/No)",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 33",
+     "date": "2022-23",
+     "score": 0.22018000483512878,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 8: Inclusive Growth and Equitable Development > Community Upliftment Principle 8: Businesses should promote inclusive growth and equitable development. Essential Indica",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p26:c178",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:\n\nImportant Metrics:\n- 6: to requirements of Principle 6.\n- 7: 7.\n- 1: Major projects related to reducing GHG emission are listed below: 1.\n- 2: 2.\n- 3: 3.\n- 4: 4.\n- 5: 5.\n- 6: 6.\n\nSource Text:\nto requirements of Principle 6.\n\n7. Does the entity have any project related to reducing Greenhouse Gas emission? If Yes, then provide details.\nThe Company is committed to continuously improve energy performance and conserve energy in its various operations along with reducing GHG emissions.\n\nMajor projects related to reducing GHG emission are listed below:\n\n1. • Installation of Hybrid (Wind + Solar) power plant to meet partial power requirement for Gujarat sites.\n2. • Solar rooftop installation at Halol Site.\n3. • Energy efficient chiller installed at Mohali plant to improve Kw/TR.\n4. • Utilisation of heat pump for hot water generator and reducing steam consumption.\n5. • Installation of energy efficient blower for HVAC system.\n6. • Installation of VFD in various motors including chiller compressor, pumps.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 26",
+     "date": "2022-23",
+     "score": 0.03309553489089012,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p1:c3",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 1\n\nSection: Business Responsibility and Sustainability Report\n\nImportant Metrics:\n- 2022, 23: Our CSR initiatives in FY 2022-23 included programs covering healthcare, education, rural development, environment conservation, drinking water and disaster relief.\n\nSource Text:\nemployees (permanent and contractual) with Sun Pharmaceutical Industries Limited (SPIL), the standalone entity, is essential to realising our vision.\nWe take a systemic approach to create a conducive working environment for employees through training and inclusive policies that foster employee well-being and resource development. Our company has received the \"Great Place To Work\" certification in India, reflecting an inclusive work culture and positive people practices.\n\nAs a responsible Company, we are committed to delivering social impact through a well-defined CSR strategy. Our CSR initiatives demonstrate our strong commitment towards social causes and responsibilities. Our CSR initiatives in FY 2022-23 included programs covering healthcare, education, rural development, environment conservation, drinking water and disaster relief.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 1",
+     "date": "2022-23",
+     "score": 0.018528087064623833,
+     "direction": "supporting",
+     "meta": {
+      "section": "Business Responsibility and Sustainability Report",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p28:c187",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nImportant Metrics:\n- 3: 3.\n- 11: 11.\n- 4: 4.\n- 12: 12.\n\nSource Text:\narea. Location of operations/offices Type of operations Whether the conditions of environmental approval / clearance are being complied with?\n(Y/N) If no, the reasons thereof and corrective action taken, if any. Maduranthakam Manufacturing The facility has the \"consent to operate\" from the concerned Pollution Control Board.\n3. 11. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year: The Company has not undertaken any Environmental Impact Assessments in the reporting year.\n4. 12. Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India; such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder (Y/N). If not, provide details of all such non-compliances, in the following format:",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 28",
+     "date": "2022-23",
+     "score": 0.007578360382467508,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company is committed to continuously improve energy performance and conserve energy in its various operations along with reducing GHG emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-ffb0897bb226:c178:fd1ee0d375",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-ffb0897bb226",
+    "page": 26,
+    "vagueness_score": 0.7197,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.85,
+   "rationale": [
+    "The company has taken a GHG reduction target to reduce 35% GHG emissions covering scope 1 and scope 2 by 2030.",
+    "The company reports energy efficiency initiatives including a hybrid solar-wind power plant and EC blowers, with outcomes of reduction in GHG emission and reduction in energy consumption."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p7:c53",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23\n\nSurrounding Context: Material issue Identified 1. 8. 1. The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030. 2.\n\nStructured Table Relationships:\n- 10. | In case of risk, approach to adapt or mitigate 1. \u0007The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030. 2. \u0007We are also conducting climate risk assessment across our operations to evaluate physical and transitionary risks. 3. \u0007We are continuously exploring avenues to reduce our reliance on fossil fuels in our operations by increasing the share of biomass, procurement of renewable energy and implementing energy efficiency initiatives to optimise our energy consumption.: 1. \u0007We are continuously exploring opportunities to de-risk the supply chain by evaluating alternate suppliers for critical or non-substitutable raw materials.\n- | In case of risk, approach to adapt or mitigate 1. \u0007The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030. 2. \u0007We are also conducting climate risk assessment across our operations to evaluate physical and transitionary risks. 3. \u0007We are continuously exploring avenues to reduce our reliance on fossil fuels in our operations by increasing the share of biomass, procurement of renewable energy and implementing energy efficiency initiatives to optimise our energy consumption.: 2. \u0007As part of the Company's Supplier Code of Conduct, the suppliers are expected to adhere to the Company's ESG standards. 3. \u0007The Company has a high focus on developing quality products and safety of consumers. The quality of raw materials for our production process is ensured by conducting periodic supplier audits.\n\nKey Values:\n- In case of risk, approach to adapt or mitigate 1. \u0007The Company has taken a GHG reduction target to reduce 35% GHG emissions (covering scope 1 and scope 2) by 2030. 2. \u0007We are also conducting climate risk assessment across our operations to evaluate physical and transitionary risks. 3. \u0007We are continuously exploring avenues to reduce our reliance on fossil fuels in our operations by increasing the share of biomass, procurement of renewable energy and implementing energy efficiency initiatives to optimise our energy consumption.: 1. \u0007We are ",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 7",
+     "date": "2022-23",
+     "score": 0.9336852431297302,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Sun Pharmaceutical Industries Limited Annual Report 2022-23",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p31:c208",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > Sun Pharmaceutical Industries Limited Annual Report 2022-23\n\nSurrounding Context: 1. 5. Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1. 2. 1.\n\nStructured Table Relationships:\n- | Outcome of the initiative Reduction in GHG emission. 1. Reduction in GHG emission.: 2. Reduction in Energy consumption\n- | Outcome of the initiative Reduction in GHG emission. 1. Reduction in GHG emission.: 3. Reliability improvement\n\nKey Values:\n- Outcome of the initiative Reduction in GHG emission. 1. Reduction in GHG emission.: 2. Reduction in Energy consumption ()\n- Outcome of the initiative Reduction in GHG emission. 1. Reduction in GHG emission.: 3. Reliability improvement ()\n\nOriginal Table:\n| Sr. No. 1. 2. | Column 2 | Initiative undertaken Hybrid Solar-Wind Powerplant Electronically | Details of the initiative (Web-link, if any, may be provided along-with summary) A hybrid solar-wind power plant has been installed for increased efficiency in generation of energy. This hybrid model enables regulated energy generation, enhancing conservation of energy. In order to address the challenges of conventional fan systems, EC Blowers have | Outcome of the initiative Reduction in GHG emission. 1. Reduction in GHG emission. |\n| --- | --- | --- | --- | --- |\n| | | Commutated (EC) | been installed as a direct drive Fan Grid solution. Such an integrated system | 2. Reduction in Energy consumption |\n| | | Blower | enables minimal power loss. There is also minimal effort required for installation and maintenance. Further, the motor used in this blower is a brushless, permanent magnet motor with built-in electronics that control the torque and speed of the blower. | 3. Reliability improvement |",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 31",
+     "date": "2022-23",
+     "score": 0.7313866019248962,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Sun Pharmaceutical Industries Limited Annual Report 2022-23",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "A hybrid solar-wind power plant has been installed for increased efficiency in generation of energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-ffb0897bb226:c204:e01235ea3c",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-ffb0897bb226",
+    "page": 31,
+    "vagueness_score": 0.5467,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The report lists \"Installation of Hybrid (Wind + Solar) power plant to meet partial power requirement for Gujarat sites\" as a major project related to reducing GHG emissions.",
+    "This directly confirms that a hybrid solar-wind power plant has been installed."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p26:c178",
+     "text": "Installation of Hybrid (Wind + Solar) power plant to meet partial power requirement for Gujarat sites."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-ffb0897bb226:p26:c178",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-ffb0897bb226\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:\n\nImportant Metrics:\n- 6: to requirements of Principle 6.\n- 7: 7.\n- 1: Major projects related to reducing GHG emission are listed below: 1.\n- 2: 2.\n- 3: 3.\n- 4: 4.\n- 5: 5.\n- 6: 6.\n\nSource Text:\nto requirements of Principle 6.\n\n7. Does the entity have any project related to reducing Greenhouse Gas emission? If Yes, then provide details.\nThe Company is committed to continuously improve energy performance and conserve energy in its various operations along with reducing GHG emissions.\n\nMajor projects related to reducing GHG emission are listed below:\n\n1. • Installation of Hybrid (Wind + Solar) power plant to meet partial power requirement for Gujarat sites.\n2. • Solar rooftop installation at Halol Site.\n3. • Energy efficient chiller installed at Mohali plant to improve Kw/TR.\n4. • Utilisation of heat pump for hot water generator and reducing steam consumption.\n5. • Installation of energy efficient blower for HVAC system.\n6. • Installation of VFD in various motors including chiller compressor, pumps.",
+     "url_or_citation": "BRSR_2022-23-ffb0897bb226 page 26",
+     "date": "2022-23",
+     "score": 0.7337864637374878,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "At Sun Pharma, we are committed to addressing the impact of climate change through strategic actions to manage and mitigate carbon emissions associated with our operations.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4968f2e090f6:c1:06687e3a0e",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4968f2e090f6",
+    "page": 1,
+    "vagueness_score": 0.9282,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The company aims to achieve a 35% reduction in its absolute Scope 1 and Scope 2 carbon emissions by 2030 compared to the baseline year of 2020. [report:BRSR_2023-24-4968f2e090f6:p1:c2]",
+    "Over the last four years, the company reduced its combined Scope 1 and Scope 2 carbon emissions by 21.85%. [report:BRSR_2023-24-4968f2e090f6:p1:c2]",
+    "Renewable energy accounts for 45.23% of the company's overall energy mix. [report:BRSR_2023-24-4968f2e090f6:p1:c2]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p1:c2",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 1\n\nSection: Business Responsibility and Sustainability Report\n\nImportant Metrics:\n- 1, 2: We have set targets to address Scope 1 and Scope 2 emissions, water consumption, and Co-processing of hazardous waste.\n- 35%, 1, 2, 2030,, 2020: We aim to achieve a 35% reduction in our absolute Scope 1 and Scope 2 carbon emissions by 2030, compared to the baseline year of 2020.\n- 1, 2, 21.85%: Over the last four years, we have reduced our combined Scope 1 and Scope 2 carbon emissions by 21.85%.\n- 45.23%: Renewable energy now accounts for 45.23% in our overall energy mix.\n- 10%, 2025,: We also target to achieve a 10% reduction in our water consumption by 2025, compared to the baseline year of\n\nClimate Quantities:\n- 35%\n- 21.85%\n- 45.23%\n- 10%\n- Scopes: 1, 2\n- Baseline year: 2020\n- Target year: 2030\n\nSource Text:\nWe will continue to evaluate our exposure to climate change related risks and opportunities and implement necessary mitigation measures as required.\nWe have set targets to address Scope 1 and Scope 2 emissions, water consumption, and Co-processing of hazardous waste. We aim to achieve a 35% reduction in our absolute Scope 1 and Scope 2 carbon emissions by 2030, compared to the baseline year of 2020. Over the last four years, we have reduced our combined Scope 1 and Scope 2 carbon emissions by 21.85%. We are allocating significant investments for projects in renewable energy and for our energy saving initiatives. Renewable energy now accounts for 45.23% in our overall energy mix.\n\nWe also target to achieve a 10% reduction in our water consumption by 2025, compared to the baseline year of",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 1",
+     "date": "2023-24",
+     "score": 0.17027074098587036,
+     "direction": "supporting",
+     "meta": {
+      "section": "Business Responsibility and Sustainability Report",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We will continue to evaluate our exposure to climate change related risks and opportunities and implement necessary mitigation measures as required.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4968f2e090f6:c1:9509524ed2",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4968f2e090f6",
+    "page": 1,
+    "vagueness_score": 0.9514,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The claim specifies no number, scope, baseline year, or target year; all structured fields are null, so it is too unspecific to check against reported figures.",
+    "The report's climate change entry states the company has undertaken climate risk assessments to identify physical and transitional risks and describes mitigation measures including biomass, renewable energy, and energy efficiency programs. [report:BRSR_2023-24-4968f2e090f6:p7:c37]",
+    "Those reported actions are specific disclosures, but the claim itself carries no numeric scope or date to verify."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p7:c37",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 7\n\nSection: Business Responsibility and Sustainability Report\n\nSurrounding Context: | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk/ opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) | | --- | --- | --- | --- | --- | --- | | 8. | 1. The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020. 2. 3.\n\nStructured Table Relationships:\n- 8. | In case of risk, approach to adapt or mitigate: 1. The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020. 2. To identify and assess the physical and transitional risks associated with our operations, we have also undertaken climate risk assessments. 3. By boosting the proportion of biomass, obtaining renewable energy, and putting energy efficiency programs into place to maximise our energy usage, we are constantly looking for ways to lessen our dependence on fossil fuels in our operations.\n\nKey Values:\n- In case of risk, approach to adapt or mitigate: 1. The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020. 2. To identify and assess the physical and transitional risks associated with our operations, we have also undertaken climate risk assessments. 3. By boosting the proportion of biomass, obtaining renewable energy, and putting energy efficiency programs into place to maximise our energy usage, we are constantly looking for ways to lessen our dependence on fossil fuels in our operations. (8.)\n\nClimate Quantities:\n- 35%\n- Scopes: 1, 2\n- Baseline year: 2020\n- Target year: 2030\n\nOriginal Table:\n| Sr. No. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk/ opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 8. | Climate Change | Risk and Opportunity | Risk: In the absence of effective management of greenhouse gas (GHG) emissions, the business could be at risk of Physical and transition risks associated with climate change that could cause operations to be disrupted and",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 7",
+     "date": "2023-24",
+     "score": 0.7191227674484253,
+     "direction": "supporting",
+     "meta": {
+      "section": "Business Responsibility and Sustainability Report",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We aim to achieve a 35% reduction in our absolute Scope 1 and Scope 2 carbon emissions by 2030, compared to the baseline year of 2020.",
+    "claim_type": "pct_reduction",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": 2020,
+    "target_year": 2030,
+    "value": 35.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-4968f2e090f6:c2:298bfbc06b",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4968f2e090f6",
+    "page": 1,
+    "vagueness_score": 0.0031,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "The report's BRSR table states the company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020: \"The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020.\" [report:BRSR_2023-24-4968f2e090f6:p7:c37]",
+    "A reported figure confirms the same baseline year, scopes, and absolute metric with movement in the target's direction: \"Reduction in absolute carbon emissions (Scope 1 and Scope 2) by 21.85% in: FY 2023-24 as compared to the baseline of 2020.\" [report:BRSR_2023-24-4968f2e090f6:p9:c52]",
+    "The SBTi dashboard does not list the company under ISIN INE044A01036, but the registry note states this is not evidence that no group-level target exists. [registry:sbti:INE044A01036]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p7:c37",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 7\n\nSection: Business Responsibility and Sustainability Report\n\nSurrounding Context: | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk/ opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) | | --- | --- | --- | --- | --- | --- | | 8. | 1. The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020. 2. 3.\n\nStructured Table Relationships:\n- 8. | In case of risk, approach to adapt or mitigate: 1. The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020. 2. To identify and assess the physical and transitional risks associated with our operations, we have also undertaken climate risk assessments. 3. By boosting the proportion of biomass, obtaining renewable energy, and putting energy efficiency programs into place to maximise our energy usage, we are constantly looking for ways to lessen our dependence on fossil fuels in our operations.\n\nKey Values:\n- In case of risk, approach to adapt or mitigate: 1. The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020. 2. To identify and assess the physical and transitional risks associated with our operations, we have also undertaken climate risk assessments. 3. By boosting the proportion of biomass, obtaining renewable energy, and putting energy efficiency programs into place to maximise our energy usage, we are constantly looking for ways to lessen our dependence on fossil fuels in our operations. (8.)\n\nClimate Quantities:\n- 35%\n- Scopes: 1, 2\n- Baseline year: 2020\n- Target year: 2030\n\nOriginal Table:\n| Sr. No. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk/ opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 8. | Climate Change | Risk and Opportunity | Risk: In the absence of effective management of greenhouse gas (GHG) emissions, the business could be at risk of Physical and transition risks associated with climate change that could cause operations to be disrupted and",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 7",
+     "date": "2023-24",
+     "score": 0.993926465511322,
+     "direction": "both",
+     "meta": {
+      "section": "Business Responsibility and Sustainability Report",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p9:c52",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 9\n\nSection: BRSR Section B — Management and Process Disclosures > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nSurrounding Context: SECTION B: MANAGEMENT AND PROCESS DISCLOSURES Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9 Policy and management processes | 1. Web Link of the Policies, if available | https://sunpharma.com/policies/ | | 2. (Yes/No) | Yes Yes Yes Yes Yes Yes Yes Yes Yes | | | Yes Yes Yes Yes Yes Yes Yes Yes Yes | | Principle 1 | National Guidelines on Responsible Business Conduct (NGRBC), United Nations Global Compact (UNGC) | | --- | --- | | Principle 2 | Environmental Management System – ISO 14001: 2015, Extended Producer Responsibility (EPR) regulations, NGRBC | | Principle-3 | Occupational Health and Safety Management Systems – ISO 45001: 2018, International Labour Organization (ILO), NGRBC, UNGC | | Principle 4 | NGRBC | | Principle 5 | United Nations Guiding Principles on Business and Human Rights (UNGP), NGRBC, UNGC | | Principle 6 | Environmental Management System – ISO 14001:2015, NGRBC, Energy Management System ISO 50001:2018, UNGC | | Principle 7 | NGRBC | | Principle 8 | NGRBC | | Principle 9 | Product Quality – ISO 9001: 2015, NGRBC | | | Principle 6 a) To reduce water consumption by 10% by 2025, considering baseline of 2020 b) To reduce absolute carbon emissions (Scope 1 and 2) by\n\nStructured Table Relationships:\n- c) | Reduction in absolute carbon emissions (Scope 1 and Scope 2) by 21.85% in: FY 2023-24 as compared to the baseline of 2020. Co-processed 28.34% of hazardous waste in FY2023-24\n\nKey Values:\n- Reduction in absolute carbon emissions (Scope 1 and Scope 2) by 21.85% in: FY 2023-24 as compared to the baseline of 2020. Co-processed 28.34% of hazardous waste in FY2023-24 (c))\n\nClimate Quantities:\n- 21.85%\n- 28.34%\n- Scopes: 1, 2\n- Baseline year: 2020\n\nOriginal Table:\n| b) | Reduction in absolute carbon emissions (Scope 1 and Scope 2) by 21.85% in |\n| --- | --- |\n| c) | FY 2023-24 as compared to the baseline of 2020. Co-processed 28.34% of hazardous waste in FY2023-24 |",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 9",
+     "date": "2023-24",
+     "score": 0.9315316081047058,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE044A01036",
+     "source_type": "registry",
+     "company_id": "INE044A01036",
+     "text": "The listed company (ISIN INE044A01036) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-4968f2e090f6:c2:298bfbc06b",
+    "status": "insufficient_data",
+    "reason": "baseline FY2020-21 not reported (reported: none)",
+    "series": "scope1+scope2_emissions",
+    "unit": null,
+    "target_reduction": 0.35,
+    "baseline_year": 2020,
+    "target_year": 2030,
+    "baseline_value": null,
+    "latest_year": null,
+    "latest_value": null,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": null,
+    "values": {},
+    "sources": []
+   },
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Over the last four years, we have reduced our combined Scope 1 and Scope 2 carbon emissions by 21.85%.",
+    "claim_type": "pct_reduction",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": null,
+    "value": 21.85,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-4968f2e090f6:c2:6a14ee4f2a",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4968f2e090f6",
+    "page": 1,
+    "vagueness_score": 0.0117,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report discloses a 21.85% reduction in absolute carbon emissions (Scope 1 and Scope 2) in FY 2023-24 compared to the baseline of 2020: \"Reduction in absolute carbon emissions (Scope 1 and Scope 2) by 21.85% in: FY 2023-24 as compared to the baseline of 2020.\" [report:BRSR_2023-24-4968f2e090f6:p9:c52]",
+    "The disclosed scope is Scope 1 and Scope 2 and the metric is absolute carbon emissions, matching the claim. [report:BRSR_2023-24-4968f2e090f6:p9:c52]",
+    "The baseline year is 2020 and the comparison year is FY 2023-24, a four-year span consistent with \"over the last four years.\" [report:BRSR_2023-24-4968f2e090f6:p9:c52]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p9:c52",
+     "text": "Reduction in absolute carbon emissions (Scope 1 and Scope 2) by 21.85% in: FY 2023-24 as compared to the baseline of 2020."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p9:c52",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 9\n\nSection: BRSR Section B — Management and Process Disclosures > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nSurrounding Context: SECTION B: MANAGEMENT AND PROCESS DISCLOSURES Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9 Policy and management processes | 1. Web Link of the Policies, if available | https://sunpharma.com/policies/ | | 2. (Yes/No) | Yes Yes Yes Yes Yes Yes Yes Yes Yes | | | Yes Yes Yes Yes Yes Yes Yes Yes Yes | | Principle 1 | National Guidelines on Responsible Business Conduct (NGRBC), United Nations Global Compact (UNGC) | | --- | --- | | Principle 2 | Environmental Management System – ISO 14001: 2015, Extended Producer Responsibility (EPR) regulations, NGRBC | | Principle-3 | Occupational Health and Safety Management Systems – ISO 45001: 2018, International Labour Organization (ILO), NGRBC, UNGC | | Principle 4 | NGRBC | | Principle 5 | United Nations Guiding Principles on Business and Human Rights (UNGP), NGRBC, UNGC | | Principle 6 | Environmental Management System – ISO 14001:2015, NGRBC, Energy Management System ISO 50001:2018, UNGC | | Principle 7 | NGRBC | | Principle 8 | NGRBC | | Principle 9 | Product Quality – ISO 9001: 2015, NGRBC | | | Principle 6 a) To reduce water consumption by 10% by 2025, considering baseline of 2020 b) To reduce absolute carbon emissions (Scope 1 and 2) by\n\nStructured Table Relationships:\n- c) | Reduction in absolute carbon emissions (Scope 1 and Scope 2) by 21.85% in: FY 2023-24 as compared to the baseline of 2020. Co-processed 28.34% of hazardous waste in FY2023-24\n\nKey Values:\n- Reduction in absolute carbon emissions (Scope 1 and Scope 2) by 21.85% in: FY 2023-24 as compared to the baseline of 2020. Co-processed 28.34% of hazardous waste in FY2023-24 (c))\n\nClimate Quantities:\n- 21.85%\n- 28.34%\n- Scopes: 1, 2\n- Baseline year: 2020\n\nOriginal Table:\n| b) | Reduction in absolute carbon emissions (Scope 1 and Scope 2) by 21.85% in |\n| --- | --- |\n| c) | FY 2023-24 as compared to the baseline of 2020. Co-processed 28.34% of hazardous waste in FY2023-24 |",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 9",
+     "date": "2023-24",
+     "score": 0.9617231488227844,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-4968f2e090f6:c2:6a14ee4f2a",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1+scope2_emissions",
+    "unit": null,
+    "target_reduction": 0.21850000000000003,
+    "baseline_year": null,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": null,
+    "latest_value": null,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": null,
+    "values": {},
+    "sources": []
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Renewable energy now accounts for 45.23% in our overall energy mix.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 45.23,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-4968f2e090f6:c2:7468e64d1b",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4968f2e090f6",
+    "page": 1,
+    "vagueness_score": 0.0982,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The Important Metrics section contains \"for 45.23% in our overall energy mix.\" [report:BRSR_2023-24-4968f2e090f6:p1:c3]",
+    "The page 25 table lists Percentage of total energy from renewable sources for FY 2023-24 as 45.23%. [report:BRSR_2023-24-4968f2e090f6:p25:c193]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p1:c3",
+     "text": "for 45.23% in our overall energy mix."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p25:c193",
+     "text": "Percentage of total energy from renewable sources | FY 2023-24: 45.23%"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p1:c3",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 1\n\nSection: Business Responsibility and Sustainability Report\n\nImportant Metrics:\n- 45.23%: for 45.23% in our overall energy mix.\n- 10%, 2025,, 2020: We also target to achieve a 10% reduction in our water consumption by 2025, compared to the baseline year of 2020.\n- 31.17%, 2020: Our water management initiatives have helped us to minimise our water footprint and reduce water consumption by 31.17% compared to the base year of 2020.\n- 30%, 2025: We have further set a target to co-process 30% of hazardous waste by 2025.\n- 2023, 24, 28.34%: In FY 2023-24 we have co-processed 28.34% of hazardous waste.\n\nClimate Quantities:\n- 45.23%\n- 10%\n- 31.17%\n- 30%\n- 28.34%\n- Baseline year: 2020\n- Target year: 2025\n\nSource Text:\nfor 45.23% in our overall energy mix.\n\nWe also target to achieve a 10% reduction in our water consumption by 2025, compared to the baseline year of\n2020. Our water management initiatives have helped us to minimise our water footprint and reduce water consumption by 31.17% compared to the base year of 2020. We have further set a target to co-process 30% of hazardous waste by 2025. In FY 2023-24 we have co-processed 28.34% of hazardous waste.\n\nOur people form the foundation of our success. We have implemented various focused initiatives to attract and retain a highly diverse and skilled workforce. This further drives innovation and fosters synergy, giving us a competitive edge. Through a systemic approach, we make focused",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 1",
+     "date": "2023-24",
+     "score": 0.9724321365356445,
+     "direction": "supporting",
+     "meta": {
+      "section": "Business Responsibility and Sustainability Report",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p25:c193",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 25\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > Business Responsibility and Sustainability Report\n\nSurrounding Context: Essential Indicators FY 2023-24 Parameter FY 2022-23 | 269,216 GJ | | --- | | 462,090 GJ | | 607,965 GJ | | 1,339,271 GJ | | 45.23% | Total Electricity consumption (A) 161,783 GJ Total fuel consumption (B) 410,840 GJ Energy consumption through other sources (C) 698,069 GJ Total energy consumed from renewable sources (A+B+C) 1,270,692 GJ Percentage of total energy from renewable sources 39.60% | 1,161,258 GJ | | --- | | 409,844 GJ | | 50,665 GJ | | 1,621,768 GJ | | 2,961,039 GJ | | 14.60 | | 334.15 | | 269.73 | Total electricity consumption (D) 1,327,450 GJ Total fuel consumption (E) 608,711 GJ Energy consumption through other sources (F) 0 GJ 1,936,161 GJ 3,206,853 GJ Energy intensity per rupee of turnover 15.41 Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP)* 352.55 Energy intensity in terms of physical output (Total energy consumption in Giga Joule / Metric Tonnes production) 249.80 * The revenue from operations has been adjusted for PPP based on the latest PPP conversion factor published for the year 2022 by World Bank for India which is 22.88. In the reporting year, the central government in consultation with the Bureau of Energy Efficiency has\n\nStructured Table Relationships:\n- Total / Electricity consumption (A) | FY 2023-24: 269,216 GJ\n- Total / Electricity consumption (A) | FY 2022-23: 161,783 GJ\n- Total / fuel consumption (B) | FY 2023-24: 462,090 GJ\n- Total / fuel consumption (B) | FY 2022-23: 410,840 GJ\n- Energy consumption through other sources (C) | FY 2023-24: 607,965 GJ\n- Energy consumption through other sources (C) | FY 2022-23: 698,069 GJ\n- Total / energy consumed from renewable sources (A+B+C) | FY 2023-24: 1,339,271 GJ\n- Total / energy consumed from renewable sources (A+B+C) | FY 2022-23: 1,270,692 GJ\n- Percentage of total energy from renewable sources | FY 2023-24: 45.23%\n- Percentage of total energy from renewable sources | FY 2022-23: 39.60%\n- Total / electricity consumption (D) | FY 2023-24: 1,161,258 GJ\n- Total / electricity consumption (D) | FY 2022-23: 1,327,450 GJ\n- Total / fuel consumption (E) | FY 2023-24: 409,844 GJ\n- Total / fuel consumption (E) | FY 2022-23: 608,711 GJ\n- Energy consumption through other sources (F) | FY 2023-24: 50,665 GJ\n- Energy consumption through other sources (F) | ",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 25",
+     "date": "2023-24",
+     "score": 0.8075255751609802,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > Business Responsibility and Sustainability Report",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The energy conservation projects have resulted into reduction in carbon emission and has supported the organisation's decarbonisation journey.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4968f2e090f6:c206:3c36403858",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4968f2e090f6",
+    "page": 27,
+    "vagueness_score": 0.6475,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.7,
+   "rationale": [
+    "Over the last four years, the company reduced its combined Scope 1 and Scope 2 carbon emissions by 21.85%.",
+    "The company is allocating significant investments for projects in renewable energy and for its energy saving initiatives.",
+    "R&D projects pertain to improving the environment footprint, including energy conservation, water conservation, and increasing renewable energy adoption."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p1:c2",
+     "text": "Over the last four years, we have reduced our combined Scope 1 and Scope 2 carbon emissions by 21.85%."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p1:c2",
+     "text": "We are allocating significant investments for projects in renewable energy and for our energy saving initiatives."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p13:c80",
+     "text": "These projects pertain to improving environment footprint, i.e., energy conservation, water conservation, increasing renewable energy adoption, etc."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p13:c80",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 13\n\nSection: BRSR Section B — Management and Process Disclosures > Business Responsibility and Sustainability Report\n\nSurrounding Context: Essential Indicators 1. 2. Particulars R&D Capex | FY 2023-24 | | --- | | 100.00% | | 20.49% | | FY 2022-23 | Details of improvements in environmental social impacts | | --- | --- | | 100.00% | R&D investments pertains to spending on various projects focused on improving the environmental and/or social impacts of our products and processes. | | 15.60% | These projects pertain to improving environment footprint, i.e., energy conservation, water conservation, increasing renewable energy adoption, etc. 100% of inputs from critical suppliers is sourced sustainably.\n\nStructured Table Relationships:\n- Plastic (including packaging) | Disposing at the end of life: The Company has an established system for collection and recycling of the end used plastic waste for the products introduced in the domestic market as per the Extended Producer Responsibility (EPR) regulations. The recycling and disposal of the reclaimed plastics (including packaging) is carried out as per the Government rules and the provisions of the Plastic Waste Management Rules 2022. We have engaged a waste management agency to collect and recycle plastic waste in accordance with regulatory norms.\n- E-waste | Disposing at the end of life: E-waste is sent to authorised third party recyclers as per the E-waste management rules 2022.\n\nKey Values:\n- Disposing at the end of life: The Company has an established system for collection and recycling of the end used plastic waste for the products introduced in the domestic market as per the Extended Producer Responsibility (EPR) regulations. The recycling and disposal of the reclaimed plastics (including packaging) is carried out as per the Government rules and the provisions of the Plastic Waste Management Rules 2022. We have engaged a waste management agency to collect and recycle plastic waste in accordance with regulatory norms. (Plastic (including packaging))\n- Disposing at the end of life: E-waste is sent to authorised third party recyclers as per the E-waste management rules 2022. (E-waste)\n\nOriginal Table:\n| | Disposing at the end of life |\n| --- | --- |\n| Plastic (including packaging) | The Company has an established system for collection and recycling of the end used plastic waste for the products introduced in the domestic market as per the Extended",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 13",
+     "date": "2023-24",
+     "score": 0.06987028568983078,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Business Responsibility and Sustainability Report",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p1:c2",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 1\n\nSection: Business Responsibility and Sustainability Report\n\nImportant Metrics:\n- 1, 2: We have set targets to address Scope 1 and Scope 2 emissions, water consumption, and Co-processing of hazardous waste.\n- 35%, 1, 2, 2030,, 2020: We aim to achieve a 35% reduction in our absolute Scope 1 and Scope 2 carbon emissions by 2030, compared to the baseline year of 2020.\n- 1, 2, 21.85%: Over the last four years, we have reduced our combined Scope 1 and Scope 2 carbon emissions by 21.85%.\n- 45.23%: Renewable energy now accounts for 45.23% in our overall energy mix.\n- 10%, 2025,: We also target to achieve a 10% reduction in our water consumption by 2025, compared to the baseline year of\n\nClimate Quantities:\n- 35%\n- 21.85%\n- 45.23%\n- 10%\n- Scopes: 1, 2\n- Baseline year: 2020\n- Target year: 2030\n\nSource Text:\nWe will continue to evaluate our exposure to climate change related risks and opportunities and implement necessary mitigation measures as required.\nWe have set targets to address Scope 1 and Scope 2 emissions, water consumption, and Co-processing of hazardous waste. We aim to achieve a 35% reduction in our absolute Scope 1 and Scope 2 carbon emissions by 2030, compared to the baseline year of 2020. Over the last four years, we have reduced our combined Scope 1 and Scope 2 carbon emissions by 21.85%. We are allocating significant investments for projects in renewable energy and for our energy saving initiatives. Renewable energy now accounts for 45.23% in our overall energy mix.\n\nWe also target to achieve a 10% reduction in our water consumption by 2025, compared to the baseline year of",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 1",
+     "date": "2023-24",
+     "score": 0.057995568960905075,
+     "direction": "supporting",
+     "meta": {
+      "section": "Business Responsibility and Sustainability Report",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The company is committed to continuously improve energy performance and conserve energy in its various operations.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4968f2e090f6:c206:b7765cffaf",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4968f2e090f6",
+    "page": 27,
+    "vagueness_score": 0.752,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.72,
+   "rationale": [
+    "The report describes an ISO 50001:2018 Energy Management System at some sites to further ensure a structured and systematic approach towards energy conservation.",
+    "The report lists twelve energy-saving actions including efficient chillers, variable frequency drives, efficient motors, efficient pumps, motion sensors, condensate recovery, and lower hot-water and steam use.",
+    "The report states the company is putting energy efficiency programs into place to maximise energy usage and constantly looking for ways to lessen dependence on fossil fuels."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p7:c37",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 7\n\nSection: Business Responsibility and Sustainability Report\n\nSurrounding Context: | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk/ opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) | | --- | --- | --- | --- | --- | --- | | 8. | 1. The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020. 2. 3.\n\nStructured Table Relationships:\n- 8. | In case of risk, approach to adapt or mitigate: 1. The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020. 2. To identify and assess the physical and transitional risks associated with our operations, we have also undertaken climate risk assessments. 3. By boosting the proportion of biomass, obtaining renewable energy, and putting energy efficiency programs into place to maximise our energy usage, we are constantly looking for ways to lessen our dependence on fossil fuels in our operations.\n\nKey Values:\n- In case of risk, approach to adapt or mitigate: 1. The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020. 2. To identify and assess the physical and transitional risks associated with our operations, we have also undertaken climate risk assessments. 3. By boosting the proportion of biomass, obtaining renewable energy, and putting energy efficiency programs into place to maximise our energy usage, we are constantly looking for ways to lessen our dependence on fossil fuels in our operations. (8.)\n\nClimate Quantities:\n- 35%\n- Scopes: 1, 2\n- Baseline year: 2020\n- Target year: 2030\n\nOriginal Table:\n| Sr. No. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk/ opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 8. | Climate Change | Risk and Opportunity | Risk: In the absence of effective management of greenhouse gas (GHG) emissions, the business could be at risk of Physical and transition risks associated with climate change that could cause operations to be disrupted and",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 7",
+     "date": "2023-24",
+     "score": 0.42474979162216187,
+     "direction": "supporting",
+     "meta": {
+      "section": "Business Responsibility and Sustainability Report",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p27:c207",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 27\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > Business Responsibility and Sustainability Report\n\nImportant Metrics:\n- 50001, 2018: Energy Management System ISO 50001:2018 at some of our sites to further ensure structured and systematic approach towards energy conservation.\n- 1: 1.\n- 2: 2.\n- 3: 3.\n- 4: 4.\n- 5: 5.\n- 6: 6.\n- 7: 7.\n- 8: 8.\n- 9: 9.\n- 10: 10.\n- 11: 11.\n- 12: 12.\n\nSource Text:\nEnergy Management System ISO 50001:2018 at some of our sites to further ensure structured and systematic approach towards energy conservation.\n1. • Utilisation of heat pump for hot water generator and reducing steam consumption.\n2. • Demand side compressed air management to reduce power consumption at air compressors.\n3. • Replacement of existing chiller with energy efficient chillers.\n4. • Use of variable frequency drives to improve pumping and compressor energy performance.\n5. • Use of energy efficient dryer to minimise power consumption.\n6. • Condensate recovery improvement, resulting in fuel and water reduction at various sites.\n7. • Hot water temperature reduced to reduce steam requirement.\n8. • Old energy inefficient motors replaced with energy efficient motors.\n9. • Replacement of old energy inefficient pump with energy efficient pump in cooling towers.\n10. • Motion sensor installed at various location to minimise energy wastage.\n11. • Piping modification for energy efficient distribution.\n12. • Heat recovery at Multi Ef",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 27",
+     "date": "2023-24",
+     "score": 0.3230980634689331,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > Business Responsibility and Sustainability Report",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "A dedicated team is continuously working to ensure efficient use of energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4968f2e090f6:c206:d7d568670b",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4968f2e090f6",
+    "page": 27,
+    "vagueness_score": 0.93,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 27 evidence describes an Energy Management System ISO 50001:2018 at some sites and lists twelve specific energy-saving measures.",
+    "No part of the cited page 27 evidence refers to a dedicated team or to continuous work by a team on energy efficiency.",
+    "The claim's own wording about a dedicated team is not evidence for itself, and no other cited evidence confirms such a team exists."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p27:c207",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 27\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > Business Responsibility and Sustainability Report\n\nImportant Metrics:\n- 50001, 2018: Energy Management System ISO 50001:2018 at some of our sites to further ensure structured and systematic approach towards energy conservation.\n- 1: 1.\n- 2: 2.\n- 3: 3.\n- 4: 4.\n- 5: 5.\n- 6: 6.\n- 7: 7.\n- 8: 8.\n- 9: 9.\n- 10: 10.\n- 11: 11.\n- 12: 12.\n\nSource Text:\nEnergy Management System ISO 50001:2018 at some of our sites to further ensure structured and systematic approach towards energy conservation.\n1. • Utilisation of heat pump for hot water generator and reducing steam consumption.\n2. • Demand side compressed air management to reduce power consumption at air compressors.\n3. • Replacement of existing chiller with energy efficient chillers.\n4. • Use of variable frequency drives to improve pumping and compressor energy performance.\n5. • Use of energy efficient dryer to minimise power consumption.\n6. • Condensate recovery improvement, resulting in fuel and water reduction at various sites.\n7. • Hot water temperature reduced to reduce steam requirement.\n8. • Old energy inefficient motors replaced with energy efficient motors.\n9. • Replacement of old energy inefficient pump with energy efficient pump in cooling towers.\n10. • Motion sensor installed at various location to minimise energy wastage.\n11. • Piping modification for energy efficient distribution.\n12. • Heat recovery at Multi Ef",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 27",
+     "date": "2023-24",
+     "score": 0.07439259439706802,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > Business Responsibility and Sustainability Report",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We have also implemented Energy Management System ISO 50001:2018 at some of our sites to further ensure structured and systematic approach towards energy conservation.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4968f2e090f6:c206:38868a061d",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4968f2e090f6",
+    "page": 27,
+    "vagueness_score": 0.7983,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 9 of the BRSR report lists \"Energy Management System ISO 50001:2018\" under Principle 6 as one of the company's management systems.",
+    "Page 27 of the report states \"Energy Management System ISO 50001:2018 at some of our sites to further ensure structured and systematic approach towards energy conservation.\"",
+    "The page 9 disclosure corroborates that ISO 50001:2018 is an implemented energy management system at the company's sites."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p9:c52",
+     "text": "Principle 6 | Environmental Management System – ISO 14001:2015, NGRBC, Energy Management System ISO 50001:2018, UNGC"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p27:c207",
+     "text": "Energy Management System ISO 50001:2018 at some of our sites to further ensure structured and systematic approach towards energy conservation."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p27:c207",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 27\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > Business Responsibility and Sustainability Report\n\nImportant Metrics:\n- 50001, 2018: Energy Management System ISO 50001:2018 at some of our sites to further ensure structured and systematic approach towards energy conservation.\n- 1: 1.\n- 2: 2.\n- 3: 3.\n- 4: 4.\n- 5: 5.\n- 6: 6.\n- 7: 7.\n- 8: 8.\n- 9: 9.\n- 10: 10.\n- 11: 11.\n- 12: 12.\n\nSource Text:\nEnergy Management System ISO 50001:2018 at some of our sites to further ensure structured and systematic approach towards energy conservation.\n1. • Utilisation of heat pump for hot water generator and reducing steam consumption.\n2. • Demand side compressed air management to reduce power consumption at air compressors.\n3. • Replacement of existing chiller with energy efficient chillers.\n4. • Use of variable frequency drives to improve pumping and compressor energy performance.\n5. • Use of energy efficient dryer to minimise power consumption.\n6. • Condensate recovery improvement, resulting in fuel and water reduction at various sites.\n7. • Hot water temperature reduced to reduce steam requirement.\n8. • Old energy inefficient motors replaced with energy efficient motors.\n9. • Replacement of old energy inefficient pump with energy efficient pump in cooling towers.\n10. • Motion sensor installed at various location to minimise energy wastage.\n11. • Piping modification for energy efficient distribution.\n12. • Heat recovery at Multi Ef",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 27",
+     "date": "2023-24",
+     "score": 0.9972035884857178,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > Business Responsibility and Sustainability Report",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p9:c52",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 9\n\nSection: BRSR Section B — Management and Process Disclosures > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nSurrounding Context: SECTION B: MANAGEMENT AND PROCESS DISCLOSURES Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9 Policy and management processes | 1. Web Link of the Policies, if available | https://sunpharma.com/policies/ | | 2. (Yes/No) | Yes Yes Yes Yes Yes Yes Yes Yes Yes | | | Yes Yes Yes Yes Yes Yes Yes Yes Yes | | Principle 1 | National Guidelines on Responsible Business Conduct (NGRBC), United Nations Global Compact (UNGC) | | --- | --- | | Principle 2 | Environmental Management System – ISO 14001: 2015, Extended Producer Responsibility (EPR) regulations, NGRBC | | Principle-3 | Occupational Health and Safety Management Systems – ISO 45001: 2018, International Labour Organization (ILO), NGRBC, UNGC | | Principle 4 | NGRBC | | Principle 5 | United Nations Guiding Principles on Business and Human Rights (UNGP), NGRBC, UNGC | | Principle 6 | Environmental Management System – ISO 14001:2015, NGRBC, Energy Management System ISO 50001:2018, UNGC | | Principle 7 | NGRBC | | Principle 8 | NGRBC | | Principle 9 | Product Quality – ISO 9001: 2015, NGRBC | | | Principle 6 a) To reduce water consumption by 10% by 2025, considering baseline of 2020 b) To reduce absolute carbon emissions (Scope 1 and 2) by\n\nStructured Table Relationships:\n- c) | Reduction in absolute carbon emissions (Scope 1 and Scope 2) by 21.85% in: FY 2023-24 as compared to the baseline of 2020. Co-processed 28.34% of hazardous waste in FY2023-24\n\nKey Values:\n- Reduction in absolute carbon emissions (Scope 1 and Scope 2) by 21.85% in: FY 2023-24 as compared to the baseline of 2020. Co-processed 28.34% of hazardous waste in FY2023-24 (c))\n\nClimate Quantities:\n- 21.85%\n- 28.34%\n- Scopes: 1, 2\n- Baseline year: 2020\n\nOriginal Table:\n| b) | Reduction in absolute carbon emissions (Scope 1 and Scope 2) by 21.85% in |\n| --- | --- |\n| c) | FY 2023-24 as compared to the baseline of 2020. Co-processed 28.34% of hazardous waste in FY2023-24 |",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 9",
+     "date": "2023-24",
+     "score": 0.3916202187538147,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "We are consistently taking various initiatives to reduce carbon emission and utilising alternate source of energy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-4968f2e090f6:c209:703b33e50f",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-4968f2e090f6",
+    "page": 27,
+    "vagueness_score": 0.6627,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The company has set a 35% reduction target for absolute Scope 1 and Scope 2 carbon emissions by 2030 compared to a 2020 baseline. [report:BRSR_2023-24-4968f2e090f6:p7:c37]",
+    "Over the last four years, the company reduced its combined Scope 1 and Scope 2 carbon emissions by 21.85%. [report:BRSR_2023-24-4968f2e090f6:p1:c2]",
+    "Renewable energy accounts for 45.23% of the company's overall energy mix. [report:BRSR_2023-24-4968f2e090f6:p1:c2]",
+    "The company is boosting biomass, obtaining renewable energy, and putting energy efficiency programs into place to lessen dependence on fossil fuels. [report:BRSR_2023-24-4968f2e090f6:p7:c37]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p7:c37",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 7\n\nSection: Business Responsibility and Sustainability Report\n\nSurrounding Context: | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk/ opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) | | --- | --- | --- | --- | --- | --- | | 8. | 1. The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020. 2. 3.\n\nStructured Table Relationships:\n- 8. | In case of risk, approach to adapt or mitigate: 1. The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020. 2. To identify and assess the physical and transitional risks associated with our operations, we have also undertaken climate risk assessments. 3. By boosting the proportion of biomass, obtaining renewable energy, and putting energy efficiency programs into place to maximise our energy usage, we are constantly looking for ways to lessen our dependence on fossil fuels in our operations.\n\nKey Values:\n- In case of risk, approach to adapt or mitigate: 1. The company has set a 35% reduction target for absolute carbon emissions (Scope 1 and Scope 2) by 2030 compared to baseline of 2020. 2. To identify and assess the physical and transitional risks associated with our operations, we have also undertaken climate risk assessments. 3. By boosting the proportion of biomass, obtaining renewable energy, and putting energy efficiency programs into place to maximise our energy usage, we are constantly looking for ways to lessen our dependence on fossil fuels in our operations. (8.)\n\nClimate Quantities:\n- 35%\n- Scopes: 1, 2\n- Baseline year: 2020\n- Target year: 2030\n\nOriginal Table:\n| Sr. No. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk/ opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 8. | Climate Change | Risk and Opportunity | Risk: In the absence of effective management of greenhouse gas (GHG) emissions, the business could be at risk of Physical and transition risks associated with climate change that could cause operations to be disrupted and",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 7",
+     "date": "2023-24",
+     "score": 0.7087059020996094,
+     "direction": "supporting",
+     "meta": {
+      "section": "Business Responsibility and Sustainability Report",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-4968f2e090f6:p1:c2",
+     "source_type": "report",
+     "company_id": "INE044A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-4968f2e090f6\n\nPage: 1\n\nSection: Business Responsibility and Sustainability Report\n\nImportant Metrics:\n- 1, 2: We have set targets to address Scope 1 and Scope 2 emissions, water consumption, and Co-processing of hazardous waste.\n- 35%, 1, 2, 2030,, 2020: We aim to achieve a 35% reduction in our absolute Scope 1 and Scope 2 carbon emissions by 2030, compared to the baseline year of 2020.\n- 1, 2, 21.85%: Over the last four years, we have reduced our combined Scope 1 and Scope 2 carbon emissions by 21.85%.\n- 45.23%: Renewable energy now accounts for 45.23% in our overall energy mix.\n- 10%, 2025,: We also target to achieve a 10% reduction in our water consumption by 2025, compared to the baseline year of\n\nClimate Quantities:\n- 35%\n- 21.85%\n- 45.23%\n- 10%\n- Scopes: 1, 2\n- Baseline year: 2020\n- Target year: 2030\n\nSource Text:\nWe will continue to evaluate our exposure to climate change related risks and opportunities and implement necessary mitigation measures as required.\nWe have set targets to address Scope 1 and Scope 2 emissions, water consumption, and Co-processing of hazardous waste. We aim to achieve a 35% reduction in our absolute Scope 1 and Scope 2 carbon emissions by 2030, compared to the baseline year of 2020. Over the last four years, we have reduced our combined Scope 1 and Scope 2 carbon emissions by 21.85%. We are allocating significant investments for projects in renewable energy and for our energy saving initiatives. Renewable energy now accounts for 45.23% in our overall energy mix.\n\nWe also target to achieve a 10% reduction in our water consumption by 2025, compared to the baseline year of",
+     "url_or_citation": "BRSR_2023-24-4968f2e090f6 page 1",
+     "date": "2023-24",
+     "score": 0.6557709574699402,
+     "direction": "supporting",
+     "meta": {
+      "section": "Business Responsibility and Sustainability Report",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

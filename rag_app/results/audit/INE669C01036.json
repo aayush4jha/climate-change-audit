@@ -1,0 +1,574 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Tech Mahindra Ltd.",
+  "isin": "INE669C01036",
+  "nse_symbol": "TECHM",
+  "sector": "Information Technology"
+ },
+ "risk": {
+  "company_id": "INE669C01036",
+  "n_claims": 9,
+  "mean_vagueness": 0.4387333333333333,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.5555555555555556,
+  "cross_year_flags": 0,
+  "risk": 0.21495333333333333,
+  "components": {
+   "vagueness": 0.4387333333333333,
+   "contradicted": 0.0,
+   "unverifiable": 0.5555555555555556,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "ensuring we become carbon neutral by 2030",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-0635c383a21d:c47:ba781836b2",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-0635c383a21d",
+    "page": 8,
+    "vagueness_score": 0.3254,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The company is committed to become carbon neutral by 2030 and achieve net zero by 2035: \"The Company is signatory to Business Ambition for 1.5°C and is committed to become carbon neutral by 2030 and achieve net zero by 2035.\" [report:BRSR_2023-24-0635c383a21d:p28:c178] SBTi lists validated near-term targets with target year FY2030 and a validated net-zero target with net-zero year FY2035. [registry:sbti:INE669C01036]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p28:c178",
+     "text": "The Company is signatory to Business Ambition for 1.5°C and is committed to become carbon neutral by 2030 and achieve net zero by 2035."
+    },
+    {
+     "evidence_id": "registry:sbti:INE669C01036",
+     "text": "target year FY2030"
+    },
+    {
+     "evidence_id": "registry:sbti:INE669C01036",
+     "text": "net-zero year FY2035"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p28:c178",
+     "source_type": "report",
+     "company_id": "INE669C01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-0635c383a21d\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Parameter FY 23-24 FY 22-23\n\nImportant Metrics:\n- 1: 1.\n- 8: 8.\n- 1.5, 2030, 2035: The Company is signatory to Business Ambition for 1.5°C and is committed to become carbon neutral by 2030 and achieve net zero by 2035.\n- 77, 82, 2: Please refer to the details of GHG emissions and our efforts to reduce them on page(s) 77-82 2.\n- 9: 9.\n\nClimate Quantities:\n- Target year: 2030\n\nSource Text:\n1. 8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details. The Company is signatory to Business Ambition for 1.5°C and is committed to become carbon neutral by 2030 and achieve net zero by 2035. Our net zero road map (https://insights.techmahindra.com/esg/tml-net-zerotransition-plan.pdf) underpins the decarbonization initiatives that are undertaken to reduce our emissions. Please refer to the details of GHG emissions and our efforts to reduce them on page(s) 77-82\n2. 9.",
+     "url_or_citation": "BRSR_2023-24-0635c383a21d page 28",
+     "date": "2023-24",
+     "score": 0.8720091581344604,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter FY 23-24 FY 22-23",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE669C01036",
+     "source_type": "registry",
+     "company_id": "INE669C01036",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tech Mahindra; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2030; long-term status: Validated Targets; net-zero status: Validated Targets, net-zero year FY2035; target language: Overall Net-Zero Target: Tech Mahindra commits to reach net-zero greenhouse gas emissions across the value chain by FY2035. Near-Term Targets: Tech Mahindra commits to reduce absolute scope 1 and 2 GHG emissions 58.8% by FY2030 from a FY2016 base year.  Long-Term Targets: Tech Mahindra commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2035 from a FY2016 base year. Tech Mahindra also commits to reduce absolute scope 3 GHG emissions 90% by FY2035 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "net zero by 2035",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2035,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-0635c383a21d:c47:9057789cfe",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-0635c383a21d",
+    "page": 8,
+    "vagueness_score": 0.4017,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The SBTi Target Dashboard lists Tech Mahindra with net-zero status Validated Targets and net-zero year FY2035 [registry:sbti:INE669C01036].",
+    "The registry target language states \"Tech Mahindra commits to reach net-zero greenhouse gas emissions across the value chain by FY2035\" [registry:sbti:INE669C01036]."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "registry:sbti:INE669C01036",
+     "text": "Tech Mahindra commits to reach net-zero greenhouse gas emissions across the value chain by FY2035"
+    },
+    {
+     "evidence_id": "registry:sbti:INE669C01036",
+     "text": "net-zero year FY2035"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "registry:sbti:INE669C01036",
+     "source_type": "registry",
+     "company_id": "INE669C01036",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tech Mahindra; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2030; long-term status: Validated Targets; net-zero status: Validated Targets, net-zero year FY2035; target language: Overall Net-Zero Target: Tech Mahindra commits to reach net-zero greenhouse gas emissions across the value chain by FY2035. Near-Term Targets: Tech Mahindra commits to reduce absolute scope 1 and 2 GHG emissions 58.8% by FY2030 from a FY2016 base year.  Long-Term Targets: Tech Mahindra commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2035 from a FY2016 base year. Tech Mahindra also commits to reduce absolute scope 3 GHG emissions 90% by FY2035 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "committed to become carbon neutral by 2030",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-0635c383a21d:c178:a53ed1bef9",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-0635c383a21d",
+    "page": 28,
+    "vagueness_score": 0.2994,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report states the company set long-term targets on a decarbonisation pathway ensuring it becomes carbon neutral by 2030 and net zero by 2035. [report:BRSR_2023-24-0635c383a21d:p8:c47]",
+    "This statement directly matches the claim's commitment to carbon neutrality with a 2030 target year."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p8:c47",
+     "text": "We have also set long-term targets that lead us on a decarbonisation pathway, ensuring we become carbon neutral by 2030 and net zero by 2035."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p8:c47",
+     "source_type": "report",
+     "company_id": "INE669C01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-0635c383a21d\n\nPage: 8\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 9001, 2015,, 27001, 2013,, 27701, 2019, 4: UNGC, ISO 9001:2015, ISO 27001:2013, ISO 27701:2019 4.\n- 5: 5.\n- 5: The Company is committed to a 5-year ESG Roadmap (https://www.techmahindra.com/about-us/ sustainability/sustainability-resource-center/) across all aspects of ESG.\n- 2030, 2035: We have also set long-term targets that lead us on a decarbonisation pathway, ensuring we become carbon neutral by 2030 and net zero by 2035.\n- 5: https:// insights.techmahindra.com/esg/tml-net-zero-transitionplan.pdf 5.\n- 6: 6.\n- 5: The Company has taken 5-year targets on all material aspects of Sustainability (https://www.techmahindra.\n\nClimate Quantities:\n- Target year: 2030\n\nSource Text:\nUNGC, ISO 9001:2015, ISO 27001:2013, ISO 27701:2019\n4. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any.\nThe Company is committed to a 5-year ESG Roadmap (https://www.techmahindra.com/about-us/ sustainability/sustainability-resource-center/) across all aspects of ESG. We have also set long-term targets that lead us on a decarbonisation pathway, ensuring we become carbon neutral by 2030 and net zero by 2035. The said plan is published on the website of the Company and can be accessed from the link. https:// insights.techmahindra.com/esg/tml-net-zero-transitionplan.pdf\n5. 6. Performance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. The Company has taken 5-year targets on all material aspects of Sustainability (https://www.techmahindra. com/about-us/sustainability/sustainability-resourcecenter/), and we ensure that these are implemented, monitored, and achieved in the planned time frames.",
+     "url_or_citation": "BRSR_2023-24-0635c383a21d page 8",
+     "date": "2023-24",
+     "score": 0.9458595514297485,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "achieve net zero by 2035",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2035,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-0635c383a21d:c178:7a83dad622",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-0635c383a21d",
+    "page": 28,
+    "vagueness_score": 0.3941,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The report states the company is committed to becoming net zero by 2035.",
+    "The SBTi registry lists Tech Mahindra's net-zero status as Validated Targets with net-zero year FY2035.",
+    "The SBTi target language commits to reaching net-zero greenhouse gas emissions across the value chain by FY2035."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p8:c47",
+     "text": "We have also set long-term targets that lead us on a decarbonisation pathway, ensuring we become carbon neutral by 2030 and net zero by 2035."
+    },
+    {
+     "evidence_id": "registry:sbti:INE669C01036",
+     "text": "Tech Mahindra commits to reach net-zero greenhouse gas emissions across the value chain by FY2035."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p8:c47",
+     "source_type": "report",
+     "company_id": "INE669C01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-0635c383a21d\n\nPage: 8\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 9001, 2015,, 27001, 2013,, 27701, 2019, 4: UNGC, ISO 9001:2015, ISO 27001:2013, ISO 27701:2019 4.\n- 5: 5.\n- 5: The Company is committed to a 5-year ESG Roadmap (https://www.techmahindra.com/about-us/ sustainability/sustainability-resource-center/) across all aspects of ESG.\n- 2030, 2035: We have also set long-term targets that lead us on a decarbonisation pathway, ensuring we become carbon neutral by 2030 and net zero by 2035.\n- 5: https:// insights.techmahindra.com/esg/tml-net-zero-transitionplan.pdf 5.\n- 6: 6.\n- 5: The Company has taken 5-year targets on all material aspects of Sustainability (https://www.techmahindra.\n\nClimate Quantities:\n- Target year: 2030\n\nSource Text:\nUNGC, ISO 9001:2015, ISO 27001:2013, ISO 27701:2019\n4. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any.\nThe Company is committed to a 5-year ESG Roadmap (https://www.techmahindra.com/about-us/ sustainability/sustainability-resource-center/) across all aspects of ESG. We have also set long-term targets that lead us on a decarbonisation pathway, ensuring we become carbon neutral by 2030 and net zero by 2035. The said plan is published on the website of the Company and can be accessed from the link. https:// insights.techmahindra.com/esg/tml-net-zero-transitionplan.pdf\n5. 6. Performance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. The Company has taken 5-year targets on all material aspects of Sustainability (https://www.techmahindra. com/about-us/sustainability/sustainability-resourcecenter/), and we ensure that these are implemented, monitored, and achieved in the planned time frames.",
+     "url_or_citation": "BRSR_2023-24-0635c383a21d page 8",
+     "date": "2023-24",
+     "score": 0.9082399010658264,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE669C01036",
+     "source_type": "registry",
+     "company_id": "INE669C01036",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Tech Mahindra; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2030; long-term status: Validated Targets; net-zero status: Validated Targets, net-zero year FY2035; target language: Overall Net-Zero Target: Tech Mahindra commits to reach net-zero greenhouse gas emissions across the value chain by FY2035. Near-Term Targets: Tech Mahindra commits to reduce absolute scope 1 and 2 GHG emissions 58.8% by FY2030 from a FY2016 base year.  Long-Term Targets: Tech Mahindra commits to reduce absolute scope 1 and 2 GHG emissions 90% by FY2035 from a FY2016 base year. Tech Mahindra also commits to reduce absolute scope 3 GHG emissions 90% by FY2035 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-01-23"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "which also cuts down logistics emissions",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-0635c383a21d:c194:47d83084f0",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-0635c383a21d",
+    "page": 30,
+    "vagueness_score": 0.8257,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.92,
+   "rationale": [
+    "The page-30 report text includes the phrase \"also cuts down logistics emissions and reduces waste to landfill\" alongside \"41 tons (24% of food waste) converted to manure,\" which is the company's own initiative description rather than independent data. [report:BRSR_2023-24-0635c383a21d:p30:c195]",
+    "The page-30 table reports only total Scope 3 emissions of 33,277 MTCO2e for FY 23-24 and 46,174 MTCO2e for FY 22-23, with no separate logistics emissions figure, baseline, or reduction target. [report:BRSR_2023-24-0635c383a21d:p30:c197]",
+    "The claim gives no number, scope, baseline year, or target year for logistics emissions, so it is too unspecific to check as supported or contradicted."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p30:c195",
+     "source_type": "report",
+     "company_id": "INE669C01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-0635c383a21d\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 23-24 FY 22-23\n\nImportant Metrics:\n- 41, 24%: 41 tons (24% of food waste) converted to manure.\n- 5: 5.\n- 21%: Outcome of the initiative Saved 21% of energy consumption.\n- 76, 95: Please find more details of our initiatives on page(s) 76-95 of this report.\n\nClimate Quantities:\n- 24%\n- 21%\n\nSource Text:\nalso cuts down logistics emissions and reduces waste to landfill. 41 tons (24% of food waste) converted to manure.\n5. 5. Green building initiative\nDetails of the initiative (Web-link, if any, may be provided along-with summary)\n\nAdopting green building practices for energy consumption and temperature within the offices.\n\nOutcome of the initiative\n\nSaved 21% of energy consumption.\n\nPlease find more details of our initiatives on page(s) 76-95 of this report.",
+     "url_or_citation": "BRSR_2023-24-0635c383a21d page 30",
+     "date": "2023-24",
+     "score": 0.9736281633377075,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 23-24 FY 22-23",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p30:c197",
+     "source_type": "report",
+     "company_id": "INE669C01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-0635c383a21d\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 23-24 FY 22-23\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY 23-24 FY 22-23 Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 33,277 46,174 Total Scope 3 emissions per rupee of turnover 0.000000064 0.000000087 Total Scope 3 emission intensity (Employee Headcount as denominator) 0.260 0.364 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Please refer to page(s) 68-70 for the assurance statement. 2.\n\nStructured Table Relationships:\n- 1. | Details of the initiative (Web-link, if any, may be provided along-with summary): Increased Renewable energy mix from 1.77%\n- 1. | Outcome of the initiative: Saved 29.978 Mn units of kWh reducing\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): in our baseline year FY 15-16 to 22.96% in FY\n- | Outcome of the initiative: 21,464 MTCO2e of emissions.\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): 23-24. Installed solar water heaters for energy\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): installation of 4 MWp Rooftop across 11\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): (10MW), Pune (5 MW) and Noida (1.5 MW)\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): locations, savings from FY 24.\n- 2. | Outcome of the initiative: LEDs saved 13 Mn units of electricity and\n- | Outcome of the initiative: reduced 10,640+ MTCO2e emissions.\n- | Outcome of the initiative: Motion sensors saved 1.85 Mn units of\n- | Outcome of the initiative: electricity and reduced 66,680 MTCO2e\n- 3. | Outcome of the initiative: Recycled and reused 290,637 kl of\n- | Outcome of the initiative: wastewater across 13 locations.\n- 4. | Outcome of the initiative: 41 tons (24% of food waste) converted to\n- 5. | Outcome of the initiative: Saved 21% of energy consumption.\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): Increased Renewable energy mix from 1.77% (1.)\n- Outcome of the initiative: Saved 29.978 Mn units of kWh reducing (1.)\n- Details of the initiati",
+     "url_or_citation": "BRSR_2023-24-0635c383a21d page 30",
+     "date": "2023-24",
+     "score": 0.004087365232408047,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 23-24 FY 22-23",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Motion sensors saved 1.85 Mn units of electricity",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1.85,
+    "unit": "Mn units",
+    "claim_id": "BRSR_2023-24-0635c383a21d:c194:cb59a83730",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-0635c383a21d",
+    "page": 30,
+    "vagueness_score": 0.0493,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The BRSR report page 30 lists an initiative outcome stating \"Motion sensors saved 1.85 Mn units of electricity and reduced 66,680 MTCO2e.\"",
+    "This reported figure matches the claim's metric (electricity saved), value (1.85 Mn units), and scope (motion sensors).",
+    "The claim is directly backed by a reported outcome figure in the company's own report."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p30:c197",
+     "source_type": "report",
+     "company_id": "INE669C01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-0635c383a21d\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 23-24 FY 22-23\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY 23-24 FY 22-23 Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 33,277 46,174 Total Scope 3 emissions per rupee of turnover 0.000000064 0.000000087 Total Scope 3 emission intensity (Employee Headcount as denominator) 0.260 0.364 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Please refer to page(s) 68-70 for the assurance statement. 2.\n\nStructured Table Relationships:\n- 1. | Details of the initiative (Web-link, if any, may be provided along-with summary): Increased Renewable energy mix from 1.77%\n- 1. | Outcome of the initiative: Saved 29.978 Mn units of kWh reducing\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): in our baseline year FY 15-16 to 22.96% in FY\n- | Outcome of the initiative: 21,464 MTCO2e of emissions.\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): 23-24. Installed solar water heaters for energy\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): installation of 4 MWp Rooftop across 11\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): (10MW), Pune (5 MW) and Noida (1.5 MW)\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): locations, savings from FY 24.\n- 2. | Outcome of the initiative: LEDs saved 13 Mn units of electricity and\n- | Outcome of the initiative: reduced 10,640+ MTCO2e emissions.\n- | Outcome of the initiative: Motion sensors saved 1.85 Mn units of\n- | Outcome of the initiative: electricity and reduced 66,680 MTCO2e\n- 3. | Outcome of the initiative: Recycled and reused 290,637 kl of\n- | Outcome of the initiative: wastewater across 13 locations.\n- 4. | Outcome of the initiative: 41 tons (24% of food waste) converted to\n- 5. | Outcome of the initiative: Saved 21% of energy consumption.\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): Increased Renewable energy mix from 1.77% (1.)\n- Outcome of the initiative: Saved 29.978 Mn units of kWh reducing (1.)\n- Details of the initiati",
+     "url_or_citation": "BRSR_2023-24-0635c383a21d page 30",
+     "date": "2023-24",
+     "score": 0.04156776890158653,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 23-24 FY 22-23",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    },
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "reduced 66,680 MTCO2e emissions till FY24",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 66680.0,
+    "unit": "MTCO2e",
+    "claim_id": "BRSR_2023-24-0635c383a21d:c194:c2e5b9d40c",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-0635c383a21d",
+    "page": 30,
+    "vagueness_score": 0.0795,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "also cuts down logistics emissions and reduces waste to landfill.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-0635c383a21d:c195:4c4d73507d",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-0635c383a21d",
+    "page": 30,
+    "vagueness_score": 0.7869,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The page 28 waste table reports waste generated by category in metric tonnes for FY23-24 and FY22-23 (plastic, e-waste, bio-medical, construction and demolition, battery, radioactive, oil and oil-filter waste) and contains no landfill category. [report:BRSR_2023-24-0635c383a21d:p28:c179]",
+    "The page 30 Scope 3 table reports total Scope 3 emissions of 33,277 MTCO2e in FY23-24 and 46,174 MTCO2e in FY22-23, with no logistics-emissions breakdown. [report:BRSR_2023-24-0635c383a21d:p30:c197]",
+    "The page 30 initiative outcomes cover renewable energy, LED lighting, motion sensors, wastewater recycling and food-waste conversion. [report:BRSR_2023-24-0635c383a21d:p30:c197]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p28:c179",
+     "source_type": "report",
+     "company_id": "INE669C01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-0635c383a21d\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Parameter FY 23-24 FY 22-23\n\nImportant Metrics:\n- 77, 82, 2: Please refer to the details of GHG emissions and our efforts to reduce them on page(s) 77-82 2.\n- 9: 9.\n- 23, 24, 22, 23, 2.25, 2.68, 59.77, 20.18, 0.61, 4.013, 0, 0, 24.55, 189.46, 0, 0, 0.01, 13.38: Provide details related to waste management by the entity, in the following format: Parameter FY 23-24 FY 22-23 Total Waste generated (in metric tonnes) Plastic waste (A) 2.25 2.68 E-waste (B) 59.77 20.18 Bio-medical waste (C) 0.61 4.013 Construction and demolition waste (D) 0 0 Battery waste (E) 24.55 189.46 Radioactive waste (F) 0 0 Oil waste and Oil filter waste (G) 0.01 13.38 Other Non-hazardous waste generated (H).\n\nSource Text:\nthat are undertaken to reduce our emissions. Please refer to the details of GHG emissions and our efforts to reduce them on page(s) 77-82\n2. 9.\nProvide details related to waste management by the entity, in the following format: Parameter FY 23-24 FY 22-23 Total Waste generated (in metric tonnes) Plastic waste (A) 2.25 2.68 E-waste (B) 59.77 20.18 Bio-medical waste (C) 0.61 4.013 Construction and demolition waste (D) 0 0 Battery waste (E) 24.55 189.46 Radioactive waste (F) 0 0 Oil waste and Oil filter waste (G) 0.01 13.38 Other Non-hazardous waste generated (H).",
+     "url_or_citation": "BRSR_2023-24-0635c383a21d page 28",
+     "date": "2023-24",
+     "score": 0.022513743489980698,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter FY 23-24 FY 22-23",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p30:c197",
+     "source_type": "report",
+     "company_id": "INE669C01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-0635c383a21d\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 23-24 FY 22-23\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY 23-24 FY 22-23 Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 33,277 46,174 Total Scope 3 emissions per rupee of turnover 0.000000064 0.000000087 Total Scope 3 emission intensity (Employee Headcount as denominator) 0.260 0.364 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Please refer to page(s) 68-70 for the assurance statement. 2.\n\nStructured Table Relationships:\n- 1. | Details of the initiative (Web-link, if any, may be provided along-with summary): Increased Renewable energy mix from 1.77%\n- 1. | Outcome of the initiative: Saved 29.978 Mn units of kWh reducing\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): in our baseline year FY 15-16 to 22.96% in FY\n- | Outcome of the initiative: 21,464 MTCO2e of emissions.\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): 23-24. Installed solar water heaters for energy\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): installation of 4 MWp Rooftop across 11\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): (10MW), Pune (5 MW) and Noida (1.5 MW)\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): locations, savings from FY 24.\n- 2. | Outcome of the initiative: LEDs saved 13 Mn units of electricity and\n- | Outcome of the initiative: reduced 10,640+ MTCO2e emissions.\n- | Outcome of the initiative: Motion sensors saved 1.85 Mn units of\n- | Outcome of the initiative: electricity and reduced 66,680 MTCO2e\n- 3. | Outcome of the initiative: Recycled and reused 290,637 kl of\n- | Outcome of the initiative: wastewater across 13 locations.\n- 4. | Outcome of the initiative: 41 tons (24% of food waste) converted to\n- 5. | Outcome of the initiative: Saved 21% of energy consumption.\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): Increased Renewable energy mix from 1.77% (1.)\n- Outcome of the initiative: Saved 29.978 Mn units of kWh reducing (1.)\n- Details of the initiati",
+     "url_or_citation": "BRSR_2023-24-0635c383a21d page 30",
+     "date": "2023-24",
+     "score": 0.01863778568804264,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 23-24 FY 22-23",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Adopting green building practices for energy consumption and temperature within the offices.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-0635c383a21d:c195:3736502c62",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-0635c383a21d",
+    "page": 30,
+    "vagueness_score": 0.7866,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.8,
+   "rationale": [
+    "The page-30 evidence concerns biodiversity in ecologically sensitive areas and an external assurance statement by DNV, and does not describe green building practices or office temperature control.",
+    "Page 26 reports only aggregate energy consumption (470,087 GJ in FY 23-24; 411,243 GJ in FY 22-23) with no office-level or temperature-related breakdown.",
+    "Page 29 states there was no new construction of the company's own office buildings in the current financial year."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p26:c169",
+     "source_type": "report",
+     "company_id": "INE669C01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-0635c383a21d\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment. Essential Indicators\n\nSurrounding Context: PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment. Essential Indicators 1. 1. Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format: Parameter FY 23-24 FY 22-23 From renewable sources (GJ) Total electricity consumption (A) 90,133 57,316 Total fuel consumption (B) 0 0 Energy consumption through other sources (C) 17,788 32,825 Total energy consumed from renewable sources (A+B+C) 107,921 90,140 From non-renewable sources Total electricity consumption (D) 346,887 308,351 Total fuel consumption (E) 15,279 12,751 Energy consumption through other sources (F) 0 0 Total energy consumed from non-renewable sources (D+E+F) 362,166 321,102 Total energy consumed (A+B+C+D+E+F) 470,087 411,243 Energy intensity per rupee of turnover (Total energy consumption/ Revenue from operations) 0.000000904 0.000000772 Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed / Revenue from operations adjusted for PPP) 0.0000203 0.0000177 Energy intensity in terms of physical output (Total energy consumed/Employee headcount) 3.67 3.24 Note: Indicate if any independent\n\nStructured Table Relationships:\n- Total electricity consumption (A) | FY 23-24: 90,133\n- Total electricity consumption (A) | FY 22-23: 57,316\n- Total fuel consumption (B) | FY 23-24: 0\n- Total fuel consumption (B) | FY 22-23: 0\n- Energy consumption through other sources (C) | FY 23-24: 17,788\n- Energy consumption through other sources (C) | FY 22-23: 32,825\n- Total energy consumed from renewable sources (A+B+C) | FY 23-24: 107,921\n- Total energy consumed from renewable sources (A+B+C) | FY 22-23: 90,140\n- Total electricity consumption (D) | FY 23-24: 346,887\n- Total electricity consumption (D) | FY 22-23: 308,351\n- Total fuel consumption (E) | FY 23-24: 15,279\n- Total fuel consumption (E) | FY 22-23: 12,751\n- Energy consumption through other sources (F) | FY 23-24: 0\n- Energy consumption through other sources (F) | FY 22-23: 0\n- Total energy consumed from non-renewable sources (D+E+F) | FY 23-24: 362,166\n- Total energy consumed from non-renewable sources (D+E+F) | FY 22-23: 321,102\n- Total energy consumed (A+B+C+D+E+F) | F",
+     "url_or_citation": "BRSR_2023-24-0635c383a21d page 26",
+     "date": "2023-24",
+     "score": 0.03179290145635605,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment. Essential Indicators",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p30:c190",
+     "source_type": "report",
+     "company_id": "INE669C01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-0635c383a21d\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 23-24 FY 22-23\n\nImportant Metrics:\n- 68, 70: Please refer to page(s) 68-70 for the assurance statement.\n- 2: 2.\n- 3: 3.\n- 10: With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities.\n- 4: 4.\n\nSource Text:\nout by an external agency? (Y/N) If yes, name of the external agency. Yes, DNV. Please refer to page(s) 68-70 for the assurance statement.\n2. 3.\nWith respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. The Company does not have operations/offices in/around ecologically sensitive areas where environmental approvals / clearances are required. Our Biodiversity policy is a habitat directive, a water-saving directive, and an environmental Sustainability directive. We are committed to conserving and enhancing biodiversity, incorporating biodiversity into our day-to-day operations, and promoting sustainable business practices that will not harm any species.\n3. 4.",
+     "url_or_citation": "BRSR_2023-24-0635c383a21d page 30",
+     "date": "2023-24",
+     "score": 0.006849032826721668,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 23-24 FY 22-23",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-0635c383a21d:p29:c185",
+     "source_type": "report",
+     "company_id": "INE669C01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-0635c383a21d\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nImportant Metrics:\n- 3: 3.\n- 12: 12.\n- 4: 4.\n- 13: 13.\n\nSource Text:\nThe Company does not have operations/offices in/around ecologically sensitive areas where environmental approvals / clearances are required.\n3. 12.\nDetails of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current Financial Year: There was no new construction of our own office buildings and hence no environmental impact assessments of projects were undertaken by us.\n4. 13. Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India; such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder The Company is compliant with all applicable environmental law/ regulations/ guidelines in India.",
+     "url_or_citation": "BRSR_2023-24-0635c383a21d page 29",
+     "date": "2023-24",
+     "score": 0.006805964279919863,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+  "experiment": "claims_envclaims",
+  "split": "test",
+  "timestamp": "2026-10-26T18:22:27+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": 13,
+  "chunker_version": "opendataloader-pdf-json-v3-brsr",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "nvidia",
+    "embed": "nvidia/nemotron-3-embed-1b",
+    "embed_revision": "",
+    "rerank_backend": "none",
+    "rerank": "",
+    "rerank_revision": "",
+    "rerank_status": "disabled"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "dataset": "climatebert/environmental_claims",
+    "revision": null,
+    "detector": "climatebert/environmental-claims",
+    "tuned_on": "validation"
+  },
+  "metrics": {
+    "precision": {
+      "value": 0.8,
+      "ci95": [
+        0.6964285714285714,
+        0.8939593301435407
+      ]
+    },
+    "recall": {
+      "value": 0.7164179104477612,
+      "ci95": [
+        0.6049091544374563,
+        0.8253968253968254
+      ]
+    },
+    "f1": {
+      "value": 0.7559055118110236,
+      "ci95": [
+        0.6666666666666667,
+        0.8345323741007195
+      ]
+    },
+    "threshold": 0.0335
+  },
+  "n": 265
+}

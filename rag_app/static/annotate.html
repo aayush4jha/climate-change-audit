@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Claim Annotation</title>
+  <meta name="description" content="Label BRSR climate claims for the human gold set, following the annotation guideline. Each annotator works on their own copy." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        colors: {
+          ink:   { 950:'#07080c', 900:'#0c0e13', 850:'#10131a', 800:'#161a23', 700:'#1d2330', 600:'#2a3142', 500:'#3a4156', 400:'#5a6278', 300:'#9aa3b8', 200:'#c9cfdc', 100:'#e7eaf1' },
+          accent:{ 400:'#86efac', 500:'#34d399', 600:'#10b981' },
+          warn:  { 400:'#fbbf24', 500:'#f59e0b' },
+          danger:{ 400:'#fca5a5', 500:'#ef4444' },
+        },
+        fontFamily: { sans: ['Inter','system-ui','-apple-system','Segoe UI','Roboto','sans-serif'],
+                      mono: ['JetBrains Mono','ui-monospace','Menlo','monospace'] },
+      } }
+    };
+  </script>
+  <style>
+    body { background:#07080c; }
+    .card { border:1px solid #1d2330; background:#0c0e13; border-radius:.6rem; }
+    .opt { border:1px solid #2a3142; border-radius:.45rem; padding:.3rem .7rem; font-size:.85rem; color:#c9cfdc; }
+    .opt:hover { background:#161a23; }
+    .opt.sel { border-color:#34d399; background:#10b98126; color:#86efac; font-weight:600; }
+    .opt.sel.bad { border-color:#ef4444; background:#ef444426; color:#fca5a5; }
+    .opt.sel.mid { border-color:#f59e0b; background:#f59e0b26; color:#fbbf24; }
+    .opt.sel.neu { border-color:#9aa3b8; background:#2a3142; color:#e7eaf1; }
+    .inp { background:#10131a; border:1px solid #2a3142; border-radius:.4rem; padding:.3rem .5rem; font-size:.85rem; width:100%; color:#e7eaf1; }
+    .inp:focus, .opt:focus-visible { outline:2px solid #34d39988; outline-offset:1px; }
+    mark { background:#f59e0b33; color:#fde68a; padding:0 .1rem; border-radius:.2rem; }
+    .ev { border-left:2px solid #2a3142; }
+    .ev.used { border-left-color:#34d399; background:#10b98110; }
+    .md h1 { font-size:1.25rem; font-weight:600; margin:.5rem 0; } .md h2 { font-size:1.05rem; font-weight:600; margin:1.2rem 0 .4rem; color:#86efac; }
+    .md h3 { font-weight:600; margin:.8rem 0 .3rem; } .md p, .md li { color:#c9cfdc; font-size:.875rem; margin:.3rem 0; }
+    .md ul { list-style:disc; padding-left:1.2rem; } .md ol { list-style:decimal; padding-left:1.2rem; }
+    .md table { font-size:.8rem; margin:.5rem 0; } .md td, .md th { border:1px solid #1d2330; padding:.25rem .4rem; }
+    .md code { font-family:'JetBrains Mono',monospace; font-size:.8em; background:#161a23; padding:0 .25rem; border-radius:.2rem; }
+    .item-btn.cur { background:#161a23; color:#e7eaf1; }
+  </style>
+</head>
+<body class="text-ink-100 font-sans antialiased">
+  <header class="border-b border-ink-800">
+    <div class="max-w-7xl mx-auto px-4 h-12 flex items-center gap-4">
+      <span class="font-semibold tracking-tight text-sm">Claim annotation</span>
+      <span id="who" class="text-xs text-ink-400"></span>
+      <div class="ml-auto flex items-center gap-3 text-sm">
+        <button id="guide-btn" class="text-ink-300 hover:text-ink-100">Guideline</button>
+        <a href="/research.html" class="text-ink-300 hover:text-ink-100">Research overview</a>
+        <a href="/audit.html" class="text-ink-300 hover:text-ink-100 hidden sm:inline">Audit explorer</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- start screen -->
+  <main id="start" class="max-w-2xl mx-auto px-4 py-10">
+    <h1 class="text-2xl font-semibold tracking-tight">Label climate claims for the gold set</h1>
+    <p class="text-ink-300 mt-2 text-sm">Each annotator labels their own copy of a batch, without seeing the pipeline's verdict. Two copies give the inter-annotator agreement (Cohen's κ, target ≥ 0.6).
+      Read the <button class="text-accent-400 hover:underline" onclick="openGuide()">guideline</button> before you start. Labels are saved as you go.</p>
+    <div class="card p-5 mt-6 space-y-4">
+      <label class="block text-sm"><span class="text-ink-300">Your initials (2–4 letters)</span>
+        <input id="ini" class="inp mt-1 uppercase" maxlength="4" autocomplete="off" placeholder="e.g. AJ"></label>
+      <div><div class="text-sm text-ink-300 mb-2">Batch</div><div id="batches" class="space-y-2 text-sm"><span class="text-ink-400">Loading…</span></div></div>
+      <p id="start-err" class="text-sm text-danger-400"></p>
+    </div>
+  </main>
+
+  <!-- work screen -->
+  <div id="work" class="hidden max-w-7xl mx-auto px-4 py-4 grid lg:grid-cols-[13rem_1fr] gap-4">
+    <aside class="lg:sticky lg:top-3 self-start">
+      <div class="text-xs text-ink-400 mb-1"><span id="prog-txt"></span></div>
+      <div class="h-1.5 bg-ink-700 rounded-full overflow-hidden mb-3"><div id="prog-bar" class="h-full bg-accent-500" style="width:0"></div></div>
+      <div id="items" class="max-h-[70vh] overflow-y-auto text-sm space-y-0.5"></div>
+      <div id="agree" class="mt-4 text-xs text-ink-300"></div>
+    </aside>
+    <section id="item"></section>
+  </div>
+
+  <!-- guideline drawer -->
+  <div id="guide" class="hidden fixed inset-0 z-40">
+    <div class="absolute inset-0 bg-black/60" onclick="closeGuide()"></div>
+    <div class="absolute right-0 top-0 h-full w-full max-w-2xl bg-ink-900 border-l border-ink-700 overflow-y-auto p-6">
+      <div class="flex justify-between items-center mb-2"><span class="text-xs text-ink-400">data/annotation/guidelines.md</span>
+        <button onclick="closeGuide()" class="text-ink-300 hover:text-ink-100 text-sm">Close ✕</button></div>
+      <div id="guide-md" class="md"></div>
+    </div>
+  </div>
+
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const FIELDS = ['claim_type', 'scope', 'baseline_year', 'target_year', 'metric', 'value', 'unit', 'is_quantified', 'is_conditional', 'relies_on_offsets'];
+const VERDICTS = [['Supported', ''], ['Contradicted', 'bad'], ['Unverifiable', 'neu'], ['Vague', 'mid']];
+let S = { batch: null, annotator: null, rows: [], i: 0 };
+
+/* ---------- guideline ---------- */
+let guideLoaded = false;
+async function openGuide() {
+  document.getElementById('guide').classList.remove('hidden');
+  if (guideLoaded) return;
+  const { markdown } = await (await fetch('/api/annotate/guidelines')).json();
+  const el = document.getElementById('guide-md');
+  // the guideline is a local project file; render as markdown, but strip raw HTML
+  el.innerHTML = window.marked ? marked.parse(markdown.replace(/</g, '&lt;')) : `<pre class="whitespace-pre-wrap text-sm">${esc(markdown)}</pre>`;
+  guideLoaded = true;
+}
+function closeGuide() { document.getElementById('guide').classList.add('hidden'); }
+document.getElementById('guide-btn').onclick = openGuide;
+
+/* ---------- start ---------- */
+try { document.getElementById('ini').value = localStorage.getItem('ann_ini') || ''; } catch {}
+fetch('/api/annotate/batches').then(r => r.json()).then(({ batches }) => {
+  const el = document.getElementById('batches');
+  if (!batches.length) {
+    el.innerHTML = `<p class="text-ink-400">No batch exported yet. Run <code class="font-mono text-xs">python -m eval.annotation export --n 50 --out data/annotation/pilot_v1.csv</code> (the corpus pipeline does this automatically when it finishes).</p>`;
+    return;
+  }
+  el.innerHTML = batches.map(b => `<button class="w-full text-left card px-4 py-3 hover:bg-ink-850" data-b="${esc(b.batch)}">
+      <div class="flex justify-between"><b>${esc(b.batch)}</b><span class="text-ink-400">${b.items} items</span></div>
+      <div class="text-xs text-ink-400 mt-1">${b.annotators.length ? b.annotators.map(a => `${esc(a.annotator)} ${a.done}/${b.items}`).join(' · ') : 'not started'}</div></button>`).join('');
+  el.querySelectorAll('[data-b]').forEach(b => b.onclick = () => start(b.dataset.b));
+  // direct link: annotate.html?batch=pilot_v1&annotator=AJ
+  const q = new URLSearchParams(location.search);
+  if (q.get('batch')) { if (q.get('annotator')) document.getElementById('ini').value = q.get('annotator'); start(q.get('batch')); }
+});
+
+async function start(batch) {
+  const ini = document.getElementById('ini').value.trim().toUpperCase();
+  const err = document.getElementById('start-err');
+  if (!/^[A-Z]{2,4}$/.test(ini)) { err.textContent = 'Enter your initials (2–4 letters) first.'; return; }
+  try { localStorage.setItem('ann_ini', ini); } catch {}
+  const r = await fetch(`/api/annotate/${encodeURIComponent(batch)}?annotator=${ini}`);
+  if (!r.ok) { err.textContent = (await r.json()).detail || 'Could not load batch'; return; }
+  const d = await r.json();
+  S = { batch, annotator: d.annotator, rows: d.rows, i: Math.max(0, d.rows.findIndex(x => !x.is_claim)) };
+  document.getElementById('start').classList.add('hidden');
+  document.getElementById('work').classList.remove('hidden');
+  document.getElementById('who').textContent = `${batch} · annotator ${d.annotator} · saved to ${batch}_${d.annotator}.csv`;
+  renderList(); renderItem(); loadAgreement();
+}
+
+/* ---------- saving ---------- */
+let saveTimer = null, pending = {};
+function set(key, val) {
+  const row = S.rows[S.i];
+  row[key] = val;
+  pending[row.claim_id] = { ...(pending[row.claim_id] || {}), [key]: val };
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(flush, 400);
+  status('saving…');
+}
+async function flush() {
+  const jobs = Object.entries(pending); pending = {};
+  for (const [claim_id, labels] of jobs) {
+    try {
+      const r = await fetch(`/api/annotate/${encodeURIComponent(S.batch)}`, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ annotator: S.annotator, claim_id, labels }) });
+      if (!r.ok) throw new Error((await r.json()).detail || r.status);
+      status('saved ✓');
+    } catch (e) { pending[claim_id] = { ...labels, ...(pending[claim_id] || {}) }; status('save failed: ' + e.message + ' (will retry)', true); setTimeout(flush, 3000); }
+  }
+  renderList();
+}
+function status(t, bad) { const el = document.getElementById('save-status'); if (el) { el.textContent = t; el.className = 'text-xs ' + (bad ? 'text-danger-400' : 'text-ink-400'); } }
+window.addEventListener('beforeunload', e => { if (Object.keys(pending).length) { flush(); e.preventDefault(); } });
+
+/* ---------- list ---------- */
+function complete(r) {
+  if (!r.is_claim) return false;
+  if (r.is_claim === 'n') return true;
+  return !!(r.vague && r.verdict && r.confidence);
+}
+function renderList() {
+  const done = S.rows.filter(complete).length;
+  document.getElementById('prog-txt').textContent = `${done} / ${S.rows.length} labelled`;
+  document.getElementById('prog-bar').style.width = (100 * done / S.rows.length) + '%';
+  document.getElementById('items').innerHTML = S.rows.map((r, i) => `<button class="item-btn w-full text-left px-2 py-1 rounded hover:bg-ink-850 flex gap-2 items-center ${i === S.i ? 'cur' : 'text-ink-300'}" data-i="${i}">
+      <span class="w-4 text-center ${complete(r) ? 'text-accent-400' : r.is_claim ? 'text-warn-400' : 'text-ink-500'}">${complete(r) ? '✓' : r.is_claim ? '…' : '○'}</span>
+      <span class="tabular-nums text-ink-400 w-6">${esc(r.item)}</span><span class="truncate">${esc(r.company)}</span></button>`).join('');
+  document.querySelectorAll('#items [data-i]').forEach(b => b.onclick = () => go(+b.dataset.i));
+}
+function go(i) { flush(); S.i = Math.max(0, Math.min(S.rows.length - 1, i)); renderList(); renderItem(); window.scrollTo(0, 0); }
+
+/* ---------- item ---------- */
+function opts(key, choices, cur) {
+  return choices.map(([val, label, cls = '']) => `<button class="opt ${cur === val ? 'sel ' + cls : ''}" data-k="${key}" data-v="${esc(val)}">${label}</button>`).join(' ');
+}
+function highlight(context, span) {
+  const c = esc(context), s = esc(span);
+  return s && c.includes(s) ? c.replace(s, `<mark>${s}</mark>`) : c;
+}
+function parseEvidence(text) {
+  return (text || '').split(/\n\n+/).map(block => {
+    const m = block.match(/^\[([^\]]+)\]\s*\(([^)]*)\)\s*([\s\S]*)$/);
+    return m ? { id: m[1], date: m[2], text: m[3] } : { id: null, text: block };
+  });
+}
+function renderItem() {
+  const r = S.rows[S.i], claim = r.is_claim === 'y';
+  const used = new Set((r.evidence_ids || '').split(';').map(x => x.trim()).filter(Boolean));
+  const ev = parseEvidence(r.evidence);
+  document.getElementById('item').innerHTML = `
+    <div class="flex flex-wrap items-baseline justify-between gap-2 mb-3">
+      <div><h2 class="text-lg font-semibold">${esc(r.company)} <span class="text-ink-400 text-sm font-normal">FY ${esc(r.fiscal_year)} · p.${esc(r.page)} · item ${esc(r.item)}</span></h2></div>
+      <div class="flex items-center gap-2"><span id="save-status" class="text-xs text-ink-400"></span>
+        <button class="opt" onclick="go(S.i-1)" title="Previous (k)">← Prev</button><button class="opt" onclick="go(S.i+1)" title="Next (j)">Next →</button></div>
+    </div>
+    <div class="card p-4 mb-3"><div class="text-xs text-ink-400 mb-1">Claim (verbatim span)</div><div class="text-base">“${esc(r.verbatim_span)}”</div>
+      <details class="mt-2"><summary class="text-xs text-ink-400 cursor-pointer">Surrounding context</summary><p class="text-sm text-ink-300 mt-2 whitespace-pre-wrap">${highlight(r.context, r.verbatim_span)}</p></details></div>
+
+    <div class="card p-4 mb-3"><div class="text-sm font-medium mb-2">Step 1 · Is this a climate claim? <span class="text-ink-400 font-normal text-xs">(guideline §2)</span></div>
+      ${opts('is_claim', [['y', 'Yes, a climate claim'], ['n', 'No, out of scope', 'neu']], r.is_claim)}</div>
+
+    <div class="${claim ? '' : 'opacity-40 pointer-events-none'}">
+    <details class="card p-4 mb-3"><summary class="text-sm font-medium">Step 2 · Check the extracted fields <span class="text-ink-400 font-normal text-xs">(§3: leave a correction blank if the extracted value is right)</span></summary>
+      <div class="grid sm:grid-cols-2 gap-x-6 gap-y-2 mt-3 text-sm">${FIELDS.map(f => `<label class="grid grid-cols-[8.5rem_1fr] items-center gap-2">
+        <span class="text-ink-400 text-xs">${f.replace(/_/g, ' ')}<br><span class="text-ink-200 font-mono">${esc(r[f])}</span></span>
+        <input class="inp" data-f="gold_${f}" value="${esc(r['gold_' + f])}" placeholder="correction"></label>`).join('')}</div></details>
+
+    <div class="card p-4 mb-3"><div class="text-sm font-medium mb-2">Step 3 · Vague or specific? <span class="text-ink-400 font-normal text-xs">(§4: could a reader tell whether it came true?)</span></div>
+      ${opts('vague', [['n', 'Specific'], ['y', 'Vague', 'mid']], r.vague)}</div>
+
+    <div class="card p-4 mb-3"><div class="text-sm font-medium mb-1">Step 4 · Verdict from the evidence below <span class="text-ink-400 font-normal text-xs">(§5: order of checks in §5.4)</span></div>
+      <p class="text-xs text-ink-400 mb-2">Click an evidence item to record that you relied on it.</p>
+      <div class="flex flex-wrap gap-2 mb-3">${opts('verdict', VERDICTS.map(([v, c]) => [v, v, c]), r.verdict)}</div>
+      <ul class="space-y-2 max-h-[28rem] overflow-y-auto pr-1">${ev.map(e => e.id
+        ? `<li class="ev ${used.has(e.id) ? 'used' : ''} pl-3 py-1.5 cursor-pointer hover:bg-ink-850 rounded-r" data-ev="${esc(e.id)}">
+             <div class="text-xs text-ink-400 font-mono">${used.has(e.id) ? '✓ ' : ''}${esc(e.id)} · ${esc(e.date)}</div><div class="text-sm text-ink-200">${esc(e.text)}</div></li>`
+        : `<li class="text-xs text-ink-400 italic">${esc(e.text)}</li>`).join('')}</ul>
+      <div class="grid md:grid-cols-2 gap-3 mt-3 text-sm">
+        <label><span class="text-xs text-ink-400">Evidence IDs relied on (; separated)</span><input class="inp mt-1 font-mono text-xs" data-f="evidence_ids" value="${esc(r.evidence_ids)}"></label>
+        <label><span class="text-xs text-ink-400">Exact quote from the evidence (Supported / Contradicted)</span><input class="inp mt-1" data-f="quote" value="${esc(r.quote)}"></label>
+      </div></div>
+
+    <div class="card p-4 mb-3 grid md:grid-cols-[auto_auto_1fr] gap-4 items-start text-sm">
+      <div><div class="text-xs text-ink-400 mb-1">Confidence</div>${opts('confidence', [['1', '1 low'], ['2', '2'], ['3', '3 high']], r.confidence)}</div>
+      <div><div class="text-xs text-ink-400 mb-1">Guideline did not cover it?</div>${opts('unsure', [['y', 'Unsure', 'mid'], ['', 'No']], r.unsure || '')}</div>
+      <label><span class="text-xs text-ink-400">Notes (calculations, conflicts, anything surprising)</span><textarea class="inp mt-1" rows="2" data-f="notes">${esc(r.notes)}</textarea></label>
+    </div>
+    </div>
+    <div class="flex justify-end"><button class="opt sel" onclick="go(S.i+1)">Save & next →</button></div>`;
+
+  const root = document.getElementById('item');
+  root.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+    let val = b.dataset.v;
+    if (b.dataset.k !== 'unsure' && S.rows[S.i][b.dataset.k] === val) val = '';   // click again to clear
+    set(b.dataset.k, val);
+    if (b.dataset.k === 'is_claim' && val === 'n') ['vague', 'verdict'].forEach(k => S.rows[S.i][k] && set(k, ''));
+    renderItem(); renderList();
+  });
+  root.querySelectorAll('[data-f]').forEach(inp => inp.oninput = () => set(inp.dataset.f, inp.value));
+  root.querySelectorAll('[data-ev]').forEach(li => li.onclick = () => {
+    const ids = (S.rows[S.i].evidence_ids || '').split(';').map(x => x.trim()).filter(Boolean);
+    const id = li.dataset.ev, k = ids.indexOf(id);
+    k >= 0 ? ids.splice(k, 1) : ids.push(id);
+    set('evidence_ids', ids.join(';')); renderItem();
+  });
+}
+
+document.addEventListener('keydown', e => {
+  if (!S.batch || e.target.closest('input,textarea') || e.metaKey || e.ctrlKey) return;
+  if (e.key === 'j') go(S.i + 1);
+  if (e.key === 'k') go(S.i - 1);
+});
+
+/* ---------- agreement ---------- */
+async function loadAgreement() {
+  const a = await (await fetch(`/api/annotate/${encodeURIComponent(S.batch)}/agreement`)).json();
+  const el = document.getElementById('agree');
+  if (!a.available) { el.innerHTML = `<div class="text-ink-400">Agreement (κ) appears once two annotators have labelled this batch.${a.annotators?.length ? ' Started: ' + a.annotators.map(esc).join(', ') : ''}</div>`; return; }
+  const k = x => x.kappa == null ? 'n/a' : x.kappa.toFixed(2);
+  const ok = x => x.kappa != null && x.kappa >= 0.6;
+  el.innerHTML = `<div class="card p-3"><div class="text-ink-200 font-medium mb-1">Agreement ${esc(a.annotators.join(' vs '))}</div>
+    ${['is_claim', 'vague', 'verdict'].map(f => `<div class="flex justify-between"><span>${f}</span><span class="${ok(a[f]) ? 'text-accent-400' : 'text-warn-400'} tabular-nums">κ ${k(a[f])} <span class="text-ink-400">n=${a[f].n}</span></span></div>`).join('')}
+    <div class="text-ink-400 mt-1">Target κ ≥ 0.6</div></div>`;
+}
+</script>
+</body>
+</html>

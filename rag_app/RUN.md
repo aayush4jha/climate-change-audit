@@ -466,3 +466,115 @@ requires a re-index.
 cd "d:\-PS2-QuantX-Financial-Document-Intelligence-RAG\rag_app"
 .\.venv\Scripts\python.exe -m uvicorn server:app --host 127.0.0.1 --port 8000
 
+
+---
+
+## 13. Climate-audit pipeline (Phases 0–2)
+
+See [CLIMATE_AUDIT_IMPLEMENTATION_PLAN.md](../docs/CLIMATE_AUDIT_IMPLEMENTATION_PLAN.md). Commands run from `rag_app/`.
+
+### Local models (reproducible results)
+
+```bash
+# .env
+LLM_BACKEND=ollama            # or vllm; OLLAMA_CHAT_MODEL=qwen3:8b (needs `ollama serve` + `ollama pull qwen3:8b`)
+EMBED_BACKEND=local           # LOCAL_EMBED_MODEL=BAAI/bge-m3, pin with LOCAL_EMBED_REVISION=<commit>
+RERANK_BACKEND=local          # RERANK_MODEL=BAAI/bge-reranker-v2-m3, pin with RERANK_MODEL_REVISION=<commit>
+INDEX_SECTION_PREFIX=true     # false = ablation without section-prefixed indexing
+LANGSMITH_TRACING=false       # true + `pip install langsmith` + LANGSMITH_API_KEY to trace
+```
+
+Changing `EMBED_BACKEND` or the model makes existing indexes stale — re-index.
+
+### Index a BRSR corpus
+
+```bash
+python -m scripts.index_corpus --manifest data/raw/brsr/manifest.csv
+```
+
+Each document gets `company_id` (ISIN via `data/companies.csv`), `fiscal_year`,
+`report_type`, BRSR section tags on every chunk, and `storage/<doc_id>/metric_rows.json`
+(Scope 1/2/3, energy, water — raw and normalised values). Check the generated
+`manifest_indexed.csv` by hand for wrong company matches.
+
+### Evaluations (each writes `results/<experiment>/<timestamp>.json`)
+
+```bash
+python -m eval.golden_qa --pdf ../testing_files/AEL_Earnings_Presentation_Q2-FY26.pdf --golden tests/golden_AEL.jsonl
+python -m eval.xbrl_gold inspect data/raw/xbrl/<filing>.xml --grep scope     # find element names
+python -m eval.xbrl_gold build --manifest data/raw/xbrl/manifest.csv --mapping data/xbrl_mapping.json --out data/processed/xbrl_gold.jsonl
+python -m eval.extraction_xbrl --gold data/processed/xbrl_gold.jsonl
+python -m pytest tests/test_climate_ingestion.py tests/test_eval_tools.py -q
+```
+
+### Phase 4 — claims (stage 2)
+
+```bash
+python -m scripts.index_corpus --manifest data/raw/brsr/manifest.csv [--force]   # --force re-indexes current docs
+python -m scripts.extract_claims [--doc <doc_id>] [--max-candidates 40] [--force]
+#   -> storage/<doc_id>/claims.jsonl, claims_stats.json (re-indexing deletes both: chunk ids may change)
+python -m eval.claims_envclaims                         # detector P/R/F1, threshold tuned on validation
+python -m eval.claims_netzero --n-per-class 50          # claim_type macro-F1 (fixed seeded sample)
+python -m eval.claims_handcheck export --n 100          # sheet for hand-checking -> data/annotation/
+python -m eval.claims_handcheck score data/annotation/claims_handcheck_v1.csv
+```
+
+Knobs: `CLAIM_DETECT_THRESHOLD` (default 0.0335, tuned), `LLM_JSON_MAX_TOKENS` (default 8192 — reasoning
+models such as Nemotron spend most of the budget on hidden reasoning and return empty output when cut off).
+
+### Phase 5 — vagueness (stage 3)
+
+```bash
+python -m eval.vagueness_eval specificity             # ClimateBERT specificity component benchmark
+python -m eval.vagueness_eval export                  # labelling sheet -> data/annotation/vagueness_v1.csv (fill `vague` y/n)
+python -m eval.vagueness_eval fit data/annotation/vagueness_v1.csv   # LR on dev companies, threshold on dev, test once
+python -m scripts.score_vagueness                     # re-score all claims with the saved model
+```
+
+Until `fit` saves `data/models/vagueness_lr.json`, claims are scored by a transparent fallback and stamped
+`vagueness_model: "heuristic-uncalibrated"` — never report those scores as calibrated.
+
+### Phases 6–10 — evidence, verification, audit, evaluation
+
+```bash
+# full corpus pipeline, unattended (index -> claims -> evidence -> verify -> audit -> tables)
+bash scripts/run_corpus.sh            # logs/corpus_<date>.log ; models run on CPU (see note below)
+python -m scripts.check_corpus        # parse-only dry run: company / FY / Scope 1+2 coverage per report
+
+# data
+python -m scripts.build_companies     # data/companies.csv from NSE lists
+python -m scripts.snapshot_registries # SBTi + Climate TRACE dated snapshots
+python -m scripts.collect_news --pause 20   # GDELT headlines (resumable; GDELT rate-limits hard)
+python -m scripts.crop_brsr           # cut BRSR sections out of annual reports
+python -m scripts.migrate_faiss_indexes     # one-off: legacy faiss.index -> vectors.npy
+
+# experiments (each writes results/<experiment>/<timestamp>.json)
+python -m eval.retrieval_climretrieve       # RQ1
+python -m eval.verdicts_emerald collect     # GDELT news for EmeraldData companies
+python -m eval.verdicts_emerald run --n-per-label 50      # RQ2 settings incl. ClimateBERT-only + zero-shot baselines
+python -m eval.rq3_numeric --n-real 40 --n-synthetic 40   # RQ3
+python -m eval.rq4_guards emerald --n-per-label 50        # RQ4 ablation + risk-coverage
+python -m eval.climate_fever --n-per-label 40             # verifier sanity check
+python -m eval.make_tables                  # -> results/RESULTS.md
+
+# annotation (guideline: data/annotation/guidelines.md)
+python -m eval.annotation export --n 50 --out data/annotation/pilot_v1.csv
+python -m eval.annotation agree data/annotation/pilot_v1_AA.csv data/annotation/pilot_v1_BB.csv
+python -m eval.annotation score data/annotation/gold_v1.csv
+python -m eval.rq4_guards brsr --gold data/annotation/gold_v1.csv
+
+# UI (one server, three pages)
+python -m uvicorn server:app --port 8000
+#   http://127.0.0.1:8000/research.html   research overview for presenting: every number read live
+#                                         from results/; "Present" = full screen, ← → move between sections
+#   http://127.0.0.1:8000/audit.html      company ranking and claim -> evidence -> verdict explorer
+#   http://127.0.0.1:8000/annotate.html   human annotation of an exported batch; each annotator's labels
+#                                         save to data/annotation/<batch>_<INITIALS>.csv (the sheet format
+#                                         `eval.annotation agree/score` read). Direct link per annotator:
+#                                         annotate.html?batch=pilot_v1&annotator=AJ
+```
+
+**Apple-silicon note.** Run local models on CPU (`LOCAL_EMBED_DEVICE=cpu RERANK_DEVICE=cpu`; the
+classifiers and NLI default to CPU). On MPS every new input length compiles a new graph: one reranking
+job grew to 13 GB and stalled. faiss is no longer imported at runtime — its bundled OpenMP crashed
+processes that also ran CPU torch work.

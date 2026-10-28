@@ -1,0 +1,25 @@
+[
+ {
+  "doc_id": "BRSR_2023-24-65e2002c87f0",
+  "company_id": "INE081A01020",
+  "report_fiscal_year": "2023-24",
+  "fiscal_year": "2023-24",
+  "metric": "scope3_emissions",
+  "scope": [
+   "3"
+  ],
+  "value": 15.0,
+  "unit": "Million tonnes CO2e",
+  "canonical_value": 15000000.0,
+  "canonical_unit": "tCO2e",
+  "conversion": "Million tonnes CO2e -> tCO2e x1e+06",
+  "unit_inferred": false,
+  "page": 69,
+  "chunk_id": 469,
+  "row_label": "Total Scope 3 emissions",
+  "value_raw": "15",
+  "brsr_section": "C:P6",
+  "is_primary": true,
+  "fy_inferred": false
+ }
+]

@@ -1,0 +1,1462 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Maruti Suzuki India Ltd.",
+  "isin": "INE585B01010",
+  "nse_symbol": "MARUTI",
+  "sector": "Automobile and Auto Components"
+ },
+ "risk": {
+  "company_id": "INE585B01010",
+  "n_claims": 19,
+  "mean_vagueness": 0.5228368421052632,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.47368421052631576,
+  "cross_year_flags": 0,
+  "risk": 0.2279036842105263,
+  "components": {
+   "vagueness": 0.5228368421052632,
+   "contradicted": 0.0,
+   "unverifiable": 0.47368421052631576,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "The Company has been making long-term efforts to reduce its carbon footprint",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-7b154b38a334:c35:7eb155c85a",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-7b154b38a334",
+    "page": 7,
+    "vagueness_score": 0.6558,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.92,
+   "rationale": [
+    "Climate TRACE estimates the company's Indian assets emitted 100,403 tCO2e in calendar 2022, 115,013 tCO2e in calendar 2023, and 127,191 tCO2e in calendar 2024.",
+    "The cited BRSR pages address water discharge, waste management, and environmental legal compliance, and refer emissions/efficiency initiatives to another section of a different report.",
+    "The SBTi Target Dashboard lists no emissions target for ISIN INE585B01010."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7b154b38a334:p21:c120",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7b154b38a334\n\nPage: 21\n\nSection: BRSR Section C — Principle 6: Environment > Parameter FY 2022-23 FY 2021-22\n\nImportant Metrics:\n- 2: 2.\n- 4: 4.\n- 3: 3.\n- 5: 5.\n\nSource Text:\nhas been carried out by an external agency? (Y/N) If yes, name of the external agency. • Yes, DNV Business Assurance India Pvt Ltd.\n2. 4.\nHas the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and implementation. Yes. The Company's commitment towards improving its water footprint is demonstrated by its zero-liquid discharge initiative. The entire volume of wastewater from Gurugram, Manesar and Rohtak facilities is treated through in-house Effluent Treatment Plants (ETP) and/ or Sewage Treatment Plants (STP) and the treated effluent is used for process and horticulture within the plant premises. No water is discharged outside the plant premises.\n3. 5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:",
+     "url_or_citation": "BRSR_2022-23-7b154b38a334 page 21",
+     "date": "2022-23",
+     "score": 0.2543039619922638,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter FY 2022-23 FY 2021-22",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7b154b38a334:p24:c136",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7b154b38a334\n\nPage: 24\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nImportant Metrics:\n- 2: 2.\n- 10: With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities.\n- 3: Not applicable 3.\n- 3: 3.\n- 2022, 23, 122: If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource efficiency, or reduce impact due to emissions / effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: Please refer to Operational Eco-efficiency section of the Annual Integrated Report FY 2022-23 on page 122.\n- 4: 4.\n- in 100: Give details in 100 word/ weblink Yes.\n\nSource Text:\nhas been carried out by an external agency? (Y/N) If yes, name of the external agency • Yes, DNV Business Assurance India Pvt Ltd.\n2. 2.\nWith respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. Not applicable\n3. 3. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource efficiency, or reduce impact due to emissions / effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: Please refer to Operational Eco-efficiency section of the Annual Integrated Report FY 2022-23 on page 122.\n4. 4. Does the entity have a business continuity and disaster management plan? Give details in 100 word/ weblink Yes. The Company has a business continuity and disaster management plan in place.",
+     "url_or_citation": "BRSR_2022-23-7b154b38a334 page 24",
+     "date": "2022-23",
+     "score": 0.09231487661600113,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7b154b38a334:p23:c130",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7b154b38a334\n\nPage: 23\n\nSection: BRSR Section C — Principle 6: Environment > 9. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your\n\nImportant Metrics:\n- 9: 9.\n- 1: The Company has adopted the following practices for waste management: 1.\n- 1: 1.\n- 2: 2.\n- 3: 3.\n- 4: 4.\n\nSource Text:\n9. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your company to reduce usage of hazardous and toxic chemicals in your products and processes and the practices adopted to manage such wastes. The Company has adopted the following practices for waste management:\n\n1. 1. Hazardous waste generated during the process is stored temporarily within the plant premises and sent for authorized coprocessing unit. The saleable hazardous waste (used oil, oil-based sludge, spent solvent, empty drums, tyre etc) is sent to authorized recyclers.\n2. 2. The electrical waste is sent to authorized recyclers for recycling.\n3. 3. The bio medical waste generated from the Occupational Health Centres is segregated as per the colour coding and disposed to authorized CBWTSDF.\n4. 4. Non-hazardous waste is sent to recyclers for recycling.",
+     "url_or_citation": "BRSR_2022-23-7b154b38a334 page 23",
+     "date": "2022-23",
+     "score": 0.03601115196943283,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7b154b38a334:p23:c132",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7b154b38a334\n\nPage: 23\n\nSection: BRSR Section C — Principle 6: Environment > 9. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your\n\nImportant Metrics:\n- 12: Relevant Web link Date Not Applicable 12.\n\nSource Text:\nundertaken by the entity based on applicable laws, in the current financial year:\n\nWhether conducted by Independent external agency (Yes / No)\nResults communicated in public domain (Yes / No)\n\nName and brief details of project\n\nEIA Notification No.\n\nRelevant Web link\n\nDate\n\nNot Applicable\n\n12. Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India, such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder (Y/N). If not, provide details of all such non-compliances, in the following format: Yes. The Company is compliant with the applicable environmental law/ regulations/ guidelines in India.",
+     "url_or_citation": "BRSR_2022-23-7b154b38a334 page 23",
+     "date": "2022-23",
+     "score": 0.03284883871674538,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7b154b38a334:p23:c131",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7b154b38a334\n\nPage: 23\n\nSection: BRSR Section C — Principle 6: Environment > 9. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your\n\nImportant Metrics:\n- 4: 4.\n- 2022, 23, 100: For more details, please refer Monitoring Substances of Concern section of Annual Integrated Report FY 2022-23 on page 100.\n- 10: 10.\n- 11: Location of operations/offices Type of operations Not Applicable 11.\n\nSource Text:\nCentres is segregated as per the colour coding and disposed to authorized CBWTSDF.\n4. 4. Non-hazardous waste is sent to recyclers for recycling.\nFor more details, please refer Monitoring Substances of Concern section of Annual Integrated Report FY 2022-23 on page 100.\n\n10. If the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctuaries, biosphere reserves, wetlands, biodiversity hotspots, forests, coastal regulation zones etc.) where environmental approvals / clearances are required, please specify details in the following format:\n\nWhether the conditions of environmental approval / clearance are being complied with? (Y/N) If no, the reasons thereof and corrective action taken, if any.\n\nSr. no.\n\nLocation of operations/offices\n\nType of operations\n\nNot Applicable\n\n11. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year:\n\nWhether conducted by Independent external agency (Yes / No)",
+     "url_or_citation": "BRSR_2022-23-7b154b38a334 page 23",
+     "date": "2022-23",
+     "score": 0.018719380721449852,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE585B01010",
+     "source_type": "registry",
+     "company_id": "INE585B01010",
+     "text": "The listed company (ISIN INE585B01010) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE585B01010:2022",
+     "source_type": "registry",
+     "company_id": "INE585B01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 100,403 tCO2e to 1 Indian assets owned by the company in calendar year 2022 (largest: Manesar Captive power plant 100,403 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 100403.0,
+      "n_assets": 1,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE585B01010:2023",
+     "source_type": "registry",
+     "company_id": "INE585B01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 115,013 tCO2e to 1 Indian assets owned by the company in calendar year 2023 (largest: Manesar Captive power plant 115,013 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2023,
+      "total_t": 115013.0,
+      "n_assets": 1,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE585B01010:2024",
+     "source_type": "registry",
+     "company_id": "INE585B01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 127,191 tCO2e to 1 Indian assets owned by the company in calendar year 2024 (largest: Manesar Captive power plant 127,191 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2024,
+      "total_t": 127191.0,
+      "n_assets": 1,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "boost the use of renewable energy in operations",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-7b154b38a334:c35:c0e2da3778",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-7b154b38a334",
+    "page": 7,
+    "vagueness_score": 0.7847,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.85,
+   "rationale": [
+    "The claim provides no numeric value, scope, baseline year, or target year (all null), so there is no specific amount or deadline to check.",
+    "Reported energy consumed from renewable sources was 136,443 GJ in FY 2022-23 versus 91,863 GJ in FY 2021-22 [report:BRSR_2022-23-7b154b38a334:p24:c139].",
+    "Because the claim does not commit to a particular increase or timeframe, it is too unspecific to verify as a target."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7b154b38a334:p24:c139",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-7b154b38a334\n\nPage: 24\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nSurrounding Context: Leadership Indicators 1. 1. Provide break-up of the total energy consumed (in Joules or multiples) from renewable and non-renewable sources, in the following format: Parameter FY 2022-23 (GJ) FY 2021-22 (GJ) From renewable sources Total electricity consumption (A) 136,443 91,863 Total fuel consumption (B) Nil Nil Energy consumption through other sources (C) Nil Nil Total energy consumed from renewable sources (A+B+C) 136,443 91,863 From non-renewable sources Total electricity consumption (D) 1,047,877 919,620 Total fuel consumption (E) 3,937,429 3,829,237 Energy consumption through other sources (F) Nil Nil Total energy consumed from non-renewable sources (D+E+F) 4,985,306 4,748,857 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? 2. 2.\n\nStructured Table Relationships:\n- Total electricity consumption (A) | Column 2: 136,443\n- Total electricity consumption (A) | Column 3: 91,863\n- Total energy consumed from renewable sources (A+B+C) | Column 2: 136,443\n- Total energy consumed from renewable sources (A+B+C) | Column 3: 91,863\n- Total electricity consumption (D) | Column 2: 1,047,877\n- Total electricity consumption (D) | Column 3: 919,620\n- Total fuel consumption (E) | Column 2: 3,937,429\n- Total fuel consumption (E) | Column 3: 3,829,237\n- Total energy consumed from non-renewable sources (D+E+F) | Column 2: 4,985,306\n- Total energy consumed from non-renewable sources (D+E+F) | Column 3: 4,748,857\n\nKey Values:\n- Column 2: 136,443 (Total electricity consumption (A))\n- Column 3: 91,863 (Total electricity consumption (A))\n- Column 2: 136,443 (Total energy consumed from renewable sources (A+B+C))\n- Column 3: 91,863 (Total energy consumed from renewable sources (A+B+C))\n- Column 2: 1,047,877 (Total electricity consumption (D))\n- Column 3: 919,620 (Total electricity consumption (D))\n- Column 2: 3,937,429 (Total fuel consumption (E))\n- Column 3: 3,829,237 (Total fuel consumption (E))\n- Column 2: 4,985,306 (Total energy consumed from non-renewable sources (D+E+F))\n- Column 3: 4,748,857 (Total energy consumed from non-renewable sources (D+E+F))\n\nOriginal Table:\n| Parameter FY 2022-23 (GJ) FY 2021-22 (GJ) From renewable sources | Column 2 | Column 3 |\n| --- | --- | --- |\n| Total electricity consumption (A) | 136,443 | 91,863 |\n| Total fuel consum",
+     "url_or_citation": "BRSR_2022-23-7b154b38a334 page 24",
+     "date": "2022-23",
+     "score": 0.02068471536040306,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The company continues its ongoing focus on multiple powertrain technologies to cut carbon emissions",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-7b154b38a334:c35:0ab858b474",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-7b154b38a334",
+    "page": 7,
+    "vagueness_score": 0.6091,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The claim provides no numeric value, scope, baseline year, or target year for carbon emissions, so there is no specific metric to check.",
+    "The BRSR evidence reports Scope 1 emissions of 223,289 tonnes CO2e in FY 2022-23 and Scope 2 emissions of 206,626 tonnes CO2e in FY 2022-23.",
+    "The same evidence reports emission intensity of 0.321 tonnes CO2e per vehicle manufactured in FY 2022-23.",
+    "None of the provided report evidence mentions powertrain technologies or a focus on multiple powertrain technologies."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7b154b38a334:p24:c136",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7b154b38a334\n\nPage: 24\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nImportant Metrics:\n- 2: 2.\n- 10: With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities.\n- 3: Not applicable 3.\n- 3: 3.\n- 2022, 23, 122: If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource efficiency, or reduce impact due to emissions / effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: Please refer to Operational Eco-efficiency section of the Annual Integrated Report FY 2022-23 on page 122.\n- 4: 4.\n- in 100: Give details in 100 word/ weblink Yes.\n\nSource Text:\nhas been carried out by an external agency? (Y/N) If yes, name of the external agency • Yes, DNV Business Assurance India Pvt Ltd.\n2. 2.\nWith respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. Not applicable\n3. 3. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource efficiency, or reduce impact due to emissions / effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: Please refer to Operational Eco-efficiency section of the Annual Integrated Report FY 2022-23 on page 122.\n4. 4. Does the entity have a business continuity and disaster management plan? Give details in 100 word/ weblink Yes. The Company has a business continuity and disaster management plan in place.",
+     "url_or_citation": "BRSR_2022-23-7b154b38a334 page 24",
+     "date": "2022-23",
+     "score": 0.04215290769934654,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7b154b38a334:p22:c124",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7b154b38a334\n\nPage: 22\n\nSection: BRSR Section C — Principle 6: Environment > Total waste generated (in metric tonnes)\n\nImportant Metrics:\n- 1: 1.\n- 6: 6.\n- 1, 2, 2022, 23, 2021, 22, 1, N2, 223,289, 216,354, 2, N2, 206,626, 182,614, 1, 2, 3.66, 4.52, 1, 2, 0.321, 0.332: Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2022-23 FY 2021-22 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) Tonnes CO2e 223,289 216,354 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Tonnes CO2e 206,626 182,614 Total Scope 1 and Scope 2 emissions per crore rupee of turnover Tonnes CO2e / crore rupee of turnover 3.66 4.52 Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity Tonnes CO2e /vehicle manufactured 0.321 0.332 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n- 2: 2.\n- 7: 7.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\n1. 6. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2022-23 FY 2021-22 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) Tonnes CO2e 223,289 216,354 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Tonnes CO2e 206,626 182,614 Total Scope 1 and Scope 2 emissions per crore rupee of turnover Tonnes CO2e / crore rupee of turnover 3.66 4.52 Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity Tonnes CO2e /vehicle manufactured 0.321 0.332 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. • Yes, DNV Business Assurance India Pvt Ltd.\n2. 7.",
+     "url_or_citation": "BRSR_2022-23-7b154b38a334 page 22",
+     "date": "2022-23",
+     "score": 0.023400545120239258,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Total waste generated (in metric tonnes)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7b154b38a334:p22:c128",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-7b154b38a334\n\nPage: 22\n\nSection: BRSR Section C — Principle 6: Environment > Total waste generated (in metric tonnes)\n\nSurrounding Context: 1. 6. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2022-23 FY 2021-22 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) Tonnes CO2e 223,289 216,354 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Tonnes CO2e 206,626 182,614 Total Scope 1 and Scope 2 emissions per crore rupee of turnover Tonnes CO2e / crore rupee of turnover 3.66 4.52 Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity Tonnes CO2e /vehicle manufactured 0.321 0.332 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? 2. 7.\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) Tonnes CO2e Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Tonnes CO2e Total Scope 1 and Scope 2 emissions per crore rupee of turnover Tonnes CO2e / crore rupee of turnover Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity Tonnes CO2e /vehicle manufactured | column 2: 223,289\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) Tonnes CO2e Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Tonnes CO2e Total Scope 1 and Scope 2 emissions per crore rupee of turnover Tonnes CO2e / crore rupee of turnover Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity Tonnes CO2e /vehicle manufactured | column 3: 216,354\n- | column 2: 206,626\n- | column 3: 182,614\n- | column 2: 3.66\n- | column 3: 4.52\n- | column 2: 0.321\n- | column 3: 0.332\n\nKey Values:\n- column 2: 223,289 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) Tonnes CO2e Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Tonnes CO2e Total Scope 1 and Scope 2 emissions per crore rupee of turnover Tonnes CO2e / crore rupee of turnover Total Scope 1 and",
+     "url_or_citation": "BRSR_2022-23-7b154b38a334 page 22",
+     "date": "2022-23",
+     "score": 0.02053024247288704,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Total waste generated (in metric tonnes)",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7b154b38a334:p21:c120",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7b154b38a334\n\nPage: 21\n\nSection: BRSR Section C — Principle 6: Environment > Parameter FY 2022-23 FY 2021-22\n\nImportant Metrics:\n- 2: 2.\n- 4: 4.\n- 3: 3.\n- 5: 5.\n\nSource Text:\nhas been carried out by an external agency? (Y/N) If yes, name of the external agency. • Yes, DNV Business Assurance India Pvt Ltd.\n2. 4.\nHas the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and implementation. Yes. The Company's commitment towards improving its water footprint is demonstrated by its zero-liquid discharge initiative. The entire volume of wastewater from Gurugram, Manesar and Rohtak facilities is treated through in-house Effluent Treatment Plants (ETP) and/ or Sewage Treatment Plants (STP) and the treated effluent is used for process and horticulture within the plant premises. No water is discharged outside the plant premises.\n3. 5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:",
+     "url_or_citation": "BRSR_2022-23-7b154b38a334 page 21",
+     "date": "2022-23",
+     "score": 0.00865133199840784,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter FY 2022-23 FY 2021-22",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7b154b38a334:p5:c27",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7b154b38a334\n\nPage: 5\n\nSection: 23. Complaints/Grievances on any of the principles (Principles 1 to 9) under the National Guidelines on Responsible Busi\n\nImportant Metrics:\n- 24: NA NA NA NA NA NA * The complaints are related to sales and service issues, received through centralised customer complaint management system 24.\n- 2022, 23, 73: Material issue identified Indicate whether risk or opportunity (R/O) Rationale for identifying the risk / opportunity Please refer to Material Topics under Value Creation Approach section of the Annual Integrated Report FY 2022-23 on page 73.\n\nSource Text:\nNA NA NA NA NA NA\n\n* The complaints are related to sales and service issues, received through centralised customer complaint management system\n24. Overview of the entity's material responsible business conduct issues Please indicate material responsible business conduct and sustainability issues pertaining to environmental and social matters that present a risk or an opportunity to your business, rationale for identifying the same, approach to adapt or mitigate the risk along-with its financial implications, as per the following format.\n\nFinancial implications of the risk or opportunity (Indicate positive or negative implications)\n\nIn case of risk, approach to adapt or mitigate\n\nS. No.\n\nMaterial issue identified\n\nIndicate whether risk or opportunity (R/O)\n\nRationale for identifying the risk / opportunity\n\nPlease refer to Material Topics under Value Creation Approach section of the Annual Integrated Report FY 2022-23 on page 73.",
+     "url_or_citation": "BRSR_2022-23-7b154b38a334 page 5",
+     "date": "2022-23",
+     "score": 0.004174842964857817,
+     "direction": "refuting",
+     "meta": {
+      "section": "23. Complaints/Grievances on any of the principles (Principles 1 to 9) under the National Guidelines on Responsible Busi",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7b154b38a334:p23:c132",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7b154b38a334\n\nPage: 23\n\nSection: BRSR Section C — Principle 6: Environment > 9. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your\n\nImportant Metrics:\n- 12: Relevant Web link Date Not Applicable 12.\n\nSource Text:\nundertaken by the entity based on applicable laws, in the current financial year:\n\nWhether conducted by Independent external agency (Yes / No)\nResults communicated in public domain (Yes / No)\n\nName and brief details of project\n\nEIA Notification No.\n\nRelevant Web link\n\nDate\n\nNot Applicable\n\n12. Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India, such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder (Y/N). If not, provide details of all such non-compliances, in the following format: Yes. The Company is compliant with the applicable environmental law/ regulations/ guidelines in India.",
+     "url_or_citation": "BRSR_2022-23-7b154b38a334 page 23",
+     "date": "2022-23",
+     "score": 0.0033576663117855787,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "By placing emphasis on multiple powertrain technologies ranging from Hybrids to CNG technology to highly fuel-efficient ICEs, the Company's fleet emit lower carbon emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c38:a8279378e8",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 5,
+    "vagueness_score": 0.8472,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states the company offers multiple fuel options and technologies including petrol, CNG, and hybrid (mild and strong) besides preparing for the launch of its first electric vehicle.",
+    "The report states the company is exploring options to minimise carbon emissions from its business operations, value chain and use of products, but provides no fleet emission figure or trend.",
+    "Climate TRACE attributes rising emissions from the company's Manesar captive power plant—100,403 tCO2e in 2022, 115,013 tCO2e in 2023, and 127,191 tCO2e in 2024—but these are not fleet emissions.",
+    "No evidence in the report or registries reports the company's fleet carbon emissions level, trend, or comparison baseline."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c54",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 1, 2: These initiatives will help reduce the Company's Scope 1 & 2 emissions.\n- 90%: In automobile manufacturing, over 90% of emissions are generated outside the OEM plant boundaries, mainly during value chain operations and use of products.\n\nClimate Quantities:\n- 90%\n- Scopes: 1, 2\n\nSource Text:\nenergy consumption besides continued focus on energy efficiency initiatives. These initiatives will help reduce the Company's Scope 1 & 2 emissions.\nIn automobile manufacturing, over 90% of emissions are generated outside the OEM plant boundaries, mainly during value chain operations and use of products. The Company is undertaking projects to promote material circularity in partnership with suppliers. Expansion of ELV scrapping facilities and material circularity will be the focus areas for the Company going forward. On the products front, the Company is offering multiple fuel options and technologies including petrol, CNG, and hybrid (mild and strong) besides preparing for the launch of its first electric vehicle. The Company is undertaking concerted efforts to promote gender diversity, safety, human rights and grievance redressal at the workplace. The CSR initiatives in the areas of skill development, road safety and village development are being expanded to benefit larger sections of society. Thank You! K.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.9131742119789124,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c53",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 0.2: At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily.\n- 1, 2: These initiatives will help reduce the Company's Scope 1 & 2 emissions.\n\nGraph or Trend Interpretation From Text:\n- At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nits strategies to align with Government of India's road map of Net Zero besides strengthening social performance and governance structure.\nMaruti Suzuki is exploring multiple options to minimise carbon emissions emanating from its business operations, value chain and use of products. The Company believes that collaboration and cooperation among various stakeholders is needed to find implementable and financially viable alternatives to existing sources of emissions. The Company is undertaking projects to replace hydrocarbon-based process fuels. At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily. At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives. These initiatives will help reduce the Company's Scope 1 & 2 emissions.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.4531521797180176,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE585B01010:2022",
+     "source_type": "registry",
+     "company_id": "INE585B01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 100,403 tCO2e to 1 Indian assets owned by the company in calendar year 2022 (largest: Manesar Captive power plant 100,403 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 100403.0,
+      "n_assets": 1,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE585B01010:2023",
+     "source_type": "registry",
+     "company_id": "INE585B01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 115,013 tCO2e to 1 Indian assets owned by the company in calendar year 2023 (largest: Manesar Captive power plant 115,013 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2023,
+      "total_t": 115013.0,
+      "n_assets": 1,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE585B01010:2024",
+     "source_type": "registry",
+     "company_id": "INE585B01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 127,191 tCO2e to 1 Indian assets owned by the company in calendar year 2024 (largest: Manesar Captive power plant 127,191 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2024,
+      "total_t": 127191.0,
+      "n_assets": 1,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Going ahead, to further support the journey towards decarbonisation, in addition to Introducing Electric vehicles, the Company is also working on use of Biofuels such as ethanol, compressed biogas.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c38:840ab04429",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 5,
+    "vagueness_score": 0.7677,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.65,
+   "rationale": [
+    "The BRSR energy table for FY 2023-24 lists total fuel consumption of bio ethanol as 429 GJ. [report:BRSR_2023-24-2fe60dc2e1bd:p15:c178]",
+    "The cited report text lists petrol, CNG, hybrid and electric vehicles but contains no reference to compressed biogas or a biofuels program. [report:BRSR_2023-24-2fe60dc2e1bd:p6:c54]",
+    "The claim's own wording cannot be used as evidence for itself."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c54",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 1, 2: These initiatives will help reduce the Company's Scope 1 & 2 emissions.\n- 90%: In automobile manufacturing, over 90% of emissions are generated outside the OEM plant boundaries, mainly during value chain operations and use of products.\n\nClimate Quantities:\n- 90%\n- Scopes: 1, 2\n\nSource Text:\nenergy consumption besides continued focus on energy efficiency initiatives. These initiatives will help reduce the Company's Scope 1 & 2 emissions.\nIn automobile manufacturing, over 90% of emissions are generated outside the OEM plant boundaries, mainly during value chain operations and use of products. The Company is undertaking projects to promote material circularity in partnership with suppliers. Expansion of ELV scrapping facilities and material circularity will be the focus areas for the Company going forward. On the products front, the Company is offering multiple fuel options and technologies including petrol, CNG, and hybrid (mild and strong) besides preparing for the launch of its first electric vehicle. The Company is undertaking concerted efforts to promote gender diversity, safety, human rights and grievance redressal at the workplace. The CSR initiatives in the areas of skill development, road safety and village development are being expanded to benefit larger sections of society. Thank You! K.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.2863650918006897,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p15:c178",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6\n\nSurrounding Context: 1. 3. Is the premise/office of the entity accessible to differently abled visitors, as per the requirements of the Rights of Persons with Disabilities Act, 2016? 2. 4.\n\nStructured Table Relationships:\n- Total electricity consumption (A) | FY 2023-24*: 308,525\n- Total fuel consumption (Bio ethanol) (B) | FY 2023-24*: 429\n- Total energy consumed from renewable sources (A+B+C) | FY 2023-24*: 308,954\n- Total electricity consumption (D) | FY 2023-24*: 1,015,979\n- Total fuel consumption (E) | FY 2023-24*: 3,761,887\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2023-24*: 4,777,866\n- Total energy consumed (A+B+C+D+E+F) | FY 2023-24*: 5,086,820\n- % of energy consumed from renewable sources | FY 2023-24*: 6.07%\n- Energy intensity per crore rupee of turnover (Total energy consumed/Revenue from operations) | FY 2023-24*: 36.09\n- Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed/Revenue from operations adjusted for PPP, in million USD) | FY 2023-24*: 87.97\n- Energy intensity in terms of physical output (Energy intensity per vehicle manufactured (GJ/vehicle manufactured)) | FY 2023-24*: 4.39\n\nKey Values:\n- FY 2023-24*: 308,525 (Total electricity consumption (A))\n- FY 2023-24*: 429 (Total fuel consumption (Bio ethanol) (B))\n- FY 2023-24*: 308,954 (Total energy consumed from renewable sources (A+B+C))\n- FY 2023-24*: 1,015,979 (Total electricity consumption (D))\n- FY 2023-24*: 3,761,887 (Total fuel consumption (E))\n- FY 2023-24*: 4,777,866 (Total energy consumed from non-renewable sources (D+E+F))\n- FY 2023-24*: 5,086,820 (Total energy consumed (A+B+C+D+E+F))\n- FY 2023-24*: 6.07% (% of energy consumed from renewable sources)\n- FY 2023-24*: 36.09 (Energy intensity per crore rupee of turnover (Total energy consumed/Revenue from operations))\n- FY 2023-24*: 87.97 (Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed/Revenue from operations adjusted for PPP, in million USD))\n- FY 2023-24*: 4.39 (Energy intensity in terms of physical output (Energy intensity per vehicle manufactured (GJ/vehicle manufactured)))\n\nClimate Quantities:\n- 6.07%\n\nOriginal Table:\n| Parameter From renewable sources (GJ) | FY 2023-24* |\n| --- | --- |\n| Total electricity consumption (A) | 308,525 |\n| Total fuel consumption (Bio eth",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 15",
+     "date": "2023-24",
+     "score": 0.09092038124799728,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "the Company will continue to increase its reliance on renewable energy",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c39:854d44e2de",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 5,
+    "vagueness_score": 0.6532,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "Total energy consumed from renewable sources rose from 136,443 GJ in FY 2022-23 to 308,954 GJ in FY 2023-24. [report:BRSR_2023-24-2fe60dc2e1bd:p15:c168]",
+    "The company committed to expand renewable energy capacity to 78.2 MWp by FY 2025-26 and achieved an installed solar capacity of 43.2 MWp during the year. [report:BRSR_2023-24-2fe60dc2e1bd:p6:c51]",
+    "The company states it set up captive solar plants \"to increase share of renewable energy in the overall energy consumption.\" [report:BRSR_2023-24-2fe60dc2e1bd:p6:c53]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p15:c168",
+     "text": "Total energy consumed from renewable sources (A+B+C) 308,954 136,443"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c51",
+     "text": "its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c51",
+     "text": "During the year, the Company achieved an installed solar capacity of 43.2 MWp."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c53",
+     "text": "to increase share of renewable energy in the overall energy consumption"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c53",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 0.2: At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily.\n- 1, 2: These initiatives will help reduce the Company's Scope 1 & 2 emissions.\n\nGraph or Trend Interpretation From Text:\n- At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nits strategies to align with Government of India's road map of Net Zero besides strengthening social performance and governance structure.\nMaruti Suzuki is exploring multiple options to minimise carbon emissions emanating from its business operations, value chain and use of products. The Company believes that collaboration and cooperation among various stakeholders is needed to find implementable and financially viable alternatives to existing sources of emissions. The Company is undertaking projects to replace hydrocarbon-based process fuels. At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily. At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives. These initiatives will help reduce the Company's Scope 1 & 2 emissions.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.8855810165405273,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c51",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 1: Disclosure Question P1 P2 P3 P4 P5 P6 P7 P8 P9 1.\n- 5: 5.\n- 78.2 MW, 2025, 26,, 2025: Specific commitments, goals and targets set by the entity with defined timelines, if any The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of Ozone Depleting Substances at its facilities by 2025 etc.\n- 2070: The Company is also committed to support India's ambition of Net Zero by 2070.\n- 2: 2.\n- 6: 6.\n- 43.2 MW: During the year, the Company achieved an installed solar capacity of 43.2 MWp.\n- 3: Governance, leadership, and oversight 3.\n- 7: 7.\n\nClimate Quantities:\n- Target year: 2025\n\nSource Text:\nILO principles, GRI standards and National Guidelines for Responsible Business Conduct, among others.\n\nDisclosure Question P1 P2 P3 P4 P5 P6 P7 P8 P9\n1. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of Ozone Depleting Substances at its facilities by 2025 etc. The Company is also committed to support India's ambition of Net Zero by 2070. For safety of its employees, the Company aims for 'Zero Incident'.\n2. 6. Performance of the entity against the specific commitments, goals, and targets along-with reasons in case the same are not met. The Company periodically reviews performance against its internal targets and implements corrective actions wherever required. During the year, the Company achieved an installed solar capacity of 43.2 MWp. Governance, leadership, and oversight\n3. 7.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.40525171160697937,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p15:c168",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6\n\nImportant Metrics:\n- 6: PRINCIPLE 6 Businesses should respect and make efforts to protect and restore the environment.\n- 1: Essential Indicators 1.\n- 2023, 24, 2022, 23, 308,525, 136,443, 429, 308,954, 136,443: Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format: Parameter FY 2023-24* FY 2022-23 From renewable sources (GJ) Total electricity consumption (A) 308,525 136,443 Total fuel consumption (Bio ethanol) (B) 429 Nil Energy consumption through other sources (C) Nil Nil Total energy consumed from renewable sources (A+B+C) 308,954 136,443 From non-renewable sources (GJ)\n\nSource Text:\nbased on the recommendations shared by the assessors. Additionally, human rights compliance provisions have been deployed in the supplier agreements.\nPRINCIPLE 6\n\nBusinesses should respect and make efforts to protect and restore the environment.\n\nEssential Indicators\n\n1. Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format:\n\nParameter FY 2023-24* FY 2022-23\n\nFrom renewable sources (GJ)\n\nTotal electricity consumption (A) 308,525 136,443 Total fuel consumption (Bio ethanol) (B) 429 Nil Energy consumption through other sources (C) Nil Nil Total energy consumed from renewable sources (A+B+C) 308,954 136,443 From non-renewable sources (GJ)",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 15",
+     "date": "2023-24",
+     "score": 0.032810065895318985,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "maximising the use of renewable energy",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c40:97416abf01",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 5,
+    "vagueness_score": 0.8,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "Total energy consumed from renewable sources was 308,954 GJ in FY 2023-24 and 136,443 GJ in FY 2022-23. [report:BRSR_2023-24-2fe60dc2e1bd:p15:c168]",
+    "The company will continue to increase its reliance on renewable energy. [report:BRSR_2023-24-2fe60dc2e1bd:p5:c39]",
+    "The company has set up captive solar plants to increase the share of renewable energy in overall energy consumption. [report:BRSR_2023-24-2fe60dc2e1bd:p6:c53]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p5:c39",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 5\n\nSection: BRSR Section A — General Disclosures > Financial Financial\n\nImportant Metrics:\n- 2: Positive 2.\n- 7: 7 Effective and efficient use of natural resources\n\nGraph or Trend Interpretation From Text:\n- and vehicle dispatches, the Company will continue to increase its reliance on renewable energy and use of railways for vehicle dispatches.\n\nSource Text:\nand vehicle dispatches, the Company will continue to increase its reliance on renewable energy and use of railways for vehicle dispatches.\nPositive\n2. 7 Effective and efficient use of natural resources",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 5",
+     "date": "2023-24",
+     "score": 0.2880878448486328,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial Financial",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c53",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 0.2: At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily.\n- 1, 2: These initiatives will help reduce the Company's Scope 1 & 2 emissions.\n\nGraph or Trend Interpretation From Text:\n- At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nits strategies to align with Government of India's road map of Net Zero besides strengthening social performance and governance structure.\nMaruti Suzuki is exploring multiple options to minimise carbon emissions emanating from its business operations, value chain and use of products. The Company believes that collaboration and cooperation among various stakeholders is needed to find implementable and financially viable alternatives to existing sources of emissions. The Company is undertaking projects to replace hydrocarbon-based process fuels. At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily. At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives. These initiatives will help reduce the Company's Scope 1 & 2 emissions.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.21756702661514282,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p15:c168",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6\n\nImportant Metrics:\n- 6: PRINCIPLE 6 Businesses should respect and make efforts to protect and restore the environment.\n- 1: Essential Indicators 1.\n- 2023, 24, 2022, 23, 308,525, 136,443, 429, 308,954, 136,443: Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format: Parameter FY 2023-24* FY 2022-23 From renewable sources (GJ) Total electricity consumption (A) 308,525 136,443 Total fuel consumption (Bio ethanol) (B) 429 Nil Energy consumption through other sources (C) Nil Nil Total energy consumed from renewable sources (A+B+C) 308,954 136,443 From non-renewable sources (GJ)\n\nSource Text:\nbased on the recommendations shared by the assessors. Additionally, human rights compliance provisions have been deployed in the supplier agreements.\nPRINCIPLE 6\n\nBusinesses should respect and make efforts to protect and restore the environment.\n\nEssential Indicators\n\n1. Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format:\n\nParameter FY 2023-24* FY 2022-23\n\nFrom renewable sources (GJ)\n\nTotal electricity consumption (A) 308,525 136,443 Total fuel consumption (Bio ethanol) (B) 429 Nil Energy consumption through other sources (C) Nil Nil Total energy consumed from renewable sources (A+B+C) 308,954 136,443 From non-renewable sources (GJ)",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 15",
+     "date": "2023-24",
+     "score": 0.08868443220853806,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company is also committed to support India's ambition of Net Zero by 2070.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2070,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c51:39c42bfaac",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 6,
+    "vagueness_score": 0.2494,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The BRSR report states \"The Company is also committed to support India's ambition of Net Zero by 2070.\"",
+    "This matches the claim's net zero metric and target year of 2070 exactly."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c58",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nSurrounding Context: 1. P1- Businesses should conduct and govern themselves with integrity and in a manner that is ethical, transparent and accountable 2. P2- Businesses should provide goods and services in a manner that is sustainable and safe 3. P3- Businesses should respect and promote the well-being of all employees, including those in their value chains 4. P4- Businesses should respect the interests of and be responsive to all its stakeholders 5.\n\nStructured Table Relationships:\n- timelines, if any | P1 P2 P3 P4 P5 P6 P7 P8 P9 The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of: Ozone Depleting Substances at its facilities by 2025 etc. The Company is also committed\n- | P1 P2 P3 P4 P5 P6 P7 P8 P9 The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of: to support India's ambition of Net Zero by 2070. For safety of its employees, the Company aims for 'Zero Incident'.\n- targets along-with reasons in case the | P1 P2 P3 P4 P5 P6 P7 P8 P9 The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of: an installed solar capacity of 43.2 MWp.\n\nKey Values:\n- P1 P2 P3 P4 P5 P6 P7 P8 P9 The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of: Ozone Depleting Substances at its facilities by 2025 etc. The Company is also committed (timelines, if any)\n- P1 P2 P3 P4 P5 P6 P7 P8 P9 The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of: to support India's ambition of Net Zero by 2070. For safety of its employees, the Company aims for 'Zero Incident'. ()\n- P1 P2 P3 P4 P5 P6 P7 P8 P9 The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of: an installed solar capacity of 43.2 MWp. (targets along-with reasons in case the)\n\nClimate",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.8669347763061523,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    },
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "As a responsible Corporate, Maruti Suzuki is formulating its strategies to align with Government of India's road map of Net Zero besides strengthening social performance and governance structure.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c52:f73d16809d",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 6,
+    "vagueness_score": 0.7888,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The claim contains no numeric target, baseline year, scope, or target year.",
+    "The report states the company is committed to support India's ambition of Net Zero by 2070 and to expand renewable energy capacity to 78.2 MWp by FY 2025-26 [c51].",
+    "The report describes captive solar plants and a biogas plant intended to reduce Scope 1 & 2 emissions [c53]."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c53",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 0.2: At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily.\n- 1, 2: These initiatives will help reduce the Company's Scope 1 & 2 emissions.\n\nGraph or Trend Interpretation From Text:\n- At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nits strategies to align with Government of India's road map of Net Zero besides strengthening social performance and governance structure.\nMaruti Suzuki is exploring multiple options to minimise carbon emissions emanating from its business operations, value chain and use of products. The Company believes that collaboration and cooperation among various stakeholders is needed to find implementable and financially viable alternatives to existing sources of emissions. The Company is undertaking projects to replace hydrocarbon-based process fuels. At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily. At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives. These initiatives will help reduce the Company's Scope 1 & 2 emissions.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.9976416826248169,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c51",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 1: Disclosure Question P1 P2 P3 P4 P5 P6 P7 P8 P9 1.\n- 5: 5.\n- 78.2 MW, 2025, 26,, 2025: Specific commitments, goals and targets set by the entity with defined timelines, if any The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of Ozone Depleting Substances at its facilities by 2025 etc.\n- 2070: The Company is also committed to support India's ambition of Net Zero by 2070.\n- 2: 2.\n- 6: 6.\n- 43.2 MW: During the year, the Company achieved an installed solar capacity of 43.2 MWp.\n- 3: Governance, leadership, and oversight 3.\n- 7: 7.\n\nClimate Quantities:\n- Target year: 2025\n\nSource Text:\nILO principles, GRI standards and National Guidelines for Responsible Business Conduct, among others.\n\nDisclosure Question P1 P2 P3 P4 P5 P6 P7 P8 P9\n1. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of Ozone Depleting Substances at its facilities by 2025 etc. The Company is also committed to support India's ambition of Net Zero by 2070. For safety of its employees, the Company aims for 'Zero Incident'.\n2. 6. Performance of the entity against the specific commitments, goals, and targets along-with reasons in case the same are not met. The Company periodically reviews performance against its internal targets and implements corrective actions wherever required. During the year, the Company achieved an installed solar capacity of 43.2 MWp. Governance, leadership, and oversight\n3. 7.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.13453976809978485,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Maruti Suzuki is exploring multiple options to minimise carbon emissions emanating from its business operations, value chain and use of products.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c53:058b022f40",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 6,
+    "vagueness_score": 0.8356,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states that \"over 90% of emissions are generated outside the OEM plant boundaries, mainly during value chain operations and use of products.\" [report:BRSR_2023-24-2fe60dc2e1bd:p6:c54]",
+    "The Company is offering multiple fuel options and technologies including petrol, CNG, and hybrid (mild and strong) besides preparing for the launch of its first electric vehicle. [report:BRSR_2023-24-2fe60dc2e1bd:p6:c54]",
+    "The Company is undertaking projects to promote material circularity in partnership with suppliers, with expansion of ELV scrapping facilities as a focus area. [report:BRSR_2023-24-2fe60dc2e1bd:p6:c54]",
+    "The Company is working on multiple powertrain technologies, biofuels such as ethanol and compressed biogas, renewable energy, and railways for vehicle dispatches. [report:BRSR_2023-24-2fe60dc2e1bd:p5:c38]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c54",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 1, 2: These initiatives will help reduce the Company's Scope 1 & 2 emissions.\n- 90%: In automobile manufacturing, over 90% of emissions are generated outside the OEM plant boundaries, mainly during value chain operations and use of products.\n\nClimate Quantities:\n- 90%\n- Scopes: 1, 2\n\nSource Text:\nenergy consumption besides continued focus on energy efficiency initiatives. These initiatives will help reduce the Company's Scope 1 & 2 emissions.\nIn automobile manufacturing, over 90% of emissions are generated outside the OEM plant boundaries, mainly during value chain operations and use of products. The Company is undertaking projects to promote material circularity in partnership with suppliers. Expansion of ELV scrapping facilities and material circularity will be the focus areas for the Company going forward. On the products front, the Company is offering multiple fuel options and technologies including petrol, CNG, and hybrid (mild and strong) besides preparing for the launch of its first electric vehicle. The Company is undertaking concerted efforts to promote gender diversity, safety, human rights and grievance redressal at the workplace. The CSR initiatives in the areas of skill development, road safety and village development are being expanded to benefit larger sections of society. Thank You! K.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.9047647714614868,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p5:c38",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 5\n\nSection: BRSR Section A — General Disclosures > Financial Financial\n\nImportant Metrics:\n- 1: Material issue identified 1.\n- 6: 6 Product and process emissions reduction Opportunity The average carbon emissions of the Company's fleet are one of the lowest in the country.\n\nGraph or Trend Interpretation From Text:\n- By placing emphasis on multiple powertrain technologies ranging from Hybrids to CNG technology to highly fuel-efficient ICEs, the Company's fleet emit lower carbon emissions.\n- On reducing process emissions in manufacturing and vehicle dispatches, the Company will continue to increase its reliance on renewable energy and use of railways for vehicle dispatches.\n\nSource Text:\nopportunity (R/O)\n\nRationale for identifying the risk/opportunity\n\nIn case of risk, approach to adapt or mitigate\n\nS. No.\n\nMaterial issue identified\n1. 6 Product and process emissions reduction Opportunity The average carbon emissions of the Company's fleet are one of the lowest in the country. By placing emphasis on multiple powertrain technologies ranging from Hybrids to CNG technology to highly fuel-efficient ICEs, the Company's fleet emit lower carbon emissions. Going ahead, to further support the journey towards decarbonisation, in addition to Introducing Electric vehicles, the Company is also working on use of Biofuels such as ethanol, compressed biogas. The emphasis on multiple technologies towards decarbonisation will help towards societal development by benefitting farmers and agrarian economy. On reducing process emissions in manufacturing and vehicle dispatches, the Company will continue to increase its reliance on renewable energy and use of railways for vehicle dispatches.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 5",
+     "date": "2023-24",
+     "score": 0.8318962454795837,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial Financial",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "its strategies to align with Government of India's road map of Net Zero besides strengthening social performance and governance structure.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c53:f2d6821dd6",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 6,
+    "vagueness_score": 0.7836,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "The report states \"The Company is also committed to support India's ambition of Net Zero by 2070.\" [report:BRSR_2023-24-2fe60dc2e1bd:p6:c51]",
+    "The report states \"The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of Ozone Depleting Substances at its facilities by 2025 etc.\" [report:BRSR_2023-24-2fe60dc2e1bd:p6:c51]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c51",
+     "text": "The Company is also committed to support India's ambition of Net Zero by 2070."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c51",
+     "text": "The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of Ozone Depleting Substances at its facilities by 2025 etc."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c51",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 1: Disclosure Question P1 P2 P3 P4 P5 P6 P7 P8 P9 1.\n- 5: 5.\n- 78.2 MW, 2025, 26,, 2025: Specific commitments, goals and targets set by the entity with defined timelines, if any The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of Ozone Depleting Substances at its facilities by 2025 etc.\n- 2070: The Company is also committed to support India's ambition of Net Zero by 2070.\n- 2: 2.\n- 6: 6.\n- 43.2 MW: During the year, the Company achieved an installed solar capacity of 43.2 MWp.\n- 3: Governance, leadership, and oversight 3.\n- 7: 7.\n\nClimate Quantities:\n- Target year: 2025\n\nSource Text:\nILO principles, GRI standards and National Guidelines for Responsible Business Conduct, among others.\n\nDisclosure Question P1 P2 P3 P4 P5 P6 P7 P8 P9\n1. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any The Company has set internal targets against the principles such as its commitment to expand its renewable energy capacity to 78.2 MWp by FY 2025-26, the elimination of Ozone Depleting Substances at its facilities by 2025 etc. The Company is also committed to support India's ambition of Net Zero by 2070. For safety of its employees, the Company aims for 'Zero Incident'.\n2. 6. Performance of the entity against the specific commitments, goals, and targets along-with reasons in case the same are not met. The Company periodically reviews performance against its internal targets and implements corrective actions wherever required. During the year, the Company achieved an installed solar capacity of 43.2 MWp. Governance, leadership, and oversight\n3. 7.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.3166583776473999,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "These initiatives will help reduce the Company's Scope 1 & 2 emissions.",
+    "claim_type": "generic",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c53:8f4fc4df77",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 6,
+    "vagueness_score": 0.3623,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.88,
+   "rationale": [
+    "The company implemented projects aimed at reducing Green House Gas emissions, with initiatives estimated to cut 588 tCO2, 169 tCO2, and 146 tCO2, and achieved an annual emission reduction of ~ 5,952 tCO2 through energy-saving measures.",
+    "Total Scope 1 emissions fell from 223,289 metric tonnes of CO2e in FY 2022-23 to 212,545 in FY 2023-24.",
+    "Total Scope 2 emissions fell from 206,626 metric tonnes of CO2e in FY 2022-23 to 202,067 in FY 2023-24."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p16:c186",
+     "text": "Yes, the Company has implemented certain projects aimed at reducing Green House Gas emissions. The key initiatives are mentioned below:"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p16:c186",
+     "text": "The Company has been able to achieve an annual emission reduction of ~ 5,952 tCO2 through energy-saving measures."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p16:c193",
+     "text": "Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) / Metric tonnes of CO2e | FY 2023-24*: 212,545"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p16:c193",
+     "text": "Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) / Metric tonnes of CO2e | FY 2022-23: 223,289"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p16:c193",
+     "text": "Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2e | FY 2023-24*: 202,067"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p16:c193",
+     "text": "Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2e | FY 2022-23: 206,626"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p16:c193",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nSurrounding Context: 1. 5. During the FY 2023-24, the Company installed a Zero Liquid Discharge system in the effluent treatment plant (ETP) at its vehicle manufacturing facilities in Gurugram and Manesar. 2. 6.\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) / Metric tonnes of CO2e | FY 2023-24*: 212,545\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) / Metric tonnes of CO2e | FY 2022-23: 223,289\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2e | FY 2023-24*: 202,067\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2e | FY 2022-23: 206,626\n- Total Scope 1 and Scope 2 emissions intensity per rupee of turnover / Metric tonnes of CO2e/ crore rupee of turnover | FY 2023-24*: 2.94\n- Total Scope 1 and Scope 2 emissions intensity per rupee of turnover / Metric tonnes of CO2e/ crore rupee of turnover | FY 2022-23: 3.66\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) / Metric tonnes of CO2e/ PPP revenue (million USD) | FY 2023-24*: 7.17\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) / Metric tonnes of CO2e/ PPP revenue (million USD) | FY 2022-23: 8.80\n- Total Scope 1 and Scope 2 emission intensity in terms of physical output / Metric tonnes of CO2e/ vehicle manufactured | FY 2023-24*: 0.36\n- Total Scope 1 and Scope 2 emission intensity in terms of physical output / Metric tonnes of CO2e/ vehicle manufactured | FY 2022-23: 0.34\n\nKey Values:\n- FY 2023-24*: 212,545 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) / Metric tonnes of CO2e)\n- FY 2022-23: 223,289 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) / Metric tonnes of CO2e)\n- FY 2023-24*: 202,067 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2e)\n- FY 2022-23: 206,626 (Total Scope 2 emissions (Break-up of the GHG",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 16",
+     "date": "2023-24",
+     "score": 0.8236144781112671,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p16:c186",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nImportant Metrics:\n- 1: The key initiatives are mentioned below: 1.\n- 882,879 kWh, 588: resulting in estimated reduction of 882,879 kWh (588 tCO2).\n- 2: 2.\n- 253,954 kWh, 169, 3: Identification of efficiency improvement in existing system and replacement with energy efficient equipment (pumps, motors, etc.) resulting in estimated reduction of 253,954 kWh (169 tCO2) 3.\n- 219,814 kWh, 146: Reconfiguration of existing system (Idle time/cycle time reduction etc.) and process optimisation resulting in estimated reduction of 219,814 kWh (146 tCO2) iv.\n- 2.9%, 2023, 24: Identification & rectification of compressed air leak points in pneumatic systems, which corresponds to 2.9% of FY 2023-24 air consumption.\n- 5,952: The Company has been able to achieve an annual emission reduction of ~ 5,952 tCO2 through energy-saving measures.\n\nClimate Quantities:\n- 882,879 kWh [=3,178 GJ]\n- 588 tCO2\n- 253,954 kWh [=914.2 GJ]\n- 169 tCO2\n- 219,814 kWh [=791.3 GJ]\n- 146 tCO2\n- 2.9%\n- 5,952 tCO2\n\nSource Text:\ndetails. Yes, the Company has implemented certain projects aimed at reducing Green House Gas emissions. The key initiatives are mentioned below:\n1. i. Identification of new and alternate technology such as electronically commuted fan for cooling tower, BLDC motor exhaust fan, pulsative pneumatic valve, energy efficient vacuum ejectors etc. resulting in estimated reduction of 882,879 kWh (588 tCO2).\n2. ii. Identification of efficiency improvement in existing system and replacement with energy efficient equipment (pumps, motors, etc.) resulting in estimated reduction of 253,954 kWh (169 tCO2)\n3. iii. Reconfiguration of existing system (Idle time/cycle time reduction etc.) and process optimisation resulting in estimated reduction of 219,814 kWh (146 tCO2)\n\niv. Identification & rectification of compressed air leak points in pneumatic systems, which corresponds to 2.9% of FY 2023-24 air consumption.\n\nThe Company has been able to achieve an annual emission reduction of ~ 5,952 tCO2 through energy-saving measures.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 16",
+     "date": "2023-24",
+     "score": 0.7012593746185303,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company is undertaking projects to replace hydrocarbon-based process fuels.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c53:5b65b84edf",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 6,
+    "vagueness_score": 0.5363,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The page 6 source text describes projects on material circularity, ELV scrapping expansion, and product fuel options including petrol, CNG, hybrid and electric vehicles, but contains no statement about replacing hydrocarbon-based process fuels. [report:BRSR_2023-24-2fe60dc2e1bd:p6:c54]",
+    "The page 5 source text refers to working on biofuels such as ethanol and compressed biogas and increasing reliance on renewable energy for process emissions, but this is on page 5 rather than the claimed page 6 and does not state the claim. [report:BRSR_2023-24-2fe60dc2e1bd:p5:c38]",
+    "No cited evidence contains the statement that the company is undertaking projects to replace hydrocarbon-based process fuels."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c54",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 1, 2: These initiatives will help reduce the Company's Scope 1 & 2 emissions.\n- 90%: In automobile manufacturing, over 90% of emissions are generated outside the OEM plant boundaries, mainly during value chain operations and use of products.\n\nClimate Quantities:\n- 90%\n- Scopes: 1, 2\n\nSource Text:\nenergy consumption besides continued focus on energy efficiency initiatives. These initiatives will help reduce the Company's Scope 1 & 2 emissions.\nIn automobile manufacturing, over 90% of emissions are generated outside the OEM plant boundaries, mainly during value chain operations and use of products. The Company is undertaking projects to promote material circularity in partnership with suppliers. Expansion of ELV scrapping facilities and material circularity will be the focus areas for the Company going forward. On the products front, the Company is offering multiple fuel options and technologies including petrol, CNG, and hybrid (mild and strong) besides preparing for the launch of its first electric vehicle. The Company is undertaking concerted efforts to promote gender diversity, safety, human rights and grievance redressal at the workplace. The CSR initiatives in the areas of skill development, road safety and village development are being expanded to benefit larger sections of society. Thank You! K.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.6721444129943848,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p5:c38",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 5\n\nSection: BRSR Section A — General Disclosures > Financial Financial\n\nImportant Metrics:\n- 1: Material issue identified 1.\n- 6: 6 Product and process emissions reduction Opportunity The average carbon emissions of the Company's fleet are one of the lowest in the country.\n\nGraph or Trend Interpretation From Text:\n- By placing emphasis on multiple powertrain technologies ranging from Hybrids to CNG technology to highly fuel-efficient ICEs, the Company's fleet emit lower carbon emissions.\n- On reducing process emissions in manufacturing and vehicle dispatches, the Company will continue to increase its reliance on renewable energy and use of railways for vehicle dispatches.\n\nSource Text:\nopportunity (R/O)\n\nRationale for identifying the risk/opportunity\n\nIn case of risk, approach to adapt or mitigate\n\nS. No.\n\nMaterial issue identified\n1. 6 Product and process emissions reduction Opportunity The average carbon emissions of the Company's fleet are one of the lowest in the country. By placing emphasis on multiple powertrain technologies ranging from Hybrids to CNG technology to highly fuel-efficient ICEs, the Company's fleet emit lower carbon emissions. Going ahead, to further support the journey towards decarbonisation, in addition to Introducing Electric vehicles, the Company is also working on use of Biofuels such as ethanol, compressed biogas. The emphasis on multiple technologies towards decarbonisation will help towards societal development by benefitting farmers and agrarian economy. On reducing process emissions in manufacturing and vehicle dispatches, the Company will continue to increase its reliance on renewable energy and use of railways for vehicle dispatches.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 5",
+     "date": "2023-24",
+     "score": 0.3544175326824188,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial Financial",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c53:f25fe4fc11",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 6,
+    "vagueness_score": 0.5473,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 6 contains the claim's own wording about captive solar plants and energy efficiency initiatives, which is not evidence for itself.",
+    "Page 5 states the company is \"maximising the use of renewable energy\" generally, without mentioning captive solar plants, manufacturing locations, or the R&D Centre.",
+    "Page 15 shows the share of energy consumed from renewable sources rose from 2.66% in FY2022-23 to 6.07% in FY2023-24, but does not identify captive solar plants as the source.",
+    "No evidence confirms that captive solar plants were set up at the manufacturing locations or R&D Centre."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c54",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 1, 2: These initiatives will help reduce the Company's Scope 1 & 2 emissions.\n- 90%: In automobile manufacturing, over 90% of emissions are generated outside the OEM plant boundaries, mainly during value chain operations and use of products.\n\nClimate Quantities:\n- 90%\n- Scopes: 1, 2\n\nSource Text:\nenergy consumption besides continued focus on energy efficiency initiatives. These initiatives will help reduce the Company's Scope 1 & 2 emissions.\nIn automobile manufacturing, over 90% of emissions are generated outside the OEM plant boundaries, mainly during value chain operations and use of products. The Company is undertaking projects to promote material circularity in partnership with suppliers. Expansion of ELV scrapping facilities and material circularity will be the focus areas for the Company going forward. On the products front, the Company is offering multiple fuel options and technologies including petrol, CNG, and hybrid (mild and strong) besides preparing for the launch of its first electric vehicle. The Company is undertaking concerted efforts to promote gender diversity, safety, human rights and grievance redressal at the workplace. The CSR initiatives in the areas of skill development, road safety and village development are being expanded to benefit larger sections of society. Thank You! K.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.8884380459785461,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p5:c40",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 5\n\nSection: BRSR Section A — General Disclosures > Financial Financial\n\nImportant Metrics:\n- 7: 7 Effective and efficient use of natural resources Opportunity One of the enablers of the Company's value creation is maximising the overall resource efficiency, thus leading to responsible consumption of finite materials.\n- 3, 2023, 24, 74, 250, 2023, 24, 2023, 24, 251: The Company actively practices aspects related to the circular economy such as eliminating waste, deploying the 3Rs (Reduce, Reuse, and Recycle) principle and maximising the use of renewable energy Positive For more information on material topics, risk and opportunity management, kindly refer to the Material Topics section of the Annual Integrated Report FY 2023-24 on page 74 250 Maruti Suzuki India Limited | Annual Integrated Report 2023-24 Maruti Suzuki India Limited | Annual Integrated Report 2023-24 251\n\nSource Text:\n7 Effective and efficient use of natural resources\nOpportunity One of the enablers of the Company's value creation is maximising the overall resource efficiency, thus leading to responsible consumption of finite materials. The Company actively practices aspects related to the circular economy such as eliminating waste, deploying the 3Rs (Reduce, Reuse, and Recycle) principle and maximising the use of renewable energy\n\nPositive\n\nFor more information on material topics, risk and opportunity management, kindly refer to the Material Topics section of the Annual Integrated Report FY 2023-24 on page 74\n\n250 Maruti Suzuki India Limited | Annual Integrated Report 2023-24 Maruti Suzuki India Limited | Annual Integrated Report 2023-24 251",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 5",
+     "date": "2023-24",
+     "score": 0.5846009850502014,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial Financial",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p15:c178",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6\n\nSurrounding Context: 1. 3. Is the premise/office of the entity accessible to differently abled visitors, as per the requirements of the Rights of Persons with Disabilities Act, 2016? 2. 4.\n\nStructured Table Relationships:\n- Total electricity consumption (A) | FY 2023-24*: 308,525\n- Total fuel consumption (Bio ethanol) (B) | FY 2023-24*: 429\n- Total energy consumed from renewable sources (A+B+C) | FY 2023-24*: 308,954\n- Total electricity consumption (D) | FY 2023-24*: 1,015,979\n- Total fuel consumption (E) | FY 2023-24*: 3,761,887\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2023-24*: 4,777,866\n- Total energy consumed (A+B+C+D+E+F) | FY 2023-24*: 5,086,820\n- % of energy consumed from renewable sources | FY 2023-24*: 6.07%\n- Energy intensity per crore rupee of turnover (Total energy consumed/Revenue from operations) | FY 2023-24*: 36.09\n- Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed/Revenue from operations adjusted for PPP, in million USD) | FY 2023-24*: 87.97\n- Energy intensity in terms of physical output (Energy intensity per vehicle manufactured (GJ/vehicle manufactured)) | FY 2023-24*: 4.39\n\nKey Values:\n- FY 2023-24*: 308,525 (Total electricity consumption (A))\n- FY 2023-24*: 429 (Total fuel consumption (Bio ethanol) (B))\n- FY 2023-24*: 308,954 (Total energy consumed from renewable sources (A+B+C))\n- FY 2023-24*: 1,015,979 (Total electricity consumption (D))\n- FY 2023-24*: 3,761,887 (Total fuel consumption (E))\n- FY 2023-24*: 4,777,866 (Total energy consumed from non-renewable sources (D+E+F))\n- FY 2023-24*: 5,086,820 (Total energy consumed (A+B+C+D+E+F))\n- FY 2023-24*: 6.07% (% of energy consumed from renewable sources)\n- FY 2023-24*: 36.09 (Energy intensity per crore rupee of turnover (Total energy consumed/Revenue from operations))\n- FY 2023-24*: 87.97 (Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed/Revenue from operations adjusted for PPP, in million USD))\n- FY 2023-24*: 4.39 (Energy intensity in terms of physical output (Energy intensity per vehicle manufactured (GJ/vehicle manufactured)))\n\nClimate Quantities:\n- 6.07%\n\nOriginal Table:\n| Parameter From renewable sources (GJ) | FY 2023-24* |\n| --- | --- |\n| Total electricity consumption (A) | 308,525 |\n| Total fuel consumption (Bio eth",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 15",
+     "date": "2023-24",
+     "score": 0.2962940037250519,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Yes, the Company has implemented certain projects aimed at reducing Green House Gas emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c185:0127769e43",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 16,
+    "vagueness_score": 0.5209,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The Company is undertaking projects to replace hydrocarbon-based process fuels.",
+    "At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily.",
+    "At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives.",
+    "These initiatives will help reduce the Company's Scope 1 & 2 emissions."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c53",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 0.2: At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily.\n- 1, 2: These initiatives will help reduce the Company's Scope 1 & 2 emissions.\n\nGraph or Trend Interpretation From Text:\n- At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nits strategies to align with Government of India's road map of Net Zero besides strengthening social performance and governance structure.\nMaruti Suzuki is exploring multiple options to minimise carbon emissions emanating from its business operations, value chain and use of products. The Company believes that collaboration and cooperation among various stakeholders is needed to find implementable and financially viable alternatives to existing sources of emissions. The Company is undertaking projects to replace hydrocarbon-based process fuels. At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily. At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives. These initiatives will help reduce the Company's Scope 1 & 2 emissions.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.7629266977310181,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company has been able to achieve an annual emission reduction of ~ 5,952 tCO2 through energy-saving measures.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 5952.0,
+    "unit": "tCO2",
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c186:35816dc03a",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 16,
+    "vagueness_score": 0.0196,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Reported Scope 1 emissions were 223,289 tCO2e in FY 2022-23 and 212,545 tCO2e in FY 2023-24. [report:BRSR_2023-24-2fe60dc2e1bd:p16:c193]",
+    "Reported Scope 2 emissions were 206,626 tCO2e in FY 2022-23 and 202,067 tCO2e in FY 2023-24. [report:BRSR_2023-24-2fe60dc2e1bd:p16:c193]",
+    "No reported emissions row attributes a 5,952 tCO2 reduction to energy-saving measures, and the figure 5,952 tCO2 does not appear in the evidence. [report:BRSR_2023-24-2fe60dc2e1bd:p16:c193]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p16:c193",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nSurrounding Context: 1. 5. During the FY 2023-24, the Company installed a Zero Liquid Discharge system in the effluent treatment plant (ETP) at its vehicle manufacturing facilities in Gurugram and Manesar. 2. 6.\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) / Metric tonnes of CO2e | FY 2023-24*: 212,545\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) / Metric tonnes of CO2e | FY 2022-23: 223,289\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2e | FY 2023-24*: 202,067\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2e | FY 2022-23: 206,626\n- Total Scope 1 and Scope 2 emissions intensity per rupee of turnover / Metric tonnes of CO2e/ crore rupee of turnover | FY 2023-24*: 2.94\n- Total Scope 1 and Scope 2 emissions intensity per rupee of turnover / Metric tonnes of CO2e/ crore rupee of turnover | FY 2022-23: 3.66\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) / Metric tonnes of CO2e/ PPP revenue (million USD) | FY 2023-24*: 7.17\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) / Metric tonnes of CO2e/ PPP revenue (million USD) | FY 2022-23: 8.80\n- Total Scope 1 and Scope 2 emission intensity in terms of physical output / Metric tonnes of CO2e/ vehicle manufactured | FY 2023-24*: 0.36\n- Total Scope 1 and Scope 2 emission intensity in terms of physical output / Metric tonnes of CO2e/ vehicle manufactured | FY 2022-23: 0.34\n\nKey Values:\n- FY 2023-24*: 212,545 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) / Metric tonnes of CO2e)\n- FY 2022-23: 223,289 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) / Metric tonnes of CO2e)\n- FY 2023-24*: 202,067 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / Metric tonnes of CO2e)\n- FY 2022-23: 206,626 (Total Scope 2 emissions (Break-up of the GHG",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 16",
+     "date": "2023-24",
+     "score": 0.26519036293029785,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p16:c183",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nImportant Metrics:\n- 3: 3.\n- 7: 7.\n- 1, 2, 2023, 24, 2022, 23, 1, N2, 212,545, 223,289, 2, N2, 202,067, 206,626, 1, 2, 2.94, 3.66, 1, 2, 7.17, 8.80, 1, 2, 0.36, 0.34, 2023, 2: Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2023-24* FY 2022-23 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) Metric tonnes of CO2e 212,545 223,289 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2e 202,067 206,626 Total Scope 1 and Scope 2 emissions intensity per rupee of turnover Metric tonnes of CO2e/ crore rupee of turnover 2.94 3.66 Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) Metric tonnes of CO2e/ PPP revenue (million USD) 7.17 8.80 Total Scope 1 and Scope 2 emission intensity in terms of physical output Metric tonnes of CO2e/ vehicle manufactured 0.36 0.34 * Data boundary has been expanded in FY 2023-2\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nIf yes, name of the external agency. Yes, DNV Business Assurance India Pvt. Ltd.\n3. 7.\nProvide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2023-24* FY 2022-23 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available) Metric tonnes of CO2e 212,545 223,289 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2e 202,067 206,626 Total Scope 1 and Scope 2 emissions intensity per rupee of turnover Metric tonnes of CO2e/ crore rupee of turnover 2.94 3.66 Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) Metric tonnes of CO2e/ PPP revenue (million USD) 7.17 8.80 Total Scope 1 and Scope 2 emission intensity in terms of physical output Metric tonnes of CO2e/ vehicle manufactured 0.36 0.34 * Data boundary has been expanded in FY 2023-2",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 16",
+     "date": "2023-24",
+     "score": 0.15956254303455353,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "resulting in estimated reduction of 253,954 kWh",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 253954.0,
+    "unit": "kWh",
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c186:3b49b61ee0",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 16,
+    "vagueness_score": 0.0421,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim is attributed to page 16, but no evidence from page 16 was provided.",
+    "The available energy data on page 15 is reported in GJ, not kWh, and contains no figure of 253,954 or any estimated energy reduction.",
+    "No other report table or registry entry mentions an estimated reduction of 253,954 kWh."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p15:c178",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6\n\nSurrounding Context: 1. 3. Is the premise/office of the entity accessible to differently abled visitors, as per the requirements of the Rights of Persons with Disabilities Act, 2016? 2. 4.\n\nStructured Table Relationships:\n- Total electricity consumption (A) | FY 2023-24*: 308,525\n- Total fuel consumption (Bio ethanol) (B) | FY 2023-24*: 429\n- Total energy consumed from renewable sources (A+B+C) | FY 2023-24*: 308,954\n- Total electricity consumption (D) | FY 2023-24*: 1,015,979\n- Total fuel consumption (E) | FY 2023-24*: 3,761,887\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2023-24*: 4,777,866\n- Total energy consumed (A+B+C+D+E+F) | FY 2023-24*: 5,086,820\n- % of energy consumed from renewable sources | FY 2023-24*: 6.07%\n- Energy intensity per crore rupee of turnover (Total energy consumed/Revenue from operations) | FY 2023-24*: 36.09\n- Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed/Revenue from operations adjusted for PPP, in million USD) | FY 2023-24*: 87.97\n- Energy intensity in terms of physical output (Energy intensity per vehicle manufactured (GJ/vehicle manufactured)) | FY 2023-24*: 4.39\n\nKey Values:\n- FY 2023-24*: 308,525 (Total electricity consumption (A))\n- FY 2023-24*: 429 (Total fuel consumption (Bio ethanol) (B))\n- FY 2023-24*: 308,954 (Total energy consumed from renewable sources (A+B+C))\n- FY 2023-24*: 1,015,979 (Total electricity consumption (D))\n- FY 2023-24*: 3,761,887 (Total fuel consumption (E))\n- FY 2023-24*: 4,777,866 (Total energy consumed from non-renewable sources (D+E+F))\n- FY 2023-24*: 5,086,820 (Total energy consumed (A+B+C+D+E+F))\n- FY 2023-24*: 6.07% (% of energy consumed from renewable sources)\n- FY 2023-24*: 36.09 (Energy intensity per crore rupee of turnover (Total energy consumed/Revenue from operations))\n- FY 2023-24*: 87.97 (Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed/Revenue from operations adjusted for PPP, in million USD))\n- FY 2023-24*: 4.39 (Energy intensity in terms of physical output (Energy intensity per vehicle manufactured (GJ/vehicle manufactured)))\n\nClimate Quantities:\n- 6.07%\n\nOriginal Table:\n| Parameter From renewable sources (GJ) | FY 2023-24* |\n| --- | --- |\n| Total electricity consumption (A) | 308,525 |\n| Total fuel consumption (Bio eth",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 15",
+     "date": "2023-24",
+     "score": 0.09811068326234818,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p15:c168",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6\n\nImportant Metrics:\n- 6: PRINCIPLE 6 Businesses should respect and make efforts to protect and restore the environment.\n- 1: Essential Indicators 1.\n- 2023, 24, 2022, 23, 308,525, 136,443, 429, 308,954, 136,443: Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format: Parameter FY 2023-24* FY 2022-23 From renewable sources (GJ) Total electricity consumption (A) 308,525 136,443 Total fuel consumption (Bio ethanol) (B) 429 Nil Energy consumption through other sources (C) Nil Nil Total energy consumed from renewable sources (A+B+C) 308,954 136,443 From non-renewable sources (GJ)\n\nSource Text:\nbased on the recommendations shared by the assessors. Additionally, human rights compliance provisions have been deployed in the supplier agreements.\nPRINCIPLE 6\n\nBusinesses should respect and make efforts to protect and restore the environment.\n\nEssential Indicators\n\n1. Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format:\n\nParameter FY 2023-24* FY 2022-23\n\nFrom renewable sources (GJ)\n\nTotal electricity consumption (A) 308,525 136,443 Total fuel consumption (Bio ethanol) (B) 429 Nil Energy consumption through other sources (C) Nil Nil Total energy consumed from renewable sources (A+B+C) 308,954 136,443 From non-renewable sources (GJ)",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 15",
+     "date": "2023-24",
+     "score": 0.02035524696111679,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p15:c169",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6\n\nImportant Metrics:\n- 308,954, 136,443, 1,015,979, 1,047,877, 3,761,887, 3,937,429, 4,777,866, 4,985,306, 5,086,820, 5,121,749 %, 6.07%, 2.66%, 36.09, 43.58, 87.97, 104.86, 4.39, 4.11: consumption through other sources (C) Nil Nil Total energy consumed from renewable sources (A+B+C) 308,954 136,443 From non-renewable sources (GJ) Total electricity consumption (D) 1,015,979 1,047,877 Total fuel consumption (E) 3,761,887 3,937,429 Energy consumption through other sources (F) - Total energy consumed from non-renewable sources (D+E+F) 4,777,866 4,985,306 Total energy consumed (A+B+C+D+E+F) 5,086,820 5,121,749 % of energy consumed from renewable sources 6.07% 2.66% Energy intensity per crore rupee of turnover (Total energy consumed/Revenue from operations) 36.09 43.58 Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed/Revenue from operations adjusted for PPP, in million USD) 87.97 104.86 Energy intensity in terms of physical output (Energy intensity per vehicle manufactured (GJ/vehicle manufactured)) 4.39 4.11\n\nClimate Quantities:\n- 5,121,749 %\n- 6.07%\n- 2.66%\n\nSource Text:\nconsumption through other sources (C) Nil Nil Total energy consumed from renewable sources (A+B+C) 308,954 136,443 From non-renewable sources (GJ)\nTotal electricity consumption (D) 1,015,979 1,047,877 Total fuel consumption (E) 3,761,887 3,937,429 Energy consumption through other sources (F) - Total energy consumed from non-renewable sources (D+E+F) 4,777,866 4,985,306 Total energy consumed (A+B+C+D+E+F) 5,086,820 5,121,749 % of energy consumed from renewable sources 6.07% 2.66% Energy intensity per crore rupee of turnover (Total energy consumed/Revenue from operations)\n\n36.09 43.58\n\nEnergy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed/Revenue from operations adjusted for PPP, in million USD)\n\n87.97 104.86\n\nEnergy intensity in terms of physical output (Energy intensity per vehicle manufactured (GJ/vehicle manufactured))\n\n4.39 4.11",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 15",
+     "date": "2023-24",
+     "score": 0.017689000815153122,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "(169 tCO2)",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 169.0,
+    "unit": "tCO2",
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c186:bf4df9ba0e",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 16,
+    "vagueness_score": 0.1066,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.95,
+   "rationale": [
+    "The BRSR report page 16 states the company achieved an annual emission reduction of ~ 5,952 tCO2 through energy-saving measures.",
+    "The claim asserts an emission reduction of 169 tCO2, which conflicts with the reported ~ 5,952 tCO2 figure.",
+    "No evidence in the report supports a 169 tCO2 emission reduction."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p16:c187",
+     "text": "The Company has been able to achieve an annual emission reduction of ~ 5,952 tCO2 through energy-saving measures."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p16:c187",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 16\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nImportant Metrics:\n- 2023, 24: of FY 2023-24 air consumption.\n- 5,952: The Company has been able to achieve an annual emission reduction of ~ 5,952 tCO2 through energy-saving measures.\n- 9: 9.\n- 2023, 24, 2022, 23, 2,413, 2,370, 75, 47, 0.13, 0.15, 18,962, 12,400, 107, 151: Provide details related to waste management by the entity, in the following format: Parameter FY 2023-24 FY 2022-23 Total Waste generated (in metric tonnes) Plastic waste (A) 2,413 2,370 E-waste (B) 75 47 Bio-medical waste (C) 0.13 0.15 Construction and demolition waste (D) 18,962 12,400 Battery waste (E) 107 151 Radioactive waste (F) NA NA Other hazardous waste.\n- 19,499, 19,102: (G) (Used oil, thinner, drums, waste tyre, waste rubber, grinding sludge, copper waste, ETP sludge, phosphate sludge, paint sludge, incinerator ash, industrial waste) 19,499 19,102 Other non-hazardous waste generated (H).\n- 134,076, 141,542: (Cast iron chips, mild steel chips, aluminum chips, metal scrap, press scrap, copper scrap, waste paper, waste wood, glass ceramics) 134,076 141,542*\n\nClimate Quantities:\n- 5,952 tCO2\n\nSource Text:\nof FY 2023-24 air consumption.\n\nThe Company has been able to achieve an annual emission reduction of ~ 5,952 tCO2 through energy-saving measures.\n9. Provide details related to waste management by the entity, in the following format:\n\nParameter FY 2023-24 FY 2022-23 Total Waste generated (in metric tonnes) Plastic waste (A) 2,413 2,370 E-waste (B) 75 47 Bio-medical waste (C) 0.13 0.15 Construction and demolition waste (D) 18,962 12,400 Battery waste (E) 107 151 Radioactive waste (F) NA NA Other hazardous waste. (G) (Used oil, thinner, drums, waste tyre, waste rubber, grinding sludge, copper waste, ETP sludge, phosphate sludge, paint sludge, incinerator ash, industrial waste)\n\n19,499 19,102\n\nOther non-hazardous waste generated (H). (Cast iron chips, mild steel chips, aluminum chips, metal scrap, press scrap, copper scrap, waste paper, waste wood, glass ceramics)\n\n134,076 141,542*",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 16",
+     "date": "2023-24",
+     "score": 0.0178716741502285,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The pilot plant is designed to produce 0.2 tons of biogas daily",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 0.2,
+    "unit": "tons",
+    "claim_id": "BRSR_2023-24-2fe60dc2e1bd:c209:b4bea4131a",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-2fe60dc2e1bd",
+    "page": 18,
+    "vagueness_score": 0.0237,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report states that at the Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily.",
+    "This reported capacity matches the claim's value of 0.2 tons of biogas daily exactly.",
+    "The claim is directly backed by the reported figure."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c53",
+     "text": "At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-2fe60dc2e1bd:p6:c53",
+     "source_type": "report",
+     "company_id": "INE585B01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-2fe60dc2e1bd\n\nPage: 6\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nImportant Metrics:\n- 0.2: At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily.\n- 1, 2: These initiatives will help reduce the Company's Scope 1 & 2 emissions.\n\nGraph or Trend Interpretation From Text:\n- At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nits strategies to align with Government of India's road map of Net Zero besides strengthening social performance and governance structure.\nMaruti Suzuki is exploring multiple options to minimise carbon emissions emanating from its business operations, value chain and use of products. The Company believes that collaboration and cooperation among various stakeholders is needed to find implementable and financially viable alternatives to existing sources of emissions. The Company is undertaking projects to replace hydrocarbon-based process fuels. At Manesar plant, a food waste and Napier grass-based biogas plant has been set up with a capacity of 0.2 tons of biogas daily. At the manufacturing locations and R&D Centre, the Company has set up captive solar plants to increase share of renewable energy in the overall energy consumption besides continued focus on energy efficiency initiatives. These initiatives will help reduce the Company's Scope 1 & 2 emissions.",
+     "url_or_citation": "BRSR_2023-24-2fe60dc2e1bd page 6",
+     "date": "2023-24",
+     "score": 0.9726813435554504,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  }
+ ]
+}

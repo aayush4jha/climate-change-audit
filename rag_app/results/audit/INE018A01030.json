@@ -1,0 +1,1734 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Larsen & Toubro Ltd.",
+  "isin": "INE018A01030",
+  "nse_symbol": "LT",
+  "sector": "Construction"
+ },
+ "risk": {
+  "company_id": "INE018A01030",
+  "n_claims": 29,
+  "mean_vagueness": 0.4524689655172414,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.5517241379310345,
+  "cross_year_flags": 1,
+  "risk": 0.28516597701149426,
+  "components": {
+   "vagueness": 0.4524689655172414,
+   "contradicted": 0.0,
+   "unverifiable": 0.5517241379310345,
+   "cross_year": 0.3333333333333333
+  }
+ },
+ "cross_year_flags": [
+  {
+   "flag": "baseline_value_changed",
+   "metric": "scope2_emissions",
+   "fiscal_year": "2022-23",
+   "reported_in": [
+    "2022-23",
+    "2023-24"
+   ],
+   "before": 270000.0,
+   "after": 273719.0,
+   "relative_change": 0.01377407407407416
+  }
+ ],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "Emissions avoided equivalent to 29,116 tCO2e during FY 2022-23.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 29116.0,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2022-23-49a595473f1f:c53:abcad502c7",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 10,
+    "vagueness_score": 0.0776,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "Through renewables, the Company has avoided emissions equivalent to 29,116 tCO2e during FY 2022-23. [report:BRSR_2022-23-49a595473f1f:p11:c59]",
+    "The same 29,116 tCO2e avoided-emissions figure for FY 2022-23 is restated in the report's renewable power measures discussion. [report:BRSR_2022-23-49a595473f1f:p11:c58]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p11:c59",
+     "text": "Through renewables, the Company has avoided emissions equivalent to 29,116 tCO2e during FY 2022-23."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p11:c59",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 11\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Business Responsibility &\n\nImportant Metrics:\n- 29,116, 2022, 23: Through renewables, the Company has avoided emissions equivalent to 29,116 tCO2e during FY 2022-23.\n- 2021, 22: Overall, the emission intensity is similar to FY 2021-22 level despite significant pick-up in execution and on-site activities due to a continuously growing order book.\n- 18%, 2021, 22, 24%, 2022, 23: Through the increased use of eco-friendly and recyclable materials, which as a percentage of total input materials, has improved from 18% in FY 2021-22 to 24% in FY 2022-23.\n- 684,669: The Company has avoided emissions of 684,669 tCO2e during the year mainly from use of fly ash and steel plant slag.\n- 551: In addition, recognising the importance of circular economy, 551 employees have been trained on technical and operational dimensions of the subject.\n\nClimate Quantities:\n- 29,116 tCO2e\n- 18%\n- 24%\n- 684,669 tCO2e\n\nSource Text:\npower purchase agreements, green tariffs etc. Through renewables, the Company has avoided emissions equivalent to 29,116 tCO2e during FY 2022-23.\nOverall, the emission intensity is similar to FY 2021-22 level despite significant pick-up in execution and on-site activities due to a continuously growing order book. The full-scale implementation benefits from the various initiatives would start accruing in the coming years. Through the increased use of eco-friendly and recyclable materials, which as a percentage of total input materials, has improved from 18% in FY 2021-22 to 24% in FY 2022-23. The Company has avoided emissions of 684,669 tCO2e during the year mainly from use of fly ash and steel plant slag. In addition, recognising the importance of circular economy, 551 employees have been trained on technical and operational dimensions of the subject. To enable biodiversity conservation, the Company has taken up a mangrove plantation project in Hazira, which will help in storage of blue carbon.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 11",
+     "date": "2022-23",
+     "score": 0.9997119307518005,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Business Responsibility &",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p11:c58",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 11\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Business Responsibility &\n\nImportant Metrics:\n- 700: While recognising the challenges in implementing the initiatives over 700 project sites, with many of them in remote locations, multiple initiatives have been taken.\n- 29,116, 2022, 23: Through renewables, the Company has avoided emissions equivalent to 29,116 tCO2e during FY 2022-23.\n\nGraph or Trend Interpretation From Text:\n- Measures have also been identified to increase the share of renewable power in the total electricity consumption mix by installing on-site solar panels, sourcing through power purchase agreements, green tariffs etc.\n\nClimate Quantities:\n- 29,116 tCO2e\n\nSource Text:\nWhile recognising the challenges in implementing the initiatives over 700 project sites, with many of them in remote locations, multiple initiatives have been taken. The initiatives are focused on reducing diesel consumption through optimisation of plant and machinery, switching from diesel generators (DG) to grid power, replacement of old DG sets with new ones, upgrading HVAC systems, use of energy efficient lighting systems and replacing DG powered equipment with electrically powered ones. Measures have also been identified to increase the share of renewable power in the total electricity consumption mix by installing on-site solar panels, sourcing through power purchase agreements, green tariffs etc. Through renewables, the Company has avoided emissions equivalent to 29,116 tCO2e during FY 2022-23.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 11",
+     "date": "2022-23",
+     "score": 0.9995312690734863,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Business Responsibility &",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Emissions avoided 684,669 tCO2e mainly from use of fly ash and steel plant slag.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 684669.0,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2022-23-49a595473f1f:c53:ce873f5d83",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 10,
+    "vagueness_score": 0.0832,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The report states the company avoided emissions of 684,669 tCO2e during FY 2022-23 mainly from use of fly ash and steel plant slag.",
+    "This stated figure, unit, and explanation match the claim exactly."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p11:c59",
+     "text": "The Company has avoided emissions of 684,669 tCO2e during the year mainly from use of fly ash and steel plant slag."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p11:c59",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 11\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Business Responsibility &\n\nImportant Metrics:\n- 29,116, 2022, 23: Through renewables, the Company has avoided emissions equivalent to 29,116 tCO2e during FY 2022-23.\n- 2021, 22: Overall, the emission intensity is similar to FY 2021-22 level despite significant pick-up in execution and on-site activities due to a continuously growing order book.\n- 18%, 2021, 22, 24%, 2022, 23: Through the increased use of eco-friendly and recyclable materials, which as a percentage of total input materials, has improved from 18% in FY 2021-22 to 24% in FY 2022-23.\n- 684,669: The Company has avoided emissions of 684,669 tCO2e during the year mainly from use of fly ash and steel plant slag.\n- 551: In addition, recognising the importance of circular economy, 551 employees have been trained on technical and operational dimensions of the subject.\n\nClimate Quantities:\n- 29,116 tCO2e\n- 18%\n- 24%\n- 684,669 tCO2e\n\nSource Text:\npower purchase agreements, green tariffs etc. Through renewables, the Company has avoided emissions equivalent to 29,116 tCO2e during FY 2022-23.\nOverall, the emission intensity is similar to FY 2021-22 level despite significant pick-up in execution and on-site activities due to a continuously growing order book. The full-scale implementation benefits from the various initiatives would start accruing in the coming years. Through the increased use of eco-friendly and recyclable materials, which as a percentage of total input materials, has improved from 18% in FY 2021-22 to 24% in FY 2022-23. The Company has avoided emissions of 684,669 tCO2e during the year mainly from use of fly ash and steel plant slag. In addition, recognising the importance of circular economy, 551 employees have been trained on technical and operational dimensions of the subject. To enable biodiversity conservation, the Company has taken up a mangrove plantation project in Hazira, which will help in storage of blue carbon.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 11",
+     "date": "2022-23",
+     "score": 0.9985421895980835,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Business Responsibility &",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Carbon neutrality by 2040",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2040,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-49a595473f1f:c53:63fa394d37",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 10,
+    "vagueness_score": 0.3983,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report text states the company \"has committed to achieve Water Neutrality by 2035 and Carbon Neutrality by\" but the sentence ends before any year is given for carbon neutrality.",
+    "The only target year visible in that passage, 2035, is attached to Water Neutrality, not Carbon Neutrality.",
+    "No other report page or the SBTi registry provides a 2040 carbon neutrality target year for this company."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p10:c55",
+     "text": "On the environment front, the Company has committed to achieve Water Neutrality by 2035 and Carbon Neutrality by"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p10:c55",
+     "text": "Target year: 2035"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p10:c55",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 10\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Management Integrated Statutory Financial\n\nImportant Metrics:\n- 60: L&T is an Indian multinational engaged in EPC Projects, Hi-Tech Manufacturing and Services operating in over 60 countries worldwide.\n- 2035: On the environment front, the Company has committed to achieve Water Neutrality by 2035 and Carbon Neutrality by\n\nClimate Quantities:\n- Target year: 2035\n\nSource Text:\nreport, highlighting ESG related challenges, targets, and achievements (listed entity has flexibility regarding the placement of this disclosure).\nL&T is an Indian multinational engaged in EPC Projects, Hi-Tech Manufacturing and Services operating in over 60 countries worldwide. A strong, customer-focused approach and a constant quest for excellence have enabled L&T to attain and sustain leadership in its businesses for over eight decades. The Company is engaged in core and high impact sectors of the economy and its integrated capabilities span the entire spectrum of 'design- to- delivery'.\n\nOn the environment front, the Company has committed to achieve Water Neutrality by 2035 and Carbon Neutrality by",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 10",
+     "date": "2022-23",
+     "score": 0.2277439534664154,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Management Integrated Statutory Financial",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p25:c166",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 25\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > 3. Provide details of instances of engagement with, and actions taken to, address the concerns of vulnerable/ marginaliz\n\nSource Text:\nCompany also received suggestions for more proactive outreach to ESG rating agencies and funds as well as improving granularity of ESG disclosures.\nRecognising the growing interest in this area and factoring in feedback from investor interactions, the Company has been conducting regular interactions with relevant stakeholders including global funds, institutional investors, rating agencies, etc., to keep them updated about activities and progress on various initiatives being undertaken to achieve its carbon and water neutrality goals.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 25",
+     "date": "2022-23",
+     "score": 0.09091787785291672,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > 3. Provide details of instances of engagement with, and actions taken to, address the concerns of vulnerable/ marginaliz",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE018A01030",
+     "source_type": "registry",
+     "company_id": "INE018A01030",
+     "text": "The listed company (ISIN INE018A01030) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Carbon Neutrality by",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-49a595473f1f:c55:02a0b6fdcb",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 10,
+    "vagueness_score": 0.8754,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The BRSR on page 25 refers to initiatives \"being undertaken to achieve its carbon and water neutrality goals\" but states no target year for carbon neutrality.",
+    "The SBTi Target Dashboard snapshot dated 2026-10-27 does not list ISIN INE018A01030 under its own name or ISIN, so it supplies no target year either."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p25:c166",
+     "text": "to keep them updated about activities and progress on various initiatives being undertaken to achieve its carbon and water neutrality goals."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p25:c166",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 25\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > 3. Provide details of instances of engagement with, and actions taken to, address the concerns of vulnerable/ marginaliz\n\nSource Text:\nCompany also received suggestions for more proactive outreach to ESG rating agencies and funds as well as improving granularity of ESG disclosures.\nRecognising the growing interest in this area and factoring in feedback from investor interactions, the Company has been conducting regular interactions with relevant stakeholders including global funds, institutional investors, rating agencies, etc., to keep them updated about activities and progress on various initiatives being undertaken to achieve its carbon and water neutrality goals.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 25",
+     "date": "2022-23",
+     "score": 0.3585631251335144,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > 3. Provide details of instances of engagement with, and actions taken to, address the concerns of vulnerable/ marginaliz",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE018A01030",
+     "source_type": "registry",
+     "company_id": "INE018A01030",
+     "text": "The listed company (ISIN INE018A01030) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Measures have also been identified to increase the share of renewable power in the total electricity consumption mix by installing on-site solar panels, sourcing through power purchase agreements, green tariffs etc.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-49a595473f1f:c58:1977572081",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 11,
+    "vagueness_score": 0.5462,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "The Company has taken initiatives over the years to increase the renewable energy component in the electricity consumption mix through installation of rooftop solar and third-party power purchase agreements. [report:BRSR_2022-23-49a595473f1f:p38:c245]",
+    "In FY 2022-23, the Company installed additional rooftop solar capacity at its Hazira manufacturing facility, expected to avoid 492 tCO2e in emissions annually. [report:BRSR_2022-23-49a595473f1f:p38:c245]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p38:c245",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the entity have a business continuity and disaster management plan? Give details in 100 words/web link.\n\nImportant Metrics:\n- 1: No Initiatives undertaken 1.\n- 3: 3.\n- 2022, 23,, 2022, 23, 492: In FY 2022-23, the Company has installed additional rooftop solar capacity at its manufacturing facility in Hazira Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid 492 tCO2e in emissions annually.\n- 2: 2.\n- 4: 4.\n\nGraph or Trend Interpretation From Text:\n- Increase in renewable energy component as part of electricity consumption The Company has taken initiatives over the years to increase renewable energy component in the electricity consumption mix.\n\nClimate Quantities:\n- 492 tCO2e\n\nSource Text:\nNo\n\nInitiatives undertaken\n1. 3. Increase in renewable energy component as part of electricity consumption The Company has taken initiatives over the years to increase renewable energy component in the electricity consumption mix. These have been done through installation of rooftop solar and third-party power purchase agreements. In FY 2022-23, the Company has installed additional rooftop solar capacity at its manufacturing facility in Hazira Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid 492 tCO2e in emissions annually.\n2. 4. Implementation of technologies to reduce consumption of materials In highway projects, certain projects require rehabilitation of existing roads. The typical process requires new materials to be sourced for relaying the layers.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 38",
+     "date": "2022-23",
+     "score": 0.8720082640647888,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the entity have a business continuity and disaster management plan? Give details in 100 words/web link.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p38:c252",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the entity have a business continuity and disaster management plan? Give details in 100 words/web link.\n\nSurrounding Context: No Initiatives undertaken 1. 3. In FY 2022-23, the Company has installed additional rooftop solar capacity at its manufacturing facility in Hazira Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid 492 tCO2e in emissions annually. 2. 4.\n\nStructured Table Relationships:\n- | Outcome of initiative Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid: 492 tCO2e in emissions annually.\n- | Details of the initiative (web-link, if any, may be provided along with summary) The Company has taken initiatives over the years to increase renewable energy: power purchase agreements. In FY 2022-23,\n- | Outcome of initiative Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid: 10,924 tCO2e in emissions from energy consumption) and 1,520 tCO2e in emissions from materials used.\n- | Outcome of initiative Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid: 389,800 kL\n\nKey Values:\n- Outcome of initiative Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid: 492 tCO2e in emissions annually. ()\n- Details of the initiative (web-link, if any, may be provided along with summary) The Company has taken initiatives over the years to increase renewable energy: power purchase agreements. In FY 2022-23, ()\n- Outcome of initiative Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid: 10,924 tCO2e in emissions from energy consumption) and 1,520 tCO2e in emissions from materials used. ()\n- Outcome of initiative Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid: 389,800 kL ()\n\nClimate Quantities:\n- 492 tCO2e\n- 10,924 tCO2e\n- 1,520 tCO2e\n- 389,800 kL\n\nOriginal Table:\n| S. No 3. | Initiatives undertaken Increase in renewable energy component as part of electricity | Details of the initiative (web-link, if any, may be provided along with summary) The Company has taken initiatives over the years to increase renewable energy | Outcome of initiative Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid |\n| --- | --- | --- | --- |\n| | consumption | component in the electricity consumption | 492 tCO2e in emissions annually. ",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 38",
+     "date": "2022-23",
+     "score": 0.5629935264587402,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the entity have a business continuity and disaster management plan? Give details in 100 words/web link.",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The initiatives are focused on reducing diesel consumption through optimisation of plant and machinery, switching from diesel generators (DG) to grid power, replacement of old DG sets with new ones, upgrading HVAC systems, use of energy efficient lighting systems and replacing DG powered equipment with electrically powered ones.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-49a595473f1f:c58:b57ab01c33",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 11,
+    "vagueness_score": 0.6232,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 37 describes an initiative to reduce diesel consumption through operational improvements in plant and machinery, including increasing utilisation, reducing idling time, reducing fuel wastage, fuel budgeting, and replacing older equipment with new ones [report:BRSR_2022-23-49a595473f1f:p37:c244].",
+    "Page 37 describes an initiative to switch from DG to grid electricity for power to reduce diesel consumption at project sites [report:BRSR_2022-23-49a595473f1f:p37:c244].",
+    "The evidence contains no mention of upgrading HVAC systems, using energy efficient lighting, replacing old DG sets with new ones, or replacing DG powered equipment with electrically powered ones."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p37:c242",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai\n\nImportant Metrics:\n- 1: No Details of the initiative (web-link, if any, may be provided along with summary) Initiatives undertaken Outcome of initiative 1.\n- 1: 1.\n- 7,547: Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption.\n- 2: 2.\n- 2,396: The Company has taken the initiative across project sites to get grid connectivity and thereby reduce diesel consumption Estimated to avoid 2,396 tCO2e in emissions.\n\nClimate Quantities:\n- 7,547 tCO2e\n- 2,396 tCO2e\n\nSource Text:\nformat:\n\nS. No\n\nDetails of the initiative (web-link, if any, may be provided along with summary)\n\nInitiatives undertaken\n\nOutcome of initiative\n1. 1. Reduction in diesel consumption through operational improvements Plant & machinery (P&M) in construction projects primarily use diesel as power source. The Company has undertaken various operational improvement initiatives, e.g. increasing the utilisation of P&M, reducing idling time, reducing fuel wastage, fuel budgeting for equipment, replacing older equipment with new ones, etc. Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption.\n2. 2. Switching from DG to grid electricity for power\n\nTypically, construction projects use DGs as power source. The Company has taken the initiative across project sites to get grid connectivity and thereby reduce diesel consumption\n\nEstimated to avoid 2,396 tCO2e in emissions.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 37",
+     "date": "2022-23",
+     "score": 0.9952293634414673,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p37:c244",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai\n\nSurrounding Context: 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details of significant direct and indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. Naik Heavy Engineering Complex, Hazira (Company's manufacturing facility) Implementation of Zero Liquid Discharge (ZLD) system, planting of mangroves, restoration of ecosystem by converting turf to non-turf area Modular Fabrication Facility Kattupalli (Company's manufacturing facility) Implementation of Zero Liquid Discharge (ZLD) system 6. No Details of the initiative (web-link, if any, may be provided along with summary) Initiatives undertaken Outcome of initiative 1. 1.\n\nStructured Table Relationships:\n- 1. | Outcome of initiative: Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption.\n- 2. | Outcome of initiative: Estimated to avoid 2,396 tCO2e in emissions.\n\nKey Values:\n- Outcome of initiative: Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption. (1.)\n- Outcome of initiative: Estimated to avoid 2,396 tCO2e in emissions. (2.)\n\nClimate Quantities:\n- 7,547 tCO2e\n- 2,396 tCO2e\n\nOriginal Table:\n| S. No | Initiatives undertaken | Details of the initiative (web-link, if any, may be provided along with summary) | Outcome of initiative |\n| --- | --- | --- | --- |\n| 1. | Reduction in diesel consumption through operational improvements | Plant & machinery (P&M) in construction projects primarily use diesel as power source. The Company has undertaken various operational improvement initiatives, e.g. increasing the utilisation of P&M, reducing idling time, reducing fuel wastage, fuel budgeting for equipment, replacing older equipment with new ones, etc. | Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption. |\n| 2. | Switching from DG to grid | Typically, construction projects use DGs | Estimated to avoid 2,396 tCO2e in emissions. |\n| | electricity for power | as power source. The Company has taken | |\n| | | the initiative across project sites to get | |\n| | | grid connectivity and thereby reduce diesel | |\n| | | co",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 37",
+     "date": "2022-23",
+     "score": 0.9193471670150757,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "To enable biodiversity conservation, the Company has taken up a mangrove plantation project in Hazira, which will help in storage of blue carbon.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-49a595473f1f:c60:3ce1804820",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 11,
+    "vagueness_score": 0.521,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.8,
+   "rationale": [
+    "The report lists \"planting of mangroves\" at the \"A. M. Naik Heavy Engineering Complex, Hazira (Company's manufacturing facility)\" as part of ecosystem restoration.",
+    "Hazira is described as a manufacturing facility \"located along the banks of River Tapi, 8 kms from the Arabian Sea\" within the ecologically sensitive areas disclosure.",
+    "The evidence contains no blue carbon storage figure or statement linking the Hazira mangrove planting to carbon storage.",
+    "The page-37 quantified outcomes (7,547 tCO2e from diesel optimisation; 2,396 tCO2e avoided from DG-to-grid switching) concern diesel consumption, not mangroves."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p37:c240",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai\n\nSource Text:\nPlantation of mangroves, use of equipment compliant with noise emission limits and monitoring of movement of machineries to protect marine life\nMumbai Trans Harbour Link (Maharashtra)\n\nSpecial viaduct design to protect the habitat of migratory birds. Pre-fabrication of girders and use of marine barges to reduce pollution\n\nMumbai Coastal Road (Maharashtra)\n\nCreation of rock intertidal habitat, development of a marine biodiversity plan, regular marine environment monitoring\n\nThane Creek Bridge (Maharashtra)\n\nImplementation of an Environment Management Plan monitored by third-party agencies, disposal of construction debris and muck through approved vendors, construction of piers in the creek without disturbing the tidal flow\n\nA. M. Naik Heavy Engineering Complex, Hazira (Company's manufacturing facility)\n\nImplementation of Zero Liquid Discharge (ZLD) system, planting of mangroves, restoration of ecosystem by converting turf to non-turf area\n\nModular Fabrication Facility Kattupalli (Company's manufacturing facility)",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 37",
+     "date": "2022-23",
+     "score": 0.5748011469841003,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p37:c244",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai\n\nSurrounding Context: 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details of significant direct and indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. Naik Heavy Engineering Complex, Hazira (Company's manufacturing facility) Implementation of Zero Liquid Discharge (ZLD) system, planting of mangroves, restoration of ecosystem by converting turf to non-turf area Modular Fabrication Facility Kattupalli (Company's manufacturing facility) Implementation of Zero Liquid Discharge (ZLD) system 6. No Details of the initiative (web-link, if any, may be provided along with summary) Initiatives undertaken Outcome of initiative 1. 1.\n\nStructured Table Relationships:\n- 1. | Outcome of initiative: Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption.\n- 2. | Outcome of initiative: Estimated to avoid 2,396 tCO2e in emissions.\n\nKey Values:\n- Outcome of initiative: Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption. (1.)\n- Outcome of initiative: Estimated to avoid 2,396 tCO2e in emissions. (2.)\n\nClimate Quantities:\n- 7,547 tCO2e\n- 2,396 tCO2e\n\nOriginal Table:\n| S. No | Initiatives undertaken | Details of the initiative (web-link, if any, may be provided along with summary) | Outcome of initiative |\n| --- | --- | --- | --- |\n| 1. | Reduction in diesel consumption through operational improvements | Plant & machinery (P&M) in construction projects primarily use diesel as power source. The Company has undertaken various operational improvement initiatives, e.g. increasing the utilisation of P&M, reducing idling time, reducing fuel wastage, fuel budgeting for equipment, replacing older equipment with new ones, etc. | Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption. |\n| 2. | Switching from DG to grid | Typically, construction projects use DGs | Estimated to avoid 2,396 tCO2e in emissions. |\n| | electricity for power | as power source. The Company has taken | |\n| | | the initiative across project sites to get | |\n| | | grid connectivity and thereby reduce diesel | |\n| | | co",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 37",
+     "date": "2022-23",
+     "score": 0.5632057785987854,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p33:c215",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > 11. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the cu\n\nImportant Metrics:\n- 1: Location of operations/offices Type of Operations 1.\n- 6, 2: 6 Thane Creek Bridge (Maharashtra) Project is a bridge expansion project across Thane creek Construction project Yes 2.\n- 7: 7 A.\n- 8, 3: Naik Heavy Engineering Complex, HaziraCompany's manufacturing facility, located along the banks of River Tapi, 8 kms from the Arabian Sea Manufacturing facility Yes 3.\n- 8, 40, 2021, 22, 2022, 23: 8 Modular Fabrication Facility Kattupalli- Company's manufacturing facility located 40 kms from Chennai, adjoining the Bay of Bengal Manufacturing facility Yes The list of projects/facilities, located in eco-sensitive areas, is revised from FY 2021-22 and is based on assessment done in FY 2022-23.\n\nSource Text:\nWhether the conditions of environmental approval/clearance are being complied with? (Y/N) If no, the reasons thereof and corrective action taken, if any.\n\nS. No.\n\nLocation of operations/offices Type of Operations\n\n1. 6 Thane Creek Bridge (Maharashtra) Project is a bridge expansion project across Thane creek Construction project Yes\n2. 7 A. M. Naik Heavy Engineering Complex, HaziraCompany's manufacturing facility, located along the banks of River Tapi, 8 kms from the Arabian Sea Manufacturing facility Yes\n3. 8 Modular Fabrication Facility Kattupalli- Company's manufacturing facility located 40 kms from Chennai, adjoining the Bay of Bengal\n\nManufacturing facility Yes\n\nThe list of projects/facilities, located in eco-sensitive areas, is revised from FY 2021-22 and is based on assessment done in FY 2022-23.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 33",
+     "date": "2022-23",
+     "score": 0.4129403829574585,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 11. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the cu",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "L&T commissioned its pilot Green Hydrogen plant at the A. M. Naik Heavy Engineering Complex at Hazira and entered into a technology partnership for manufacturing electrolysers.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-49a595473f1f:c61:ac9bbeecbf",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 11,
+    "vagueness_score": 0.5129,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report says investor suggestions on energy transition and ESG were \"one of the reasons of L&T to enter the green hydrogen business.\"",
+    "The A. M. Naik Heavy Engineering Complex, Hazira is described only as a manufacturing facility in the environmental impact assessment table, with no green hydrogen plant mentioned.",
+    "No provided evidence states that a pilot green hydrogen plant was commissioned or that a technology partnership for manufacturing electrolysers was entered into."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p25:c165",
+     "text": "This is one of the reasons of L&T to enter the green hydrogen business."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p25:c165",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 25\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > 3. Provide details of instances of engagement with, and actions taken to, address the concerns of vulnerable/ marginaliz\n\nImportant Metrics:\n- 2026: Shareholders: In addition to its ongoing interactions with analysts representing institutional equity investors , the Company conducted an investor feedback survey to build into its long-term strategic plan - 'LAKSHYA 2026'.\n\nSource Text:\nAdditionally, capacity building, training and exposure visits are also organised to strengthen the community's understanding and involvement.\nShareholders: In addition to its ongoing interactions with analysts representing institutional equity investors , the Company conducted an investor feedback survey to build into its long-term strategic plan - 'LAKSHYA 2026'. As part of this exercise, several suggestions from key investors and analysts were received related to energy transition and ESG. This is one of the reasons of L&T to enter the green hydrogen business. The Company also received suggestions for more proactive outreach to ESG rating agencies and funds as well as improving granularity of ESG disclosures.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 25",
+     "date": "2022-23",
+     "score": 0.6536151766777039,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > 3. Provide details of instances of engagement with, and actions taken to, address the concerns of vulnerable/ marginaliz",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p33:c219",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > 11. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the cu\n\nSurrounding Context: Location of operations/offices Type of Operations 1. 6 Thane Creek Bridge (Maharashtra) Project is a bridge expansion project across Thane creek Construction project Yes 2. 7 A. Naik Heavy Engineering Complex, HaziraCompany's manufacturing facility, located along the banks of River Tapi, 8 kms from the Arabian Sea Manufacturing facility Yes 3. 8 Modular Fabrication Facility Kattupalli- Company's manufacturing facility located 40 kms from Chennai, adjoining the Bay of Bengal Manufacturing facility Yes The list of projects/facilities, located in eco-sensitive areas, is revised from FY 2021-22 and is based on assessment done in FY 2022-23.\n\nStructured Table Relationships:\n- | Location of operations/offices: the banks of River Tapi, 8 kms from the Arabian\n- | Location of operations/offices: manufacturing facility located 40 kms from\n\nKey Values:\n- Location of operations/offices: the banks of River Tapi, 8 kms from the Arabian ()\n- Location of operations/offices: manufacturing facility located 40 kms from ()\n\nOriginal Table:\n| S. No. | Location of operations/offices | Type of Operations | Whether the conditions of environmental approval/clearance are being complied with? (Y/N) If no, the reasons thereof and corrective action taken, if any. |\n| --- | --- | --- | --- |\n| 6 | Thane Creek Bridge (Maharashtra) Project is a | Construction project | Yes |\n| | bridge expansion project across Thane creek | | |\n| 7 | A. M. Naik Heavy Engineering Complex, Hazira- | Manufacturing facility | Yes |\n| | Company's manufacturing facility, located along | | |\n| | the banks of River Tapi, 8 kms from the Arabian | | |\n| | Sea | | |\n| 8 | Modular Fabrication Facility Kattupalli- Company's | Manufacturing facility | Yes |\n| | manufacturing facility located 40 kms from | | |\n| | Chennai, adjoining the Bay of Bengal | | |",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 33",
+     "date": "2022-23",
+     "score": 0.4442170560359955,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 11. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the cu",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "These reactors process biomass (recycled animal fats, used cooking oil and inedible corn oil) to make green diesel which has up to 80% lower GHG emission compared to conventional diesel.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 80.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-49a595473f1f:c103:d01cc996e4",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 16,
+    "vagueness_score": 0.0588,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 16 records that the Diamond Green Diesel Reactor Life Cycle Assessment was conducted by an independent external agency but the results were \"Not communicated in public domain\" [report:BRSR_2022-23-49a595473f1f:p16:c104].",
+    "Page 17's LCA discussion for the Diamond Green Diesel Reactor concerns steel procurement and grid energy use in manufacturing the reactor, with \"almost negligible impacts in the manufacturing process,\" not a green-versus-conventional diesel GHG comparison [report:BRSR_2022-23-49a595473f1f:p17:c112].",
+    "No evidence states that green diesel has up to 80% lower GHG emissions than conventional diesel or lists recycled animal fats, used cooking oil, or inedible corn oil as feedstocks."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p16:c104",
+     "text": "Not communicated in public domain"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p17:c112",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 17\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. If there are any significant social or environmental concerns and/or risks arising from production or disposal of you\n\nSurrounding Context: 2. 3. Recycled or re-used input material to total material Indicate input material FY 2022-23* FY 2021-22 Fly ash and Ground Granulated Blast-furnace Slag in place of Cement 10.2 11.9 *In construction projects, ISO prescribe limits on use of fly ash and GGBS. 4. Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused, recycled, and safely disposed, as per the following format: The Company operates on the B2B model and the product portfolio is less than 10% of total turnover.\n\nOriginal Table:\n| Name of Product/ Service Diamond Green Diesel Reactor | Description of the risk/concern LCA study concludes that maximum environmental impact is associated with procurement of primary raw | Action Taken It has been recommended to explore green steel or recycled steel for manufacturing this product without |\n| --- | --- | --- |\n| | material (steel) and the energy consumption (grid | compromising quality. Also, it has been advised to |\n| | source) associated with the manufacturing process. | consider using renewable source of energy in the |\n| | Other than these, there are almost negligible impacts | manufacturing process. Management is evaluating its |\n| | in the manufacturing process. | feasibility. |",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 17",
+     "date": "2022-23",
+     "score": 0.5939878821372986,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. If there are any significant social or environmental concerns and/or risks arising from production or disposal of you",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p16:c104",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 16\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > b. If yes, what percentage of inputs were sourced sustainably?\n\nImportant Metrics:\n- 10%: The Company's product portfolio is less than 10% of the turnover Results communicated in public domain (Yes/ No) If yes, provide the web-link.\n- 281: Boundary for which the Life Cycle Perspective/ Assessment was conducted Whether conducted by independent external agency (Yes/No) % of total Turnover contributed NIC Code Name of Product/Service 281 Diamond Green Diesel Reactor Not available Cradle to Gate Yes Not communicated in public domain\n\nClimate Quantities:\n- 10%\n\nSource Text:\nThe Company's product portfolio is less than 10% of the turnover\n\nResults communicated in public domain (Yes/ No) If yes, provide the web-link.\nBoundary for which the Life Cycle Perspective/ Assessment was conducted\n\nWhether conducted by independent external agency (Yes/No)\n\n% of total Turnover contributed\n\nNIC Code Name of Product/Service\n\n281 Diamond Green Diesel Reactor Not available Cradle to Gate Yes Not communicated in public domain",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 16",
+     "date": "2022-23",
+     "score": 0.2762812376022339,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > b. If yes, what percentage of inputs were sourced sustainably?",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "to achieve its carbon and water neutrality goals",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-49a595473f1f:c167:bb06a5f9ec",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 25,
+    "vagueness_score": 0.6661,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.96,
+   "rationale": [
+    "The Company has committed to achieve Water Neutrality by 2035 and Carbon Neutrality by 2040.",
+    "A listed target on page 10 is to achieve Water neutrality by 2035 and Carbon neutrality by 2040.",
+    "Page 11 ties water recycling and conservation to the Company's Water Neutrality goals."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p10:c56",
+     "text": "On the environment front, the Company has committed to achieve Water Neutrality by 2035 and Carbon Neutrality by 2040."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p10:c56",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 10\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Management Integrated Statutory Financial\n\nImportant Metrics:\n- 2035, 2040: On the environment front, the Company has committed to achieve Water Neutrality by 2035 and Carbon Neutrality by 2040.\n\nGraph or Trend Interpretation From Text:\n- As the Company continues to pursue a strong growth path, the challenge is to balance its growth aspirations while aiming to minimise the impact on the environment.\n\nClimate Quantities:\n- Target year: 2035\n\nSource Text:\nspectrum of 'design- to- delivery'.\n\nOn the environment front, the Company has committed to achieve Water Neutrality by 2035 and Carbon Neutrality by\n2040. The decarbonisation targets are based on intensity reduction on year-on-year basis and have been cascaded to all businesses through their respective strategy plans. As the Company continues to pursue a strong growth path, the challenge is to balance its growth aspirations while aiming to minimise the impact on the environment. The primary focus is to achieve these goals through improvement in energy efficiency of operations and increased use of renewable energy.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 10",
+     "date": "2022-23",
+     "score": 0.9923959970474243,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Management Integrated Statutory Financial",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p11:c60",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 11\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Business Responsibility &\n\nImportant Metrics:\n- 1.9 million, 2022, 23, 8 million: The Company has been planting native and multi species trees and it has planted more than 1.9 million saplings in FY 2022-23 and cumulatively more than 8 million saplings over the years.\n- 389,802: During the year, the use of treated water from STPs has reduced freshwater demand by 389,802 kl.\n- 8.9%: The Company has improved water consumption intensity by 8.9%.\n- 40%, 2025, 26, 37%, 2022, 23: The Company plans to achieve a Green Business portfolio share of revenue of 40% by FY 2025-26 and has made good progress by achieving 37% in FY 2022-23.\n\nClimate Quantities:\n- 389,802 kl\n- 8.9%\n- 40%\n- 37%\n- Target year: 2025\n\nSource Text:\nTo enable biodiversity conservation, the Company has taken up a mangrove plantation project in Hazira, which will help in storage of blue carbon.\nThe Company has been planting native and multi species trees and it has planted more than 1.9 million saplings in FY 2022-23 and cumulatively more than 8 million saplings over the years. The Company also lays emphasis on water recycling and conservation in line with its Water Neutrality goals. During the year, the use of treated water from STPs has reduced freshwater demand by 389,802 kl. The Company has improved water consumption intensity by 8.9%. The Company plans to achieve a Green Business portfolio share of revenue of 40% by FY 2025-26 and has made good progress by achieving 37% in FY 2022-23. The Company is steadily developing its portfolio which comprises projects embedded with advanced technology, solutions centred around renewables, water and effluent treatment plants, efficient power distribution, mass transit systems (metro and high-speed rail) and green buildings.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 11",
+     "date": "2022-23",
+     "score": 0.8277454376220703,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Business Responsibility &",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p10:c53",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 10\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Management Integrated Statutory Financial\n\nImportant Metrics:\n- 19, 28: (a) (h) (c), (d), (e) (g) *19 out of 28 policies have been approved by the Board.\n- 40%, 2025, 26,, 37%, 2022, 23: a) 40% Green Business portfolio by FY 2025-26, achieved 37% for FY 2022-23.\n- 29,116, 2022, 23: c) Emissions avoided equivalent to 29,116 tCO2e during FY 2022-23.\n- 684,669: d) Emissions avoided 684,669 tCO2e mainly from use of fly ash and steel plant slag.\n- 1.9 million, 2022, 23, 2035, 2040, 1.5 million, 2025, 26,, 1.5 million, 2022, 23: e) Planted more than 1.9 million saplings in FY 2022-23 f) Target to achieve Water neutrality by 2035 and Carbon neutrality by 2040 g) Number of lives to be impacted by CSR projects: 1.5 million by FY 2025-26, achieved 1.5 million in FY 2022-23.\n- 10%, 2025, 26,, 7.1%, 2022, 23: h) Diversity target: 10% by FY 2025-26, achieved: 7.1% in FY 2022-23.\n- 7: Governance, Leadership, and Oversight 7.\n- 7: 7.\n\nClimate Quantities:\n- 40%\n- 37%\n- 29,116 tCO2e\n- 684,669 tCO2e\n- 10%\n- 7.1%\n- Target year: 2025\n\nSource Text:\ngoals and targets along-with reasons in case the same are not met. (a) (h) (c), (d), (e) (g) *19 out of 28 policies have been approved by the Board.\nThe policies such as Human Resource, Equal Opportunity, Sustainability etc are approved by the Executive Committee (Corporate Governance Report, Annexure-B) or CEO & MD. a) 40% Green Business portfolio by FY 2025-26, achieved 37% for FY 2022-23. b) Zero Harm Vision. c) Emissions avoided equivalent to 29,116 tCO2e during FY 2022-23. d) Emissions avoided 684,669 tCO2e mainly from use of fly ash and steel plant slag. e) Planted more than 1.9 million saplings in FY 2022-23 f) Target to achieve Water neutrality by 2035 and Carbon neutrality by 2040 g) Number of lives to be impacted by CSR projects: 1.5 million by FY 2025-26, achieved 1.5 million in FY 2022-23. h) Diversity target: 10% by FY 2025-26, achieved: 7.1% in FY 2022-23. For additional information, please refer to Sustainability Highlights in Integrated Report section of this Report. Governance, Leadership, and Oversight\n7. 7.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 10",
+     "date": "2022-23",
+     "score": 0.768096923828125,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Management Integrated Statutory Financial",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    },
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Yes, the Company has undertaken initiatives to reduce Scope 1 and Scope 2 emissions.",
+    "claim_type": "generic",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-49a595473f1f:c204:6a17132d7f",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 31,
+    "vagueness_score": 0.3807,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The company undertook operational improvements to reduce diesel consumption, \"Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption.\" [report:BRSR_2022-23-49a595473f1f:p37:c242]",
+    "The company took the initiative across project sites to get grid connectivity and reduce diesel consumption, \"Estimated to avoid 2,396 tCO2e in emissions.\" [report:BRSR_2022-23-49a595473f1f:p37:c242]",
+    "The company installed additional rooftop solar capacity at its Hazira manufacturing facility, \"expected to avoid 492 tCO2e in emissions annually.\" [report:BRSR_2022-23-49a595473f1f:p38:c245]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p37:c242",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai\n\nImportant Metrics:\n- 1: No Details of the initiative (web-link, if any, may be provided along with summary) Initiatives undertaken Outcome of initiative 1.\n- 1: 1.\n- 7,547: Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption.\n- 2: 2.\n- 2,396: The Company has taken the initiative across project sites to get grid connectivity and thereby reduce diesel consumption Estimated to avoid 2,396 tCO2e in emissions.\n\nClimate Quantities:\n- 7,547 tCO2e\n- 2,396 tCO2e\n\nSource Text:\nformat:\n\nS. No\n\nDetails of the initiative (web-link, if any, may be provided along with summary)\n\nInitiatives undertaken\n\nOutcome of initiative\n1. 1. Reduction in diesel consumption through operational improvements Plant & machinery (P&M) in construction projects primarily use diesel as power source. The Company has undertaken various operational improvement initiatives, e.g. increasing the utilisation of P&M, reducing idling time, reducing fuel wastage, fuel budgeting for equipment, replacing older equipment with new ones, etc. Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption.\n2. 2. Switching from DG to grid electricity for power\n\nTypically, construction projects use DGs as power source. The Company has taken the initiative across project sites to get grid connectivity and thereby reduce diesel consumption\n\nEstimated to avoid 2,396 tCO2e in emissions.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 37",
+     "date": "2022-23",
+     "score": 0.884132981300354,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p38:c245",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the entity have a business continuity and disaster management plan? Give details in 100 words/web link.\n\nImportant Metrics:\n- 1: No Initiatives undertaken 1.\n- 3: 3.\n- 2022, 23,, 2022, 23, 492: In FY 2022-23, the Company has installed additional rooftop solar capacity at its manufacturing facility in Hazira Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid 492 tCO2e in emissions annually.\n- 2: 2.\n- 4: 4.\n\nGraph or Trend Interpretation From Text:\n- Increase in renewable energy component as part of electricity consumption The Company has taken initiatives over the years to increase renewable energy component in the electricity consumption mix.\n\nClimate Quantities:\n- 492 tCO2e\n\nSource Text:\nNo\n\nInitiatives undertaken\n1. 3. Increase in renewable energy component as part of electricity consumption The Company has taken initiatives over the years to increase renewable energy component in the electricity consumption mix. These have been done through installation of rooftop solar and third-party power purchase agreements. In FY 2022-23, the Company has installed additional rooftop solar capacity at its manufacturing facility in Hazira Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid 492 tCO2e in emissions annually.\n2. 4. Implementation of technologies to reduce consumption of materials In highway projects, certain projects require rehabilitation of existing roads. The typical process requires new materials to be sourced for relaying the layers.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 38",
+     "date": "2022-23",
+     "score": 0.8212915658950806,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the entity have a business continuity and disaster management plan? Give details in 100 words/web link.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company has taken the initiative across project sites to get grid connectivity and thereby reduce diesel consumption Estimated to avoid 2,396 tCO2e in emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 2396.0,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2022-23-49a595473f1f:c242:fb02e30397",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 37,
+    "vagueness_score": 0.0194,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The company took \"the initiative across project sites to get grid connectivity and thereby reduce diesel co...\" under the initiative \"Switching from DG to grid electricity for power.\" [report:BRSR_2022-23-49a595473f1f:p37:c244]",
+    "The reported outcome of that initiative is \"Estimated to avoid 2,396 tCO2e in emissions.\" [report:BRSR_2022-23-49a595473f1f:p37:c244]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p37:c244",
+     "text": "Estimated to avoid 2,396 tCO2e in emissions."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p37:c244",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai\n\nSurrounding Context: 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details of significant direct and indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. Naik Heavy Engineering Complex, Hazira (Company's manufacturing facility) Implementation of Zero Liquid Discharge (ZLD) system, planting of mangroves, restoration of ecosystem by converting turf to non-turf area Modular Fabrication Facility Kattupalli (Company's manufacturing facility) Implementation of Zero Liquid Discharge (ZLD) system 6. No Details of the initiative (web-link, if any, may be provided along with summary) Initiatives undertaken Outcome of initiative 1. 1.\n\nStructured Table Relationships:\n- 1. | Outcome of initiative: Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption.\n- 2. | Outcome of initiative: Estimated to avoid 2,396 tCO2e in emissions.\n\nKey Values:\n- Outcome of initiative: Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption. (1.)\n- Outcome of initiative: Estimated to avoid 2,396 tCO2e in emissions. (2.)\n\nClimate Quantities:\n- 7,547 tCO2e\n- 2,396 tCO2e\n\nOriginal Table:\n| S. No | Initiatives undertaken | Details of the initiative (web-link, if any, may be provided along with summary) | Outcome of initiative |\n| --- | --- | --- | --- |\n| 1. | Reduction in diesel consumption through operational improvements | Plant & machinery (P&M) in construction projects primarily use diesel as power source. The Company has undertaken various operational improvement initiatives, e.g. increasing the utilisation of P&M, reducing idling time, reducing fuel wastage, fuel budgeting for equipment, replacing older equipment with new ones, etc. | Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption. |\n| 2. | Switching from DG to grid | Typically, construction projects use DGs | Estimated to avoid 2,396 tCO2e in emissions. |\n| | electricity for power | as power source. The Company has taken | |\n| | | the initiative across project sites to get | |\n| | | grid connectivity and thereby reduce diesel | |\n| | | co",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 37",
+     "date": "2022-23",
+     "score": 0.9976254105567932,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    },
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "In FY 2022-23, the Company has installed additional rooftop solar capacity at its manufacturing facility in Hazira Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid 492 tCO2e in emissions annually.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 492.0,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2022-23-49a595473f1f:c245:e89dcd4cea",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 38,
+    "vagueness_score": 0.0181,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.92,
+   "rationale": [
+    "Through renewables, the Company avoided emissions equivalent to 29,116 tCO2e during FY 2022-23, an aggregate figure that does not isolate a Hazira rooftop solar initiative.",
+    "The A. M. Naik Heavy Engineering Complex in Hazira is listed as the Company's manufacturing facility, but no rooftop solar project there is described.",
+    "The emissions initiatives table reports 7,547 tCO2e from diesel optimisation and 2,396 tCO2e from DG-to-grid switching, with no 492 tCO2e rooftop solar figure."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p11:c58",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 11\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Business Responsibility &\n\nImportant Metrics:\n- 700: While recognising the challenges in implementing the initiatives over 700 project sites, with many of them in remote locations, multiple initiatives have been taken.\n- 29,116, 2022, 23: Through renewables, the Company has avoided emissions equivalent to 29,116 tCO2e during FY 2022-23.\n\nGraph or Trend Interpretation From Text:\n- Measures have also been identified to increase the share of renewable power in the total electricity consumption mix by installing on-site solar panels, sourcing through power purchase agreements, green tariffs etc.\n\nClimate Quantities:\n- 29,116 tCO2e\n\nSource Text:\nWhile recognising the challenges in implementing the initiatives over 700 project sites, with many of them in remote locations, multiple initiatives have been taken. The initiatives are focused on reducing diesel consumption through optimisation of plant and machinery, switching from diesel generators (DG) to grid power, replacement of old DG sets with new ones, upgrading HVAC systems, use of energy efficient lighting systems and replacing DG powered equipment with electrically powered ones. Measures have also been identified to increase the share of renewable power in the total electricity consumption mix by installing on-site solar panels, sourcing through power purchase agreements, green tariffs etc. Through renewables, the Company has avoided emissions equivalent to 29,116 tCO2e during FY 2022-23.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 11",
+     "date": "2022-23",
+     "score": 0.9921042919158936,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Business Responsibility &",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p37:c244",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai\n\nSurrounding Context: 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details of significant direct and indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. Naik Heavy Engineering Complex, Hazira (Company's manufacturing facility) Implementation of Zero Liquid Discharge (ZLD) system, planting of mangroves, restoration of ecosystem by converting turf to non-turf area Modular Fabrication Facility Kattupalli (Company's manufacturing facility) Implementation of Zero Liquid Discharge (ZLD) system 6. No Details of the initiative (web-link, if any, may be provided along with summary) Initiatives undertaken Outcome of initiative 1. 1.\n\nStructured Table Relationships:\n- 1. | Outcome of initiative: Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption.\n- 2. | Outcome of initiative: Estimated to avoid 2,396 tCO2e in emissions.\n\nKey Values:\n- Outcome of initiative: Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption. (1.)\n- Outcome of initiative: Estimated to avoid 2,396 tCO2e in emissions. (2.)\n\nClimate Quantities:\n- 7,547 tCO2e\n- 2,396 tCO2e\n\nOriginal Table:\n| S. No | Initiatives undertaken | Details of the initiative (web-link, if any, may be provided along with summary) | Outcome of initiative |\n| --- | --- | --- | --- |\n| 1. | Reduction in diesel consumption through operational improvements | Plant & machinery (P&M) in construction projects primarily use diesel as power source. The Company has undertaken various operational improvement initiatives, e.g. increasing the utilisation of P&M, reducing idling time, reducing fuel wastage, fuel budgeting for equipment, replacing older equipment with new ones, etc. | Estimated to help reduce 7,547 tCO2e in emissions on account of optimisation in diesel consumption. |\n| 2. | Switching from DG to grid | Typically, construction projects use DGs | Estimated to avoid 2,396 tCO2e in emissions. |\n| | electricity for power | as power source. The Company has taken | |\n| | | the initiative across project sites to get | |\n| | | grid connectivity and thereby reduce diesel | |\n| | | co",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 37",
+     "date": "2022-23",
+     "score": 0.9770669341087341,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide detai",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p33:c215",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > 11. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the cu\n\nImportant Metrics:\n- 1: Location of operations/offices Type of Operations 1.\n- 6, 2: 6 Thane Creek Bridge (Maharashtra) Project is a bridge expansion project across Thane creek Construction project Yes 2.\n- 7: 7 A.\n- 8, 3: Naik Heavy Engineering Complex, HaziraCompany's manufacturing facility, located along the banks of River Tapi, 8 kms from the Arabian Sea Manufacturing facility Yes 3.\n- 8, 40, 2021, 22, 2022, 23: 8 Modular Fabrication Facility Kattupalli- Company's manufacturing facility located 40 kms from Chennai, adjoining the Bay of Bengal Manufacturing facility Yes The list of projects/facilities, located in eco-sensitive areas, is revised from FY 2021-22 and is based on assessment done in FY 2022-23.\n\nSource Text:\nWhether the conditions of environmental approval/clearance are being complied with? (Y/N) If no, the reasons thereof and corrective action taken, if any.\n\nS. No.\n\nLocation of operations/offices Type of Operations\n\n1. 6 Thane Creek Bridge (Maharashtra) Project is a bridge expansion project across Thane creek Construction project Yes\n2. 7 A. M. Naik Heavy Engineering Complex, HaziraCompany's manufacturing facility, located along the banks of River Tapi, 8 kms from the Arabian Sea Manufacturing facility Yes\n3. 8 Modular Fabrication Facility Kattupalli- Company's manufacturing facility located 40 kms from Chennai, adjoining the Bay of Bengal\n\nManufacturing facility Yes\n\nThe list of projects/facilities, located in eco-sensitive areas, is revised from FY 2021-22 and is based on assessment done in FY 2022-23.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 33",
+     "date": "2022-23",
+     "score": 0.8540863990783691,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 11. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the cu",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Additionally, this process utilises a technique which requires lower energy consumption compared to the Hot Recycling process.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-49a595473f1f:c246:0d5b5bd70c",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-49a595473f1f",
+    "page": 38,
+    "vagueness_score": 0.885,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 38 evidence states rooftop solar at Hazira is expected to avoid 492 tCO2e annually and that highway rehabilitation typically requires new materials for relaying layers.",
+    "Page 16 evidence compares green diesel GHG emissions to conventional diesel (up to 80% lower), not energy use to Hot Recycling.",
+    "None of the cited evidence mentions a Hot Recycling process or an energy-consumption comparison against it."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p16:c103",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 16\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > b. If yes, what percentage of inputs were sourced sustainably?\n\nImportant Metrics:\n- 1: LEADERSHIP INDICATORS 1.\n- 1: 1.\n- 22: The Company undertook a cradle-to-gate LCA (starting from sourcing of material to dispatch of finished product) of a reactor manufactured by Heavy Engineering business in FY2021-22.\n- 80%: These reactors process biomass (recycled animal fats, used cooking oil and inedible corn oil) to make green diesel which has up to 80% lower GHG emission compared to conventional diesel.\n- 10%: Note: The Company's product portfolio is less than 10% of the turnover Results communicated in public domain (Yes/ No) If yes, provide the web-link.\n\nGraph or Trend Interpretation From Text:\n- These reactors process biomass (recycled animal fats, used cooking oil and inedible corn oil) to make green diesel which has up to 80% lower GHG emission compared to conventional diesel.\n\nClimate Quantities:\n- 80%\n- 10%\n\nSource Text:\nCompany is also undertaking steps on capacity building through training of concerned employees.\nLEADERSHIP INDICATORS\n\n1. 1. Has the entity conducted Life Cycle Perspective/Assessments (LCA) for any of its products (for manufacturing industry) or for its services (for service industry)? If yes, provide details in the following format?\n\nThe Company undertook a cradle-to-gate LCA (starting from sourcing of material to dispatch of finished product) of a reactor manufactured by Heavy Engineering business in FY2021-22. These reactors process biomass (recycled animal fats, used cooking oil and inedible corn oil) to make green diesel which has up to 80% lower GHG emission compared to conventional diesel. A LCA study showed that the maximum impact was due to embodied carbon of the steel and energy consumption in the manufacturing process.\n\nNote: The Company's product portfolio is less than 10% of the turnover\n\nResults communicated in public domain (Yes/ No) If yes, provide the web-link.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 16",
+     "date": "2022-23",
+     "score": 0.21034719049930573,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > b. If yes, what percentage of inputs were sourced sustainably?",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-49a595473f1f:p38:c245",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-49a595473f1f\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the entity have a business continuity and disaster management plan? Give details in 100 words/web link.\n\nImportant Metrics:\n- 1: No Initiatives undertaken 1.\n- 3: 3.\n- 2022, 23,, 2022, 23, 492: In FY 2022-23, the Company has installed additional rooftop solar capacity at its manufacturing facility in Hazira Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid 492 tCO2e in emissions annually.\n- 2: 2.\n- 4: 4.\n\nGraph or Trend Interpretation From Text:\n- Increase in renewable energy component as part of electricity consumption The Company has taken initiatives over the years to increase renewable energy component in the electricity consumption mix.\n\nClimate Quantities:\n- 492 tCO2e\n\nSource Text:\nNo\n\nInitiatives undertaken\n1. 3. Increase in renewable energy component as part of electricity consumption The Company has taken initiatives over the years to increase renewable energy component in the electricity consumption mix. These have been done through installation of rooftop solar and third-party power purchase agreements. In FY 2022-23, the Company has installed additional rooftop solar capacity at its manufacturing facility in Hazira Initiative was implemented towards end of Q2 in FY 2022-23 and expected to avoid 492 tCO2e in emissions annually.\n2. 4. Implementation of technologies to reduce consumption of materials In highway projects, certain projects require rehabilitation of existing roads. The typical process requires new materials to be sourced for relaying the layers.",
+     "url_or_citation": "BRSR_2022-23-49a595473f1f page 38",
+     "date": "2022-23",
+     "score": 0.03265085071325302,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the entity have a business continuity and disaster management plan? Give details in 100 words/web link.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Renewable energy (% of total electricity) is significantly lower than the short-term target due to the challenges faced in sourcing renewable energy by the Company.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-586922872647:c67:c46f68fc9f",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 11,
+    "vagueness_score": 0.8649,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company has committed to achieve Carbon Neutrality by 2040",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2040,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-586922872647:c69:688bba0ccf",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 11,
+    "vagueness_score": 0.2589,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company's overall GHG emission intensity reduced by 12.2% in FY 2023-24",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": 2022,
+    "target_year": null,
+    "value": 12.2,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-586922872647:c69:ecbf40944a",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 11,
+    "vagueness_score": 0.0658,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-586922872647:c69:ecbf40944a",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1_2_intensity",
+    "unit": "tCO2e/million USD",
+    "target_reduction": 0.122,
+    "baseline_year": 2022,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 17.5,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.1116751269035533,
+    "values": {
+     "2022": 19.7,
+     "2023": 17.5
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2022-23",
+      "page": 36,
+      "doc_id": "BRSR_2023-24-586922872647"
+     },
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2023-24",
+      "page": 36,
+      "doc_id": "BRSR_2023-24-586922872647"
+     }
+    ]
+   },
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "decrease in energy intensity by 15.9% in FY 2023-24",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 15.9,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-586922872647:c69:d77ca3ffa5",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 11,
+    "vagueness_score": 0.0938,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "sourcing of renewable power, which stood at 9.2% (of electricity consumption) during the year",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 9.2,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-586922872647:c69:721812c319",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 11,
+    "vagueness_score": 0.0886,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company's strategy towards achieving Carbon Neutrality is based on two key pillars – reducing fossil fuel consumption and increasing use of renewable energy in electricity consumption.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-586922872647:c69:b6fd745990",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 11,
+    "vagueness_score": 0.7177,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Carbon Neutrality is based on two key pillars – reducing fossil fuel consumption and increasing use of renewable energy in electricity consumption.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-586922872647:c70:c782891d68",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 11,
+    "vagueness_score": 0.7556,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Furthermore, the Company has formed two high-level taskforces during the year to help increase renewable electricity sourcing and reduce diesel consumption.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-586922872647:c70:7e71361015",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 11,
+    "vagueness_score": 0.6685,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "In recent past, the Company had planted 150 hectares of mangroves near the A.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 150.0,
+    "unit": "hectares",
+    "claim_id": "BRSR_2023-24-586922872647:c70:e11156d7fb",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 11,
+    "vagueness_score": 0.0239,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report mentions \"planting of mangroves\" at the Naik Heavy Engineering Complex, Hazira, located 8 kms from the Arabian Sea, but gives no area in hectares. [report:BRSR_2023-24-586922872647:p40:c301]",
+    "The report also mentions \"Plantation of mangroves\" at the New Dry Dock, Kochi, with no area in hectares. [report:BRSR_2023-24-586922872647:p40:c302]",
+    "No evidence in the report states a figure of 150 hectares of mangroves planted."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p40:c301",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 40\n\nSection: BRSR Section C — Principle 6: Environment > 2. Please provide details of total Scope 3 emissions & its intensity, in the following format:\n\nImportant Metrics:\n- 1: 1 A.\n- 8, 2: Naik Heavy Engineering Complex, HaziraCompany's manufacturing facility, located along the banks of River Tapi, 8 kms from the Arabian Sea Implementation of Zero Liquid Discharge (ZLD) system, planting of mangroves, restoration of biodiversity by converting turf to meadow 2.\n- 2, 40, 3: 2 Modular Fabrication Facility, Kattupalli and Shipbuilding Facility, Kattupalli- Company's manufacturing facilities located 40 kms from Chennai, adjoining the Bay of Bengal Implementation of Zero Liquid Discharge (ZLD) system; Phosphating & Galvanizing activities are carried out beyond Coastal Regulation Zone boundaries 3.\n- 3: 3 Kachchi Dargah Bridge (Bihar) – Client contracted project for construction of a bridge which spans the Ganges, connecting Kachhi Dargah in Patna and Bidupur in Hajipur Location and spacing of bridge piers are designed in a manner to avoid key habitat areas such as breeding and feeding grounds, mi\n\nSource Text:\n1 A. M.\nNaik Heavy Engineering Complex, HaziraCompany's manufacturing facility, located along the banks of River Tapi, 8 kms from the Arabian Sea Implementation of Zero Liquid Discharge (ZLD) system, planting of mangroves, restoration of biodiversity by converting turf to meadow\n2. 2 Modular Fabrication Facility, Kattupalli and Shipbuilding Facility, Kattupalli- Company's manufacturing facilities located 40 kms from Chennai, adjoining the Bay of Bengal Implementation of Zero Liquid Discharge (ZLD) system; Phosphating & Galvanizing activities are carried out beyond Coastal Regulation Zone boundaries\n3. 3 Kachchi Dargah Bridge (Bihar) – Client contracted project for construction of a bridge which spans the Ganges, connecting Kachhi Dargah in Patna and Bidupur in Hajipur Location and spacing of bridge piers are designed in a manner to avoid key habitat areas such as breeding and feeding grounds, mi",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 40",
+     "date": "2023-24",
+     "score": 0.09984243661165237,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 2. Please provide details of total Scope 3 emissions & its intensity, in the following format:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p40:c302",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 40\n\nSection: BRSR Section C — Principle 6: Environment > 2. Please provide details of total Scope 3 emissions & its intensity, in the following format:\n\nImportant Metrics:\n- 4: Bidupur in Hajipur Location and spacing of bridge piers are designed in a manner to avoid key habitat areas such as breeding and feeding grounds, mi gration routes of animals, etc., Construction activity is avoided to the extent possible during key seasonal wildlife activities and breeding seasons 4.\n- 4, 5: 4 Thane Creek Bridge, Thane (Maharashtra) Contracted project for expansion of existing road bridge on Sion-Panvel Road across Thane creek Monitoring of implementation of Environment Management Plan by third-party agencies, construction of piers in the creek without disturbing the tidal flow 5.\n- 5, 6: 5 New Dry Dock, Kochi (Kerala) - Contracted project for construction of a dock along the Ernakulam Channel Plantation of mangroves, use of equipment compliant with noise emission limits and monitoring of movement of machineries to protect marine life, lighting arrangement to direct light away from sea 6.\n- 6, 8: 6 Mumbai Coastal Road, Mumbai (Maharashtra) - Contracted project for construction 8-lane expressway from Marine Drive to Worli abutting the seacoa\n\nSource Text:\nBidupur in Hajipur Location and spacing of bridge piers are designed in a manner to avoid key habitat areas such as breeding and feeding grounds, mi\ngration routes of animals, etc., Construction activity is avoided to the extent possible during key seasonal wildlife activities and breeding seasons\n4. 4 Thane Creek Bridge, Thane (Maharashtra) Contracted project for expansion of existing road bridge on Sion-Panvel Road across Thane creek Monitoring of implementation of Environment Management Plan by third-party agencies, construction of piers in the creek without disturbing the tidal flow\n5. 5 New Dry Dock, Kochi (Kerala) - Contracted project for construction of a dock along the Ernakulam Channel Plantation of mangroves, use of equipment compliant with noise emission limits and monitoring of movement of machineries to protect marine life, lighting arrangement to direct light away from sea\n6. 6 Mumbai Coastal Road, Mumbai (Maharashtra) - Contracted project for construction 8-lane expressway from Marine Drive to Worli abutting the seacoa",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 40",
+     "date": "2023-24",
+     "score": 0.012918003834784031,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 2. Please provide details of total Scope 3 emissions & its intensity, in the following format:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Recognizing the importance of Circular Economy on the businesses and the environment, the Company is taking numerous steps, including use of recycled or non-virgin material.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-586922872647:c75:ada2ec185a",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 12,
+    "vagueness_score": 0.8318,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": null,
+   "confidence": 0.0,
+   "rationale": [],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "judge",
+     "action": "failed",
+     "reason": "no valid judge output"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "In FY 2023-24, approximately 32% of input material was eco-friendly and non-virgin material.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 32.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-586922872647:c75:53eccad7b7",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 12,
+    "vagueness_score": 0.1116,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 44 reports that in FY 2023-24, 8% of input material was directly sourced from MSMEs/small producers and 68% was directly from within India, not an eco-friendly and non-virgin share.",
+    "Page 17 reports FY 2023-24 R&D of 5.7% [9.6 Cr] and capex of 3.3% [76.5 Cr] for environmental and social impact technologies.",
+    "The provided evidence contains no reported percentage for eco-friendly and non-virgin input material in FY 2023-24."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p17:c124",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 17\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. Does the entity have processes in place to avoid/ manage conflict of interests involving members of the Board? (Yes/N\n\nSurrounding Context: 1. Safety related trainings are not covered in the table above. 2. b) Sustainability and Responsible Business Practices: In FY 2023-24, the Company scaled up its awareness and training programmes for its supply chain partners on sustainability. Three online sessions were targeting the top 500 supply chain partners and around 410 participants joined these sessions.\n\nClimate Quantities:\n- 5.7%\n- 3.3%\n- 2.3%\n- 3.6%\n\nOriginal Table:\n| R&D Capex | FY 2023-24 5.7% [9.6 Cr] 3.3% [76.5 Cr] | FY 2022-23 Details of improvements in environmental and social impacts 2.3% [3 Cr] Replacing old equipment with new or higher energy efficiency or productivity; Trucks/vehicles using low emission fuel e.g., CNG trucks; solar PV modules for 3.6% [68.7 Cr] |\n| --- | --- | --- |\n| | | rooftop solar, solar powered equipment e.g., light masts, equipment for recycling |\n| | | waste or non-virgin materials into usable materials e.g., manufactured sand plants, |\n| | | RO treatment plant, sewage treatment plant, water flowmeters for monitoring, |\n| | | bio-digestor for canteen waste, facilities for skill training institutes |",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 17",
+     "date": "2023-24",
+     "score": 0.9463639855384827,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. Does the entity have processes in place to avoid/ manage conflict of interests involving members of the Board? (Yes/N",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p17:c120",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 17\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. Does the entity have processes in place to avoid/ manage conflict of interests involving members of the Board? (Yes/N\n\nImportant Metrics:\n- 2, 1: 2: Businesses should provide goods and services in a manner that is sustainable and safe ESSENTIAL INDICATORS 1.\n- 1: 1.\n- 2023, 24, 2022, 23, 5.7%, 9.6 Cr, 2.3%, 3 Cr, 3.3%, 76.5 Cr, 3.6%, 68.7 Cr, 2: FY 2023-24 FY 2022-23 Details of improvements in environmental and social impacts R&D 5.7% [9.6 Cr] 2.3% [3 Cr] Replacing old equipment with new or higher energy efficiency or productivity; Trucks/vehicles using low emission fuel e.g., CNG trucks; solar PV modules for rooftop solar, solar powered equipment e.g., light masts, equipment for recycling waste or non-virgin materials into usable materials e.g., manufactured sand plants, RO treatment plant, sewage treatment plant, water flowmeters for monitoring, bio-digestor for canteen waste, facilities for skill training institutes Capex 3.3% [76.5 Cr] 3.6% [68.7 Cr] 2.\n- 2: 2.\n\nGraph or Trend Interpretation From Text:\n- FY 2023-24 FY 2022-23 Details of improvements in environmental and social impacts R&D 5.7% [9.6 Cr] 2.3% [3 Cr] Replacing old equipment with new or higher energy efficiency or productivity; Trucks/vehicles using low emission fuel e.g., CNG trucks; solar PV modules for rooftop solar, solar powered equipment e.g., light masts, equipment for recycling waste or non-virgin materials into usable materials e.g., manufactured sand plants, RO treatment plant, sewage treatment plant, water flowmeters for monitoring, bio-digestor for canteen waste, facilities for skill training institutes Capex 3.3% [76.5 Cr] 3.6% [68.7 Cr] 2.\n\nClimate Quantities:\n- 5.7%\n- 2.3%\n- 3.3%\n- 3.6%\n\nSource Text:\n2: Businesses should provide goods and services in a manner that is sustainable and safe\n\nESSENTIAL INDICATORS\n1. 1. Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes to total R&D and capex investments made by the entity, respectively. FY 2023-24 FY 2022-23 Details of improvements in environmental and social impacts R&D 5.7% [9.6 Cr] 2.3% [3 Cr] Replacing old equipment with new or higher energy efficiency or productivity; Trucks/vehicles using low emission fuel e.g., CNG trucks; solar PV modules for rooftop solar, solar po",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 17",
+     "date": "2023-24",
+     "score": 0.9452754855155945,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. Does the entity have processes in place to avoid/ manage conflict of interests involving members of the Board? (Yes/N",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p44:c339",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 44\n\nSection: BRSR Section C — Principle 8: Inclusive Growth and Equitable Development > Business Responsibility &\n\nSurrounding Context: Feedback on status of action may be provided within 20 days of receipt of the email. 1. 4. Percentage of input material (inputs to total inputs by value) sourced from suppliers: Particulars FY 2023-24 (%) FY 2022-23 (%) Directly sourced from MSMEs/small producers 8 7 Directly from within India 68 71 2. 5.\n\nStructured Table Relationships:\n- Directly sourced from MSMEs/small producers Directly from within India | FY 2023-24 (%): 8\n- Directly sourced from MSMEs/small producers Directly from within India | FY 2022-23 (%): 7 71\n- | FY 2023-24 (%): 68\n\nKey Values:\n- FY 2023-24 (%): 8 (Directly sourced from MSMEs/small producers Directly from within India)\n- FY 2022-23 (%): 7 71 (Directly sourced from MSMEs/small producers Directly from within India)\n- FY 2023-24 (%): 68 ()\n\nOriginal Table:\n| Particulars | FY 2023-24 (%) | FY 2022-23 (%) |\n| --- | --- | --- |\n| Directly sourced from MSMEs/small producers Directly from within India | 8 | 7 71 |\n| | 68 | |",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 44",
+     "date": "2023-24",
+     "score": 0.9066867828369141,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 8: Inclusive Growth and Equitable Development > Business Responsibility &",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "In FY 2023-24, Research & Testing Centre has achieved some encouraging results with design of mixes with low embodied carbon materials e.g., glass fibre textiles and with use of industrial by-products e.g., steel slag.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-586922872647:c75:c4366f73a4",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 12,
+    "vagueness_score": 0.708,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The page 12 source text is only the claim's wording about low embodied carbon materials and steel slag plus a cross-reference to the Intellectual Capital section, with no independent figures.",
+    "The page 41 initiatives table lists diesel reduction, grid electricity, dewatering and recharge, and concrete waste outcomes, but no low embodied carbon mix or steel slag initiative.",
+    "The SBTi registry snapshot does not list the company ISIN INE018A01030 under its own name or ISIN."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p12:c76",
+     "text": "results with design of mixes with low embodied carbon materials e.g., glass fibre textiles and with use of industrial by-products e.g., steel slag."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p12:c76",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 12\n\nSection: BRSR Section B — Management and Process Disclosures > Business Responsibility &\n\nImportant Metrics:\n- 2023, 24: (Further details are provided in Intellectual Capital section of the Integrated Annual Report FY 2023-24.)\n\nSource Text:\nresults with design of mixes with low embodied carbon materials e.g., glass fibre textiles and with use of industrial by-products e.g., steel slag.\n(Further details are provided in Intellectual Capital section of the Integrated Annual Report FY 2023-24.)",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 12",
+     "date": "2023-24",
+     "score": 0.9965555667877197,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Business Responsibility &",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p41:c315",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > 4. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource \n\nSurrounding Context: 4. Initiatives undertaken Details of the initiative (web-link, if any, may be provided along with summary) 1. 1 Reduction in Diesel Consumption through optimization initiatives Construction Machinery, used at project sites, are typically powered by diesel. Emissions avoided in FY 2023-24: 22,207 tCO2e 2. 2 Reduction in Diesel Consumption by Switching to Grid electricity Construction project sites have historically been powered by Diesel Generator sets due to remote locations as well as hurdles in getting the grid connection.\n\nStructured Table Relationships:\n- | Outcome of initiative: FY 2023-24: 22,207 tCO2e\n- | Outcome of initiative: FY 2023-24: 12,952 tCO2e\n- 3 | Outcome of initiative: ~ 21 kL per day of dewatered\n- | Outcome of initiative: wells. In FY 2023-24, the site\n- | Outcome of initiative: was able to recharge ~3,520 kL\n- 4 | Outcome of initiative: ~6,500 kL water was\n- 5 | Outcome of initiative: Concrete waste of ~160 tonnes\n\nKey Values:\n- Outcome of initiative: FY 2023-24: 22,207 tCO2e ()\n- Outcome of initiative: FY 2023-24: 12,952 tCO2e ()\n- Outcome of initiative: ~ 21 kL per day of dewatered (3)\n- Outcome of initiative: wells. In FY 2023-24, the site ()\n- Outcome of initiative: was able to recharge ~3,520 kL ()\n- Outcome of initiative: ~6,500 kL water was (4)\n- Outcome of initiative: Concrete waste of ~160 tonnes (5)\n\nClimate Quantities:\n- 22,207 tCO2e\n- 12,952 tCO2e\n- 21 kL\n- 3,520 kL\n- 6,500 kL\n\nOriginal Table:\n| Sl. No. | Initiatives undertaken | Details of the initiative (web-link, if any, may be provided along with summary) | Outcome of initiative |\n| --- | --- | --- | --- |\n| 1 | Reduction in Diesel | Construction Machinery, used at project sites, are typically | Emissions avoided in |\n| | Consumption through | powered by diesel. As part of cost optimization initiatives, all | FY 2023-24: 22,207 tCO2e |\n| | optimization initiatives | project teams constantly look for ways to maximize the utilization | |\n| | | of these machinery as well as optimize the deployment. These | |\n| | | initiatives are enabled through use of sensor-based technologies | |\n| | | and digital tools. | |\n| 2 | Reduction in Diesel | Construction project sites have historically been powered by | Emissions avo",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 41",
+     "date": "2023-24",
+     "score": 0.46093714237213135,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 4. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource ",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE018A01030",
+     "source_type": "registry",
+     "company_id": "INE018A01030",
+     "text": "The listed company (ISIN INE018A01030) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "results with design of mixes with low embodied carbon materials e.g., glass fibre textiles and with use of industrial by-products e.g., steel slag.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-586922872647:c76:781cbcb227",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 12,
+    "vagueness_score": 0.8771,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 19 evidence discusses fly ash and GGBS as recycled materials subject to IS code limits, and states that concrete design mix and approval for use are controlled by clients [report:BRSR_2023-24-586922872647:p19:c133].",
+    "No cited evidence mentions glass fibre textiles or steel slag.",
+    "No cited evidence reports results on the embodied carbon of mixes."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p19:c133",
+     "text": "While the Company tries to maximize use of recycled (waste) materials, the design mix of concrete and approval for use of the same in the project is controlled by the clients."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p19:c133",
+     "text": "IS or other relevant codes prescribe limits of using fly ash and GGBS based on concrete use and requirements of the structure."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p19:c133",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 19\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Corporate Management Integrated Statutory Financial\n\nImportant Metrics:\n- 4: 4.\n- 2023, 24, 2022, 23, 6%: Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused, recycled, and safely disposed, as per the following format: Particulars FY 2023-24 FY 2022-23 Re-Used Recycled Safely Disposed Re-Used Recycled Safely Disposed Plastics (including packaging) E-waste Not Applicable Not Applicable Hazardous waste The Company operates on the B2B model, and the product portfolio is ~6% of total turnover.\n- 35: Some of the key products include reactors and pressure vessels, heat transfer equipment, process plant internals, etc; primarily made from stainless steel, titanium and have a long life-cycle, in few cases, may be up to 35 years.\n\nClimate Quantities:\n- 6%\n\nSource Text:\nfrom the clients), IS or other relevant codes prescribe limits of using fly ash and GGBS based on concrete use and requirements of the structure.\nWhile the Company tries to maximize use of recycled (waste) materials, the design mix of concrete and approval for use of the same in the project is controlled by the clients.\n4. 4. Of the products and packaging reclaimed at end of life of products, amount (in metric tonnes) reused, recycled, and safely disposed, as per the following format: Particulars FY 2023-24 FY 2022-23 Re-Used Recycled Safely Disposed Re-Used Recycled Safely Disposed Plastics (including packaging) E-waste Not Applicable Not Applicable Hazardous waste The Company operates on the B2B model, and the product portfolio is ~6% of total turnover. Some of the key products include reactors and pressure vessels, heat transfer equipment, process plant internals, etc; primarily made from stainless steel, titanium and have a long life-cycle, in few cases, may be up to 35 years.",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 19",
+     "date": "2023-24",
+     "score": 0.022472545504570007,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Corporate Management Integrated Statutory Financial",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Ahmedabad High-Speed Rail (MAHSR) C4 Package, Chennai Metro Rail Ltd (CMRL) project contributed to lower diesel consumption compared to last year.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-586922872647:c255:63db75045a",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 34,
+    "vagueness_score": 0.8121,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report's diesel-reduction initiatives are described generally for construction machinery and grid-electricity switching, without naming the MAHSR C4 Package or CMRL project in connection with them.",
+    "MAHSR is cited only for a rainwater harvesting system and CMRL only for groundwater recharge from dewatering, not for diesel consumption.",
+    "The report gives FY 2023-24 emissions avoided figures (22,207 tCO2e and 12,952 tCO2e) but provides no prior-year diesel consumption figure for comparison."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p41:c309",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > 4. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource \n\nImportant Metrics:\n- 2023, 24, 12,952, 3: Emissions avoided in FY 2023-24: 12,952 tCO2e 3.\n- 3: 3 Groundwater Recharge In some underground metro projects, dewatering is required to enable proper working conditions.\n- 21: ~ 21 kL per day of dewatered quantity was sent to recharge wells.\n- 2023, 24,, 3,520: In FY 2023-24, the site was able to recharge ~3,520 kL of water.\n- 4: 4.\n- 4: 4 Rainwater Harvesting In MAHSR project, one section has implemented a large Rainwater Harvesting system.\n\nClimate Quantities:\n- 12,952 tCO2e\n- 21 kL\n- 3,520 kL\n\nSource Text:\nconnection. The Company has taken initiatives across various project sites to get grid electricity connections and help reduce diesel consumption.\nEmissions avoided in FY 2023-24: 12,952 tCO2e\n3. 3 Groundwater Recharge In some underground metro projects, dewatering is required to enable proper working conditions. Typically, the water extracted in the dewatering process is sent to storm water drain. In CMRL TU02 project, site faced a challenge in not having proper facility for safe discharge of this water. The project team came up with a design to process the water from dewatering process and then feed it back to groundwater through recharge borewells. This enabled not only safe discharge of the water but also helped in replenishing the ground water. ~ 21 kL per day of dewatered quantity was sent to recharge wells. In FY 2023-24, the site was able to recharge ~3,520 kL of water.\n4. 4 Rainwater Harvesting In MAHSR project, one section has implemented a large Rainwater Harvesting system.",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 41",
+     "date": "2023-24",
+     "score": 0.9428104758262634,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 4. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource ",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p41:c308",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > 4. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource \n\nImportant Metrics:\n- 1: Initiatives undertaken Details of the initiative (web-link, if any, may be provided along with summary) 1.\n- 1: 1 Reduction in Diesel Consumption through optimization initiatives Construction Machinery, used at project sites, are typically powered by diesel.\n- 2023, 24, 22,207, 2: Emissions avoided in FY 2023-24: 22,207 tCO2e 2.\n- 2: 2 Reduction in Diesel Consumption by Switching to Grid electricity Construction project sites have historically been powered by Diesel Generator sets due to remote locations as well as hurdles in getting the grid connection.\n\nClimate Quantities:\n- 22,207 tCO2e\n\nSource Text:\nas per the following format:\n\nSl. No.\n\nInitiatives undertaken Details of the initiative (web-link, if any, may be provided along with summary)\n1. 1 Reduction in Diesel Consumption through optimization initiatives Construction Machinery, used at project sites, are typically powered by diesel. As part of cost optimization initiatives, all project teams constantly look for ways to maximize the utilization of these machinery as well as optimize the deployment. These initiatives are enabled through use of sensor-based technologies and digital tools. Emissions avoided in FY 2023-24: 22,207 tCO2e\n2. 2 Reduction in Diesel Consumption by Switching to Grid electricity Construction project sites have historically been powered by Diesel Generator sets due to remote locations as well as hurdles in getting the grid connection. The Company has taken initiatives across various project sites to get grid electricity connections and help reduce diesel consumption.",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 41",
+     "date": "2023-24",
+     "score": 0.5879863500595093,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 4. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource ",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p41:c315",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > 4. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource \n\nSurrounding Context: 4. Initiatives undertaken Details of the initiative (web-link, if any, may be provided along with summary) 1. 1 Reduction in Diesel Consumption through optimization initiatives Construction Machinery, used at project sites, are typically powered by diesel. Emissions avoided in FY 2023-24: 22,207 tCO2e 2. 2 Reduction in Diesel Consumption by Switching to Grid electricity Construction project sites have historically been powered by Diesel Generator sets due to remote locations as well as hurdles in getting the grid connection.\n\nStructured Table Relationships:\n- | Outcome of initiative: FY 2023-24: 22,207 tCO2e\n- | Outcome of initiative: FY 2023-24: 12,952 tCO2e\n- 3 | Outcome of initiative: ~ 21 kL per day of dewatered\n- | Outcome of initiative: wells. In FY 2023-24, the site\n- | Outcome of initiative: was able to recharge ~3,520 kL\n- 4 | Outcome of initiative: ~6,500 kL water was\n- 5 | Outcome of initiative: Concrete waste of ~160 tonnes\n\nKey Values:\n- Outcome of initiative: FY 2023-24: 22,207 tCO2e ()\n- Outcome of initiative: FY 2023-24: 12,952 tCO2e ()\n- Outcome of initiative: ~ 21 kL per day of dewatered (3)\n- Outcome of initiative: wells. In FY 2023-24, the site ()\n- Outcome of initiative: was able to recharge ~3,520 kL ()\n- Outcome of initiative: ~6,500 kL water was (4)\n- Outcome of initiative: Concrete waste of ~160 tonnes (5)\n\nClimate Quantities:\n- 22,207 tCO2e\n- 12,952 tCO2e\n- 21 kL\n- 3,520 kL\n- 6,500 kL\n\nOriginal Table:\n| Sl. No. | Initiatives undertaken | Details of the initiative (web-link, if any, may be provided along with summary) | Outcome of initiative |\n| --- | --- | --- | --- |\n| 1 | Reduction in Diesel | Construction Machinery, used at project sites, are typically | Emissions avoided in |\n| | Consumption through | powered by diesel. As part of cost optimization initiatives, all | FY 2023-24: 22,207 tCO2e |\n| | optimization initiatives | project teams constantly look for ways to maximize the utilization | |\n| | | of these machinery as well as optimize the deployment. These | |\n| | | initiatives are enabled through use of sensor-based technologies | |\n| | | and digital tools. | |\n| 2 | Reduction in Diesel | Construction project sites have historically been powered by | Emissions avo",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 41",
+     "date": "2023-24",
+     "score": 0.4468604028224945,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 4. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource ",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company has taken initiatives across various project sites to get grid electricity connections and help reduce diesel consumption.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-586922872647:c308:34786c191f",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-586922872647",
+    "page": 41,
+    "vagueness_score": 0.5774,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 41 lists an initiative titled \"Reduction in Diesel Consumption by Switching to Grid electricity\" describing construction project sites historically powered by diesel generator sets due to hurdles in getting grid connection.",
+    "The page 41 table reports emissions avoided of FY 2023-24: 12,952 tCO2e for that grid electricity switching initiative.",
+    "Page 34 states energy consumption decreased due to reduction in diesel consumption driven by switching to electricity grid supply across different businesses."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p41:c315",
+     "text": "Reduction in Diesel Consumption by Switching to Grid electricity Construction project sites have historically been powered by Diesel Generator sets due to remote locations as well as hurdles in getting the grid connection."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p41:c315",
+     "text": "Outcome of initiative: FY 2023-24: 12,952 tCO2e"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p34:c254",
+     "text": "Energy consumption and energy intensity has decreased due to reduction in diesel consumption driven by switching to electricity grid supply and optimization initiatives across different businesses."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p41:c315",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > 4. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource \n\nSurrounding Context: 4. Initiatives undertaken Details of the initiative (web-link, if any, may be provided along with summary) 1. 1 Reduction in Diesel Consumption through optimization initiatives Construction Machinery, used at project sites, are typically powered by diesel. Emissions avoided in FY 2023-24: 22,207 tCO2e 2. 2 Reduction in Diesel Consumption by Switching to Grid electricity Construction project sites have historically been powered by Diesel Generator sets due to remote locations as well as hurdles in getting the grid connection.\n\nStructured Table Relationships:\n- | Outcome of initiative: FY 2023-24: 22,207 tCO2e\n- | Outcome of initiative: FY 2023-24: 12,952 tCO2e\n- 3 | Outcome of initiative: ~ 21 kL per day of dewatered\n- | Outcome of initiative: wells. In FY 2023-24, the site\n- | Outcome of initiative: was able to recharge ~3,520 kL\n- 4 | Outcome of initiative: ~6,500 kL water was\n- 5 | Outcome of initiative: Concrete waste of ~160 tonnes\n\nKey Values:\n- Outcome of initiative: FY 2023-24: 22,207 tCO2e ()\n- Outcome of initiative: FY 2023-24: 12,952 tCO2e ()\n- Outcome of initiative: ~ 21 kL per day of dewatered (3)\n- Outcome of initiative: wells. In FY 2023-24, the site ()\n- Outcome of initiative: was able to recharge ~3,520 kL ()\n- Outcome of initiative: ~6,500 kL water was (4)\n- Outcome of initiative: Concrete waste of ~160 tonnes (5)\n\nClimate Quantities:\n- 22,207 tCO2e\n- 12,952 tCO2e\n- 21 kL\n- 3,520 kL\n- 6,500 kL\n\nOriginal Table:\n| Sl. No. | Initiatives undertaken | Details of the initiative (web-link, if any, may be provided along with summary) | Outcome of initiative |\n| --- | --- | --- | --- |\n| 1 | Reduction in Diesel | Construction Machinery, used at project sites, are typically | Emissions avoided in |\n| | Consumption through | powered by diesel. As part of cost optimization initiatives, all | FY 2023-24: 22,207 tCO2e |\n| | optimization initiatives | project teams constantly look for ways to maximize the utilization | |\n| | | of these machinery as well as optimize the deployment. These | |\n| | | initiatives are enabled through use of sensor-based technologies | |\n| | | and digital tools. | |\n| 2 | Reduction in Diesel | Construction project sites have historically been powered by | Emissions avo",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 41",
+     "date": "2023-24",
+     "score": 0.9879075884819031,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 4. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource ",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-586922872647:p34:c254",
+     "source_type": "report",
+     "company_id": "INE018A01030",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-586922872647\n\nPage: 34\n\nSection: BRSR Section C — Principle 6: Environment > 5. Provide details of any corrective actions taken or underway to address significant risks/concerns arising from the as\n\nImportant Metrics:\n- 186.1, 219.1: GJ/Mn USD) 186.1 219.1 Note: Purchasing Power Parity (PPP)-total income is adjusted as per International Monetary Fund Implied PPP conversion rate.\n- 01,: Additionally, closure or tapering down of certain projects e.g., Mumbai Trans Harbour Link (MTHL), Mumbai Coastal Road Project (MCRP) Package 01, Dwarka Expressway, building projects in Delhi, international water treatment plant projects and reduction in onsite civil construction activities in a few projects e.g., Mumbai Ahmedabad High-Speed Rail (MAHSR) C4 Package, Chennai Metro Rail Ltd (CMRL) project contributed to lower diesel consumption compared to last year.\n\nGraph or Trend Interpretation From Text:\n- Additionally, closure or tapering down of certain projects e.g., Mumbai Trans Harbour Link (MTHL), Mumbai Coastal Road Project (MCRP) Package 01, Dwarka Expressway, building projects in Delhi, international water treatment plant projects and reduction in onsite civil construction activities in a few projects e.g., Mumbai Ahmedabad High-Speed Rail (MAHSR) C4 Package, Chennai Metro Rail Ltd (CMRL) project contributed to lower diesel consumption compared to last year.\n\nSource Text:\nGJ/Mn USD) 186.1 219.1 Note: Purchasing Power Parity (PPP)-total income is adjusted as per International Monetary Fund Implied PPP conversion rate.\nEnergy reported for fuel consumption from renewable sources is for the energy consumed from use of compressed bio-gas (CBG) sourced by the Company's manufacturing unit at Pithampur from Indore Municipal Corporation. Energy consumption and energy intensity has decreased due to reduction in diesel consumption driven by switching to electricity grid supply and optimization initiatives across different businesses. Additionally, closure or tapering down of certain projects e.g., Mumbai Trans Harbour Link (MTHL), Mumbai Coastal Road Project (MCRP) Package 01, Dwarka Expressway, building projects in Delhi, international water treatment plant projects and reduction in onsite civil construction activities in a few projects e.g., Mumbai Ahmedabad High-Speed Rail (MAHSR) C4 Package, Chennai Metro Rail Ltd (CMRL) project contributed to lower diesel consumption compared to last year.",
+     "url_or_citation": "BRSR_2023-24-586922872647 page 34",
+     "date": "2023-24",
+     "score": 0.9209471344947815,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Provide details of any corrective actions taken or underway to address significant risks/concerns arising from the as",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3774 @@
+{
+  "experiment": "retrieval_climretrieve",
+  "split": "test",
+  "timestamp": "2026-10-27T16:13:41+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": 13,
+  "chunker_version": "opendataloader-pdf-json-v6-brsr-tables",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "local",
+    "embed": "BAAI/bge-m3",
+    "embed_revision": "",
+    "rerank_backend": "local",
+    "rerank": "BAAI/bge-reranker-v2-m3",
+    "rerank_revision": "",
+    "rerank_status": "active"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "dataset": "ClimRetrieve report-level V1",
+    "dataset_commit": "82d4891972ffc119eb53b86af90669f56e16db55",
+    "questions": "core 16",
+    "params": {
+      "bm25": {
+        "candidate_k": 20,
+        "rrf_k": 60,
+        "rerank_depth": 30
+      },
+      "dense": {
+        "candidate_k": 20,
+        "rrf_k": 60,
+        "rerank_depth": 30
+      },
+      "hybrid": {
+        "candidate_k": 100,
+        "rrf_k": 30,
+        "rerank_depth": 30
+      },
+      "hybrid+rerank": {
+        "candidate_k": 100,
+        "rrf_k": 10,
+        "rerank_depth": 20
+      }
+    },
+    "dev_ndcg@10": {
+      "bm25": null,
+      "dense": null,
+      "hybrid": 0.39173031656903706,
+      "hybrid+rerank": 0.4079683890314611
+    },
+    "dev_reports": [
+      "2022_BXP_ESG_Report.pdf",
+      "AEO 2022 ESG Report.pdf",
+      "Coca-Cola Business Sustainability Report 2022.pdf",
+      "HM Group Sustainability Disclosure 2022.pdf",
+      "HSBC Annual Holdings and Accounts Report 2023.pdf",
+      "JP Morgan Climate Report 2022.pdf",
+      "Mastercard 2022 ESG Report.pdf",
+      "Netflix ESG Report 2022.pdf",
+      "New Look sustainability report .pdf",
+      "Ryanair 2022 Sustainability Report.pdf"
+    ],
+    "tuned": true,
+    "embed_model": "BAAI/bge-m3",
+    "rerank_model": "BAAI/bge-reranker-v2-m3",
+    "reference_for_p_values": "hybrid+rerank"
+  },
+  "metrics": {
+    "bm25": {
+      "recall@5": {
+        "value": 0.17699615199615198,
+        "ci95": [
+          0.12596921596921598,
+          0.23141233766233768
+        ]
+      },
+      "recall@10": {
+        "value": 0.32109587942921275,
+        "ci95": [
+          0.25273669232002566,
+          0.3931744027577361
+        ]
+      },
+      "ndcg@10": {
+        "value": 0.22289343096005473,
+        "ci95": [
+          0.17208811834426566,
+          0.27440124097429675
+        ]
+      },
+      "mrr@10": {
+        "value": 0.3010662177328844,
+        "ci95": [
+          0.22574344636844637,
+          0.3728672639089306
+        ]
+      },
+      "p_ref_better_ndcg@10": 0.000999000999000999
+    },
+    "dense": {
+      "recall@5": {
+        "value": 0.270679012345679,
+        "ci95": [
+          0.2119829244829245,
+          0.33199434824434826
+        ]
+      },
+      "recall@10": {
+        "value": 0.4188071188071188,
+        "ci95": [
+          0.34917147667147674,
+          0.4866537397787397
+        ]
+      },
+      "ndcg@10": {
+        "value": 0.3130870680112911,
+        "ci95": [
+          0.2553677558663438,
+          0.36934040986234695
+        ]
+      },
+      "mrr@10": {
+        "value": 0.4528419111752446,
+        "ci95": [
+          0.37222953743787074,
+          0.5363107263107263
+        ]
+      },
+      "p_ref_better_ndcg@10": 0.02197802197802198
+    },
+    "hybrid": {
+      "recall@5": {
+        "value": 0.2769440436107103,
+        "ci95": [
+          0.22054723825557163,
+          0.3375835738335738
+        ]
+      },
+      "recall@10": {
+        "value": 0.41778900112233447,
+        "ci95": [
+          0.34620330286996953,
+          0.4880181778098444
+        ]
+      },
+      "ndcg@10": {
+        "value": 0.32733762976229186,
+        "ci95": [
+          0.26574438799258543,
+          0.38951856548533426
+        ]
+      },
+      "mrr@10": {
+        "value": 0.4570907487574154,
+        "ci95": [
+          0.3741321949655283,
+          0.5386807559724226
+        ]
+      },
+      "p_ref_better_ndcg@10": 0.11388611388611389
+    },
+    "hybrid+rerank": {
+      "recall@5": {
+        "value": 0.31076332890058384,
+        "ci95": [
+          0.2460619146648558,
+          0.37697580968414296
+        ]
+      },
+      "recall@10": {
+        "value": 0.47513416140867115,
+        "ci95": [
+          0.4063200987465693,
+          0.5435299894368522
+        ]
+      },
+      "ndcg@10": {
+        "value": 0.35461550133080316,
+        "ci95": [
+          0.29579792936956556,
+          0.4117326127134474
+        ]
+      },
+      "mrr@10": {
+        "value": 0.46305916305916306,
+        "ci95": [
+          0.38599246432579765,
+          0.5438435946769281
+        ]
+      }
+    }
+  },
+  "n": 99,
+  "per_item": [
+    {
+      "mode": "bm25",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.19519002499605084,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "bm25",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.25,
+      "ndcg@10": 0.11284514134893525,
+      "mrr@10": 0.1
+    },
+    {
+      "mode": "bm25",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.3903800499921017,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company report a plan to engage with downstream partners on water consumption or water pollution?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.6131471927654584,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.7977228895450266,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.2857142857142857,
+      "recall@10": 0.2857142857142857,
+      "ndcg@10": 0.44830398990253034,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.5,
+      "recall@10": 0.75,
+      "ndcg@10": 0.502373740777944,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "bm25",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company report a plan to engage with downstream partners on water consumption or water pollution?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.0,
+      "recall@10": 0.25,
+      "ndcg@10": 0.13012668333070057,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "bm25",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.14285714285714285,
+      "recall@10": 0.14285714285714285,
+      "ndcg@10": 0.036191735782131446,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "bm25",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.2,
+      "recall@10": 0.4,
+      "ndcg@10": 0.13219449234872932,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "bm25",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.3903800499921017,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.7903864795495061,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.16666666666666666,
+      "recall@10": 0.16666666666666666,
+      "ndcg@10": 0.06780788615336626,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "bm25",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.125,
+      "ndcg@10": 0.08549723866144031,
+      "mrr@10": 0.1111111111111111
+    },
+    {
+      "mode": "bm25",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.0,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.141266972859829,
+      "mrr@10": 0.1111111111111111
+    },
+    {
+      "mode": "bm25",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.3,
+      "recall@10": 0.3,
+      "ndcg@10": 0.3949739196303655,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.1,
+      "ndcg@10": 0.08690467072625814,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "bm25",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.3010299956639812,
+      "mrr@10": 0.1111111111111111
+    },
+    {
+      "mode": "bm25",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.6509209298071325,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "bm25",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.75,
+      "recall@10": 0.75,
+      "ndcg@10": 0.7365896932159578,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.644824486427155,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.24207625393180188,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.4486438193521591,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "bm25",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.3333333333333333,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "bm25",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.49272912111784223,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "bm25",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.4,
+      "recall@10": 0.6,
+      "ndcg@10": 0.4670477469444978,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "bm25",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.6,
+      "recall@10": 0.8,
+      "ndcg@10": 0.6366278495813058,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "bm25",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.25,
+      "recall@10": 0.5,
+      "ndcg@10": 0.48851029987654027,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "McKinsey 2022 ESG Full Report.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.5413996682199069,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "McKinsey 2022 ESG Full Report.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.0,
+      "recall@10": 0.1111111111111111,
+      "ndcg@10": 0.07834851647149514,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "bm25",
+      "report": "McKinsey 2022 ESG Full Report.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.46927872602275644,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.2960819109658652,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "bm25",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.0,
+      "recall@10": 0.5,
+      "ndcg@10": 0.03788068238769969,
+      "mrr@10": 0.1
+    },
+    {
+      "mode": "bm25",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.14285714285714285,
+      "recall@10": 0.2857142857142857,
+      "ndcg@10": 0.09960731331946093,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "bm25",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.2,
+      "ndcg@10": 0.11305340175787205,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "bm25",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.25,
+      "recall@10": 0.5,
+      "ndcg@10": 0.298254219601818,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "bm25",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.25,
+      "recall@10": 0.5,
+      "ndcg@10": 0.2741708125981702,
+      "mrr@10": 0.2
+    },
+    {
+      "mode": "bm25",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company provide definitions for climate change adaptation?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.9060254355346824,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.25,
+      "recall@10": 0.5,
+      "ndcg@10": 0.3853585682515056,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "bm25",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.6322525610641758,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.5,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "bm25",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.0,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.28369292891538045,
+      "mrr@10": 0.125
+    },
+    {
+      "mode": "bm25",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.2857142857142857,
+      "ndcg@10": 0.1806589466552878,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "bm25",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.125,
+      "recall@10": 0.125,
+      "ndcg@10": 0.10893649261775591,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "bm25",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.16666666666666666,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.2590903612739177,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "bm25",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.5,
+      "ndcg@10": 0.17723928678404774,
+      "mrr@10": 0.1
+    },
+    {
+      "mode": "bm25",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.5,
+      "ndcg@10": 0.3348580731497424,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "bm25",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.1,
+      "recall@10": 0.2,
+      "ndcg@10": 0.14682536131413804,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "bm25",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.25,
+      "recall@10": 0.625,
+      "ndcg@10": 0.4609968687236179,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "bm25",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company provide definitions for climate change adaptation?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.3065735963827292,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "bm25",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.1564262420075855,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "bm25",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.0,
+      "recall@10": 0.25,
+      "ndcg@10": 0.13434083131254038,
+      "mrr@10": 0.125
+    },
+    {
+      "mode": "bm25",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.125,
+      "ndcg@10": 0.05693994819489427,
+      "mrr@10": 0.1111111111111111
+    },
+    {
+      "mode": "bm25",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.42278983440665024,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "bm25",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.5,
+      "ndcg@10": 0.36836017005412713,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "bm25",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.5,
+      "ndcg@10": 0.08688267143572001,
+      "mrr@10": 0.125
+    },
+    {
+      "mode": "bm25",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.14285714285714285,
+      "recall@10": 0.2857142857142857,
+      "ndcg@10": 0.2926554422569259,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.33333333333333337,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "bm25",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.28866167924141933,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.5,
+      "ndcg@10": 0.1934264036172708,
+      "mrr@10": 0.125
+    },
+    {
+      "mode": "bm25",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Does the company report a plan to engage with downstream partners on water consumption or water pollution?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "bm25",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.0,
+      "recall@10": 0.125,
+      "ndcg@10": 0.0840226895587443,
+      "mrr@10": 0.1111111111111111
+    },
+    {
+      "mode": "dense",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.25,
+      "ndcg@10": 0.123151194370365,
+      "mrr@10": 0.125
+    },
+    {
+      "mode": "dense",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.867043684838194,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.25,
+      "recall@10": 0.5,
+      "ndcg@10": 0.1613135484038977,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "dense",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company report a plan to engage with downstream partners on water consumption or water pollution?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.8315546295836226,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.14285714285714285,
+      "recall@10": 0.2857142857142857,
+      "ndcg@10": 0.25288473642100684,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.75,
+      "recall@10": 1.0,
+      "ndcg@10": 0.8326783988613895,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.2960819109658653,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company report a plan to engage with downstream partners on water consumption or water pollution?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.25,
+      "recall@10": 0.75,
+      "ndcg@10": 0.41577032435824524,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "dense",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.2857142857142857,
+      "recall@10": 0.7142857142857143,
+      "ndcg@10": 0.6088330384744491,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.4,
+      "recall@10": 0.6,
+      "ndcg@10": 0.31491410300266415,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.31546487678572877,
+      "mrr@10": 0.125
+    },
+    {
+      "mode": "dense",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.17376534287144002,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.3903800499921017,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.8065735963827292,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.16666666666666666,
+      "recall@10": 0.16666666666666666,
+      "ndcg@10": 0.10747295680625482,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.25,
+      "recall@10": 0.375,
+      "ndcg@10": 0.3559647784649844,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.1,
+      "recall@10": 0.3,
+      "ndcg@10": 0.2638690585448733,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.38685280723454163,
+      "mrr@10": 0.2
+    },
+    {
+      "mode": "dense",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.1,
+      "recall@10": 0.3,
+      "ndcg@10": 0.22234616175212474,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.3333333333333333,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "dense",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.75,
+      "recall@10": 0.75,
+      "ndcg@10": 0.5654495432396527,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.16666666666666666,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.46494541659326827,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.3228732088489785,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "dense",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.38685280723454163,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.52129602861432,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.6,
+      "recall@10": 0.6,
+      "ndcg@10": 0.6843515475204854,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.6,
+      "recall@10": 0.6,
+      "ndcg@10": 0.6992148198508501,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.5,
+      "recall@10": 0.75,
+      "ndcg@10": 0.47286172327495124,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "McKinsey 2022 ESG Full Report.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.75,
+      "recall@10": 0.75,
+      "ndcg@10": 0.7095272044910244,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "McKinsey 2022 ESG Full Report.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.2222222222222222,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.46706769398382797,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "McKinsey 2022 ESG Full Report.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.4,
+      "recall@10": 0.4,
+      "ndcg@10": 0.360054614577234,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.6049306994552042,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.46927872602275644,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.056438281045874665,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "dense",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.14285714285714285,
+      "recall@10": 0.2857142857142857,
+      "ndcg@10": 0.16317567217574153,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.25,
+      "recall@10": 0.5,
+      "ndcg@10": 0.3071837157818931,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "dense",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.25,
+      "recall@10": 0.5,
+      "ndcg@10": 0.3638184934971571,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.3903800499921017,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company provide definitions for climate change adaptation?",
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.7653606369886218,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.25,
+      "recall@10": 0.75,
+      "ndcg@10": 0.6310473491188938,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.5,
+      "ndcg@10": 0.41279939295371104,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.5,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "dense",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.5,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "dense",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.23463936301137825,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "dense",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.14285714285714285,
+      "recall@10": 0.42857142857142855,
+      "ndcg@10": 0.4555352795695787,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.3794140541514857,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.0,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.19526086862591915,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "dense",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.5109559939712154,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "dense",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.4935232796777482,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.39780880120575696,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "dense",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.0,
+      "recall@10": 0.4,
+      "ndcg@10": 0.2547881512740288,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "dense",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.26852556974265224,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.24630238874073,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "dense",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company provide definitions for climate change adaptation?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.2640681225725909,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "dense",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.25,
+      "recall@10": 0.375,
+      "ndcg@10": 0.5141940405091959,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.5,
+      "ndcg@10": 0.17723928678404774,
+      "mrr@10": 0.1
+    },
+    {
+      "mode": "dense",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.3333333333333333,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "dense",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.16666666666666666,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.2779355167234718,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.5,
+      "ndcg@10": 0.08688267143572001,
+      "mrr@10": 0.125
+    },
+    {
+      "mode": "dense",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.2857142857142857,
+      "recall@10": 0.5714285714285714,
+      "ndcg@10": 0.6216074054420435,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.28866167924141933,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.5,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "dense",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.7871546029909718,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.14433083962070967,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "dense",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.14285714285714285,
+      "ndcg@10": 0.0979129253499678,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "dense",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.25,
+      "ndcg@10": 0.1662433493697512,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "dense",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Does the company report a plan to engage with downstream partners on water consumption or water pollution?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "dense",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.8503449055347546,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "dense",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.0,
+      "recall@10": 0.125,
+      "ndcg@10": 0.0840226895587443,
+      "mrr@10": 0.1111111111111111
+    },
+    {
+      "mode": "dense",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.5,
+      "ndcg@10": 0.37780113413226063,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "dense",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.125,
+      "recall@10": 0.125,
+      "ndcg@10": 0.10797732383944574,
+      "mrr@10": 0.2
+    },
+    {
+      "mode": "hybrid",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.25,
+      "ndcg@10": 0.13012668333070057,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "hybrid",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.5585075862632192,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.10557032717657656,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company report a plan to engage with downstream partners on water consumption or water pollution?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.8175295903539446,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.9197207891481876,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.25,
+      "ndcg@10": 0.11284514134893525,
+      "mrr@10": 0.1
+    },
+    {
+      "mode": "hybrid",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.2857142857142857,
+      "recall@10": 0.2857142857142857,
+      "ndcg@10": 0.44830398990253034,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.8988898126139723,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company report a plan to engage with downstream partners on water consumption or water pollution?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.25,
+      "recall@10": 0.75,
+      "ndcg@10": 0.42140541397218306,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "hybrid",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.2857142857142857,
+      "recall@10": 0.42857142857142855,
+      "ndcg@10": 0.2975920084757903,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.4,
+      "recall@10": 0.6,
+      "ndcg@10": 0.351855763854211,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.11861329943102608,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "hybrid",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.3903800499921017,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.8503449055347546,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.16666666666666666,
+      "recall@10": 0.16666666666666666,
+      "ndcg@10": 0.10747295680625482,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.125,
+      "recall@10": 0.375,
+      "ndcg@10": 0.32627670384721397,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.0,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.1564262420075855,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "hybrid",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.3,
+      "recall@10": 0.4,
+      "ndcg@10": 0.49171648102135,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.3154648767857287,
+      "mrr@10": 0.125
+    },
+    {
+      "mode": "hybrid",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.1,
+      "recall@10": 0.2,
+      "ndcg@10": 0.23985547810567723,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.38685280723454163,
+      "mrr@10": 0.2
+    },
+    {
+      "mode": "hybrid",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.75,
+      "recall@10": 0.75,
+      "ndcg@10": 0.75369761125927,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.5,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.6716991002599991,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.17987717987703375,
+      "mrr@10": 0.2
+    },
+    {
+      "mode": "hybrid",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.38685280723454163,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.8262346571285599,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.6,
+      "recall@10": 0.8,
+      "ndcg@10": 0.8297197050122155,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.6,
+      "recall@10": 0.8,
+      "ndcg@10": 0.8357799744028238,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.5,
+      "recall@10": 0.75,
+      "ndcg@10": 0.6887337666374405,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "McKinsey 2022 ESG Full Report.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.5,
+      "recall@10": 0.75,
+      "ndcg@10": 0.7495275800817669,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "McKinsey 2022 ESG Full Report.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.2222222222222222,
+      "recall@10": 0.4444444444444444,
+      "ndcg@10": 0.5324470571772103,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "McKinsey 2022 ESG Full Report.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.4,
+      "recall@10": 0.4,
+      "ndcg@10": 0.4703652827859579,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.6257049680303419,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.46927872602275644,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.05069536999124979,
+      "mrr@10": 0.2
+    },
+    {
+      "mode": "hybrid",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.2857142857142857,
+      "recall@10": 0.2857142857142857,
+      "ndcg@10": 0.18987680314166974,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.5,
+      "recall@10": 0.75,
+      "ndcg@10": 0.6816587806335841,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.16812753627111746,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "hybrid",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.24630238874073,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company provide definitions for climate change adaptation?",
+      "recall@5": 0.6666666666666666,
+      "recall@10": 1.0,
+      "ndcg@10": 0.9217868789962073,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.5,
+      "recall@10": 0.75,
+      "ndcg@10": 0.6760236910196463,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.5,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.5826275116885424,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.2960819109658653,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.2857142857142857,
+      "recall@10": 0.42857142857142855,
+      "ndcg@10": 0.3537338847624762,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.38685280723454163,
+      "mrr@10": 0.2
+    },
+    {
+      "mode": "hybrid",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.125,
+      "recall@10": 0.125,
+      "ndcg@10": 0.2529427027676572,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.047619047619047616,
+      "ndcg@10": 0.05122264647231665,
+      "mrr@10": 0.1111111111111111
+    },
+    {
+      "mode": "hybrid",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.16666666666666666,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.2248517476624745,
+      "mrr@10": 0.2
+    },
+    {
+      "mode": "hybrid",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.3065735963827292,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.644824486427155,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.2,
+      "recall@10": 0.3,
+      "ndcg@10": 0.24197612548149292,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.5,
+      "recall@10": 0.625,
+      "ndcg@10": 0.6659966799668502,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.24630238874073,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company provide definitions for climate change adaptation?",
+      "recall@5": 0.0,
+      "recall@10": 0.5,
+      "ndcg@10": 0.18457569677956817,
+      "mrr@10": 0.1111111111111111
+    },
+    {
+      "mode": "hybrid",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.25,
+      "recall@10": 0.375,
+      "ndcg@10": 0.33992841648694305,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.125,
+      "ndcg@10": 0.05467673146392711,
+      "mrr@10": 0.1
+    },
+    {
+      "mode": "hybrid",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.411833840435435,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "hybrid",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.3562071871080222,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "hybrid",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.16666666666666666,
+      "recall@10": 0.5,
+      "ndcg@10": 0.4378378481605839,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.5,
+      "ndcg@10": 0.08688267143572001,
+      "mrr@10": 0.125
+    },
+    {
+      "mode": "hybrid",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.2857142857142857,
+      "recall@10": 0.7142857142857143,
+      "ndcg@10": 0.5926211296893223,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.4003312601969992,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.2890648263178878,
+      "mrr@10": 0.1
+    },
+    {
+      "mode": "hybrid",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.4966392596877323,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.09622055974713978,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "hybrid",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.14285714285714285,
+      "ndcg@10": 0.09162544430476363,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "hybrid",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.125,
+      "recall@10": 0.25,
+      "ndcg@10": 0.1879516032875281,
+      "mrr@10": 0.2
+    },
+    {
+      "mode": "hybrid",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Does the company report a plan to engage with downstream partners on water consumption or water pollution?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.468450520161077,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "hybrid",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.16666666666666666,
+      "ndcg@10": 0.13724179844283402,
+      "mrr@10": 0.125
+    },
+    {
+      "mode": "hybrid",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.125,
+      "recall@10": 0.125,
+      "ndcg@10": 0.12020929229797353,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.3903800499921017,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.25,
+      "recall@10": 0.25,
+      "ndcg@10": 0.24630238874073,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.5413996682199069,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.25,
+      "recall@10": 0.5,
+      "ndcg@10": 0.1544930005505998,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company report a plan to engage with downstream partners on water consumption or water pollution?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.5706417189553201,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "2022 Microsoft Environmental Sustainability Report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.14285714285714285,
+      "recall@10": 0.2857142857142857,
+      "ndcg@10": 0.22415199495126517,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.6276832530738976,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.141266972859829,
+      "mrr@10": 0.1111111111111111
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company report a plan to engage with downstream partners on water consumption or water pollution?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "2023 Lloyds sustainability report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.25,
+      "recall@10": 0.5,
+      "ndcg@10": 0.33424620450682646,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.2857142857142857,
+      "recall@10": 0.5714285714285714,
+      "ndcg@10": 0.3432864242837733,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.8,
+      "recall@10": 0.8,
+      "ndcg@10": 0.5668757852880918,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.31546487678572877,
+      "mrr@10": 0.125
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.5,
+      "ndcg@10": 0.0829071384176138,
+      "mrr@10": 0.1111111111111111
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "AT&T 2022 Sustainability Summary.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.5,
+      "ndcg@10": 0.21840743681816419,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.25,
+      "recall@10": 0.5,
+      "ndcg@10": 0.5135312443624667,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.8772153153380493,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.39850646210232904,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "AstraZeneca Sustainability Report 2023.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.375,
+      "recall@10": 0.625,
+      "ndcg@10": 0.7013502684153051,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.2,
+      "recall@10": 0.4,
+      "ndcg@10": 0.551066072687139,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.5,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Boeing 2023 Sustainability Report.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.1,
+      "recall@10": 0.1,
+      "ndcg@10": 0.11228341340665925,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.3562071871080222,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.6509209298071325,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.5,
+      "recall@10": 0.75,
+      "ndcg@10": 0.6975637657739948,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "CT REIT 2022 ESG Report.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.8333333333333334,
+      "ndcg@10": 0.8573475126545859,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.0,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.33505446005543005,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.4486438193521591,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "CostCo Climate Action Plan.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.6885288809404666,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.8,
+      "recall@10": 0.8,
+      "ndcg@10": 0.8687949224876581,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.8,
+      "recall@10": 0.8,
+      "ndcg@10": 0.8687949224876581,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.25,
+      "recall@10": 0.5,
+      "ndcg@10": 0.40974474291468244,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Deloitte 2023 Global Impact Report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "McKinsey 2022 ESG Full Report.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.8036070421010476,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "McKinsey 2022 ESG Full Report.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.2222222222222222,
+      "recall@10": 0.4444444444444444,
+      "ndcg@10": 0.410724381283547,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "McKinsey 2022 ESG Full Report.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.4,
+      "recall@10": 0.4,
+      "ndcg@10": 0.4703652827859579,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.46927872602275644,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.7653606369886217,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.06552281519378265,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.14285714285714285,
+      "recall@10": 0.2857142857142857,
+      "ndcg@10": 0.1687793805703731,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Meta 2023 Sustainability Report.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.75,
+      "recall@10": 0.75,
+      "ndcg@10": 0.5654495432396527,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.25,
+      "recall@10": 0.5,
+      "ndcg@10": 0.28097267762005274,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Microsoft 2022 Environmental Sustainability Report.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.5413996682199069,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company provide definitions for climate change adaptation?",
+      "recall@5": 0.6666666666666666,
+      "recall@10": 1.0,
+      "ndcg@10": 0.6978817289434458,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.6366824387328317,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.5,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.6032776761271502,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "PayPal Global Impact Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.33333333333333337,
+      "mrr@10": 0.14285714285714285
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Qantas 2023 Sustainability Report .pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.431733884398313,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.14285714285714285,
+      "recall@10": 0.42857142857142855,
+      "ndcg@10": 0.4532156057131742,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.6309297535714575,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.25,
+      "recall@10": 0.375,
+      "ndcg@10": 0.434996033829323,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Rio Tinto Climate Change Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.058823529411764705,
+      "recall@10": 0.11764705882352941,
+      "ndcg@10": 0.1681522864689108,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.047619047619047616,
+      "ndcg@10": 0.06061148416750856,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.16666666666666666,
+      "recall@10": 0.5,
+      "ndcg@10": 0.38618173480485385,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Sony Sustainability Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.5802792108518124,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.5,
+      "ndcg@10": 0.5846156829012062,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.4556051495874604,
+      "mrr@10": 0.2
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.2,
+      "recall@10": 0.2,
+      "ndcg@10": 0.2773367935933718,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Starbucks Environmental & Social Impact Report 2022.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.25,
+      "recall@10": 0.375,
+      "ndcg@10": 0.3528398039985379,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.5,
+      "ndcg@10": 0.2622073738811406,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company provide definitions for climate change adaptation?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.141266972859829,
+      "mrr@10": 0.1111111111111111
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.25,
+      "recall@10": 0.625,
+      "ndcg@10": 0.5705887800793055,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Suncor Sustainability Report 2023.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.0,
+      "recall@10": 0.125,
+      "ndcg@10": 0.0673767367794791,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Does the company have any engagements with industry peers in relation to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.5,
+      "ndcg@10": 0.19342640361727081,
+      "mrr@10": 0.125
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Does the company report the climate change scenarios used to test the resilience of its business strategy?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Does the company seek to adjust its business model to better provide climate change adaptation products and services?",
+      "recall@5": 0.3333333333333333,
+      "recall@10": 0.6666666666666666,
+      "ndcg@10": 0.5407116510084402,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "University of Oxford 2022 Sustainability Report.pdf",
+      "question": "Has the company identified any synergies between its climate change adaptation goals and other business goals?",
+      "recall@5": 0.5,
+      "recall@10": 1.0,
+      "ndcg@10": 0.5697222754831122,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.42857142857142855,
+      "recall@10": 0.5714285714285714,
+      "ndcg@10": 0.6389568482522316,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company refer to any third party scenarios when identifying climate-related risks or opportunities (e.g. IPCC trajectories, NGFS scenarios, etc.)?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 1.0,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.6666666666666666,
+      "recall@10": 1.0,
+      "ndcg@10": 0.6575071582721219,
+      "mrr@10": 1.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Veolia ESG Report 2023.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "ndcg@10": 0.43067655807339306,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company encourage downstream partners to carry out climate-related risk assessments?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.3935773014954859,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company have a specific process in place to identify risks arising from climate change?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.3868528072345416,
+      "mrr@10": 0.5
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company report how adjustments to its business operations will allow it to adapt to climate change?",
+      "recall@5": 0.0,
+      "recall@10": 0.3333333333333333,
+      "ndcg@10": 0.08344193817455073,
+      "mrr@10": 0.1
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Walmart ESG Highlights 2023.pdf",
+      "question": "Does the company report the methodology used to identify the dependencies and impact of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.0,
+      "recall@10": 0.2857142857142857,
+      "ndcg@10": 0.17737000478273524,
+      "mrr@10": 0.16666666666666666
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company reference external climate change adaptation goals/targets?",
+      "recall@5": 0.125,
+      "recall@10": 0.125,
+      "ndcg@10": 0.1089364926177559,
+      "mrr@10": 0.25
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Westpac 2023 climate report.pdf",
+      "question": "Does the company report a plan to engage with downstream partners on water consumption or water pollution?",
+      "recall@5": 0.0,
+      "recall@10": 0.0,
+      "ndcg@10": 0.0,
+      "mrr@10": 0.0
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Do the environmental/sustainability targets set by the company align with external climate change adaptation goals/targets?",
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "ndcg@10": 0.23719771276929622,
+      "mrr@10": 0.2
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Does the company have a strategy on waste management?",
+      "recall@5": 0.125,
+      "recall@10": 0.125,
+      "ndcg@10": 0.10797732383944574,
+      "mrr@10": 0.2
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Does the company identify any impacts of its business activities on the environment?",
+      "recall@5": 0.16666666666666666,
+      "recall@10": 0.16666666666666666,
+      "ndcg@10": 0.21752310406342304,
+      "mrr@10": 0.3333333333333333
+    },
+    {
+      "mode": "hybrid+rerank",
+      "report": "Woolworths Group 2023 Sustainability Report.pdf",
+      "question": "Does the company report short-term actions taken or planned to reduce its waste generation?",
+      "recall@5": 0.0,
+      "recall@10": 0.125,
+      "ndcg@10": 0.0994236000799704,
+      "mrr@10": 0.16666666666666666
+    }
+  ]
+}

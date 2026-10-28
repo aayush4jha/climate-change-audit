@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Climate Claim Audit</title>
+  <meta name="description" content="Screening of corporate climate claims in BRSR reports: claims, evidence and verdicts, as risk flags for human review." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        colors: {
+          ink:   { 950:'#07080c', 900:'#0c0e13', 850:'#10131a', 800:'#161a23', 700:'#1d2330', 600:'#2a3142', 500:'#3a4156', 400:'#5a6278', 300:'#9aa3b8', 200:'#c9cfdc', 100:'#e7eaf1' },
+          accent:{ 400:'#86efac', 500:'#34d399', 600:'#10b981' },
+          warn:  { 400:'#fbbf24', 500:'#f59e0b' },
+          danger:{ 400:'#fca5a5', 500:'#ef4444' },
+        },
+        fontFamily: { sans: ['Inter','system-ui','-apple-system','Segoe UI','Roboto','sans-serif'],
+                      mono: ['JetBrains Mono','ui-monospace','Menlo','monospace'] },
+      } }
+    };
+  </script>
+  <style>
+    body { background:#07080c; }
+    .pill { display:inline-block; padding:.1rem .5rem; border-radius:999px; font-size:.72rem; font-weight:600; white-space:nowrap; }
+    details > summary { list-style:none; cursor:pointer; }
+    details > summary::-webkit-details-marker { display:none; }
+    .bar { height:.4rem; border-radius:999px; background:#1d2330; overflow:hidden; }
+    .bar > span { display:block; height:100%; }
+  </style>
+</head>
+<body class="text-ink-100 font-sans antialiased">
+  <div class="max-w-6xl mx-auto px-4 py-6">
+    <header class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+      <div>
+        <h1 class="text-xl font-semibold tracking-tight">Climate claim audit</h1>
+        <p class="text-ink-300 text-sm">BRSR reports · claims → evidence → verdict</p>
+      </div>
+      <nav class="text-sm"><a href="#" class="text-accent-400 hover:underline" id="home-link">All companies</a>
+        <span class="text-ink-500 mx-2">·</span><a href="/" class="text-ink-300 hover:underline">Document chat</a></nav>
+    </header>
+
+    <div class="rounded-lg border border-warn-500/40 bg-warn-500/10 text-warn-400 text-sm px-4 py-3 mb-5" role="note">
+      Automated screening output: <b>risk flags for human review, not findings of greenwashing.</b>
+      Every flag cites the evidence it rests on — check it before drawing conclusions.
+    </div>
+
+    <main id="view" aria-live="polite"><p class="text-ink-300">Loading…</p></main>
+    <footer id="footer" class="text-xs text-ink-400 mt-8"></footer>
+  </div>
+
+<script>
+const VERDICT = {
+  Supported:    { cls:'bg-accent-500/15 text-accent-400', text:'Evidence supports the claim' },
+  Contradicted: { cls:'bg-danger-500/15 text-danger-400', text:'Evidence conflicts with the claim — review' },
+  Unverifiable: { cls:'bg-ink-600 text-ink-200',          text:'No evidence found either way' },
+  Vague:        { cls:'bg-warn-500/15 text-warn-400',     text:'Too unspecific to verify' },
+};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pct = x => x == null ? '–' : (100 * x).toFixed(0) + '%';
+const num = (x, d=2) => x == null ? '–' : Number(x).toFixed(d);
+const view = document.getElementById('view');
+
+function pill(v) {
+  const s = VERDICT[v] || { cls:'bg-ink-700 text-ink-300', text:'not verified' };
+  return `<span class="pill ${s.cls}" title="${esc(s.text)}">${esc(v || '–')}</span>`;
+}
+function riskBar(r) {
+  const color = r >= 0.4 ? '#ef4444' : r >= 0.25 ? '#f59e0b' : '#34d399';
+  return `<div class="flex items-center gap-2"><span class="font-mono tabular-nums">${num(r)}</span>
+          <div class="bar w-20"><span style="width:${Math.min(100, r * 100)}%;background:${color}"></span></div></div>`;
+}
+
+async function listView() {
+  const data = await (await fetch('/api/audit/companies')).json();
+  if (!data.companies.length) {
+    view.innerHTML = `<p class="text-ink-300">No audit results yet. Run <code class="font-mono">python -m scripts.run_audit</code>.</p>`;
+    return;
+  }
+  const s = data.sensitivity || {};
+  view.innerHTML = `
+    <div class="overflow-x-auto rounded-lg border border-ink-700">
+    <table class="w-full text-sm">
+      <thead class="bg-ink-850 text-ink-300 text-left">
+        <tr><th class="px-3 py-2">#</th><th class="px-3 py-2">Company</th><th class="px-3 py-2">Sector</th>
+            <th class="px-3 py-2">Risk</th><th class="px-3 py-2 text-right">Claims</th>
+            <th class="px-3 py-2 text-right">Mean vagueness</th><th class="px-3 py-2 text-right">Evidence conflicts</th>
+            <th class="px-3 py-2 text-right">Unverifiable</th><th class="px-3 py-2 text-right">Cross-year flags</th></tr>
+      </thead>
+      <tbody class="divide-y divide-ink-800">
+        ${data.companies.map((c, i) => `
+          <tr class="hover:bg-ink-850">
+            <td class="px-3 py-2 text-ink-400">${i + 1}</td>
+            <td class="px-3 py-2">${c.has_report ? `<a class="text-accent-400 hover:underline" href="#${esc(c.company_id)}">${esc(c.name)}</a>` : esc(c.name)}
+                <span class="text-ink-400 text-xs ml-1">${esc(c.nse_symbol)}</span></td>
+            <td class="px-3 py-2 text-ink-300">${esc(c.sector)}</td>
+            <td class="px-3 py-2">${riskBar(c.risk)}</td>
+            <td class="px-3 py-2 text-right tabular-nums">${c.n_claims}</td>
+            <td class="px-3 py-2 text-right tabular-nums">${num(c.mean_vagueness)}</td>
+            <td class="px-3 py-2 text-right tabular-nums">${pct(c.share_contradicted)}</td>
+            <td class="px-3 py-2 text-right tabular-nums">${pct(c.share_unverifiable)}</td>
+            <td class="px-3 py-2 text-right tabular-nums">${c.cross_year_flags}</td>
+          </tr>`).join('')}
+      </tbody>
+    </table></div>
+    <p class="text-xs text-ink-400 mt-3">Risk ranks companies for review (0–1): weights
+      ${Object.entries(data.weights || {}).map(([k, v]) => `${esc(k)} ${v}`).join(' · ')}.
+      ${s.tau_mean != null ? `Ranking stability under weight changes: Kendall τ mean ${num(s.tau_mean)} (5th percentile ${num(s.tau_p05)}).` : ''}</p>`;
+  footer(data);
+}
+
+function evidenceItem(e) {
+  const text = esc((e.text || '').split('Original Table:').pop().split('Source Text:').pop().replace(/\s+/g, ' ').slice(0, 600));
+  const src = e.url_or_citation || '';
+  const link = /^https?:/.test(src) ? `<a class="text-accent-400 hover:underline break-all" href="${esc(src)}" target="_blank" rel="noopener noreferrer">${esc(src)}</a>` : esc(src);
+  const untrusted = e.source_type === 'news' ? '<span class="pill bg-ink-700 text-ink-300 ml-1">news headline · unverified source</span>' : '';
+  return `<li class="border-l-2 border-ink-600 pl-3 py-1">
+    <div class="text-xs text-ink-400 font-mono">${esc(e.evidence_id)} · ${esc(e.source_type)} · ${esc(e.date || 'n.d.')}${untrusted}</div>
+    <div class="text-ink-200">${text}</div><div class="text-xs text-ink-400">${link}</div></li>`;
+}
+
+function claimRow(it) {
+  const c = it.claim, n = it.numeric_check;
+  const pdf = c.doc_id ? `<a class="text-accent-400 hover:underline" href="/api/documents/${encodeURIComponent(c.doc_id)}/pdf#page=${c.page}" target="_blank">p.${c.page}</a>` : `p.${c.page}`;
+  const fields = [['type', c.claim_type], ['scope', (c.scope || []).join('+') || '–'], ['baseline', c.baseline_year ?? '–'],
+                  ['target', c.target_year ?? '–'], ['value', c.value != null ? `${c.value}${c.unit || ''}` : '–']];
+  const vag = c.vagueness_score != null ? `${num(c.vagueness_score)}${c.vagueness_model === 'heuristic-uncalibrated' ? ' <span class="text-ink-400" title="Not yet calibrated on labelled data">(uncalibrated)</span>' : ''}` : '–';
+  const demoted = (it.guard_log || []).filter(g => g.action === 'demoted');
+  return `<details class="rounded-lg border border-ink-700 bg-ink-900 mb-2">
+    <summary class="px-4 py-3 flex flex-wrap gap-3 items-start">
+      <div class="w-28 shrink-0">${pill(it.verdict)}</div>
+      <div class="flex-1 min-w-[16rem]"><div class="text-ink-100">“${esc(c.verbatim_span)}”</div>
+        <div class="text-xs text-ink-400 mt-1">FY${esc(c.fiscal_year)} · ${pdf} · vagueness ${vag}
+          ${it.judge_verdict && it.judge_verdict !== it.verdict ? ` · judge said ${esc(it.judge_verdict)}${demoted.length ? ', demoted by ' + demoted.map(g => esc(g.guard)).join(', ') : ''}` : ''}</div></div>
+    </summary>
+    <div class="px-4 pb-4 text-sm space-y-3 border-t border-ink-800 pt-3">
+      <div class="flex flex-wrap gap-x-5 gap-y-1 text-xs text-ink-300">${fields.map(([k, v]) => `<span><span class="text-ink-400">${k}</span> ${esc(v)}</span>`).join('')}</div>
+      ${n ? `<div class="rounded bg-ink-850 px-3 py-2 text-xs"><b class="text-ink-200">Numeric check:</b> <span class="font-mono">${esc(n.status)}</span> — ${esc(n.reason)}
+          ${n.change_to_date != null ? ` · change to date ${pct(n.change_to_date)}` : ''}${n.yoy_change != null ? ` · last year-on-year ${pct(n.yoy_change)}` : ''}</div>` : ''}
+      ${(it.rationale || []).length ? `<div><div class="text-xs text-ink-400 mb-1">Rationale</div><ul class="list-disc pl-5 text-ink-200">${it.rationale.map(s => `<li>${esc(s)}</li>`).join('')}</ul></div>` : ''}
+      ${(it.cited_evidence || []).length ? `<div><div class="text-xs text-ink-400 mb-1">Cited evidence</div><ul class="space-y-2">${it.cited_evidence.map(evidenceItem).join('')}</ul></div>` : '<div class="text-xs text-ink-400">No evidence cited.</div>'}
+      ${demoted.length ? `<div class="text-xs text-ink-400">Guard log: ${demoted.map(g => `${esc(g.guard)} — ${esc(g.reason)}`).join('; ')}</div>` : ''}
+    </div></details>`;
+}
+
+async function companyView(isin) {
+  const r = await fetch(`/api/audit/companies/${encodeURIComponent(isin)}`);
+  if (!r.ok) { view.innerHTML = `<p class="text-danger-400">No audit report for ${esc(isin)}.</p>`; return; }
+  const d = await r.json(), rk = d.risk, co = d.company;
+  const counts = d.claims.reduce((a, it) => (a[it.verdict] = (a[it.verdict] || 0) + 1, a), {});
+  view.innerHTML = `
+    <div class="mb-4"><h2 class="text-lg font-semibold">${esc(co.name)} <span class="text-ink-400 text-sm">${esc(co.nse_symbol)} · ${esc(co.isin)} · ${esc(co.sector)}</span></h2></div>
+    <div class="grid grid-cols-2 md:grid-cols-5 gap-3 mb-4">
+      ${[['Risk score', riskBar(rk.risk)], ['Claims', rk.n_claims], ['Mean vagueness', num(rk.mean_vagueness)],
+         ['Evidence conflicts', pct(rk.share_contradicted)], ['Unverifiable', pct(rk.share_unverifiable)]]
+        .map(([k, v]) => `<div class="rounded-lg border border-ink-700 bg-ink-900 px-3 py-2"><div class="text-xs text-ink-400">${k}</div><div class="text-base mt-1">${v}</div></div>`).join('')}
+    </div>
+    <div class="flex flex-wrap gap-2 mb-3 text-xs">${Object.keys(VERDICT).map(v => `${pill(v)} <span class="text-ink-300 mr-2">${counts[v] || 0}</span>`).join('')}</div>
+    ${(d.cross_year_flags || []).length ? `<div class="rounded-lg border border-ink-700 bg-ink-900 px-4 py-3 mb-4 text-sm"><div class="text-ink-300 mb-1">Cross-year changes</div>
+       <ul class="list-disc pl-5">${d.cross_year_flags.map(f => `<li>${esc(f.flag.replace(/_/g, ' '))}: ${esc(f.before)} → ${esc(f.after)}</li>`).join('')}</ul></div>` : ''}
+    <div>${d.claims.map(claimRow).join('')}</div>`;
+}
+
+function footer(data) {
+  document.getElementById('footer').textContent = data && data.generated
+    ? `Results generated ${data.generated}${data.git_dirty ? ' from uncommitted code' : ''}.` : '';
+}
+
+function route() {
+  const isin = location.hash.slice(1);
+  (isin ? companyView(isin) : listView()).catch(e => { view.innerHTML = `<p class="text-danger-400">Failed to load: ${esc(e.message)}</p>`; });
+  window.scrollTo(0, 0);
+}
+document.getElementById('home-link').addEventListener('click', e => { e.preventDefault(); location.hash = ''; });
+window.addEventListener('hashchange', route);
+route();
+</script>
+</body>
+</html>

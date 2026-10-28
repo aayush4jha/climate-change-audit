@@ -1,0 +1,142 @@
+[
+ {
+  "doc_id": "BRSR_2022-23-a0d32e705261",
+  "company_id": "INE917I01010",
+  "report_fiscal_year": "2022-23",
+  "fiscal_year": "2022-23",
+  "metric": "scope1_emissions",
+  "scope": [
+   "1"
+  ],
+  "value": 8667.0,
+  "unit": "Metric tonnes of CO2 eq",
+  "canonical_value": 8667.0,
+  "canonical_unit": "tCO2e",
+  "conversion": "",
+  "unit_inferred": false,
+  "page": 27,
+  "chunk_id": -1,
+  "row_label": "Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available)",
+  "value_raw": "8,667",
+  "brsr_section": "C:P6",
+  "is_primary": true,
+  "fy_inferred": false
+ },
+ {
+  "doc_id": "BRSR_2022-23-a0d32e705261",
+  "company_id": "INE917I01010",
+  "report_fiscal_year": "2022-23",
+  "fiscal_year": "2021-22",
+  "metric": "scope1_emissions",
+  "scope": [
+   "1"
+  ],
+  "value": 7853.0,
+  "unit": "Metric tonnes of CO2 eq",
+  "canonical_value": 7853.0,
+  "canonical_unit": "tCO2e",
+  "conversion": "",
+  "unit_inferred": false,
+  "page": 27,
+  "chunk_id": -1,
+  "row_label": "Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, FCs, SF6, NF3, if available)",
+  "value_raw": "7,853",
+  "brsr_section": "C:P6",
+  "is_primary": true,
+  "fy_inferred": false
+ },
+ {
+  "doc_id": "BRSR_2022-23-a0d32e705261",
+  "company_id": "INE917I01010",
+  "report_fiscal_year": "2022-23",
+  "fiscal_year": "2022-23",
+  "metric": "scope2_emissions",
+  "scope": [
+   "2"
+  ],
+  "value": 72002.0,
+  "unit": "Metric tonnes of CO2 eq",
+  "canonical_value": 72002.0,
+  "canonical_unit": "tCO2e",
+  "conversion": "",
+  "unit_inferred": false,
+  "page": 27,
+  "chunk_id": -1,
+  "row_label": "Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available)",
+  "value_raw": "72,002",
+  "brsr_section": "C:P6",
+  "is_primary": true,
+  "fy_inferred": false
+ },
+ {
+  "doc_id": "BRSR_2022-23-a0d32e705261",
+  "company_id": "INE917I01010",
+  "report_fiscal_year": "2022-23",
+  "fiscal_year": "2021-22",
+  "metric": "scope2_emissions",
+  "scope": [
+   "2"
+  ],
+  "value": 68515.0,
+  "unit": "Metric tonnes of CO2 eq",
+  "canonical_value": 68515.0,
+  "canonical_unit": "tCO2e",
+  "conversion": "",
+  "unit_inferred": false,
+  "page": 27,
+  "chunk_id": -1,
+  "row_label": "Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available)",
+  "value_raw": "68,515",
+  "brsr_section": "C:P6",
+  "is_primary": true,
+  "fy_inferred": false
+ },
+ {
+  "doc_id": "BRSR_2022-23-a0d32e705261",
+  "company_id": "INE917I01010",
+  "report_fiscal_year": "2022-23",
+  "fiscal_year": "2022-23",
+  "metric": "scope1_2_intensity",
+  "scope": [
+   "1",
+   "2"
+  ],
+  "value": 2.1,
+  "unit": "Metric tonnes of CO2 eq per crore rupee",
+  "canonical_value": 2.1,
+  "canonical_unit": "tCO2e/₹ crore",
+  "conversion": "",
+  "unit_inferred": false,
+  "page": 27,
+  "chunk_id": -1,
+  "row_label": "Total Scope 1 and Scope 2 emissions per crore rupee of turnover",
+  "value_raw": "2.1",
+  "brsr_section": "C:P6",
+  "is_primary": true,
+  "fy_inferred": false
+ },
+ {
+  "doc_id": "BRSR_2022-23-a0d32e705261",
+  "company_id": "INE917I01010",
+  "report_fiscal_year": "2022-23",
+  "fiscal_year": "2021-22",
+  "metric": "scope1_2_intensity",
+  "scope": [
+   "1",
+   "2"
+  ],
+  "value": 2.2,
+  "unit": "Metric tonnes of CO2 eq per crore rupee",
+  "canonical_value": 2.2,
+  "canonical_unit": "tCO2e/₹ crore",
+  "conversion": "",
+  "unit_inferred": false,
+  "page": 27,
+  "chunk_id": -1,
+  "row_label": "Total Scope 1 and Scope 2 emissions per crore rupee of turnover",
+  "value_raw": "2.2",
+  "brsr_section": "C:P6",
+  "is_primary": true,
+  "fy_inferred": false
+ }
+]

@@ -1,0 +1,1654 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Coal India Ltd.",
+  "isin": "INE522F01014",
+  "nse_symbol": "COALINDIA",
+  "sector": "Oil Gas & Consumable Fuels"
+ },
+ "risk": {
+  "company_id": "INE522F01014",
+  "n_claims": 24,
+  "mean_vagueness": 0.49790833333333334,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.3333333333333333,
+  "cross_year_flags": 0,
+  "risk": 0.19937249999999998,
+  "components": {
+   "vagueness": 0.49790833333333334,
+   "contradicted": 0.0,
+   "unverifiable": 0.3333333333333333,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "In order to reduce its carbon footprint within its operational area, CIL is actively prioritizing energy efficiency measures and actively pursuing various carbon-offsetting initiatives.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-0210651a4214:c80:f95373b5f0",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 14,
+    "vagueness_score": 0.6611,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.8,
+   "rationale": [
+    "The page 36 energy-efficiency initiative installed 1,57,216 LED lights, 1,679 energy-efficient air conditioners, 18,626 energy-efficient super fans, 71 e-vehicles, replaced 169 old motors, installed 1,016 auto timers and 54,690 KVAR capacitor banks, saving 52.10 million units and reducing 42,725 tonnes of CO2 per annum.",
+    "Page 28 reports about 20 MW of rooftop solar projects under implementation, about 725 MW of solar projects on identified land, WCL reducing 940 tonnes of CO2 in FY 22-23 through solar energy, and about 68.36 lakh renewable-energy units generated, a 70% increase."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c197",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 20 MW: Furthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries.\n- 725 MW: To cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity.\n- 22, 23, 940: In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\n\nClimate Quantities:\n- 940 Tonnes of CO2\n\nSource Text:\nSolar Program, comprising both rooftop and ground-mounted solar installations, at its sites to further support its efforts in reducing GHG emissions.\nFurthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries. The company is also identifying additional rooftops to meet the residential and commercial power demands of its subsidiaries, thereby reducing overall power costs.\n\nTo cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity. In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.9700047373771667,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p36:c240",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.\n\nSurrounding Context: | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along-with summary) | Outcome of the initiative | | --- | --- | --- | --- | | | Effective use of Mine water utilisation | Supplier 2691.57 Lakh KL of mine water for Community | CIL's effort to make water available to communities around its mining areas benefited more than 11.1 Lakh people in 2022-23. 7271.32 Acre land area was irrigated in 2022-23. | | 4 | Energy efficiency | Installed 1,57,216 LED lights, 1679 Energy efficient air conditioners, 18,626 Energy efficient super fans, 71 E-vehicles have been deployed and 169 Old motors replaced with energy efficient motors. Also, CIL has installed 1016 Auto timers and 54,690 KVAR of capacitor banks have been procured & installed | 52.10 million units Electrical energy saved 42,725 tonnes of CO2 emission reduced per annum | | 5 | Implementation of modern mining technology or coal production like Surface miner, Highwall Mining, Continuous miner, longwall mining | Blast free Coal production | Around 54% of CIL's coal production (378 MT) was achieved in FY2022-23 by surface miners. 12.4 MT coal produced from UG mines through blast free methods | | 6 | De\n\nStructured Table Relationships:\n- Effective use of Mine water | Details of the initiative (Web-link, if any, may be provided along-with summary): Supplier 2691.57 Lakh KL of mine water\n- Energy efficiency | Details of the initiative (Web-link, if any, may be provided along-with summary): Installed 1,57,216 LED lights, 1679\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): Energy efficient air conditioners, 18,626\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): Energy efficient super fans, 71 E-vehicles\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): have been deployed and 169 Old motors\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): Also, CIL has installed 1016 Auto timers\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): and 54,690 KVAR of capacitor banks have\n- Deployment of Fog Canons for | Details of the initiative (Web-link, if any, may b",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 36",
+     "date": "2022-23",
+     "score": 0.9465031027793884,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c198",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 22, 23, 940: In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\n- 2022, 23,, 68.36, 70%: In the fiscal year 2022-23, the company achieved significant progress in solar energy generation, with a total of approximately 68.36 lakh units produced through its renewable energy (RE) units, marking a remarkable 70% increase compared to the previous year.\n\nGraph or Trend Interpretation From Text:\n- In the fiscal year 2022-23, the company achieved significant progress in solar energy generation, with a total of approximately 68.36 lakh units produced through its renewable energy (RE) units, marking a remarkable 70% increase compared to the previous year.\n\nClimate Quantities:\n- 940 Tonnes of CO2\n- 70%\n\nSource Text:\nregulations on open access and grid connectivity. In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\nRenewable Energy initiatives: Coal India Ltd (CIL) is strategically positioned to embrace clean energy sources in order to meet its electrical energy requirements. In the fiscal year 2022-23, the company achieved significant progress in solar energy generation, with a total of approximately 68.36 lakh units produced through its renewable energy (RE) units, marking a remarkable 70% increase compared to the previous year.\n\nFMC- FMC projects involve the installation of piped conveyor belts to move coal from pitheads to loading points, where a rapid loading system is employed to load coal into railway rakes. By eliminating the need for road movement of coal and integrating rapid loading systems, several benefits are achieved. These include:",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.9438285827636719,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Through the adoption of multiple initiatives, the Company, along with its subsidiaries, has undertaken various projects focused on carbon reduction.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-0210651a4214:c196:87876eb656",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.6197,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The report describes a Solar Program comprising rooftop and ground-mounted solar installations to support efforts in reducing GHG emissions. [report:BRSR_2022-23-0210651a4214:p28:c197]",
+    "CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries. [report:BRSR_2022-23-0210651a4214:p28:c197]",
+    "In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy). [report:BRSR_2022-23-0210651a4214:p28:c197]",
+    "The Company planted 31.01 Lakh saplings over 1613 Ha land area with a carbon sink potential of 80,908 tonne CO2 equivalent annually. [report:BRSR_2022-23-0210651a4214:p28:c201]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c197",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 20 MW: Furthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries.\n- 725 MW: To cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity.\n- 22, 23, 940: In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\n\nClimate Quantities:\n- 940 Tonnes of CO2\n\nSource Text:\nSolar Program, comprising both rooftop and ground-mounted solar installations, at its sites to further support its efforts in reducing GHG emissions.\nFurthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries. The company is also identifying additional rooftops to meet the residential and commercial power demands of its subsidiaries, thereby reducing overall power costs.\n\nTo cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity. In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.9432399272918701,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c201",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 31.01, 1613, 80,908: Carbon sink through Plantation: The Company also planted 31.01 Lakh saplings over 1613 Ha land area with a carbon sink potential of 80,908 tonne CO2 equivalent annually.\n\nClimate Quantities:\n- 80,908 tonne CO2 equivalent\n\nSource Text:\nsolar tenders organized by SECI (Solar Energy Corporation of India), DISCOMs (Distribution Companies), Power exchanges, and other relevant entities.\nCarbon sink through Plantation: The Company also planted 31.01 Lakh saplings over 1613 Ha land area with a carbon sink potential of 80,908 tonne CO2 equivalent annually.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.7689530253410339,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "To achieve this, the Company aims to reduce energy consumption and implement modern technologies that effectively mitigate GHG emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-0210651a4214:c196:c32bfcdf06",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.7735,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The report describes a solar program of rooftop and ground-mounted installations intended to further support efforts in reducing GHG emissions. [report:BRSR_2022-23-0210651a4214:p28:c197] \"Solar Program, comprising both rooftop and ground-mounted solar installations, at its sites to further support its efforts in reducing GHG emissions.\"",
+    "CIL is implementing approximately 20 MW of rooftop solar projects across subsidiaries and has identified land for approximately 725 MW of solar projects, and in FY 22-23 WCL reduced 940 tonnes of CO2 using renewable solar energy. [report:BRSR_2022-23-0210651a4214:p28:c197] \"approximately 20 MW rooftop solar power projects\"; \"approximately 725 MW of solar projects\"; \"In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\"",
+    "CIL has a 3000 MW solar power target to offset its current reliance on fossil fuel-based power. [report:BRSR_2022-23-0210651a4214:p28:c199] \"the establishment of 3000 MW Solar Power Projects to offset its current reliance on fossil fuel-based power.\""
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c197",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 20 MW: Furthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries.\n- 725 MW: To cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity.\n- 22, 23, 940: In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\n\nClimate Quantities:\n- 940 Tonnes of CO2\n\nSource Text:\nSolar Program, comprising both rooftop and ground-mounted solar installations, at its sites to further support its efforts in reducing GHG emissions.\nFurthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries. The company is also identifying additional rooftops to meet the residential and commercial power demands of its subsidiaries, thereby reducing overall power costs.\n\nTo cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity. In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.9364873766899109,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c199",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 1: These include: 1.\n- 1: 1.\n- 2: 2.\n- 3: 3.\n- 4: 4.\n- 3000 MW: This includes the establishment of 3000 MW Solar Power Projects to offset its current reliance on fossil fuel-based power.\n- 3000 MW: CIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target:\n\nSource Text:\nrailway rakes. By eliminating the need for road movement of coal and integrating rapid loading systems, several benefits are achieved. These include:\n1. 1. Reduction of transportation cost from coal face to Railway Sidings.\n2. 2. Reduction of diesel consumption and cost for Payloader operation.\n3. 3. Reduction of diesel consumption and cost for Truck operation.\n4. 4. Reduced road maintenance cost for reduced truck transportation trips and coal spillage.\n\nAs part of its commitment to sustainability, CIL has formulated a comprehensive plan to transform into a netzero energy company. This includes the establishment of 3000 MW Solar Power Projects to offset its current reliance on fossil fuel-based power. To drive this initiative, CIL has established a subsidiary company called 'CIL Navikarniya Urja Limited (CNUL)' to explore new business opportunities in the field of renewable energy.\n\nCIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target:",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.9150023460388184,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Understanding the environmental impact of GHGs, the Company is committed to providing affordable energy with a minimal carbon footprint.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-0210651a4214:c196:bbe22d6cc1",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.7467,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "Climate TRACE attributes 102,297,571 tCO2e to the company's 296 Indian assets in calendar year 2023. [registry:climatetrace:INE522F01014:2023]",
+    "The company signed an MOU on October 13, 2022 for a 1190 MW solar power plant and reported an 80,908 tonne CO2 equivalent annual carbon sink from plantation. [report:BRSR_2022-23-0210651a4214:p28:c195] [report:BRSR_2022-23-0210651a4214:p28:c201]",
+    "The claim contains no number, scope, baseline year, or target year to verify against these figures."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c195",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 2020, 21: The above assessment is based on CMPDI's report on 'Carbon Footprint Analysis of CIL and Roadmap for Carbon Neutrality 2020-21'.\n- 13, 2022,, 1190 MW, s 2000 MW: In line with this strategy, CIL has signed a Memorandum of Understanding (MOU) with Rajasthan Rajya Vidyut Utpadan Nigam Ltd (RVUNL) on October 13th, 2022, for the establishment of a 1190 MW solar power plant at RVUNL's 2000 MW solar park.\n- 115 MW, 55 MW, , 40 MW, 50 MW: Additionally, project DPRs (Detailed Project Reports) for a total of 115 MW capacity are currently under approval stage, with respective allocations of 55 MW from WCL (Western Coalfields Limited), 40 MW from SECL (South Eastern Coalfields Limited), and 50 MW from MCL (Mahanadi Coalfields Limited).\n- 7: 7.\n\nSource Text:\nThe above assessment is based on CMPDI's report on 'Carbon Footprint Analysis of CIL and Roadmap for Carbon Neutrality 2020-21'.\n\nIn line with this strategy, CIL has signed a Memorandum of Understanding (MOU) with Rajasthan Rajya Vidyut Utpadan Nigam Ltd (RVUNL) on October 13th, 2022, for the establishment of a 1190 MW solar power plant at RVUNL's 2000 MW solar park. Additionally, project DPRs (Detailed Project Reports) for a total of 115 MW capacity are currently under approval stage, with respective allocations of 55 MW from WCL (Western Coalfields Limited), 40 MW from SECL (South Eastern Coalfields Limited), and 50 MW from MCL (Mahanadi Coalfields Limited).\n\n7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.4014941453933716,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c201",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 31.01, 1613, 80,908: Carbon sink through Plantation: The Company also planted 31.01 Lakh saplings over 1613 Ha land area with a carbon sink potential of 80,908 tonne CO2 equivalent annually.\n\nClimate Quantities:\n- 80,908 tonne CO2 equivalent\n\nSource Text:\nsolar tenders organized by SECI (Solar Energy Corporation of India), DISCOMs (Distribution Companies), Power exchanges, and other relevant entities.\nCarbon sink through Plantation: The Company also planted 31.01 Lakh saplings over 1613 Ha land area with a carbon sink potential of 80,908 tonne CO2 equivalent annually.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.2643953561782837,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE522F01014:2023",
+     "source_type": "registry",
+     "company_id": "INE522F01014",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 102,297,571 tCO2e to 296 Indian assets owned by the company in calendar year 2023 (largest: Gevra Coal Mine 6,911,813 t; Kusmunda Coal Mine 5,843,061 t; Nigahi Coal Mine 4,211,098 t). Calendar year, not fiscal year; plants with several owners are counted in full. Includes wholly-owned subsidiaries: Bharat Coking Coal Ltd, Central Coalfields Ltd, Eastern Coalfields Ltd, Mahanadi Coalfields Ltd, North Eastern Coalfields Ltd, Northern Coalfields Ltd, South Eastern Coalfields Ltd, Western Coalfields Ltd.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2023,
+      "total_t": 102297571.40974511,
+      "n_assets": 296,
+      "subsidiaries": [
+       "Bharat Coking Coal Ltd",
+       "Central Coalfields Ltd",
+       "Eastern Coalfields Ltd",
+       "Mahanadi Coalfields Ltd",
+       "North Eastern Coalfields Ltd",
+       "Northern Coalfields Ltd",
+       "South Eastern Coalfields Ltd",
+       "Western Coalfields Ltd"
+      ]
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Notably, the Company has implemented a decentralized Solar Program, comprising both rooftop and ground-mounted solar installations, at its sites to further support its efforts in reducing GHG emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-0210651a4214:c196:2ac0a4dcb6",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.5483,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.7,
+   "rationale": [
+    "Page 28 restates the claim verbatim: \"Solar Program, comprising both rooftop and ground-mounted solar installations, at its sites to further support its efforts in reducing GHG emissions.\"",
+    "CIL is actively implementing approximately 20 MW of rooftop solar projects at various stages across subsidiaries and has identified land parcels for approximately 725 MW of solar projects.",
+    "In FY 22-23 WCL reduced 940 tonnes of CO2 using solar energy.",
+    "The evidence shows rooftop projects mid-implementation, ground-mounted land only identified rather than installed, and one subsidiary's CO2 reduction, but no figure confirms an implemented decentralized program with both rooftop and ground-mounted installations at its sites."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c197",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 20 MW: Furthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries.\n- 725 MW: To cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity.\n- 22, 23, 940: In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\n\nClimate Quantities:\n- 940 Tonnes of CO2\n\nSource Text:\nSolar Program, comprising both rooftop and ground-mounted solar installations, at its sites to further support its efforts in reducing GHG emissions.\nFurthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries. The company is also identifying additional rooftops to meet the residential and commercial power demands of its subsidiaries, thereby reducing overall power costs.\n\nTo cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity. In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.9994003772735596,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Solar Program, comprising both rooftop and ground-mounted solar installations, at its sites to further support its efforts in reducing GHG emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-0210651a4214:c197:a5fd0c5938",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.5602,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.92,
+   "rationale": [
+    "CIL's solar strategy includes development of solar projects on available land parcels and rooftops across its subsidiary companies, covering both ground-mounted and rooftop installations.",
+    "In FY 22-23, WCL reduced 940 tonnes of CO2 emissions by using renewable sources (solar energy).",
+    "Solar energy generation reached approximately 68.36 lakh units in FY 2022-23, a 70% increase over the previous year."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c200",
+     "text": "Development of solar projects on available land parcels and rooftops across its subsidiary companies, wherever feasible."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c198",
+     "text": "In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy)."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c200",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 3000 MW, 1679, 18,626, 71, 169, 1016, 54,690: CIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target: Energy Conservation Measures: Further, a comprehensive energy conservation initiative has resulted in the replacement/installation of 1679 energy-efficient ACs, 18,626 energy-efficient super fans, deployment of 71 E-vehicles, replacement of 169 old motors with energyefficient motors, installation of 1016 auto timers, and procurement/installation of 54,690 KVAR of capacitor banks.\n- 1: 1.\n- 2: 2.\n- 3: 3.\n\nSource Text:\nnew business opportunities in the field of renewable energy.\n\nCIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target:\nEnergy Conservation Measures: Further, a comprehensive energy conservation initiative has resulted in the replacement/installation of 1679 energy-efficient ACs, 18,626 energy-efficient super fans, deployment of 71 E-vehicles, replacement of 169 old motors with energyefficient motors, installation of 1016 auto timers, and procurement/installation of 54,690 KVAR of capacitor banks.\n\n1. - Development of solar projects on available land parcels and rooftops across its subsidiary companies, wherever feasible.\n2. - Implementation of solar projects in states with high solar potential, such as Rajasthan and Gujarat.\n3. - Participation in solar tenders organized by SECI (Solar Energy Corporation of India), DISCOMs (Distribution Companies), Power exchanges, and other relevant entities.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.7762215733528137,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c198",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 22, 23, 940: In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\n- 2022, 23,, 68.36, 70%: In the fiscal year 2022-23, the company achieved significant progress in solar energy generation, with a total of approximately 68.36 lakh units produced through its renewable energy (RE) units, marking a remarkable 70% increase compared to the previous year.\n\nGraph or Trend Interpretation From Text:\n- In the fiscal year 2022-23, the company achieved significant progress in solar energy generation, with a total of approximately 68.36 lakh units produced through its renewable energy (RE) units, marking a remarkable 70% increase compared to the previous year.\n\nClimate Quantities:\n- 940 Tonnes of CO2\n- 70%\n\nSource Text:\nregulations on open access and grid connectivity. In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\nRenewable Energy initiatives: Coal India Ltd (CIL) is strategically positioned to embrace clean energy sources in order to meet its electrical energy requirements. In the fiscal year 2022-23, the company achieved significant progress in solar energy generation, with a total of approximately 68.36 lakh units produced through its renewable energy (RE) units, marking a remarkable 70% increase compared to the previous year.\n\nFMC- FMC projects involve the installation of piped conveyor belts to move coal from pitheads to loading points, where a rapid loading system is employed to load coal into railway rakes. By eliminating the need for road movement of coal and integrating rapid loading systems, several benefits are achieved. These include:",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.42949554324150085,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Furthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 20.0,
+    "unit": "MW",
+    "claim_id": "BRSR_2022-23-0210651a4214:c197:fe8b0abd7a",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.0191,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The report lists rooftop solar development only as part of a general three-pronged strategy for a 3000 MW solar power target across subsidiary companies, with no capacity figure attached. [report:BRSR_2022-23-0210651a4214:p28:c200]",
+    "The report's concrete solar capacities are a 1190 MW plant under an MOU and 115 MW of DPRs under approval (55 MW WCL, 40 MW SECL, 50 MW MCL), none described as rooftop and none totaling 20 MW. [report:BRSR_2022-23-0210651a4214:p28:c195]",
+    "The evidence contains no statement that CIL is implementing approximately 20 MW of rooftop solar projects across its subsidiaries."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c200",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 3000 MW, 1679, 18,626, 71, 169, 1016, 54,690: CIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target: Energy Conservation Measures: Further, a comprehensive energy conservation initiative has resulted in the replacement/installation of 1679 energy-efficient ACs, 18,626 energy-efficient super fans, deployment of 71 E-vehicles, replacement of 169 old motors with energyefficient motors, installation of 1016 auto timers, and procurement/installation of 54,690 KVAR of capacitor banks.\n- 1: 1.\n- 2: 2.\n- 3: 3.\n\nSource Text:\nnew business opportunities in the field of renewable energy.\n\nCIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target:\nEnergy Conservation Measures: Further, a comprehensive energy conservation initiative has resulted in the replacement/installation of 1679 energy-efficient ACs, 18,626 energy-efficient super fans, deployment of 71 E-vehicles, replacement of 169 old motors with energyefficient motors, installation of 1016 auto timers, and procurement/installation of 54,690 KVAR of capacitor banks.\n\n1. - Development of solar projects on available land parcels and rooftops across its subsidiary companies, wherever feasible.\n2. - Implementation of solar projects in states with high solar potential, such as Rajasthan and Gujarat.\n3. - Participation in solar tenders organized by SECI (Solar Energy Corporation of India), DISCOMs (Distribution Companies), Power exchanges, and other relevant entities.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.933843195438385,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c195",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 2020, 21: The above assessment is based on CMPDI's report on 'Carbon Footprint Analysis of CIL and Roadmap for Carbon Neutrality 2020-21'.\n- 13, 2022,, 1190 MW, s 2000 MW: In line with this strategy, CIL has signed a Memorandum of Understanding (MOU) with Rajasthan Rajya Vidyut Utpadan Nigam Ltd (RVUNL) on October 13th, 2022, for the establishment of a 1190 MW solar power plant at RVUNL's 2000 MW solar park.\n- 115 MW, 55 MW, , 40 MW, 50 MW: Additionally, project DPRs (Detailed Project Reports) for a total of 115 MW capacity are currently under approval stage, with respective allocations of 55 MW from WCL (Western Coalfields Limited), 40 MW from SECL (South Eastern Coalfields Limited), and 50 MW from MCL (Mahanadi Coalfields Limited).\n- 7: 7.\n\nSource Text:\nThe above assessment is based on CMPDI's report on 'Carbon Footprint Analysis of CIL and Roadmap for Carbon Neutrality 2020-21'.\n\nIn line with this strategy, CIL has signed a Memorandum of Understanding (MOU) with Rajasthan Rajya Vidyut Utpadan Nigam Ltd (RVUNL) on October 13th, 2022, for the establishment of a 1190 MW solar power plant at RVUNL's 2000 MW solar park. Additionally, project DPRs (Detailed Project Reports) for a total of 115 MW capacity are currently under approval stage, with respective allocations of 55 MW from WCL (Western Coalfields Limited), 40 MW from SECL (South Eastern Coalfields Limited), and 50 MW from MCL (Mahanadi Coalfields Limited).\n\n7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.8847833275794983,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 940.0,
+    "unit": "Tonnes",
+    "claim_id": "BRSR_2022-23-0210651a4214:c198:6b847b0bbb",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.0247,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.92,
+   "rationale": [
+    "The energy table reports solar consumption of 141635.808 X 10^8 J in FY 2021-22 and 246107.412 X 10^8 J in FY 2022-23, with no CO2 reduction value attached.",
+    "The GHG table reports Scope 1 emissions of 21257230.00 and 24006330.00 and Scope 2 emissions of 6637520.00 and 7495920.00 metric tonnes of CO2 equivalent for FY2022 and FY2023.",
+    "Neither table contains a figure of 940 tonnes of CO2 reduced by solar energy."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p26:c186",
+     "text": "Energy consumption through other sources (Solar) (C) (JOULE) | FY 2022-23: 246107.412 X 108"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p26:c186",
+     "text": "Energy consumption through other sources (Solar) (C) (JOULE) | FY 2021-22: 141635.808 X 108"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p26:c186",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nSurrounding Context: 002-115 116-332 333-513 Corporate Overview Statutory Reports Financial Statements 315 Leadership Indicators 1. 1. 2. 2. 3.\n\nStructured Table Relationships:\n- Total electricity consumption (A) (JOULE) - 1 KWH ≈ 3.6 X 106 J | FY 2022-23: 165844908 X 108\n- Total electricity consumption (A) (JOULE) - 1 KWH ≈ 3.6 X 106 J | FY 2021-22: 166372782.624 X 108\n- Total fuel consumption (B) (J) 1 Lt. ≈ 38 X 106 J | FY 2022-23: 166096608.82 X 108\n- Total fuel consumption (B) (J) 1 Lt. ≈ 38 X 106 J | FY 2021-22: 168494560.06 X 108\n- Energy consumption through other sources (Solar) (C) (JOULE) | FY 2022-23: 246107.412 X 108\n- Energy consumption through other sources (Solar) (C) (JOULE) | FY 2021-22: 141635.808 X 108\n- Total energy consumption (A+B+C) | FY 2022-23: 332187624.2 X 108\n- Total energy consumption (A+B+C) | FY 2021-22: 335008978.5 X 108\n- Energy intensity per rupee of turnover (Total energy consumption/ | FY 2022-23: 17720.87243\n- Energy intensity per rupee of turnover (Total energy consumption/ | FY 2021-22: 21952.93145\n- turnover in rupees) | FY 2022-23: (332187624.2 X 108\n- turnover in rupees) | FY 2021-22: (335008978.5 X 108\n- | FY 2022-23: /18745.557 X 108 )\n- | FY 2021-22: /15260.330 X 108 )\n\nKey Values:\n- FY 2022-23: 165844908 X 108 (Total electricity consumption (A) (JOULE) - 1 KWH ≈ 3.6 X 106 J)\n- FY 2021-22: 166372782.624 X 108 (Total electricity consumption (A) (JOULE) - 1 KWH ≈ 3.6 X 106 J)\n- FY 2022-23: 166096608.82 X 108 (Total fuel consumption (B) (J) 1 Lt. ≈ 38 X 106 J)\n- FY 2021-22: 168494560.06 X 108 (Total fuel consumption (B) (J) 1 Lt. ≈ 38 X 106 J)\n- FY 2022-23: 246107.412 X 108 (Energy consumption through other sources (Solar) (C) (JOULE))\n- FY 2021-22: 141635.808 X 108 (Energy consumption through other sources (Solar) (C) (JOULE))\n- FY 2022-23: 332187624.2 X 108 (Total energy consumption (A+B+C))\n- FY 2021-22: 335008978.5 X 108 (Total energy consumption (A+B+C))\n- FY 2022-23: 17720.87243 (Energy intensity per rupee of turnover (Total energy consumption/)\n- FY 2021-22: 21952.93145 (Energy intensity per rupee of turnover (Total energy consumption/)\n- FY 2022-23: (332187624.2 X 108 (turnover in rupees))\n- FY 2021-22: (335008978.5 X 108 (turnover in rupees))\n- FY 2022-23: /18745.557 X 108 ) ()\n- FY 2021-22: /15260.330 X 108 ) ()\n\nClimate Quantities:\n- 1 KWH [=0.0036 GJ]\n\nOriginal ",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 26",
+     "date": "2022-23",
+     "score": 0.592806875705719,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p27:c191",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 4. Has the Company implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and implem\n\nImportant Metrics:\n- 2, 1: Provide details of greenhouse gas emissions (Scope1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY2023 FY2022 1.\n- 1, N2, 24006330.00, 21257230.00, 2: Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 24006330.00 21257230.00 2.\n- 2, N2, 7495920.00, 6637520.00, 1, 2, 168.05, 182.70, 1, 2: Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 7495920.00 6637520.00 Total Scope 1 and Scope 2 emissions per rupee of turnover 168.05 182.70 Metric tonnes of CO2 equivalent/ H Total Scope 1 and Scope 2 emission intensity (optional) - - – the relevant metric may be selected by the entity Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n\nClimate Quantities:\n- 182.70\n\nMetric tonnes of CO2 equivalent\n- Scopes: 1, 2\n\nSource Text:\nProvide details of greenhouse gas emissions (Scope1 and Scope 2 emissions) & its intensity, in the following format:\n\nParameter Unit FY2023 FY2022\n1. Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 24006330.00 21257230.00\n2. Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available)\n\nMetric tonnes of CO2 equivalent\n\n7495920.00 6637520.00\n\nTotal Scope 1 and Scope 2 emissions per rupee of turnover\n\n168.05 182.70\n\nMetric tonnes of CO2 equivalent/ H\n\nTotal Scope 1 and Scope 2 emission intensity (optional)\n\n- -\n\n– the relevant metric may be selected by the entity\n\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency.\n\nYes. All evaluation is carried out by CMPDI.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 27",
+     "date": "2022-23",
+     "score": 0.528521716594696,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 4. Has the Company implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and implem",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Renewable Energy initiatives: Coal India Ltd (CIL) is strategically positioned to embrace clean energy sources in order to meet its electrical energy requirements.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-0210651a4214:c198:f2b4c959f8",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.7628,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.8,
+   "rationale": [
+    "CIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target.",
+    "CIL's subsidiaries identified land parcels for approximately 725 MW of solar projects to cater to captive requirements.",
+    "CIL is implementing approximately 20 MW of rooftop solar projects across subsidiaries.",
+    "WCL reduced 940 tonnes of CO2 emissions using solar energy in FY 22-23."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c200",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 3000 MW, 1679, 18,626, 71, 169, 1016, 54,690: CIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target: Energy Conservation Measures: Further, a comprehensive energy conservation initiative has resulted in the replacement/installation of 1679 energy-efficient ACs, 18,626 energy-efficient super fans, deployment of 71 E-vehicles, replacement of 169 old motors with energyefficient motors, installation of 1016 auto timers, and procurement/installation of 54,690 KVAR of capacitor banks.\n- 1: 1.\n- 2: 2.\n- 3: 3.\n\nSource Text:\nnew business opportunities in the field of renewable energy.\n\nCIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target:\nEnergy Conservation Measures: Further, a comprehensive energy conservation initiative has resulted in the replacement/installation of 1679 energy-efficient ACs, 18,626 energy-efficient super fans, deployment of 71 E-vehicles, replacement of 169 old motors with energyefficient motors, installation of 1016 auto timers, and procurement/installation of 54,690 KVAR of capacitor banks.\n\n1. - Development of solar projects on available land parcels and rooftops across its subsidiary companies, wherever feasible.\n2. - Implementation of solar projects in states with high solar potential, such as Rajasthan and Gujarat.\n3. - Participation in solar tenders organized by SECI (Solar Energy Corporation of India), DISCOMs (Distribution Companies), Power exchanges, and other relevant entities.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.9306635856628418,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c197",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 20 MW: Furthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries.\n- 725 MW: To cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity.\n- 22, 23, 940: In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\n\nClimate Quantities:\n- 940 Tonnes of CO2\n\nSource Text:\nSolar Program, comprising both rooftop and ground-mounted solar installations, at its sites to further support its efforts in reducing GHG emissions.\nFurthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries. The company is also identifying additional rooftops to meet the residential and commercial power demands of its subsidiaries, thereby reducing overall power costs.\n\nTo cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity. In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.9209845066070557,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "In the fiscal year 2022-23, the company achieved significant progress in solar energy generation, with a total of approximately 68.36 lakh units produced through its renewable energy (RE) units",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 68.36,
+    "unit": "lakh units",
+    "claim_id": "BRSR_2022-23-0210651a4214:c198:6978c3b4a2",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.019,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The BRSR table for FY2023 (FY2022-23) reports total electricity consumption from renewable sources of 6836317 KWH and total energy consumed from renewable sources of 6836317 KWH. [report:BRSR_2022-23-0210651a4214:p33:c225] Quote: \"FY2023: 6836317 (Total electricity consumption (A) (KWH))\" and \"FY2023: 6836317 (Total energy consumed from renewable sources (A+B+C))\"."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p33:c225",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nSurrounding Context: 322 Coal India Limited Integrated Annual Report 2022-23 Leadership Indicators 1. Provide break-up of the total energy consumed (in Joules or multiples) from renewable and non-renewable sources, in the following format: Parameter FY2023 FY2022 From renewable sources Total electricity consumption (A) (KWH) 6836317 3934328 Total fuel consumption (B) - Energy consumption through other sources (C) - Total energy consumed from renewable sources (A+B+C) 6836317 3934328 From non-renewable sources Total electricity consumption (A) (KWH) 4606803000 4621466184 Total fuel consumption (B) (Lt.) 437096339 443406737 Energy consumption through other sources (F) - Total energy consumed from non-renewable sources (D+E+F) - - Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Investment Grade Energy Audit (IGEA) study of 25 Nos. 2. Provide the following details related to water discharged: Parameter FY2023 FY2022 Water discharge by destination and level of treatment (in Lakh kilolitres) i) To Surface water 1.\n\nStructured Table Relationships:\n- Total electricity consumption (A) (KWH) | FY2023: 6836317\n- Total electricity consumption (A) (KWH) | FY2022: 3934328\n- Total energy consumed from renewable sources (A+B+C) | FY2023: 6836317\n- Total energy consumed from renewable sources (A+B+C) | FY2022: 3934328\n- Total electricity consumption (A) (KWH) | FY2023: 4606803000\n- Total electricity consumption (A) (KWH) | FY2022: 4621466184\n- Total fuel consumption (B) (Lt.) | FY2023: 437096339\n- Total fuel consumption (B) (Lt.) | FY2022: 443406737\n\nKey Values:\n- FY2023: 6836317 (Total electricity consumption (A) (KWH))\n- FY2022: 3934328 (Total electricity consumption (A) (KWH))\n- FY2023: 6836317 (Total energy consumed from renewable sources (A+B+C))\n- FY2022: 3934328 (Total energy consumed from renewable sources (A+B+C))\n- FY2023: 4606803000 (Total electricity consumption (A) (KWH))\n- FY2022: 4621466184 (Total electricity consumption (A) (KWH))\n- FY2023: 437096339 (Total fuel consumption (B) (Lt.))\n- FY2022: 443406737 (Total fuel consumption (B) (Lt.))\n\nOriginal Table:\n| Parameter From renewable sources | Column 2 | Column 3 | FY2023 | Column 5 | Column 6 | FY2022 |\n| --- | --- | --- | --- | --- | --- | --- |\n| Total electricity consumption (A) (KWH) | | | 6836317 | |",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 33",
+     "date": "2022-23",
+     "score": 0.5603006482124329,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "marking a remarkable 70% increase compared to the previous year",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 70.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-0210651a4214:c198:416cae571d",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.0854,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The claim concerns a 70% increase in solar energy generation, but the evidence only reports total electricity consumption from renewable sources (6,836,317 KWH in FY2023 versus 3,934,328 KWH in FY2022), not solar generation specifically.",
+    "No evidence from page 28 of the report is provided, so the claim's context and the figure it references cannot be checked.",
+    "The renewable electricity figures show roughly a 74% increase across all renewable sources, which is a different metric from solar energy generation."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p33:c222",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nImportant Metrics:\n- 322, 2022, 23, 1: 322 Coal India Limited Integrated Annual Report 2022-23 Leadership Indicators 1.\n- 6836317, 3934328, 6836317, 3934328, 4606803000, 4621466184, 437096339, 443406737: Provide break-up of the total energy consumed (in Joules or multiples) from renewable and non-renewable sources, in the following format: Parameter FY2023 FY2022 From renewable sources Total electricity consumption (A) (KWH) 6836317 3934328 Total fuel consumption (B) - Energy consumption through other sources (C) - Total energy consumed from renewable sources (A+B+C) 6836317 3934328 From non-renewable sources Total electricity consumption (A) (KWH) 4606803000 4621466184 Total fuel consumption (B) (Lt.) 437096339 443406737 Energy consumption through other sources (F) - Total energy consumed from non-renewable sources (D+E+F) - - Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n\nSource Text:\n322 Coal India Limited Integrated Annual Report 2022-23\n\nLeadership Indicators\n\n1. Provide break-up of the total energy consumed (in Joules or multiples) from renewable and non-renewable sources, in the following format:\n\nParameter FY2023 FY2022 From renewable sources\n\nTotal electricity consumption (A) (KWH) 6836317 3934328 Total fuel consumption (B) - Energy consumption through other sources (C) - Total energy consumed from renewable sources (A+B+C) 6836317 3934328 From non-renewable sources\n\nTotal electricity consumption (A) (KWH) 4606803000 4621466184 Total fuel consumption (B) (Lt.) 437096339 443406737 Energy consumption through other sources (F) - Total energy consumed from non-renewable sources (D+E+F) - -\n\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 33",
+     "date": "2022-23",
+     "score": 0.013788457028567791,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p33:c226",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nSurrounding Context: 322 Coal India Limited Integrated Annual Report 2022-23 Leadership Indicators 1. Provide break-up of the total energy consumed (in Joules or multiples) from renewable and non-renewable sources, in the following format: Parameter FY2023 FY2022 From renewable sources Total electricity consumption (A) (KWH) 6836317 3934328 Total fuel consumption (B) - Energy consumption through other sources (C) - Total energy consumed from renewable sources (A+B+C) 6836317 3934328 From non-renewable sources Total electricity consumption (A) (KWH) 4606803000 4621466184 Total fuel consumption (B) (Lt.) 437096339 443406737 Energy consumption through other sources (F) - Total energy consumed from non-renewable sources (D+E+F) - - Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Investment Grade Energy Audit (IGEA) study of 25 Nos. 2. Provide the following details related to water discharged: Parameter FY2023 FY2022 Water discharge by destination and level of treatment (in Lakh kilolitres) i) To Surface water 1.\n\nStructured Table Relationships:\n- - With treatment – please specify level of treatment | FY2023 -: 3,715.60\n- - With treatment – please specify level of treatment | FY2022 -: 3,697.33\n- - With treatment – please specify level of treatment | FY2023 -: 3,283.06\n- - With treatment – please specify level of treatment | FY2022 -: 3,220.28\n- Total water discharged (in Lakh kilolitres) | FY2023 -: 6,998.66\n- Total water discharged (in Lakh kilolitres) | FY2022 -: 6,917.61\n\nKey Values:\n- FY2023 -: 3,715.60 (- With treatment – please specify level of treatment)\n- FY2022 -: 3,697.33 (- With treatment – please specify level of treatment)\n- FY2023 -: 3,283.06 (- With treatment – please specify level of treatment)\n- FY2022 -: 3,220.28 (- With treatment – please specify level of treatment)\n- FY2023 -: 6,998.66 (Total water discharged (in Lakh kilolitres))\n- FY2022 -: 6,917.61 (Total water discharged (in Lakh kilolitres))\n\nOriginal Table:\n| Parameter Water discharge by destination and level of treatment (in Lakh kilolitres) i) To Surface water | Column 2 | Column 3 | Column 4 | FY2023 | Column 6 | Column 7 | FY2022 |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| - No treatment | | | | - | | | - |\n| - With treatment – please specify level of treatment | | | ",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 33",
+     "date": "2022-23",
+     "score": 0.013638232834637165,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "As part of its commitment to sustainability, CIL has formulated a comprehensive plan to transform into a netzero energy company.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-0210651a4214:c199:c1a4aadfb4",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.7343,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.8,
+   "rationale": [
+    "CIL's BRSR states its greenhouse gas assessment is based on CMPDI's report titled 'Carbon Footprint Analysis of CIL and Roadmap for Carbon Neutrality 2020-21'. [report:BRSR_2022-23-0210651a4214:p28:c195]",
+    "CIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target. [report:BRSR_2022-23-0210651a4214:p28:c200]",
+    "CIL lists development of a 3000 MW Solar Power Project within FY26 as a target. [report:BRSR_2022-23-0210651a4214:p9:c48]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c195",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 2020, 21: The above assessment is based on CMPDI's report on 'Carbon Footprint Analysis of CIL and Roadmap for Carbon Neutrality 2020-21'.\n- 13, 2022,, 1190 MW, s 2000 MW: In line with this strategy, CIL has signed a Memorandum of Understanding (MOU) with Rajasthan Rajya Vidyut Utpadan Nigam Ltd (RVUNL) on October 13th, 2022, for the establishment of a 1190 MW solar power plant at RVUNL's 2000 MW solar park.\n- 115 MW, 55 MW, , 40 MW, 50 MW: Additionally, project DPRs (Detailed Project Reports) for a total of 115 MW capacity are currently under approval stage, with respective allocations of 55 MW from WCL (Western Coalfields Limited), 40 MW from SECL (South Eastern Coalfields Limited), and 50 MW from MCL (Mahanadi Coalfields Limited).\n- 7: 7.\n\nSource Text:\nThe above assessment is based on CMPDI's report on 'Carbon Footprint Analysis of CIL and Roadmap for Carbon Neutrality 2020-21'.\n\nIn line with this strategy, CIL has signed a Memorandum of Understanding (MOU) with Rajasthan Rajya Vidyut Utpadan Nigam Ltd (RVUNL) on October 13th, 2022, for the establishment of a 1190 MW solar power plant at RVUNL's 2000 MW solar park. Additionally, project DPRs (Detailed Project Reports) for a total of 115 MW capacity are currently under approval stage, with respective allocations of 55 MW from WCL (Western Coalfields Limited), 40 MW from SECL (South Eastern Coalfields Limited), and 50 MW from MCL (Mahanadi Coalfields Limited).\n\n7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.8413717150688171,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c200",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 3000 MW, 1679, 18,626, 71, 169, 1016, 54,690: CIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target: Energy Conservation Measures: Further, a comprehensive energy conservation initiative has resulted in the replacement/installation of 1679 energy-efficient ACs, 18,626 energy-efficient super fans, deployment of 71 E-vehicles, replacement of 169 old motors with energyefficient motors, installation of 1016 auto timers, and procurement/installation of 54,690 KVAR of capacitor banks.\n- 1: 1.\n- 2: 2.\n- 3: 3.\n\nSource Text:\nnew business opportunities in the field of renewable energy.\n\nCIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target:\nEnergy Conservation Measures: Further, a comprehensive energy conservation initiative has resulted in the replacement/installation of 1679 energy-efficient ACs, 18,626 energy-efficient super fans, deployment of 71 E-vehicles, replacement of 169 old motors with energyefficient motors, installation of 1016 auto timers, and procurement/installation of 54,690 KVAR of capacitor banks.\n\n1. - Development of solar projects on available land parcels and rooftops across its subsidiary companies, wherever feasible.\n2. - Implementation of solar projects in states with high solar potential, such as Rajasthan and Gujarat.\n3. - Participation in solar tenders organized by SECI (Solar Energy Corporation of India), DISCOMs (Distribution Companies), Power exchanges, and other relevant entities.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.8100050687789917,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p9:c48",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 9\n\nSection: BRSR Section B — Management and Process Disclosures > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nSurrounding Context: Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9 Policy and management processes | 1. Weblink of the policies, if available | https://www.coalindia.in/policies/ | | | | | | | | | | 2. (Yes/No) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | | 3. (Yes/No) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | | 4. SA 8000, OHSAS, ISO, BIS) adopted by the Company and mapped to each principle.\n\nStructured Table Relationships:\n- 4. | a. Whether the Company's policy/policies cover each principle and its core elements of the NGRBCs. (Yes/No): Name of the national and international codes/certifications/ labels/ standards (e.g. Forest Stewardship Council, Fairtrade, Rainforest Alliance, Trustea) standards (e.g. SA 8000, OHSAS, ISO, BIS) adopted by the Company and mapped to each principle.\n- 4. | Yes: ISO 9001:2015 Quality Management System ISO 14001: Environment Management System, OHSAS 18001/ISO 45001: Occupational Health and Safety Management Systems ISO 50001:2018 Energy Management System ISO 37001:2016 Anti Bribery Management System\n- 5. | Yes: 1. Plantation over 6800 Ha land area in 5 years' time period (2021-22 to 202526) 2. CIL has targeted to supply 3450 Lakh m3 Mine water in 2025-26 for community use and irrigation purposes. 3. Develop 39 Eco Parks in 5 years' time period (2021-22 to 2025-26) Development of 3000 MW Solar Power Project within FY26\n- 6. | Yes: 1. CIL has achieved plantation over 1613 Ha in 2022-23 against the target of 1510 Ha 2. More than 2,691 Lakh units mine water has been shared for community use in FY 2022-23. 3. Three eco parks have been developed in 2022-23\n\nKey Values:\n- a. Whether the Company's policy/policies cover each principle and its core elements of the NGRBCs. (Yes/No): Name of the national and international codes/certifications/ labels/ standards (e.g. Forest Stewardship Council, Fairtrade, Rainforest Alliance, Trustea) standards (e.g. SA 8000, OHSAS, ISO, BIS) adopted by the Company and mapped to each principle. (4.)\n- Yes: ISO 9001:2015 Quality Management System ISO 14001: Environment Management System, OHSAS 18001/ISO 45001: Occupational Health and Safety Management Systems ISO 50001:2018 Energy Management System ISO 37001:2016 Anti Bribery Management System (4.)\n- Yes: 1. Plantation over 6800 Ha land area in 5 years' ",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 9",
+     "date": "2022-23",
+     "score": 0.4463115632534027,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "This includes the establishment of 3000 MW Solar Power Projects to offset its current reliance on fossil fuel-based power.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 3000.0,
+    "unit": "MW",
+    "claim_id": "BRSR_2022-23-0210651a4214:c199:9c7ef35061",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.0191,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "The report states CIL has a \"3000 MW solar power target\" and a three-pronged strategy to accomplish it.",
+    "CIL signed an MOU on October 13th, 2022 for a 1190 MW solar power plant and has DPRs for 115 MW under approval.",
+    "CIL is implementing about 20 MW of rooftop solar and identified land for about 725 MW of solar projects for captive requirements.",
+    "CIL frames the solar program as clean energy to meet its electrical energy requirements and reduce GHG emissions."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c200",
+     "text": "CIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target:"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c195",
+     "text": "CIL has signed a Memorandum of Understanding (MOU) with Rajasthan Rajya Vidyut Utpadan Nigam Ltd (RVUNL) on October 13th, 2022, for the establishment of a 1190 MW solar power plant at RVUNL's 2000 MW solar park."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c197",
+     "text": "CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c200",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 3000 MW, 1679, 18,626, 71, 169, 1016, 54,690: CIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target: Energy Conservation Measures: Further, a comprehensive energy conservation initiative has resulted in the replacement/installation of 1679 energy-efficient ACs, 18,626 energy-efficient super fans, deployment of 71 E-vehicles, replacement of 169 old motors with energyefficient motors, installation of 1016 auto timers, and procurement/installation of 54,690 KVAR of capacitor banks.\n- 1: 1.\n- 2: 2.\n- 3: 3.\n\nSource Text:\nnew business opportunities in the field of renewable energy.\n\nCIL has devised a three-pronged strategy to accomplish its 3000 MW solar power target:\nEnergy Conservation Measures: Further, a comprehensive energy conservation initiative has resulted in the replacement/installation of 1679 energy-efficient ACs, 18,626 energy-efficient super fans, deployment of 71 E-vehicles, replacement of 169 old motors with energyefficient motors, installation of 1016 auto timers, and procurement/installation of 54,690 KVAR of capacitor banks.\n\n1. - Development of solar projects on available land parcels and rooftops across its subsidiary companies, wherever feasible.\n2. - Implementation of solar projects in states with high solar potential, such as Rajasthan and Gujarat.\n3. - Participation in solar tenders organized by SECI (Solar Energy Corporation of India), DISCOMs (Distribution Companies), Power exchanges, and other relevant entities.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.8905182480812073,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c195",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 2020, 21: The above assessment is based on CMPDI's report on 'Carbon Footprint Analysis of CIL and Roadmap for Carbon Neutrality 2020-21'.\n- 13, 2022,, 1190 MW, s 2000 MW: In line with this strategy, CIL has signed a Memorandum of Understanding (MOU) with Rajasthan Rajya Vidyut Utpadan Nigam Ltd (RVUNL) on October 13th, 2022, for the establishment of a 1190 MW solar power plant at RVUNL's 2000 MW solar park.\n- 115 MW, 55 MW, , 40 MW, 50 MW: Additionally, project DPRs (Detailed Project Reports) for a total of 115 MW capacity are currently under approval stage, with respective allocations of 55 MW from WCL (Western Coalfields Limited), 40 MW from SECL (South Eastern Coalfields Limited), and 50 MW from MCL (Mahanadi Coalfields Limited).\n- 7: 7.\n\nSource Text:\nThe above assessment is based on CMPDI's report on 'Carbon Footprint Analysis of CIL and Roadmap for Carbon Neutrality 2020-21'.\n\nIn line with this strategy, CIL has signed a Memorandum of Understanding (MOU) with Rajasthan Rajya Vidyut Utpadan Nigam Ltd (RVUNL) on October 13th, 2022, for the establishment of a 1190 MW solar power plant at RVUNL's 2000 MW solar park. Additionally, project DPRs (Detailed Project Reports) for a total of 115 MW capacity are currently under approval stage, with respective allocations of 55 MW from WCL (Western Coalfields Limited), 40 MW from SECL (South Eastern Coalfields Limited), and 50 MW from MCL (Mahanadi Coalfields Limited).\n\n7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.3062814176082611,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c197",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 20 MW: Furthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries.\n- 725 MW: To cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity.\n- 22, 23, 940: In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\n\nClimate Quantities:\n- 940 Tonnes of CO2\n\nSource Text:\nSolar Program, comprising both rooftop and ground-mounted solar installations, at its sites to further support its efforts in reducing GHG emissions.\nFurthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries. The company is also identifying additional rooftops to meet the residential and commercial power demands of its subsidiaries, thereby reducing overall power costs.\n\nTo cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity. In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.22668999433517456,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    },
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Carbon sink through Plantation: The Company also planted 31.01 Lakh saplings over 1613 Ha land area with a carbon sink potential of 80,908 tonne CO2 equivalent annually.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 80908.0,
+    "unit": "tonne CO2 equivalent",
+    "claim_id": "BRSR_2022-23-0210651a4214:c201:cd477d74c1",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-0210651a4214",
+    "page": 28,
+    "vagueness_score": 0.0292,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The report confirms CIL achieved plantation over 1613 Ha in 2022-23 against a target of 1510 Ha.",
+    "Page 28 evidence concerns solar energy projects and a 940-tonne CO2 reduction from renewable sources, not plantation carbon sink.",
+    "No provided evidence states 31.01 Lakh saplings or a carbon sink potential of 80,908 tonne CO2 equivalent annually."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p9:c48",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 9\n\nSection: BRSR Section B — Management and Process Disclosures > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nSurrounding Context: Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9 Policy and management processes | 1. Weblink of the policies, if available | https://www.coalindia.in/policies/ | | | | | | | | | | 2. (Yes/No) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | | 3. (Yes/No) | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | | 4. SA 8000, OHSAS, ISO, BIS) adopted by the Company and mapped to each principle.\n\nStructured Table Relationships:\n- 4. | a. Whether the Company's policy/policies cover each principle and its core elements of the NGRBCs. (Yes/No): Name of the national and international codes/certifications/ labels/ standards (e.g. Forest Stewardship Council, Fairtrade, Rainforest Alliance, Trustea) standards (e.g. SA 8000, OHSAS, ISO, BIS) adopted by the Company and mapped to each principle.\n- 4. | Yes: ISO 9001:2015 Quality Management System ISO 14001: Environment Management System, OHSAS 18001/ISO 45001: Occupational Health and Safety Management Systems ISO 50001:2018 Energy Management System ISO 37001:2016 Anti Bribery Management System\n- 5. | Yes: 1. Plantation over 6800 Ha land area in 5 years' time period (2021-22 to 202526) 2. CIL has targeted to supply 3450 Lakh m3 Mine water in 2025-26 for community use and irrigation purposes. 3. Develop 39 Eco Parks in 5 years' time period (2021-22 to 2025-26) Development of 3000 MW Solar Power Project within FY26\n- 6. | Yes: 1. CIL has achieved plantation over 1613 Ha in 2022-23 against the target of 1510 Ha 2. More than 2,691 Lakh units mine water has been shared for community use in FY 2022-23. 3. Three eco parks have been developed in 2022-23\n\nKey Values:\n- a. Whether the Company's policy/policies cover each principle and its core elements of the NGRBCs. (Yes/No): Name of the national and international codes/certifications/ labels/ standards (e.g. Forest Stewardship Council, Fairtrade, Rainforest Alliance, Trustea) standards (e.g. SA 8000, OHSAS, ISO, BIS) adopted by the Company and mapped to each principle. (4.)\n- Yes: ISO 9001:2015 Quality Management System ISO 14001: Environment Management System, OHSAS 18001/ISO 45001: Occupational Health and Safety Management Systems ISO 50001:2018 Energy Management System ISO 37001:2016 Anti Bribery Management System (4.)\n- Yes: 1. Plantation over 6800 Ha land area in 5 years' ",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 9",
+     "date": "2022-23",
+     "score": 0.180288165807724,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c197",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 20 MW: Furthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries.\n- 725 MW: To cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity.\n- 22, 23, 940: In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\n\nClimate Quantities:\n- 940 Tonnes of CO2\n\nSource Text:\nSolar Program, comprising both rooftop and ground-mounted solar installations, at its sites to further support its efforts in reducing GHG emissions.\nFurthermore, CIL is actively implementing approximately 20 MW rooftop solar power projects at various stages across its subsidiaries. The company is also identifying additional rooftops to meet the residential and commercial power demands of its subsidiaries, thereby reducing overall power costs.\n\nTo cater to its captive requirements, CIL's subsidiaries have already identified land parcels for the installation of approximately 725 MW of solar projects, complying with state regulations on open access and grid connectivity. In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.16199253499507904,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-0210651a4214:p28:c198",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-0210651a4214\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nImportant Metrics:\n- 22, 23, 940: In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\n- 2022, 23,, 68.36, 70%: In the fiscal year 2022-23, the company achieved significant progress in solar energy generation, with a total of approximately 68.36 lakh units produced through its renewable energy (RE) units, marking a remarkable 70% increase compared to the previous year.\n\nGraph or Trend Interpretation From Text:\n- In the fiscal year 2022-23, the company achieved significant progress in solar energy generation, with a total of approximately 68.36 lakh units produced through its renewable energy (RE) units, marking a remarkable 70% increase compared to the previous year.\n\nClimate Quantities:\n- 940 Tonnes of CO2\n- 70%\n\nSource Text:\nregulations on open access and grid connectivity. In FY 22-23 WCL has reduced 940 Tonnes of CO2 emissions, by using renewable sources (Solar energy).\nRenewable Energy initiatives: Coal India Ltd (CIL) is strategically positioned to embrace clean energy sources in order to meet its electrical energy requirements. In the fiscal year 2022-23, the company achieved significant progress in solar energy generation, with a total of approximately 68.36 lakh units produced through its renewable energy (RE) units, marking a remarkable 70% increase compared to the previous year.\n\nFMC- FMC projects involve the installation of piped conveyor belts to move coal from pitheads to loading points, where a rapid loading system is employed to load coal into railway rakes. By eliminating the need for road movement of coal and integrating rapid loading systems, several benefits are achieved. These include:",
+     "url_or_citation": "BRSR_2022-23-0210651a4214 page 28",
+     "date": "2022-23",
+     "score": 0.150617778301239,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the Company have any project related to reducing Green House Gas emission? If yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company focuses on the importance of GHG reduction and effective utilization of energy by selecting appropriate environmentally friendly technologies",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-ff70f3d0d379:c31:d68997f3ad",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-ff70f3d0d379",
+    "page": 6,
+    "vagueness_score": 0.8047,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The claim specifies no number, scope, baseline year, target year, metric, value, or unit (all structured fields are null), so it is too unspecific to check.",
+    "Page 6 of the report repeats the claim verbatim as the rationale for the Air Emissions risk: \"The Company focuses on the importance of GHG reduction and effective utilization of energy by selecting appropriate environmentally friendly technologies.\"",
+    "Page 8 of the report repeats the same sentence verbatim as the rationale for the GHG Emissions / Climate Change risk.",
+    "Because the claim is a qualitative statement of focus with no measurable scope, date, or metric, and the company's own wording does not evidence itself, it cannot be verified as Supported or Contradicted."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p6:c34",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 6\n\nSection: BRSR Section A — General Disclosures > 26. Overview of the Company's material responsible business conduct and sustainability issues pertaining to environment \n\nSurrounding Context: Stakeholder group from whom complaint is received Grievance Redressal Mechanism in Place (Yes/ No) (If Yes, then provide web-link for grievance redress policy) FY24 Current Financial Year FY 23 Previous Financial Year Number of complaints Number of complaints Number of complaints Number of complaints pending resolution at close of the year pending resolution at close of the year filed during the year Male Remarks Remarks filed during the year 160 2 - 224 5 - Employees and workers Yes https://d3u7ubx0okog7j. pdf 13 0 - 48 0 - Customers Yes https://pgportal.gov.in/ Value Chain Partners Yes https://pgportal.gov.in/ 9 0 - 17 0 - Other (please specify) 38 3 - 91 3 - 26. Overview of the Company's material responsible business conduct and sustainability issues pertaining to environment and social matters that present a risk or an opportunity to the business of the Company, rationale for identifying the same approach to adapt or mitigate the risk along with its financial implications, as per the following format: Sl. Material issue identified Indicate whether risk or opportunity (R/O) Rationale for identifying the risk / opportunity In case of risk, approach to adapt or mitigate 1. 1.\n\nOriginal Table:\n| Sl. No. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk / opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 1. | Air Emissions | Risk | Emissions of SOx, NOx, SPM and | The Company focuses on | Negative |\n| | | | particulate matter have become | the importance of GHG | |\n| | | | severe health issues across India. | reduction and effective | |\n| | | | | utilization of energy by | |\n| | | | | selecting appropriate | |\n| | | | | environmentally friendly | |\n| | | | | technologies | |\n| 2. | Community | Opportunity | The local community's well-being | | Positive |\n| | Engagement | | is vital to the Company and it | | |\n| | | | ensures that their concerns, views | | |\n| | | | and expectations are integrated | | |\n| | | | into the decision-making process. | | |\n| | | | The social investments of the | | |\n| | |",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 6",
+     "date": "2023-24",
+     "score": 0.7421305179595947,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 26. Overview of the Company's material responsible business conduct and sustainability issues pertaining to environment ",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p8:c44",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 8\n\nSection: BRSR Section A — General Disclosures > Financial\n\nSurrounding Context: Material issue identified Indicate whether risk or opportunity (R/O) Rationale for identifying the risk / opportunity In case of risk, approach to adapt or mitigate 1. 9. Positive 2. 10. Employee Inclusion and Diversity Opportunity The Company believes that a diverse workplace is essential for its growth since it acknowledges individual strength and skills they bring to the workplace Positive 3.\n\nOriginal Table:\n| Sl. No. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk / opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 9. | Socio- | Opportunity | Socio-economic compliance | | Positive |\n| | Economics | | leads to increased brand value. | | |\n| | Compliance | | | | |\n| | (Providing equal | | | | |\n| | and fair wages | | | | |\n| 10. | Employee | Opportunity | The Company believes that a | | Positive |\n| | Inclusion and | | diverse workplace is essential for | | |\n| | Diversity | | its growth since it acknowledges | | |\n| | | | individual strength and skills they | | |\n| | | | bring to the workplace | | |\n| 11. | Regulatory | Risk | Non-compliance can impact the | The Company does | Negative |\n| | Compliance / | | organisation | not tolerate bribery | |\n| | Anti-Corruption | | | and corruption. It has | |\n| | | | | established a 'Whistle | |\n| | | | | Blower Policy' to build | |\n| | | | | and strengthen a culture | |\n| | | | | of transparency and trust | |\n| | | | | in the organisation and | |\n| | | | | provide employees with a | |\n| | | | | framework/procedure for | |\n| | | | | responsible and secure | |\n| | | | | reporting of corrupt | |\n| | | | | activities | |\n| 12. | GHG Emissions | Risk | Impact of climate change has | The Company focuses on | Negative |\n| | / Climate | | increased in frequency and severity | the importance of GHG | |\n| | Change | | over the years and has become an | reduction and effective | |\n| | | | emerging global risk. | utilization of energy by | |\n| | | | | selecting appropriate | |\n| | | | | environmentally friendly | |\n| | | | | technologies | |\n| 13. | Reducing | Risk | Use of roadways in transporting | CIL has substantially | Negative |\n| | environmental | | coal impacts t",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 8",
+     "date": "2023-24",
+     "score": 0.020635047927498817,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "By exploring and implementing measures to improve energy efficiency, the Company aims to optimize its operations while promoting sustainable practices within the industry",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-ff70f3d0d379:c45:a94cacb138",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-ff70f3d0d379",
+    "page": 9,
+    "vagueness_score": 0.8903,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The claim states only a general aim to improve energy efficiency and optimize operations, with no numeric value, scope, or date to check. The report says the company implemented energy efficiency measures in 2023-24 such as LED lights, energy efficient ACs, super fans, e-vehicles, energy efficient water heaters, energy efficient motors, and auto timers in street lights, resulting in huge savings in electricity consumption. [report:BRSR_2023-24-ff70f3d0d379:p30:c207] The report also says these energy efficiency measures resulted in a reduction of 33,108 Tonnes of CO2 per annum. [report:BRSR_2023-24-ff70f3d0d379:p35:c239] Because the claim asserts no specific target, scope, or deadline, it is too unspecific to verify or refute."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p30:c207",
+     "text": "Energy Efficiency Measures: The Company has implemented several energy efficiency measures in 2023-24, such as the use of LED lights, energy efficient ACs, super fans, e-vehicles, energy efficient water heaters, energy efficient motors, and auto timers in street lights. These measures have resulted in huge savings in electricity consumption."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p35:c239",
+     "text": "These initiatives have resulted in a reduction of 33,108 Tonnes of CO2 per annum due to the implementation of energy efficiency measures, and a reduction of CO2 emission by 16580 Tonnes per annum due to solar energy generation."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p30:c207",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue fr\n\nImportant Metrics:\n- 70.00 MW, 1.629 MW, 2023, 24: of 70.00 MWp and roof top solar capacity of 1.629 MWp added during 2023-24.\n- 2023, 24, 202.19: The total solar energy generated during 2023-24 was 202.19 Lakh units.\n- in 2023, 24,: Energy Efficiency Measures: The Company has implemented several energy efficiency measures in 2023-24, such as the use of LED lights, energy efficient ACs, super fans, e-vehicles, energy efficient water heaters, energy efficient motors, and auto timers in street lights.\n- 44.40, 2167.61, 2023, 24,, 248.65: Plantation: CIL planted 44.40 Lakh saplings covering an area about 2167.61 Ha within and outside mine leasehold area in FY 2023-24, CIL also carried out grassing over 248.65 Ha during this period.\n- 1.09: This will create carbon sink of 1.09 Millon MT CO2-e per year.\n\nSource Text:\nof 70.00 MWp and roof top solar capacity of 1.629 MWp added during 2023-24. The total solar energy generated during 2023-24 was 202.19 Lakh units.\nEnergy Efficiency Measures: The Company has implemented several energy efficiency measures in 2023-24, such as the use of LED lights, energy efficient ACs, super fans, e-vehicles, energy efficient water heaters, energy efficient motors, and auto timers in street lights. These measures have resulted in huge savings in electricity consumption.\n\nClean Coal Technology: The Company is implementing clean coal technologies like surface coal gasification and coal bed methane, which can significantly reduce greenhouse gas emissions.\n\nPlantation: CIL planted 44.40 Lakh saplings covering an area about 2167.61 Ha within and outside mine leasehold area in FY 2023-24, CIL also carried out grassing over 248.65 Ha during this period. This will create carbon sink of 1.09 Millon MT CO2-e per year.",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 30",
+     "date": "2023-24",
+     "score": 0.5479281544685364,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue fr",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p35:c239",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 35\n\nSection: BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati\n\nImportant Metrics:\n- 33,108, 16580: These initiatives have resulted in a reduction of 33,108 Tonnes of CO2 per annum due to the implementation of energy efficiency measures, and a reduction of CO2 emission by 16580 Tonnes per annum due to solar energy generation.\n- 2: 2.\n- 2: 2 Energy Conservation Measures The entity has taken several measures for energy conservation, such as the use of energy efficient appliances and improvement in power factor by installing capacitor banks of appropriate KVAR rating.\n- 3: 3.\n- 3, 202.19, 2023, 24: 3 Solar Energy Generation The entity is pursuing the use of renewable energy sources and has generated a total of 202.19 Lakh units of solar energy during 2023-24.\n- 4: 4.\n- 4: 4 First Mile connectivity projects This is a mechanized coal transportation and loading system.\n- 35, 351 MT, 57, 988 MT: 35 FMC projects with a capacity of 351 MT are operational & 57 FMCs are under construction/ proposed taking the total capacity to 988 MT.\n\nClimate Quantities:\n- 33,108 Tonnes of CO2\n\nSource Text:\nand capture project data. This tool is integrated with all modules of SAP ERP and all ongoing project expenditure is done through the PS Module.\nThese initiatives have resulted in a reduction of 33,108 Tonnes of CO2 per annum due to the implementation of energy efficiency measures, and a reduction of CO2 emission by 16580 Tonnes per annum due to solar energy generation.\n2. 2 Energy Conservation Measures The entity has taken several measures for energy conservation, such as the use of energy efficient appliances and improvement in power factor by installing capacitor banks of appropriate KVAR rating.\n3. 3 Solar Energy Generation The entity is pursuing the use of renewable energy sources and has generated a total of 202.19 Lakh units of solar energy during 2023-24.\n4. 4 First Mile connectivity projects This is a mechanized coal transportation and loading system. 35 FMC projects with a capacity of 351 MT are operational & 57 FMCs are under construction/ proposed taking the total capacity to 988 MT.",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 35",
+     "date": "2023-24",
+     "score": 0.4652450382709503,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "This commitment not only drives cost reduction efforts but also positions the Company on a path towards embracing green energy alternatives that are more environmentally friendly.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-ff70f3d0d379:c45:0947e1bdfc",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-ff70f3d0d379",
+    "page": 9,
+    "vagueness_score": 0.723,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim provides no number, scope, baseline year, target year, metric, value, or unit to check.",
+    "The page 9 table repeats the claim verbatim as rationale for classifying energy efficiency as an opportunity with positive financial implications. [report:BRSR_2023-24-ff70f3d0d379:p9:c47]",
+    "Separate report evidence describes solar projects, green transportation solutions, and 50 additional eco-parks by FY 2029. [report:BRSR_2023-24-ff70f3d0d379:p11:c59]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p9:c47",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 9\n\nSection: BRSR Section A — General Disclosures > Financial\n\nSurrounding Context: 1. 16. By exploring and implementing measures to improve energy efficiency, the Company aims to optimize its operations while promoting sustainable practices within the industry Positive 2. 17.\n\nOriginal Table:\n| Sl. No. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk / opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 16. | Energy | Opportunity | Coal mining operations are | | Positive |\n| | Efficiency | | inherently energy-intensive, | | |\n| | / Energy | | requiring significant fuel | | |\n| | Management | | and electricity consumption, | | |\n| | | | the Company actively seeks | | |\n| | | | opportunities to enhance energy | | |\n| | | | efficiency. This commitment not | | |\n| | | | only drives cost reduction efforts | | |\n| | | | but also positions the Company | | |\n| | | | on a path towards embracing | | |\n| | | | green energy alternatives that are | | |\n| | | | more environmentally friendly. | | |\n| | | | By exploring and implementing | | |\n| | | | measures to improve energy | | |\n| | | | efficiency, the Company aims | | |\n| | | | to optimize its operations while | | |\n| | | | promoting sustainable practices | | |\n| | | | within the industry | | |\n| 17. | Renewable | Risk | Given its abundance, accessibility, | | Negative |\n| | Energy and | | and affordability, coal remains a | | |\n| | clean energy | | favoured energy source in India. | | |\n| | | | However, the future of coal as | | |\n| | | | an energy resource presents | | |\n| | | | challenges. In alignment with | | |\n| | | | India's commitment to achieving | | |\n| | | | NetZero emissions as stated at | | |\n| | | | COP27, the country faces the | | |\n| | | | task of transitioning its energy | | |\n| | | | sector to more sustainable | | |\n| | | | alternatives. While recognizing | | |\n| | | | the significance of coal in the | | |\n| | | | current energy landscape, there | | |\n| | | | is a growing recognition of the | | |\n| | | | need to address environmental | | |\n| | | | concerns and explore cleaner | | |\n| | | | energy options to meet longterm | | |\n| | | | sustainability goals | | |",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 9",
+     "date": "2023-24",
+     "score": 0.9374695420265198,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p11:c59",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 11\n\nSection: BRSR Section B — Management and Process Disclosures > Governance, leadership and oversight\n\nImportant Metrics:\n- 50, 2029,: Efforts are underway to develop 50 additional eco-parks, mine tourism sites, and eco-restoration areas by FY 2029, benefiting both local communities and the environment.\n\nGraph or Trend Interpretation From Text:\n- Emphasizing the development of local regions, promoting community growth, prioritizing employee wellness, endorsing quality education, ensuring accessible healthcare, and safeguarding biodiversity are the pillars of the Company's philosophy and vision.\n\nClimate Quantities:\n- Target year: 2029\n\nSource Text:\nimpact. CIL's commitment to environmental stewardship includes creating a green canopy in its mining areas through extensive tree plantation efforts.\nEfforts are underway to develop 50 additional eco-parks, mine tourism sites, and eco-restoration areas by FY 2029, benefiting both local communities and the environment. Also, Coal India (CIL), as a responsible corporate citizen, actively enhances eco-friendly mining technologies in its production and coal transportation. Emphasizing the development of local regions, promoting community growth, prioritizing employee wellness, endorsing quality education, ensuring accessible healthcare, and safeguarding biodiversity are the pillars of the Company's philosophy and vision. The company's pursuit of solar projects and the adoption of green transportation solutions are not isolated efforts. They are significant milestones in Coal India's journey towards sustainability.",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 11",
+     "date": "2023-24",
+     "score": 0.6104689836502075,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Governance, leadership and oversight",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Understanding the urgency to reduce its carbon footprint, Coal India has taken significant steps in adopting environmentally friendly transportation initiatives.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-ff70f3d0d379:c58:42edd2752e",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-ff70f3d0d379",
+    "page": 11,
+    "vagueness_score": 0.6888,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.7,
+   "rationale": [
+    "Page 11's source text mentions green transportation solutions as a sustainability milestone but provides no numeric value, scope, or date for those transportation steps.",
+    "Page 8 reports that CIL substantially increased its rail portfolio, that the majority of coal is transported through non-road mode, and that FMC projects were implemented, without quantifying a carbon-footprint reduction or timeframe.",
+    "Page 15 ties carbon-footprint reduction to energy-efficiency measures and carbon-offsetting initiatives rather than to a defined transportation target."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p11:c59",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 11\n\nSection: BRSR Section B — Management and Process Disclosures > Governance, leadership and oversight\n\nImportant Metrics:\n- 50, 2029,: Efforts are underway to develop 50 additional eco-parks, mine tourism sites, and eco-restoration areas by FY 2029, benefiting both local communities and the environment.\n\nGraph or Trend Interpretation From Text:\n- Emphasizing the development of local regions, promoting community growth, prioritizing employee wellness, endorsing quality education, ensuring accessible healthcare, and safeguarding biodiversity are the pillars of the Company's philosophy and vision.\n\nClimate Quantities:\n- Target year: 2029\n\nSource Text:\nimpact. CIL's commitment to environmental stewardship includes creating a green canopy in its mining areas through extensive tree plantation efforts.\nEfforts are underway to develop 50 additional eco-parks, mine tourism sites, and eco-restoration areas by FY 2029, benefiting both local communities and the environment. Also, Coal India (CIL), as a responsible corporate citizen, actively enhances eco-friendly mining technologies in its production and coal transportation. Emphasizing the development of local regions, promoting community growth, prioritizing employee wellness, endorsing quality education, ensuring accessible healthcare, and safeguarding biodiversity are the pillars of the Company's philosophy and vision. The company's pursuit of solar projects and the adoption of green transportation solutions are not isolated efforts. They are significant milestones in Coal India's journey towards sustainability.",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 11",
+     "date": "2023-24",
+     "score": 0.9906951189041138,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Governance, leadership and oversight",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p8:c41",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 8\n\nSection: BRSR Section A — General Disclosures > Financial\n\nImportant Metrics:\n- 4: trust in the organisation and provide employees with a framework/procedure for responsible and secure reporting of corrupt activities Negative 4.\n- 12: 12.\n- 5: The Company focuses on the importance of GHG reduction and effective utilization of energy by selecting appropriate environmentally friendly technologies Negative 5.\n- 13: 13.\n- 6: CIL has also implemented FMC projects Negative 6.\n- 14: 14.\n\nSource Text:\ntrust in the organisation and provide employees with a framework/procedure for responsible and secure reporting of corrupt activities Negative\n4. 12.\nGHG Emissions / Climate Change Risk Impact of climate change has increased in frequency and severity over the years and has become an emerging global risk. The Company focuses on the importance of GHG reduction and effective utilization of energy by selecting appropriate environmentally friendly technologies Negative\n5. 13. Reducing environmental impacts during transportation, packaging and dispatch Risk Risk Use of roadways in transporting coal impacts the environment CIL has substantially increased its rail portfolio as a preferred mode of transport. The majority of our coal is transported through non-road mode. CIL has also implemented FMC projects Negative\n6. 14. Occupational Health & Safety Opportunity Providing a safe workplace to the employees is a vital responsibility.",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 8",
+     "date": "2023-24",
+     "score": 0.8512434363365173,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p15:c91",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 15\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Segment FY2024 FY2023 Details of improvements in environmental and social impacts\n\nImportant Metrics:\n- 3: 3.\n\nSource Text:\nsustainability performance, identify significant sustainability concerns, and enhance monitoring and mitigation measures throughout the value chain.\nMoreover, the Company recognises that coal mining is a highly energy-intensive process that requires substantial fuel and power consumption. The majority of fuel usage is attributed to heavy earth moving machines (HEMMs), transportation, ventilation, and pumping activities, while a smaller portion is allocated to DG sets. In order to reduce its carbon footprint within its operational area, CIL is actively prioritizing energy efficiency measures and actively pursuing various carbon-offsetting initiatives.\n3. 3. Describe the processes in place to safely reclaim your products for reusing, recycling and disposing at the end of life, for (a) Plastics (including packaging) (b) E-waste (c) Hazardous waste and (d) other waste.",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 15",
+     "date": "2023-24",
+     "score": 0.697314977645874,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Segment FY2024 FY2023 Details of improvements in environmental and social impacts",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "These initiatives are not just about reducing emissions, but also about enhancing the efficiency and sustainability of the company's operations.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-ff70f3d0d379:c58:aadeb15b27",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-ff70f3d0d379",
+    "page": 11,
+    "vagueness_score": 0.7456,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 9 of the report describes energy efficiency as an opportunity through which the company aims to optimize its operations while promoting sustainable practices within the industry. [report:BRSR_2023-24-ff70f3d0d379:p9:c47]",
+    "Page 35 lists specific initiative outcomes such as 33,108 tonnes of CO2 per annum, 16,580 tonnes per annum due to solar, and 202.19 lakh units of solar energy generated during 2023-24. [report:BRSR_2023-24-ff70f3d0d379:p35:c245]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p9:c47",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 9\n\nSection: BRSR Section A — General Disclosures > Financial\n\nSurrounding Context: 1. 16. By exploring and implementing measures to improve energy efficiency, the Company aims to optimize its operations while promoting sustainable practices within the industry Positive 2. 17.\n\nOriginal Table:\n| Sl. No. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk / opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 16. | Energy | Opportunity | Coal mining operations are | | Positive |\n| | Efficiency | | inherently energy-intensive, | | |\n| | / Energy | | requiring significant fuel | | |\n| | Management | | and electricity consumption, | | |\n| | | | the Company actively seeks | | |\n| | | | opportunities to enhance energy | | |\n| | | | efficiency. This commitment not | | |\n| | | | only drives cost reduction efforts | | |\n| | | | but also positions the Company | | |\n| | | | on a path towards embracing | | |\n| | | | green energy alternatives that are | | |\n| | | | more environmentally friendly. | | |\n| | | | By exploring and implementing | | |\n| | | | measures to improve energy | | |\n| | | | efficiency, the Company aims | | |\n| | | | to optimize its operations while | | |\n| | | | promoting sustainable practices | | |\n| | | | within the industry | | |\n| 17. | Renewable | Risk | Given its abundance, accessibility, | | Negative |\n| | Energy and | | and affordability, coal remains a | | |\n| | clean energy | | favoured energy source in India. | | |\n| | | | However, the future of coal as | | |\n| | | | an energy resource presents | | |\n| | | | challenges. In alignment with | | |\n| | | | India's commitment to achieving | | |\n| | | | NetZero emissions as stated at | | |\n| | | | COP27, the country faces the | | |\n| | | | task of transitioning its energy | | |\n| | | | sector to more sustainable | | |\n| | | | alternatives. While recognizing | | |\n| | | | the significance of coal in the | | |\n| | | | current energy landscape, there | | |\n| | | | is a growing recognition of the | | |\n| | | | need to address environmental | | |\n| | | | concerns and explore cleaner | | |\n| | | | energy options to meet longterm | | |\n| | | | sustainability goals | | |",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 9",
+     "date": "2023-24",
+     "score": 0.8291406035423279,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p35:c245",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 35\n\nSection: BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati\n\nSurrounding Context: 1. 4. If the entity provided below taken any specific initiatives or used innovative technology or solutions to improve resource efficiency, or reduce impact due to emissions / effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: 2. 5. Give details in 100 words/ web link.\n\nStructured Table Relationships:\n- | Outcome of the initiative: of 33,108 Tonnes of CO2 per annum due\n- | Outcome of the initiative: by 16580 Tonnes per annum due to solar\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): sources and has generated a total of 202.19 Lakh\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): units of solar energy during 2023-24.\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): and loading system. 35 FMC projects with a\n- | Outcome of the initiative: CO2-e emission reduction by 1.186\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): capacity of 351 MT are operational & 57 FMCs\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): total capacity to 988 MT.\n- | Outcome of the initiative: 56678 CuM sand is produced and used is\n- 6 | Outcome of the initiative: During FY 2023-24, CIL has used 433316\n\nKey Values:\n- Outcome of the initiative: of 33,108 Tonnes of CO2 per annum due ()\n- Outcome of the initiative: by 16580 Tonnes per annum due to solar ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): sources and has generated a total of 202.19 Lakh ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): units of solar energy during 2023-24. ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): and loading system. 35 FMC projects with a ()\n- Outcome of the initiative: CO2-e emission reduction by 1.186 ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): capacity of 351 MT are operational & 57 FMCs ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): total capacity to 988 MT. ()\n- Outcom",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 35",
+     "date": "2023-24",
+     "score": 0.6035930514335632,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "This initiative is a clear demonstration of Coal India's dedication to harnessing the power of renewable energy sources, thereby reducing reliance on traditional, environmentally harmful energy production methods.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-ff70f3d0d379:c58:28853f27a3",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-ff70f3d0d379",
+    "page": 11,
+    "vagueness_score": 0.5837,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "Ground solar capacity of 70.00 MWp and rooftop solar capacity of 1.629 MWp were added during 2023-24. [report:BRSR_2023-24-ff70f3d0d379:p11:c63]",
+    "The entity generated 202.19 Lakh units of solar energy during 2023-24, with solar energy generation reducing CO2 emissions by 16,580 tonnes per annum. [report:BRSR_2023-24-ff70f3d0d379:p35:c239]",
+    "Coal remains a favoured energy source in India given its abundance, accessibility, and affordability. [report:BRSR_2023-24-ff70f3d0d379:p9:c46]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p11:c63",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 11\n\nSection: BRSR Section B — Management and Process Disclosures > Governance, leadership and oversight\n\nSurrounding Context: Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9 Governance, leadership and oversight 1. 7. At the heart of this endeavor is the company's ambitious pursuit of Solar Projects with ground solar capacity of 70.00 MWp and roof top solar capacity of 1.629 MWp added during 2023-24. Efforts are underway to develop 50 additional eco-parks, mine tourism sites, and eco-restoration areas by FY 2029, benefiting both local communities and the environment. 2.\n\nStructured Table Relationships:\n- | Statement by Director, responsible for the Business Responsibility Report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure): At the heart of this endeavor is the company's ambitious pursuit of Solar Projects with ground solar capacity of 70.00 MWp and\n- | Statement by Director, responsible for the Business Responsibility Report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure): roof top solar capacity of 1.629 MWp added during 2023-24. This initiative is a clear demonstration of Coal India's dedication\n- | Statement by Director, responsible for the Business Responsibility Report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure): plantation efforts. Efforts are underway to develop 50 additional eco-parks, mine tourism sites, and eco-restoration areas by FY\n- | Statement by Director, responsible for the Business Responsibility Report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure): 2029, benefiting both local communities and the environment. Also, Coal India (CIL), as a responsible corporate citizen, actively\n\nKey Values:\n- Statement by Director, responsible for the Business Responsibility Report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure): At the heart of this endeavor is the company's ambitious pursuit of Solar Projects with ground solar capacity of 70.00 MWp and ()\n- Statement by Director, responsible for the Business Responsibility Report, highlightin",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 11",
+     "date": "2023-24",
+     "score": 0.9569892287254333,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Governance, leadership and oversight",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p35:c239",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 35\n\nSection: BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati\n\nImportant Metrics:\n- 33,108, 16580: These initiatives have resulted in a reduction of 33,108 Tonnes of CO2 per annum due to the implementation of energy efficiency measures, and a reduction of CO2 emission by 16580 Tonnes per annum due to solar energy generation.\n- 2: 2.\n- 2: 2 Energy Conservation Measures The entity has taken several measures for energy conservation, such as the use of energy efficient appliances and improvement in power factor by installing capacitor banks of appropriate KVAR rating.\n- 3: 3.\n- 3, 202.19, 2023, 24: 3 Solar Energy Generation The entity is pursuing the use of renewable energy sources and has generated a total of 202.19 Lakh units of solar energy during 2023-24.\n- 4: 4.\n- 4: 4 First Mile connectivity projects This is a mechanized coal transportation and loading system.\n- 35, 351 MT, 57, 988 MT: 35 FMC projects with a capacity of 351 MT are operational & 57 FMCs are under construction/ proposed taking the total capacity to 988 MT.\n\nClimate Quantities:\n- 33,108 Tonnes of CO2\n\nSource Text:\nand capture project data. This tool is integrated with all modules of SAP ERP and all ongoing project expenditure is done through the PS Module.\nThese initiatives have resulted in a reduction of 33,108 Tonnes of CO2 per annum due to the implementation of energy efficiency measures, and a reduction of CO2 emission by 16580 Tonnes per annum due to solar energy generation.\n2. 2 Energy Conservation Measures The entity has taken several measures for energy conservation, such as the use of energy efficient appliances and improvement in power factor by installing capacitor banks of appropriate KVAR rating.\n3. 3 Solar Energy Generation The entity is pursuing the use of renewable energy sources and has generated a total of 202.19 Lakh units of solar energy during 2023-24.\n4. 4 First Mile connectivity projects This is a mechanized coal transportation and loading system. 35 FMC projects with a capacity of 351 MT are operational & 57 FMCs are under construction/ proposed taking the total capacity to 988 MT.",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 35",
+     "date": "2023-24",
+     "score": 0.7997754812240601,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p9:c46",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 9\n\nSection: BRSR Section A — General Disclosures > Financial\n\nImportant Metrics:\n- 2: Company aims to optimize its operations while promoting sustainable practices within the industry Positive 2.\n- 17: 17.\n\nSource Text:\nCompany aims to optimize its operations while promoting sustainable practices within the industry Positive\n2. 17. Renewable Energy and clean energy\nRisk Given its abundance, accessibility, and affordability, coal remains a favoured energy source in India. However, the future of coal as an energy resource presents challenges. In alignment with India's commitment to achieving NetZero emissions as stated at COP27, the country faces the task of transitioning its energy sector to more sustainable alternatives. While recognizing the significance of coal in the current energy landscape, there is a growing recognition of the need to address environmental concerns and explore cleaner energy options to meet longterm sustainability goals\n\nNegative",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 9",
+     "date": "2023-24",
+     "score": 0.7425644993782043,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "In order to reduce its carbon footprint within its operational area, CIL is actively prioritizing energy efficiency measures and actively pursuing various carbon-offsetting initiatives.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-ff70f3d0d379:c91:8bc4c8271b",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-ff70f3d0d379",
+    "page": 15,
+    "vagueness_score": 0.6611,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.75,
+   "rationale": [
+    "CIL added 70.00 MWp of ground solar capacity and 1.629 MWp of rooftop solar capacity during 2023-24.",
+    "Reported initiatives achieved outcomes such as 16,580 tonnes of CO2 per annum due to solar and 33,108 tonnes of CO2 per annum from another initiative.",
+    "The company focuses on GHG reduction and effective utilization of energy by selecting environmentally friendly technologies.",
+    "CIL is creating a green canopy through extensive tree plantation in mining areas and developing eco-parks and eco-restoration areas."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p11:c58",
+     "text": "ground solar capacity of 70.00 MWp and roof top solar capacity of 1.629 MWp added during 2023-24"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p35:c245",
+     "text": "by 16580 Tonnes per annum due to solar"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p35:c245",
+     "text": "of 33,108 Tonnes of CO2 per annum due"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p11:c58",
+     "text": "creating a green canopy in its mining areas through extensive tree plantation efforts"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p11:c59",
+     "text": "Efforts are underway to develop 50 additional eco-parks, mine tourism sites, and eco-restoration areas by FY 2029"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p11:c58",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 11\n\nSection: BRSR Section B — Management and Process Disclosures > Governance, leadership and oversight\n\nImportant Metrics:\n- 70.00 MW, 1.629 MW, 2023, 24: company's ambitious pursuit of Solar Projects with ground solar capacity of 70.00 MWp and roof top solar capacity of 1.629 MWp added during 2023-24.\n\nSource Text:\ncompany's ambitious pursuit of Solar Projects with ground solar capacity of 70.00 MWp and roof top solar capacity of 1.629 MWp added during 2023-24.\nThis initiative is a clear demonstration of Coal India's dedication to harnessing the power of renewable energy sources, thereby reducing reliance on traditional, environmentally harmful energy production methods. Understanding the urgency to reduce its carbon footprint, Coal India has taken significant steps in adopting environmentally friendly transportation initiatives. A key focus has been on enhancing first-mile connectivity projects. These initiatives are not just about reducing emissions, but also about enhancing the efficiency and sustainability of the company's operations. The goal is to create a ripple effect that extends beyond the company, contributing to a reduction in the overall environmental impact. CIL's commitment to environmental stewardship includes creating a green canopy in its mining areas through extensive tree plantation efforts.",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 11",
+     "date": "2023-24",
+     "score": 0.9750365614891052,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Governance, leadership and oversight",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p35:c245",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 35\n\nSection: BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati\n\nSurrounding Context: 1. 4. If the entity provided below taken any specific initiatives or used innovative technology or solutions to improve resource efficiency, or reduce impact due to emissions / effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: 2. 5. Give details in 100 words/ web link.\n\nStructured Table Relationships:\n- | Outcome of the initiative: of 33,108 Tonnes of CO2 per annum due\n- | Outcome of the initiative: by 16580 Tonnes per annum due to solar\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): sources and has generated a total of 202.19 Lakh\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): units of solar energy during 2023-24.\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): and loading system. 35 FMC projects with a\n- | Outcome of the initiative: CO2-e emission reduction by 1.186\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): capacity of 351 MT are operational & 57 FMCs\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): total capacity to 988 MT.\n- | Outcome of the initiative: 56678 CuM sand is produced and used is\n- 6 | Outcome of the initiative: During FY 2023-24, CIL has used 433316\n\nKey Values:\n- Outcome of the initiative: of 33,108 Tonnes of CO2 per annum due ()\n- Outcome of the initiative: by 16580 Tonnes per annum due to solar ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): sources and has generated a total of 202.19 Lakh ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): units of solar energy during 2023-24. ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): and loading system. 35 FMC projects with a ()\n- Outcome of the initiative: CO2-e emission reduction by 1.186 ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): capacity of 351 MT are operational & 57 FMCs ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): total capacity to 988 MT. ()\n- Outcom",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 35",
+     "date": "2023-24",
+     "score": 0.9386776089668274,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p11:c59",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 11\n\nSection: BRSR Section B — Management and Process Disclosures > Governance, leadership and oversight\n\nImportant Metrics:\n- 50, 2029,: Efforts are underway to develop 50 additional eco-parks, mine tourism sites, and eco-restoration areas by FY 2029, benefiting both local communities and the environment.\n\nGraph or Trend Interpretation From Text:\n- Emphasizing the development of local regions, promoting community growth, prioritizing employee wellness, endorsing quality education, ensuring accessible healthcare, and safeguarding biodiversity are the pillars of the Company's philosophy and vision.\n\nClimate Quantities:\n- Target year: 2029\n\nSource Text:\nimpact. CIL's commitment to environmental stewardship includes creating a green canopy in its mining areas through extensive tree plantation efforts.\nEfforts are underway to develop 50 additional eco-parks, mine tourism sites, and eco-restoration areas by FY 2029, benefiting both local communities and the environment. Also, Coal India (CIL), as a responsible corporate citizen, actively enhances eco-friendly mining technologies in its production and coal transportation. Emphasizing the development of local regions, promoting community growth, prioritizing employee wellness, endorsing quality education, ensuring accessible healthcare, and safeguarding biodiversity are the pillars of the Company's philosophy and vision. The company's pursuit of solar projects and the adoption of green transportation solutions are not isolated efforts. They are significant milestones in Coal India's journey towards sustainability.",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 11",
+     "date": "2023-24",
+     "score": 0.935667872428894,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Governance, leadership and oversight",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p8:c44",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 8\n\nSection: BRSR Section A — General Disclosures > Financial\n\nSurrounding Context: Material issue identified Indicate whether risk or opportunity (R/O) Rationale for identifying the risk / opportunity In case of risk, approach to adapt or mitigate 1. 9. Positive 2. 10. Employee Inclusion and Diversity Opportunity The Company believes that a diverse workplace is essential for its growth since it acknowledges individual strength and skills they bring to the workplace Positive 3.\n\nOriginal Table:\n| Sl. No. | Material issue identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk / opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 9. | Socio- | Opportunity | Socio-economic compliance | | Positive |\n| | Economics | | leads to increased brand value. | | |\n| | Compliance | | | | |\n| | (Providing equal | | | | |\n| | and fair wages | | | | |\n| 10. | Employee | Opportunity | The Company believes that a | | Positive |\n| | Inclusion and | | diverse workplace is essential for | | |\n| | Diversity | | its growth since it acknowledges | | |\n| | | | individual strength and skills they | | |\n| | | | bring to the workplace | | |\n| 11. | Regulatory | Risk | Non-compliance can impact the | The Company does | Negative |\n| | Compliance / | | organisation | not tolerate bribery | |\n| | Anti-Corruption | | | and corruption. It has | |\n| | | | | established a 'Whistle | |\n| | | | | Blower Policy' to build | |\n| | | | | and strengthen a culture | |\n| | | | | of transparency and trust | |\n| | | | | in the organisation and | |\n| | | | | provide employees with a | |\n| | | | | framework/procedure for | |\n| | | | | responsible and secure | |\n| | | | | reporting of corrupt | |\n| | | | | activities | |\n| 12. | GHG Emissions | Risk | Impact of climate change has | The Company focuses on | Negative |\n| | / Climate | | increased in frequency and severity | the importance of GHG | |\n| | Change | | over the years and has become an | reduction and effective | |\n| | | | emerging global risk. | utilization of energy by | |\n| | | | | selecting appropriate | |\n| | | | | environmentally friendly | |\n| | | | | technologies | |\n| 13. | Reducing | Risk | Use of roadways in transporting | CIL has substantially | Negative |\n| | environmental | | coal impacts t",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 8",
+     "date": "2023-24",
+     "score": 0.0033363457769155502,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Clean Coal Technology: The Company is implementing clean coal technologies like surface coal gasification and coal bed methane, which can significantly reduce greenhouse gas emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-ff70f3d0d379:c207:3960068d17",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-ff70f3d0d379",
+    "page": 30,
+    "vagueness_score": 0.6168,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 30 of the report discusses First Mile Connectivity projects and grassing over 248.65 Ha but does not mention surface coal gasification or coal bed methane.",
+    "Page 35 lists emission-reduction initiatives such as FMC projects and solar energy but does not list surface coal gasification or coal bed methane.",
+    "Page 8 identifies GHG reduction through environmentally friendly technologies as a focus but does not name surface coal gasification or coal bed methane."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p8:c41",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 8\n\nSection: BRSR Section A — General Disclosures > Financial\n\nImportant Metrics:\n- 4: trust in the organisation and provide employees with a framework/procedure for responsible and secure reporting of corrupt activities Negative 4.\n- 12: 12.\n- 5: The Company focuses on the importance of GHG reduction and effective utilization of energy by selecting appropriate environmentally friendly technologies Negative 5.\n- 13: 13.\n- 6: CIL has also implemented FMC projects Negative 6.\n- 14: 14.\n\nSource Text:\ntrust in the organisation and provide employees with a framework/procedure for responsible and secure reporting of corrupt activities Negative\n4. 12.\nGHG Emissions / Climate Change Risk Impact of climate change has increased in frequency and severity over the years and has become an emerging global risk. The Company focuses on the importance of GHG reduction and effective utilization of energy by selecting appropriate environmentally friendly technologies Negative\n5. 13. Reducing environmental impacts during transportation, packaging and dispatch Risk Risk Use of roadways in transporting coal impacts the environment CIL has substantially increased its rail portfolio as a preferred mode of transport. The majority of our coal is transported through non-road mode. CIL has also implemented FMC projects Negative\n6. 14. Occupational Health & Safety Opportunity Providing a safe workplace to the employees is a vital responsibility.",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 8",
+     "date": "2023-24",
+     "score": 0.8647418022155762,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p30:c208",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue fr\n\nImportant Metrics:\n- 2023, 24,, 248.65: area in FY 2023-24, CIL also carried out grassing over 248.65 Ha during this period.\n- 1.09: This will create carbon sink of 1.09 Millon MT CO2-e per year.\n- 35, 351 MT, 57, 988 Million: 35 FMC projects with a capacity of 351 MT are operational & 57 FMCs are under construction/ proposed taking the total capacity to 988 Million MT.\n- 1.186 Million: These FMC projects will help reducing CO2-e emission reduction by 1.186 Million MT per year.\n- 9: 9.\n\nSource Text:\narea in FY 2023-24, CIL also carried out grassing over 248.65 Ha during this period. This will create carbon sink of 1.09 Millon MT CO2-e per year.\nFirst Mile connectivity (FMC) projects: This is a mechanized coal transportation and loading system. 35 FMC projects with a capacity of 351 MT are operational & 57 FMCs are under construction/ proposed taking the total capacity to 988 Million MT. These FMC projects will help reducing CO2-e emission reduction by 1.186 Million MT per year.\n\n9. Provide details related to waste management by the Company, in the following format:\n\nThe required details are provided below:\n\nFY24 (Current Financial Year)\n\nFY23 (Previous Financial Year)\n\nParameter\n\nTotal Waste generated (in metric tonnes)",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 30",
+     "date": "2023-24",
+     "score": 0.6210798025131226,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue fr",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p35:c245",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 35\n\nSection: BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati\n\nSurrounding Context: 1. 4. If the entity provided below taken any specific initiatives or used innovative technology or solutions to improve resource efficiency, or reduce impact due to emissions / effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: 2. 5. Give details in 100 words/ web link.\n\nStructured Table Relationships:\n- | Outcome of the initiative: of 33,108 Tonnes of CO2 per annum due\n- | Outcome of the initiative: by 16580 Tonnes per annum due to solar\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): sources and has generated a total of 202.19 Lakh\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): units of solar energy during 2023-24.\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): and loading system. 35 FMC projects with a\n- | Outcome of the initiative: CO2-e emission reduction by 1.186\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): capacity of 351 MT are operational & 57 FMCs\n- | Details of the initiative (Web-link, if any, may be provided along-with summary): total capacity to 988 MT.\n- | Outcome of the initiative: 56678 CuM sand is produced and used is\n- 6 | Outcome of the initiative: During FY 2023-24, CIL has used 433316\n\nKey Values:\n- Outcome of the initiative: of 33,108 Tonnes of CO2 per annum due ()\n- Outcome of the initiative: by 16580 Tonnes per annum due to solar ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): sources and has generated a total of 202.19 Lakh ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): units of solar energy during 2023-24. ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): and loading system. 35 FMC projects with a ()\n- Outcome of the initiative: CO2-e emission reduction by 1.186 ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): capacity of 351 MT are operational & 57 FMCs ()\n- Details of the initiative (Web-link, if any, may be provided along-with summary): total capacity to 988 MT. ()\n- Outcom",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 35",
+     "date": "2023-24",
+     "score": 0.5048428773880005,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Energy Efficiency Measures: The Company has implemented several energy efficiency measures in 2023-24, such as the use of LED lights, energy efficient ACs, super fans, e-vehicles, energy efficient water heaters, energy efficient motors, and auto timers in street lights.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-ff70f3d0d379:c207:92a22401d3",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-ff70f3d0d379",
+    "page": 30,
+    "vagueness_score": 0.5986,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Energy efficiency measures reduced CO2 emissions by 33,108 tonnes per annum in 2023-24.",
+    "The report's energy conservation measures are described as energy efficient appliances and capacitor banks for power factor improvement.",
+    "The evidence names energy efficient appliances and capacitor banks, but not LED lights, energy efficient ACs, super fans, e-vehicles, energy efficient water heaters, energy efficient motors, or auto timers in street lights."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p35:c239",
+     "text": "These initiatives have resulted in a reduction of 33,108 Tonnes of CO2 per annum due to the implementation of energy efficiency measures"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p35:c239",
+     "text": "The entity has taken several measures for energy conservation, such as the use of energy efficient appliances and improvement in power factor by installing capacitor banks of appropriate KVAR rating."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p35:c239",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 35\n\nSection: BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati\n\nImportant Metrics:\n- 33,108, 16580: These initiatives have resulted in a reduction of 33,108 Tonnes of CO2 per annum due to the implementation of energy efficiency measures, and a reduction of CO2 emission by 16580 Tonnes per annum due to solar energy generation.\n- 2: 2.\n- 2: 2 Energy Conservation Measures The entity has taken several measures for energy conservation, such as the use of energy efficient appliances and improvement in power factor by installing capacitor banks of appropriate KVAR rating.\n- 3: 3.\n- 3, 202.19, 2023, 24: 3 Solar Energy Generation The entity is pursuing the use of renewable energy sources and has generated a total of 202.19 Lakh units of solar energy during 2023-24.\n- 4: 4.\n- 4: 4 First Mile connectivity projects This is a mechanized coal transportation and loading system.\n- 35, 351 MT, 57, 988 MT: 35 FMC projects with a capacity of 351 MT are operational & 57 FMCs are under construction/ proposed taking the total capacity to 988 MT.\n\nClimate Quantities:\n- 33,108 Tonnes of CO2\n\nSource Text:\nand capture project data. This tool is integrated with all modules of SAP ERP and all ongoing project expenditure is done through the PS Module.\nThese initiatives have resulted in a reduction of 33,108 Tonnes of CO2 per annum due to the implementation of energy efficiency measures, and a reduction of CO2 emission by 16580 Tonnes per annum due to solar energy generation.\n2. 2 Energy Conservation Measures The entity has taken several measures for energy conservation, such as the use of energy efficient appliances and improvement in power factor by installing capacitor banks of appropriate KVAR rating.\n3. 3 Solar Energy Generation The entity is pursuing the use of renewable energy sources and has generated a total of 202.19 Lakh units of solar energy during 2023-24.\n4. 4 First Mile connectivity projects This is a mechanized coal transportation and loading system. 35 FMC projects with a capacity of 351 MT are operational & 57 FMCs are under construction/ proposed taking the total capacity to 988 MT.",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 35",
+     "date": "2023-24",
+     "score": 0.9134882092475891,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "This will create carbon sink of 1.09 Millon MT CO2-e per year.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1.09,
+    "unit": "Millon MT CO2-e per year",
+    "claim_id": "BRSR_2023-24-ff70f3d0d379:c207:2593b159f6",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-ff70f3d0d379",
+    "page": 30,
+    "vagueness_score": 0.0341,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The report states that First Mile Connectivity projects will reduce CO2-e emissions by 1.186 Million MT per year, which is an emission reduction rather than a carbon sink. [report:BRSR_2023-24-ff70f3d0d379:p35:c240]",
+    "None of the provided evidence mentions a carbon sink or the figure 1.09 Million MT CO2-e per year.",
+    "The claim refers to page 30, but no page-30 content is included in the evidence."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-ff70f3d0d379:p35:c240",
+     "source_type": "report",
+     "company_id": "INE522F01014",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-ff70f3d0d379\n\nPage: 35\n\nSection: BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati\n\nImportant Metrics:\n- 35, 351 MT, 57, 988 MT: 35 FMC projects with a capacity of 351 MT are operational & 57 FMCs are under construction/ proposed taking the total capacity to 988 MT.\n- 1.186 Million: These FMC projects will help reducing CO2-e emission reduction by 1.186 Million MT per year.\n- 5: 5.\n- 5: 5 Production of sand from Over burden Overburden is waste material excavated while mining.\n- 56678: 56678 CuM sand is produced and used is various purposed.\n- 6: 6.\n- 6: 6 Alternative use of Overburden\n\nSource Text:\nsystem. 35 FMC projects with a capacity of 351 MT are operational & 57 FMCs are under construction/ proposed taking the total capacity to 988 MT.\nThese FMC projects will help reducing CO2-e emission reduction by 1.186 Million MT per year.\n5. 5 Production of sand from Over burden Overburden is waste material excavated while mining. Coal India Limited has set up OB to sand plants. Sand produced from OB to sand pants is utilized in stowing, construction purpose. 56678 CuM sand is produced and used is various purposed.\n6. 6 Alternative use of Overburden",
+     "url_or_citation": "BRSR_2023-24-ff70f3d0d379 page 35",
+     "date": "2023-24",
+     "score": 0.5558010935783386,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigati",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

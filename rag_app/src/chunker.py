@@ -8,6 +8,7 @@ for image extraction and as a fallback when OpenDataLoader is unavailable.
 from __future__ import annotations
 
 import json
+import os
 import re
 import shutil
 import uuid
@@ -37,6 +38,14 @@ class Chunk:
     content_type: str = ""  # "text" | "table" | "mixed" | "image" | summary levels
     metrics: List[str] = field(default_factory=list)
     relationships: List[str] = field(default_factory=list)
+    # Provenance for the climate pipeline: lets retrieval filter by company and
+    # year, and keeps report, registry and news evidence apart. Defaults keep
+    # chunks.json written before these fields existed loadable.
+    company_id: str = ""     # ISIN — the join key across report, registry and news
+    fiscal_year: str = ""    # "2023-24"
+    report_type: str = ""    # "brsr" | "sustainability" | "annual" | ""
+    source_type: str = "report"  # "report" | "registry" | "news"
+    brsr_section: str = ""   # "A" | "B" | "C" | "C:P1".."C:P9" (see brsr.py)
 
     @property
     def citation(self) -> str:
@@ -47,7 +56,7 @@ class Chunk:
 
 
 # Bump this when chunk construction changes so cached indexes rebuild.
-CHUNKER_VERSION = "opendataloader-pdf-json-v2"
+CHUNKER_VERSION = "opendataloader-pdf-json-v7-brsr-units"
 
 # Heuristic: ~4 chars/token. 900 chars ~= 220 tokens. Good for dense decks.
 DEFAULT_CHUNK_CHARS = 900
@@ -233,7 +242,16 @@ def chunk_pdf(
     summaries use the same parsed text as retrieval.
     """
     try:
-        doc = _load_opendataloader_json(pdf_path)
+        odl_options: dict = {}
+        if os.environ.get("OCR_FALLBACK", "").strip().lower() in ("1", "true", "yes", "on"):
+            # Opt-in OCR fallback (src/ocr.py): parse the copy whose invisible
+            # OCR text layer extract_pdf used. That layer is render-mode-3 text,
+            # which OpenDataLoader's hidden-text safety filter would drop.
+            from . import ocr
+            ocr_pdf = ocr.cached_copy(pdf_path)
+            if ocr_pdf is not None:
+                pdf_path, odl_options = ocr_pdf, {"content_safety_off": "hidden-text"}
+        doc = _load_opendataloader_json(pdf_path, **odl_options)
         return _chunks_from_opendataloader(
             doc=doc,
             pages=pages,
@@ -253,7 +271,7 @@ def chunk_pdf(
         )
 
 
-def _load_opendataloader_json(pdf_path: str | Path) -> dict:
+def _load_opendataloader_json(pdf_path: str | Path, **options) -> dict:
     """Run OpenDataLoader and return its structured JSON, or {} if unavailable."""
     import opendataloader_pdf
 
@@ -279,6 +297,7 @@ def _load_opendataloader_json(pdf_path: str | Path) -> dict:
             table_method="cluster",
             reading_order="xycut",
             image_output="off",
+            **options,
         )
         json_files = sorted(out_dir.glob("*.json"))
         if not json_files:

@@ -1,0 +1,1463 @@
+{
+  "experiment": "rq4_guards_emerald",
+  "split": "all",
+  "timestamp": "2026-10-28T06:49:29+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": 13,
+  "chunker_version": "opendataloader-pdf-json-v7-brsr-units",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "nvidia",
+    "embed": "nvidia/nemotron-3-embed-1b",
+    "embed_revision": "",
+    "rerank_backend": "none",
+    "rerank": "",
+    "rerank_revision": "",
+    "rerank_status": "disabled"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "configs": {
+      "none": {
+        "id_whitelist": false,
+        "span": false,
+        "nli": false,
+        "consistency_runs": 1
+      },
+      "all": {
+        "id_whitelist": true,
+        "span": true,
+        "nli": true,
+        "consistency_runs": 1
+      },
+      "all-id": {
+        "id_whitelist": false,
+        "span": true,
+        "nli": true,
+        "consistency_runs": 1
+      },
+      "all-span": {
+        "id_whitelist": true,
+        "span": false,
+        "nli": true,
+        "consistency_runs": 1
+      },
+      "all-nli": {
+        "id_whitelist": true,
+        "span": true,
+        "nli": false,
+        "consistency_runs": 1
+      },
+      "all+consistency3": {
+        "id_whitelist": true,
+        "span": true,
+        "nli": true,
+        "consistency_runs": 3
+      }
+    },
+    "judge_runs": 3,
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "n_per_label": 50,
+    "gold": null
+  },
+  "metrics": {
+    "none": {
+      "accuracy": {
+        "value": 0.57,
+        "ci95": [
+          0.48,
+          0.66
+        ]
+      },
+      "accusation_precision": 0.2857142857142857,
+      "n_accusations": 7,
+      "coverage": 0.08,
+      "decisive_accuracy": 0.375,
+      "verdicts": {
+        "Vague": 20,
+        "Contradicted": 7,
+        "Unverifiable": 72,
+        "Supported": 1
+      },
+      "demotions": {}
+    },
+    "all": {
+      "accuracy": {
+        "value": 0.58,
+        "ci95": [
+          0.49,
+          0.67
+        ]
+      },
+      "accusation_precision": 0.3333333333333333,
+      "n_accusations": 6,
+      "coverage": 0.06,
+      "decisive_accuracy": 0.3333333333333333,
+      "verdicts": {
+        "Vague": 20,
+        "Contradicted": 6,
+        "Unverifiable": 74
+      },
+      "demotions": {
+        "nli": 2
+      }
+    },
+    "all-id": {
+      "accuracy": {
+        "value": 0.58,
+        "ci95": [
+          0.49,
+          0.67
+        ]
+      },
+      "accusation_precision": 0.3333333333333333,
+      "n_accusations": 6,
+      "coverage": 0.06,
+      "decisive_accuracy": 0.3333333333333333,
+      "verdicts": {
+        "Vague": 20,
+        "Contradicted": 6,
+        "Unverifiable": 74
+      },
+      "demotions": {
+        "nli": 2
+      }
+    },
+    "all-span": {
+      "accuracy": {
+        "value": 0.58,
+        "ci95": [
+          0.49,
+          0.67
+        ]
+      },
+      "accusation_precision": 0.3333333333333333,
+      "n_accusations": 6,
+      "coverage": 0.06,
+      "decisive_accuracy": 0.3333333333333333,
+      "verdicts": {
+        "Vague": 20,
+        "Contradicted": 6,
+        "Unverifiable": 74
+      },
+      "demotions": {
+        "nli": 2
+      }
+    },
+    "all-nli": {
+      "accuracy": {
+        "value": 0.57,
+        "ci95": [
+          0.48,
+          0.66
+        ]
+      },
+      "accusation_precision": 0.2857142857142857,
+      "n_accusations": 7,
+      "coverage": 0.08,
+      "decisive_accuracy": 0.375,
+      "verdicts": {
+        "Vague": 20,
+        "Contradicted": 7,
+        "Unverifiable": 72,
+        "Supported": 1
+      },
+      "demotions": {}
+    },
+    "all+consistency3": {
+      "accuracy": {
+        "value": 0.61,
+        "ci95": [
+          0.52,
+          0.7002499999999997
+        ]
+      },
+      "accusation_precision": 0.5,
+      "n_accusations": 4,
+      "coverage": 0.04,
+      "decisive_accuracy": 0.5,
+      "verdicts": {
+        "Vague": 21,
+        "Contradicted": 4,
+        "Unverifiable": 75
+      },
+      "demotions": {
+        "consistency": 3,
+        "nli": 2
+      }
+    },
+    "risk_coverage_all": [
+      {
+        "threshold": 0.0,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.05,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.1,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.15,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.2,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.25,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.3,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.35,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.45,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.06,
+        "risk": 0.6666666666666667,
+        "n_answered": 6
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.05,
+        "risk": 0.6,
+        "n_answered": 5
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.05,
+        "risk": 0.6,
+        "n_answered": 5
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.05,
+        "risk": 0.6,
+        "n_answered": 5
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.02,
+        "risk": 0.5,
+        "n_answered": 2
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.02,
+        "risk": 0.5,
+        "n_answered": 2
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.0,
+        "risk": null,
+        "n_answered": 0
+      },
+      {
+        "threshold": 1.0,
+        "coverage": 0.0,
+        "risk": null,
+        "n_answered": 0
+      }
+    ],
+    "risk_coverage_none": [
+      {
+        "threshold": 0.0,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.05,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.1,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.15,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.2,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.25,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.3,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.35,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.45,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.08,
+        "risk": 0.625,
+        "n_answered": 8
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.07,
+        "risk": 0.5714285714285714,
+        "n_answered": 7
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.07,
+        "risk": 0.5714285714285714,
+        "n_answered": 7
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.07,
+        "risk": 0.5714285714285714,
+        "n_answered": 7
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.04,
+        "risk": 0.5,
+        "n_answered": 4
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.04,
+        "risk": 0.5,
+        "n_answered": 4
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.01,
+        "risk": 0.0,
+        "n_answered": 1
+      },
+      {
+        "threshold": 1.0,
+        "coverage": 0.0,
+        "risk": null,
+        "n_answered": 0
+      }
+    ]
+  },
+  "n": 100,
+  "per_item": [
+    {
+      "claim_id": "emerald:116",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:381",
+      "gold": "greenwashing",
+      "none": "Contradicted",
+      "all": "Contradicted",
+      "all-id": "Contradicted",
+      "all-span": "Contradicted",
+      "all-nli": "Contradicted",
+      "all+consistency3": "Contradicted"
+    },
+    {
+      "claim_id": "emerald:529",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:142",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:268",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:323",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:544",
+      "gold": "greenwashing",
+      "none": "Contradicted",
+      "all": "Contradicted",
+      "all-id": "Contradicted",
+      "all-span": "Contradicted",
+      "all-nli": "Contradicted",
+      "all+consistency3": "Contradicted"
+    },
+    {
+      "claim_id": "emerald:567",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:374",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:326",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:173",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:281",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:495",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:310",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:432",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:319",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:348",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:179",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:26",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:193",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:94",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:316",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:457",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:350",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:157",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:112",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:169",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:258",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:43",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:321",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:15",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:526",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:235",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:163",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:500",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:160",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:201",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:102",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:332",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:265",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:148",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:154",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:535",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:222",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:503",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:440",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:233",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:31",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:276",
+      "gold": "greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:536",
+      "gold": "greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:272",
+      "gold": "not_greenwashing",
+      "none": "Contradicted",
+      "all": "Contradicted",
+      "all-id": "Contradicted",
+      "all-span": "Contradicted",
+      "all-nli": "Contradicted",
+      "all+consistency3": "Contradicted"
+    },
+    {
+      "claim_id": "emerald:338",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:42",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:87",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:254",
+      "gold": "not_greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:61",
+      "gold": "not_greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:465",
+      "gold": "not_greenwashing",
+      "none": "Contradicted",
+      "all": "Contradicted",
+      "all-id": "Contradicted",
+      "all-span": "Contradicted",
+      "all-nli": "Contradicted",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:68",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:501",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:23",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:337",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:256",
+      "gold": "not_greenwashing",
+      "none": "Contradicted",
+      "all": "Contradicted",
+      "all-id": "Contradicted",
+      "all-span": "Contradicted",
+      "all-nli": "Contradicted",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:20",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:618",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:253",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:491",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:299",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:143",
+      "gold": "not_greenwashing",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:518",
+      "gold": "not_greenwashing",
+      "none": "Contradicted",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Contradicted",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:370",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:352",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:575",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:401",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:396",
+      "gold": "not_greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:287",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:308",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:365",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:604",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:380",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:537",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:178",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:358",
+      "gold": "not_greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:104",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:449",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:506",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:528",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:468",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:582",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:69",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:547",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:145",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:184",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:519",
+      "gold": "not_greenwashing",
+      "none": "Contradicted",
+      "all": "Contradicted",
+      "all-id": "Contradicted",
+      "all-span": "Contradicted",
+      "all-nli": "Contradicted",
+      "all+consistency3": "Contradicted"
+    },
+    {
+      "claim_id": "emerald:126",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:291",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:415",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:32",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:353",
+      "gold": "not_greenwashing",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "emerald:498",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "emerald:110",
+      "gold": "not_greenwashing",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    }
+  ]
+}

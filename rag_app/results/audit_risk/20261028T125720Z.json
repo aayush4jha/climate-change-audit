@@ -1,0 +1,520 @@
+{
+  "experiment": "audit_risk",
+  "split": "all",
+  "timestamp": "2026-10-28T12:57:20+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": null,
+  "chunker_version": "opendataloader-pdf-json-v7-brsr-units",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "local",
+    "embed": "BAAI/bge-m3",
+    "embed_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "rerank_backend": "local",
+    "rerank": "BAAI/bge-reranker-v2-m3",
+    "rerank_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "rerank_status": "active"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "weights": {
+      "vagueness": 0.3,
+      "contradicted": 0.35,
+      "unverifiable": 0.15,
+      "cross_year": 0.2
+    },
+    "verdict_run": "id+span+nli"
+  },
+  "metrics": {
+    "sensitivity": {
+      "tau_mean": 0.7117161290322581,
+      "tau_p05": 0.3116129032258065,
+      "tau_min": 0.0064516129032258064,
+      "n_companies": 31,
+      "n_draws": 1000,
+      "concentration": 10.0
+    },
+    "companies": [
+      {
+        "company_id": "INE047A01021",
+        "n_claims": 27,
+        "mean_vagueness": 0.7079666666666667,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.1111111111111111,
+        "cross_year_flags": 2,
+        "risk": 0.36239000000000005,
+        "components": {
+          "vagueness": 0.7079666666666667,
+          "contradicted": 0.0,
+          "unverifiable": 0.1111111111111111,
+          "cross_year": 0.6666666666666666
+        }
+      },
+      {
+        "company_id": "INE733E01010",
+        "n_claims": 27,
+        "mean_vagueness": 0.3285111111111111,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.6296296296296297,
+        "cross_year_flags": 2,
+        "risk": 0.3263311111111111,
+        "components": {
+          "vagueness": 0.3285111111111111,
+          "contradicted": 0.0,
+          "unverifiable": 0.6296296296296297,
+          "cross_year": 0.6666666666666666
+        }
+      },
+      {
+        "company_id": "INE397D01024",
+        "n_claims": 37,
+        "mean_vagueness": 0.3249027027027027,
+        "share_contradicted": 0.02702702702702703,
+        "share_unverifiable": 0.5405405405405406,
+        "cross_year_flags": 2,
+        "risk": 0.3213446846846847,
+        "components": {
+          "vagueness": 0.3249027027027027,
+          "contradicted": 0.02702702702702703,
+          "unverifiable": 0.5405405405405406,
+          "cross_year": 0.6666666666666666
+        }
+      },
+      {
+        "company_id": "INE280A01028",
+        "n_claims": 8,
+        "mean_vagueness": 0.4552375,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.25,
+        "cross_year_flags": 2,
+        "risk": 0.3074045833333333,
+        "components": {
+          "vagueness": 0.4552375,
+          "contradicted": 0.0,
+          "unverifiable": 0.25,
+          "cross_year": 0.6666666666666666
+        }
+      },
+      {
+        "company_id": "INE018A01030",
+        "n_claims": 29,
+        "mean_vagueness": 0.4524689655172414,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.5517241379310345,
+        "cross_year_flags": 1,
+        "risk": 0.28516597701149426,
+        "components": {
+          "vagueness": 0.4524689655172414,
+          "contradicted": 0.0,
+          "unverifiable": 0.5517241379310345,
+          "cross_year": 0.3333333333333333
+        }
+      },
+      {
+        "company_id": "INE021A01026",
+        "n_claims": 17,
+        "mean_vagueness": 0.4864647058823529,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.4117647058823529,
+        "cross_year_flags": 1,
+        "risk": 0.27437078431372547,
+        "components": {
+          "vagueness": 0.4864647058823529,
+          "contradicted": 0.0,
+          "unverifiable": 0.4117647058823529,
+          "cross_year": 0.3333333333333333
+        }
+      },
+      {
+        "company_id": "INE467B01029",
+        "n_claims": 35,
+        "mean_vagueness": 0.3902085714285714,
+        "share_contradicted": 0.02857142857142857,
+        "share_unverifiable": 0.5142857142857142,
+        "cross_year_flags": 1,
+        "risk": 0.27087209523809525,
+        "components": {
+          "vagueness": 0.3902085714285714,
+          "contradicted": 0.02857142857142857,
+          "unverifiable": 0.5142857142857142,
+          "cross_year": 0.3333333333333333
+        }
+      },
+      {
+        "company_id": "INE154A01025",
+        "n_claims": 21,
+        "mean_vagueness": 0.42933809523809524,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.47619047619047616,
+        "cross_year_flags": 1,
+        "risk": 0.26689666666666667,
+        "components": {
+          "vagueness": 0.42933809523809524,
+          "contradicted": 0.0,
+          "unverifiable": 0.47619047619047616,
+          "cross_year": 0.3333333333333333
+        }
+      },
+      {
+        "company_id": "INE752E01010",
+        "n_claims": 14,
+        "mean_vagueness": 0.41740000000000005,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.35714285714285715,
+        "cross_year_flags": 1,
+        "risk": 0.24545809523809523,
+        "components": {
+          "vagueness": 0.41740000000000005,
+          "contradicted": 0.0,
+          "unverifiable": 0.35714285714285715,
+          "cross_year": 0.3333333333333333
+        }
+      },
+      {
+        "company_id": "INE585B01010",
+        "n_claims": 19,
+        "mean_vagueness": 0.5228368421052632,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.47368421052631576,
+        "cross_year_flags": 0,
+        "risk": 0.2279036842105263,
+        "components": {
+          "vagueness": 0.5228368421052632,
+          "contradicted": 0.0,
+          "unverifiable": 0.47368421052631576,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE239A01024",
+        "n_claims": 6,
+        "mean_vagueness": 0.5794,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.3333333333333333,
+        "cross_year_flags": 0,
+        "risk": 0.22382,
+        "components": {
+          "vagueness": 0.5794,
+          "contradicted": 0.0,
+          "unverifiable": 0.3333333333333333,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE002A01018",
+        "n_claims": 41,
+        "mean_vagueness": 0.5317731707317074,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.3902439024390244,
+        "cross_year_flags": 0,
+        "risk": 0.21806853658536587,
+        "components": {
+          "vagueness": 0.5317731707317074,
+          "contradicted": 0.0,
+          "unverifiable": 0.3902439024390244,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE646L01027",
+        "n_claims": 9,
+        "mean_vagueness": 0.6709444444444445,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.1111111111111111,
+        "cross_year_flags": 0,
+        "risk": 0.21795,
+        "components": {
+          "vagueness": 0.6709444444444445,
+          "contradicted": 0.0,
+          "unverifiable": 0.1111111111111111,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE019A01038",
+        "n_claims": 10,
+        "mean_vagueness": 0.52529,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.4,
+        "cross_year_flags": 0,
+        "risk": 0.217587,
+        "components": {
+          "vagueness": 0.52529,
+          "contradicted": 0.0,
+          "unverifiable": 0.4,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE062A01020",
+        "n_claims": 19,
+        "mean_vagueness": 0.5604052631578947,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.3157894736842105,
+        "cross_year_flags": 0,
+        "risk": 0.21549000000000001,
+        "components": {
+          "vagueness": 0.5604052631578947,
+          "contradicted": 0.0,
+          "unverifiable": 0.3157894736842105,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE669C01036",
+        "n_claims": 9,
+        "mean_vagueness": 0.4387333333333333,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.5555555555555556,
+        "cross_year_flags": 0,
+        "risk": 0.21495333333333333,
+        "components": {
+          "vagueness": 0.4387333333333333,
+          "contradicted": 0.0,
+          "unverifiable": 0.5555555555555556,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE237A01036",
+        "n_claims": 14,
+        "mean_vagueness": 0.6075642857142858,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.21428571428571427,
+        "cross_year_flags": 0,
+        "risk": 0.21441214285714286,
+        "components": {
+          "vagueness": 0.6075642857142858,
+          "contradicted": 0.0,
+          "unverifiable": 0.21428571428571427,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE917I01010",
+        "n_claims": 33,
+        "mean_vagueness": 0.4868030303030303,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.42424242424242425,
+        "cross_year_flags": 0,
+        "risk": 0.2096772727272727,
+        "components": {
+          "vagueness": 0.4868030303030303,
+          "contradicted": 0.0,
+          "unverifiable": 0.42424242424242425,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE823G01014",
+        "n_claims": 41,
+        "mean_vagueness": 0.48079268292682925,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.4146341463414634,
+        "cross_year_flags": 0,
+        "risk": 0.20643292682926828,
+        "components": {
+          "vagueness": 0.48079268292682925,
+          "contradicted": 0.0,
+          "unverifiable": 0.4146341463414634,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE089A01031",
+        "n_claims": 20,
+        "mean_vagueness": 0.43225499999999994,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.5,
+        "cross_year_flags": 0,
+        "risk": 0.20467649999999998,
+        "components": {
+          "vagueness": 0.43225499999999994,
+          "contradicted": 0.0,
+          "unverifiable": 0.5,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE030A01027",
+        "n_claims": 38,
+        "mean_vagueness": 0.5263631578947369,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.2894736842105263,
+        "cross_year_flags": 0,
+        "risk": 0.20133,
+        "components": {
+          "vagueness": 0.5263631578947369,
+          "contradicted": 0.0,
+          "unverifiable": 0.2894736842105263,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE522F01014",
+        "n_claims": 24,
+        "mean_vagueness": 0.49790833333333334,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.3333333333333333,
+        "cross_year_flags": 0,
+        "risk": 0.19937249999999998,
+        "components": {
+          "vagueness": 0.49790833333333334,
+          "contradicted": 0.0,
+          "unverifiable": 0.3333333333333333,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE044A01036",
+        "n_claims": 19,
+        "mean_vagueness": 0.5079526315789473,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.2631578947368421,
+        "cross_year_flags": 0,
+        "risk": 0.19185947368421052,
+        "components": {
+          "vagueness": 0.5079526315789473,
+          "contradicted": 0.0,
+          "unverifiable": 0.2631578947368421,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE481G01011",
+        "n_claims": 21,
+        "mean_vagueness": 0.48464285714285715,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.2857142857142857,
+        "cross_year_flags": 0,
+        "risk": 0.18824999999999997,
+        "components": {
+          "vagueness": 0.48464285714285715,
+          "contradicted": 0.0,
+          "unverifiable": 0.2857142857142857,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE081A01020",
+        "n_claims": 42,
+        "mean_vagueness": 0.385097619047619,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.47619047619047616,
+        "cross_year_flags": 0,
+        "risk": 0.18695785714285712,
+        "components": {
+          "vagueness": 0.385097619047619,
+          "contradicted": 0.0,
+          "unverifiable": 0.47619047619047616,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE238A01034",
+        "n_claims": 15,
+        "mean_vagueness": 0.27093333333333336,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.6666666666666666,
+        "cross_year_flags": 0,
+        "risk": 0.18128,
+        "components": {
+          "vagueness": 0.27093333333333336,
+          "contradicted": 0.0,
+          "unverifiable": 0.6666666666666666,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE090A01021",
+        "n_claims": 5,
+        "mean_vagueness": 0.49917999999999996,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.2,
+        "cross_year_flags": 0,
+        "risk": 0.17975399999999997,
+        "components": {
+          "vagueness": 0.49917999999999996,
+          "contradicted": 0.0,
+          "unverifiable": 0.2,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE040A01034",
+        "n_claims": 10,
+        "mean_vagueness": 0.2766,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.6,
+        "cross_year_flags": 0,
+        "risk": 0.17298,
+        "components": {
+          "vagueness": 0.2766,
+          "contradicted": 0.0,
+          "unverifiable": 0.6,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE742F01042",
+        "n_claims": 9,
+        "mean_vagueness": 0.2838888888888889,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.5555555555555556,
+        "cross_year_flags": 0,
+        "risk": 0.16849999999999998,
+        "components": {
+          "vagueness": 0.2838888888888889,
+          "contradicted": 0.0,
+          "unverifiable": 0.5555555555555556,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE009A01021",
+        "n_claims": 8,
+        "mean_vagueness": 0.22790000000000002,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.625,
+        "cross_year_flags": 0,
+        "risk": 0.16212,
+        "components": {
+          "vagueness": 0.22790000000000002,
+          "contradicted": 0.0,
+          "unverifiable": 0.625,
+          "cross_year": 0.0
+        }
+      },
+      {
+        "company_id": "INE213A01029",
+        "n_claims": 16,
+        "mean_vagueness": 0.1640875,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.625,
+        "cross_year_flags": 0,
+        "risk": 0.14297625,
+        "components": {
+          "vagueness": 0.1640875,
+          "contradicted": 0.0,
+          "unverifiable": 0.625,
+          "cross_year": 0.0
+        }
+      }
+    ]
+  },
+  "n": 31
+}

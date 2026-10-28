@@ -1,0 +1,322 @@
+claim_id,vague,notes
+BRSR_2023-24-18997138c846:c169:0d3e06c854,n,
+BRSR_2023-24-18997138c846:c169:fd7966b8b4,y,
+BRSR_2023-24-18997138c846:c170:275df62c76,y,feature described; no quantity or deployment scale
+BRSR_2023-24-18997138c846:c170:d2562b79a9,n,
+BRSR_2023-24-18997138c846:c171:3605c96fee,n,
+BRSR_2023-24-18997138c846:c171:db4bacf3bb,y,
+BRSR_2023-24-18997138c846:c171:709669444a,n,checkable fact: guidelines in supplier code of conduct
+BRSR_2023-24-18997138c846:c174:e29702dd27,n,
+BRSR_2023-24-18997138c846:c174:ba25932b87,n,
+BRSR_2023-24-18997138c846:c174:11647ab113,n,
+BRSR_2023-24-18997138c846:c175:19c9c81f2a,n,
+BRSR_2023-24-18997138c846:c175:a3214d4998,n,
+BRSR_2023-24-18997138c846:c175:8cbc7de594,n,
+BRSR_2023-24-18997138c846:c188:63422e2f9c,y,
+BRSR_2023-24-be9df8231a8a:c87:125c7702cc,y,
+BRSR_2023-24-be9df8231a8a:c252:6846dd7455,y,
+BRSR_2023-24-be9df8231a8a:c252:79d33be3f4,y,
+BRSR_2023-24-be9df8231a8a:c253:d166558c61,n,
+BRSR_2023-24-be9df8231a8a:c280:9e7487b6de,n,
+BRSR_2023-24-be9df8231a8a:c280:dec61e4261,n,"concrete completed action, no quantity; EV use checkable"
+BRSR_2023-24-6b2b5e03ea51:c99:55ca49f484,y,
+BRSR_2023-24-6b2b5e03ea51:c242:db1c7a24b4,y,
+BRSR_2023-24-6b2b5e03ea51:c244:2add5263bd,n,asserts increasing RE share; checkable per Ex. 6
+BRSR_2023-24-6b2b5e03ea51:c244:2598ce0956,n,
+BRSR_2023-24-6b2b5e03ea51:c245:5174eda9ce,n,asserts increasing RE share; checkable per Ex. 6
+BRSR_2023-24-6b2b5e03ea51:c245:ebae1ed3da,y,
+BRSR_2023-24-6b2b5e03ea51:c245:3934963134,n,
+BRSR_2023-24-6b2b5e03ea51:c246:a615b7f63b,y,
+BRSR_2023-24-6b2b5e03ea51:c250:8a9da641cd,n,investment in RE checkable via energy table (cf Ex. 6)
+BRSR_2023-24-00cb0f539298:c40:9344e32d56,n,switching to renewables asserted; checkable per Ex. 6
+BRSR_2023-24-00cb0f539298:c41:dd27e86979,n,
+BRSR_2023-24-00cb0f539298:c41:4137dd2b27,n,installed additional solar; increase checkable in energy table
+BRSR_2023-24-00cb0f539298:c75:62bbb959d0,n,announced collaboration is a checkable event
+BRSR_2023-24-00cb0f539298:c113:cf93b753b5,y,
+BRSR_2023-24-00cb0f539298:c124:fcb36dfd34,y,
+BRSR_2023-24-00cb0f539298:c128:16fcfb2cc6,y,
+BRSR_2023-24-00cb0f539298:c131:1e936c0733,y,
+BRSR_2023-24-00cb0f539298:c132:140d17844e,y,target value 100% but no year
+BRSR_2023-24-00cb0f539298:c132:d3dd9b7c74,y,
+BRSR_2023-24-00cb0f539298:c245:d304061c8a,y,
+BRSR_2023-24-00cb0f539298:c265:e684b98152,y,
+BRSR_2023-24-00cb0f539298:c266:477b24dca4,y,
+BRSR_2023-24-00cb0f539298:c266:ba24fb332a,y,
+BRSR_2023-24-00cb0f539298:c266:2d6cd99e90,n,coal elimination checkable in fuel/energy table
+BRSR_2023-24-00cb0f539298:c267:c5b64fc46a,y,"named technologies but no quantity, scope or date"
+BRSR_2023-24-00cb0f539298:c267:ad09c13e4f,n,
+BRSR_2023-24-00cb0f539298:c297:b1e31bcfe5,y,
+BRSR_2023-24-eb636d323afa:c93:a5f96dfa65,y,
+BRSR_2023-24-eb636d323afa:c204:16abeb3947,n,
+BRSR_2023-24-eb636d323afa:c204:af6b780e69,y,
+BRSR_2023-24-eb636d323afa:c205:70012dbde5,y,
+BRSR_2023-24-eb636d323afa:c208:89cdaa9a47,n,concrete installed asset; existence checkable
+BRSR_2023-24-eb636d323afa:c208:d5e5f5a991,n,specific refrigerant adoption; checkable
+BRSR_2023-24-eb636d323afa:c208:348ea0354e,n,
+BRSR_2023-24-eb636d323afa:c208:25759a2628,n,specific equipment substitution; checkable
+BRSR_2023-24-eb636d323afa:c208:1ef64564eb,y,
+BRSR_2023-24-eb636d323afa:c208:47979d38ab,y,
+BRSR_2023-24-eb636d323afa:c227:57ab3dc9c2,n,
+BRSR_2023-24-eb636d323afa:c227:a01526aa16,n,
+BRSR_2023-24-eb636d323afa:c227:794c26aee7,n,
+BRSR_2023-24-eb636d323afa:c276:2bb75c6e30,y,
+BRSR_2023-24-45989e742b0f:c73:f34fd358f1,y,
+BRSR_2023-24-45989e742b0f:c78:858a593092,n,
+BRSR_2023-24-45989e742b0f:c187:db08dbf833,n,
+BRSR_2023-24-45989e742b0f:c187:e563f121f6,n,
+BRSR_2023-24-45989e742b0f:c187:1b34b87fa5,n,
+BRSR_2023-24-45989e742b0f:c187:f1312ed6c7,n,
+BRSR_2023-24-45989e742b0f:c187:37cb7d0149,n,
+BRSR_2023-24-45989e742b0f:c193:9a36ce7b85,y,
+BRSR_2023-24-7d25b4581b63:c262:013315d15c,y,in-process statement; no deliverable or date
+BRSR_2023-24-37957aacd445:c71:7b7fa860e4,n,
+BRSR_2023-24-37957aacd445:c194:4f5add7c83,y,
+BRSR_2023-24-37957aacd445:c194:641d3d94d1,y,
+BRSR_2023-24-9bec20c016a6:c60:8b06cb6865,n,
+BRSR_2023-24-9bec20c016a6:c99:4ece64d11e,n,
+BRSR_2023-24-9bec20c016a6:c205:4a43b2680b,y,
+BRSR_2023-24-9bec20c016a6:c207:5c65d28b34,n,
+BRSR_2023-24-9bec20c016a6:c207:5d21cad02c,n,
+BRSR_2023-24-9bec20c016a6:c207:bcba610463,y,"evaluating feasibility; process, no outcome"
+BRSR_2023-24-9bec20c016a6:c207:836e6925d9,y,
+BRSR_2023-24-9bec20c016a6:c227:55b9035da3,n,
+BRSR_2023-24-9bec20c016a6:c227:004b51fa89,n,
+BRSR_2023-24-9bec20c016a6:c228:e5763f00ca,n,
+BRSR_2023-24-0635c383a21d:c47:ba781836b2,n,
+BRSR_2023-24-0635c383a21d:c47:9057789cfe,n,
+BRSR_2023-24-0635c383a21d:c178:a53ed1bef9,n,
+BRSR_2023-24-0635c383a21d:c178:7a83dad622,n,
+BRSR_2023-24-0635c383a21d:c194:47d83084f0,y,
+BRSR_2023-24-0635c383a21d:c194:cb59a83730,n,
+BRSR_2023-24-0635c383a21d:c194:c2e5b9d40c,n,
+BRSR_2023-24-0635c383a21d:c195:4c4d73507d,y,
+BRSR_2023-24-0635c383a21d:c195:3736502c62,y,
+BRSR_2023-24-4523ab6b222a:c151:ab0c3a8bcb,y,"""certain countries"" leaves boundary undefined; no quantity"
+BRSR_2023-24-4523ab6b222a:c151:bb44803a2d,n,
+BRSR_2023-24-4523ab6b222a:c151:4c0a0e996a,n,RE share increase checkable in tables (cf Ex. 6)
+BRSR_2023-24-4523ab6b222a:c173:6e8291ac48,n,
+BRSR_2023-24-4523ab6b222a:c173:2bc2df5fcb,n,
+BRSR_2023-24-4523ab6b222a:c173:1492e36f37,n,SBTi commitment status checkable in registry
+BRSR_2023-24-4523ab6b222a:c173:a15fd565e0,y,
+BRSR_2023-24-4523ab6b222a:c174:daa4748c75,n,Business Ambition for 1.5C status checkable in registry
+BRSR_2023-24-4523ab6b222a:c175:ed412b1563,n,"""all new campuses"" green-certified; checkable via certification"
+BRSR_2023-24-4523ab6b222a:c175:58616bbdba,n,
+BRSR_2023-24-4523ab6b222a:c175:21ad9bdb77,n,rooftop solar existence checkable; no quantity
+BRSR_2023-24-4523ab6b222a:c175:b9d9544f92,n,
+BRSR_2023-24-4523ab6b222a:c175:3f6ec906f1,y,
+BRSR_2023-24-4523ab6b222a:c178:a15e252d02,y,
+BRSR_2023-24-4523ab6b222a:c181:e88654a3eb,y,
+BRSR_2023-24-4523ab6b222a:c182:6d85eb8f3b,n,
+BRSR_2023-24-4523ab6b222a:c182:622b367ef0,n,
+BRSR_2023-24-4523ab6b222a:c182:93f0f46cd2,n,"system deployed across all offices; existence checkable, no outcome"
+BRSR_2023-24-4523ab6b222a:c184:7414cac9e7,n,
+BRSR_2023-24-4523ab6b222a:c185:318d5c94e2,n,
+BRSR_2023-24-b7c5db1303fa:c44:ec8191fb24,n,
+BRSR_2023-24-b7c5db1303fa:c161:051968fb72,n,
+BRSR_2023-24-b7c5db1303fa:c179:d503bfab11,y,
+BRSR_2023-24-b7c5db1303fa:c179:2298d10ffe,n,
+BRSR_2023-24-b7c5db1303fa:c179:c0abd2dada,n,
+BRSR_2023-24-b7c5db1303fa:c179:77011c0504,n,
+BRSR_2023-24-b7c5db1303fa:c180:aaa5a8a149,n,
+BRSR_2023-24-b7c5db1303fa:c180:fae1a84181,n,
+BRSR_2023-24-31dc649f5083:c101:30d9ad2bdc,y,"adoption with no share, quantity or date"
+BRSR_2023-24-31dc649f5083:c101:988764df35,n,
+BRSR_2023-24-31dc649f5083:c207:809fa74a7c,y,
+BRSR_2023-24-31dc649f5083:c207:fa0a281947,y,
+BRSR_2023-24-31dc649f5083:c207:82fa770c69,y,
+BRSR_2023-24-31dc649f5083:c210:40d352220a,n,
+BRSR_2023-24-31dc649f5083:c210:8751bd38a8,y,
+BRSR_2023-24-31dc649f5083:c210:f860775246,n,
+BRSR_2023-24-586922872647:c67:c46f68fc9f,n,RE share vs short-term target checkable from tables
+BRSR_2023-24-586922872647:c69:688bba0ccf,n,
+BRSR_2023-24-586922872647:c69:ecbf40944a,n,
+BRSR_2023-24-586922872647:c69:d77ca3ffa5,n,
+BRSR_2023-24-586922872647:c69:721812c319,n,
+BRSR_2023-24-586922872647:c69:b6fd745990,y,
+BRSR_2023-24-586922872647:c70:c782891d68,y,
+BRSR_2023-24-586922872647:c70:7e71361015,n,formation of two taskforces is a checkable event
+BRSR_2023-24-586922872647:c70:e11156d7fb,n,
+BRSR_2023-24-586922872647:c75:ada2ec185a,y,
+BRSR_2023-24-586922872647:c75:53eccad7b7,n,
+BRSR_2023-24-586922872647:c75:c4366f73a4,y,
+BRSR_2023-24-586922872647:c76:781cbcb227,y,
+BRSR_2023-24-586922872647:c255:63db75045a,n,directional YoY diesel claim for named projects; checkable
+BRSR_2023-24-586922872647:c308:34786c191f,y,
+BRSR_2023-24-325ef844675d:c24:b6c7bd2734,y,
+BRSR_2023-24-325ef844675d:c39:098453dc14,y,
+BRSR_2023-24-325ef844675d:c39:6412ed3c40,y,
+BRSR_2023-24-325ef844675d:c44:c919561b75,y,
+BRSR_2023-24-325ef844675d:c169:daa8cf9bb7,y,"installed equipment, unquantified, no scope or date"
+BRSR_2023-24-325ef844675d:c169:dda501a217,y,
+BRSR_2023-24-325ef844675d:c169:ea2be361c4,y,
+BRSR_2023-24-325ef844675d:c182:2995196d0a,n,
+BRSR_2023-24-325ef844675d:c182:59b4370dfa,n,specific refrigerant replacement; checkable
+BRSR_2023-24-325ef844675d:c182:17b1b6c251,y,"""gradually replaced""; no extent or date"
+BRSR_2023-24-325ef844675d:c184:76a7cdb9fa,n,
+BRSR_2023-24-325ef844675d:c184:d9e28e26d1,n,
+BRSR_2023-24-325ef844675d:c185:17d25b377e,n,
+BRSR_2023-24-325ef844675d:c185:032565dd58,n,
+BRSR_2023-24-2fe60dc2e1bd:c38:a8279378e8,y,
+BRSR_2023-24-2fe60dc2e1bd:c38:840ab04429,y,
+BRSR_2023-24-2fe60dc2e1bd:c39:854d44e2de,y,
+BRSR_2023-24-2fe60dc2e1bd:c40:97416abf01,y,
+BRSR_2023-24-2fe60dc2e1bd:c51:39c42bfaac,y,supports national 2070 goal; no own target
+BRSR_2023-24-2fe60dc2e1bd:c52:f73d16809d,y,
+BRSR_2023-24-2fe60dc2e1bd:c53:058b022f40,y,
+BRSR_2023-24-2fe60dc2e1bd:c53:f2d6821dd6,y,
+BRSR_2023-24-2fe60dc2e1bd:c53:8f4fc4df77,y,
+BRSR_2023-24-2fe60dc2e1bd:c53:5b65b84edf,y,
+BRSR_2023-24-2fe60dc2e1bd:c53:f25fe4fc11,n,captive solar at named site types; checkable in energy table
+BRSR_2023-24-2fe60dc2e1bd:c185:0127769e43,y,
+BRSR_2023-24-2fe60dc2e1bd:c186:35816dc03a,n,
+BRSR_2023-24-2fe60dc2e1bd:c186:3b49b61ee0,n,
+BRSR_2023-24-2fe60dc2e1bd:c186:bf4df9ba0e,n,
+BRSR_2023-24-2fe60dc2e1bd:c209:b4bea4131a,n,
+BRSR_2023-24-1e963005d807:c69:0818a53311,y,
+BRSR_2023-24-1e963005d807:c69:271119e9f7,y,
+BRSR_2023-24-1e963005d807:c70:7c5e563862,n,
+BRSR_2023-24-1e963005d807:c72:db8efd9af5,y,
+BRSR_2023-24-1e963005d807:c73:cfe39c3f88,y,
+BRSR_2023-24-1e963005d807:c129:50cf6edf5c,y,
+BRSR_2023-24-1e963005d807:c130:b1ece22dcd,n,
+BRSR_2023-24-1e963005d807:c130:40ddacd250,y,
+BRSR_2023-24-1e963005d807:c130:35d7b150ba,y,"""significant progress"" unquantified, though the target is specific"
+BRSR_2023-24-1e963005d807:c131:cd4e606eda,y,
+BRSR_2023-24-1e963005d807:c132:702667e62c,n,
+BRSR_2023-24-1e963005d807:c191:ec7b3c496d,y,
+BRSR_2023-24-1e963005d807:c191:9dca6683ef,n,
+BRSR_2023-24-1e963005d807:c191:81261e8f88,n,increase in bioenergy at named sites; checkable (cf Ex. 6)
+BRSR_2023-24-1e963005d807:c301:905b03cb8c,n,
+BRSR_2023-24-1e963005d807:c324:d7d5573e94,y,
+BRSR_2023-24-1e963005d807:c324:37c2593fa5,n,quantity stated; unclear if target or performance
+BRSR_2023-24-1e963005d807:c324:13c1c41e8f,n,completed biomass use at named site types; checkable
+BRSR_2023-24-1e963005d807:c324:a3c1f63d3a,n,
+BRSR_2023-24-1e963005d807:c347:21355dd86c,y,hypothetical substitution estimate for proposed facility; wide range
+BRSR_2023-24-1e963005d807:c350:716e962715,y,
+BRSR_2023-24-1e963005d807:c350:b381521c30,n,
+BRSR_2023-24-aa3f540cced2:c127:a033880e04,n,specific monitoring started; checkable action
+BRSR_2023-24-aa3f540cced2:c193:bb3a09833d,n,
+BRSR_2023-24-aa3f540cced2:c194:ee67fc6a43,n,
+BRSR_2023-24-aa3f540cced2:c194:30370693cb,n,
+BRSR_2023-24-aa3f540cced2:c194:cb66aca567,n,
+BRSR_2023-24-aa3f540cced2:c194:0f27b8c106,n,
+BRSR_2023-24-aa3f540cced2:c194:653943fb14,n,
+BRSR_2023-24-aa3f540cced2:c194:b5c14ad966,n,
+BRSR_2023-24-aa3f540cced2:c194:bd66c69db7,n,
+BRSR_2023-24-aa3f540cced2:c194:430ab54ff4,n,
+BRSR_2023-24-aa3f540cced2:c194:8fd56cb72b,n,
+BRSR_2023-24-ff70f3d0d379:c31:d68997f3ad,y,
+BRSR_2023-24-ff70f3d0d379:c45:a94cacb138,y,
+BRSR_2023-24-ff70f3d0d379:c45:0947e1bdfc,y,
+BRSR_2023-24-ff70f3d0d379:c58:42edd2752e,y,
+BRSR_2023-24-ff70f3d0d379:c58:aadeb15b27,y,
+BRSR_2023-24-ff70f3d0d379:c58:28853f27a3,y,
+BRSR_2023-24-ff70f3d0d379:c91:8bc4c8271b,y,
+BRSR_2023-24-ff70f3d0d379:c207:3960068d17,y,named technologies but no quantity or timeline
+BRSR_2023-24-ff70f3d0d379:c207:92a22401d3,y,list of measures with year but no quantities
+BRSR_2023-24-ff70f3d0d379:c207:2593b159f6,y,"projected sink value, no target year in span"
+BRSR_2023-24-c82b975332b1:c177:0dd6fbf36e,y,
+BRSR_2023-24-c82b975332b1:c179:5cb72bac15,n,
+BRSR_2023-24-c82b975332b1:c179:40b305c217,n,
+BRSR_2023-24-c82b975332b1:c179:cd3641e658,y,
+BRSR_2023-24-c82b975332b1:c180:8bc74aea2b,y,
+BRSR_2023-24-c82b975332b1:c183:f6deaf68da,n,
+BRSR_2023-24-c82b975332b1:c183:6f1f297f49,y,
+BRSR_2023-24-c82b975332b1:c183:8446b3e026,y,
+BRSR_2023-24-c82b975332b1:c184:9b272602fa,y,
+BRSR_2023-24-c82b975332b1:c184:ae371ac930,n,
+BRSR_2023-24-c82b975332b1:c184:c11def1b17,n,"quantified capacity, planning status checkable"
+BRSR_2023-24-c82b975332b1:c184:c7aa46eff5,n,
+BRSR_2023-24-1a7d02b524f8:c36:97638fc979,y,
+BRSR_2023-24-1a7d02b524f8:c49:f9c2881101,n,
+BRSR_2023-24-1a7d02b524f8:c49:35dae0566e,n,
+BRSR_2023-24-1a7d02b524f8:c154:015d801089,y,
+BRSR_2023-24-1a7d02b524f8:c168:ae235a38a7,y,
+BRSR_2023-24-1a7d02b524f8:c168:f73f9c73fc,y,
+BRSR_2023-24-1a7d02b524f8:c168:fe85e42c07,y,
+BRSR_2023-24-1a7d02b524f8:c168:25d6ae4128,n,
+BRSR_2023-24-1a7d02b524f8:c168:1d73260eaf,n,
+BRSR_2023-24-1a7d02b524f8:c168:6e1d36c99f,n,
+BRSR_2023-24-1a7d02b524f8:c169:3992df27eb,n,
+BRSR_2023-24-1a7d02b524f8:c169:d8e86af4e1,n,annual rate given; recurring target checkable yearly
+BRSR_2023-24-1a7d02b524f8:c195:a8b848e531,n,actively investing in RE projects; checkable (consistent with 351)
+BRSR_2023-24-1a7d02b524f8:c195:e64b330329,y,
+BRSR_2023-24-46fe3e6c41fa:c29:3f4aa72dfc,y,policy existence on air emissions; largely non-GHG and unmeasured
+BRSR_2023-24-46fe3e6c41fa:c36:d8409a8848,n,"existence of targets, policy, Climate Action Group is checkable"
+BRSR_2023-24-46fe3e6c41fa:c36:aca366aa20,n,
+BRSR_2023-24-46fe3e6c41fa:c36:e39d48d59d,n,
+BRSR_2023-24-46fe3e6c41fa:c39:1ec51e803c,y,
+BRSR_2023-24-46fe3e6c41fa:c39:72b490a195,y,
+BRSR_2023-24-46fe3e6c41fa:c204:975dba0827,y,
+BRSR_2023-24-46fe3e6c41fa:c221:1988d2c6c3,n,
+BRSR_2023-24-46fe3e6c41fa:c222:315831c7d4,n,
+BRSR_2023-24-46fe3e6c41fa:c222:1f4123f0ab,y,
+BRSR_2023-24-65e2002c87f0:c101:584c119378,y,
+BRSR_2023-24-65e2002c87f0:c101:e2b9d9766b,n,
+BRSR_2023-24-65e2002c87f0:c101:6818324334,y,
+BRSR_2023-24-65e2002c87f0:c103:9a90a59eae,n,increased scrap usage asserted; checkable directional claim
+BRSR_2023-24-65e2002c87f0:c111:ae52ef8610,y,
+BRSR_2023-24-65e2002c87f0:c111:9954cda664,y,value without target year in span
+BRSR_2023-24-65e2002c87f0:c111:ddfe74a9ff,n,
+BRSR_2023-24-65e2002c87f0:c120:6f8d2341d8,y,completed action but no quantity; plant unspecified
+BRSR_2023-24-65e2002c87f0:c128:96fcf959e4,y,
+BRSR_2023-24-65e2002c87f0:c129:6b3493b947,y,
+BRSR_2023-24-65e2002c87f0:c136:4e9edb9b3e,y,
+BRSR_2023-24-65e2002c87f0:c137:ee9a54e42f,n,
+BRSR_2023-24-65e2002c87f0:c168:d368d38fdd,y,
+BRSR_2023-24-65e2002c87f0:c168:0b6dbd05fc,y,
+BRSR_2023-24-65e2002c87f0:c242:5026aea4de,n,
+BRSR_2023-24-65e2002c87f0:c417:586519e7d0,y,
+BRSR_2023-24-65e2002c87f0:c445:93f02d9d06,n,specific supplier fuel trials; checkable event
+BRSR_2023-24-5a7e0f744325:c21:9ca463b73b,y,
+BRSR_2023-24-5a7e0f744325:c21:276d8a3e8f,n,
+BRSR_2023-24-5a7e0f744325:c37:a0b73d4736,n,
+BRSR_2023-24-5a7e0f744325:c37:71350fb288,n,
+BRSR_2023-24-5a7e0f744325:c37:27608f5579,n,
+BRSR_2023-24-5a7e0f744325:c57:56e24814b2,y,
+BRSR_2023-24-5a7e0f744325:c76:7d73de0084,n,not a climate claim per Ex. 10; specific if judged
+BRSR_2023-24-5a7e0f744325:c76:bd3f94e382,n,not a climate claim (waste); specific quantity
+BRSR_2023-24-5a7e0f744325:c176:63678591ae,y,
+BRSR_2023-24-5a7e0f744325:c177:522f843f05,n,
+BRSR_2023-24-5a7e0f744325:c177:a74f40053e,y,
+BRSR_2023-24-5a7e0f744325:c177:301b501a5b,n,ongoing fuel switch to AFR; analogous to Ex. 6
+BRSR_2023-24-5a7e0f744325:c178:c8c06dfe0e,n,
+BRSR_2023-24-5a7e0f744325:c178:d266e81170,n,per Ex. 4: year from context; span alone lacks year
+BRSR_2023-24-5a7e0f744325:c178:f187dc980a,n,per Ex. 9: year from context; span alone lacks year
+BRSR_2023-24-5a7e0f744325:c179:4585ae2c37,y,
+BRSR_2023-24-5a7e0f744325:c179:0427e1cde6,y,
+BRSR_2023-24-6ebc3169b0c1:c26:46a5f811b4,y,
+BRSR_2023-24-6ebc3169b0c1:c26:e50f33b690,y,
+BRSR_2023-24-6ebc3169b0c1:c42:0cb1eeaf71,y,
+BRSR_2023-24-6ebc3169b0c1:c52:9cae219680,n,
+BRSR_2023-24-6ebc3169b0c1:c85:3b0ad1478d,y,
+BRSR_2023-24-6ebc3169b0c1:c93:1e4e1346dc,n,PAT participation checkable in BEE records
+BRSR_2023-24-6ebc3169b0c1:c93:077a92c364,n,asserts ongoing shift to green power; borderline heading
+BRSR_2023-24-6ebc3169b0c1:c94:32fe5d1688,n,near-identical to Ex. 6 ongoing RE increase
+BRSR_2023-24-6ebc3169b0c1:c94:f123700de8,n,PAT participation checkable in BEE records
+BRSR_2023-24-6ebc3169b0c1:c201:fcba0f447a,y,
+BRSR_2023-24-6ebc3169b0c1:c201:d946fa04ed,y,
+BRSR_2023-24-6ebc3169b0c1:c201:1cfe35c93a,n,asserts reduced non-RE reliance; checkable in tables
+BRSR_2023-24-6ebc3169b0c1:c207:235f66a983,n,specific coal substitution with bio-sludge; checkable
+BRSR_2023-24-6ebc3169b0c1:c221:9fca93111d,y,"specific technique but no quantity, site or date"
+BRSR_2023-24-3449e65f04fb:c32:c668abaeb7,y,
+BRSR_2023-24-3449e65f04fb:c32:68ee516578,y,
+BRSR_2023-24-3449e65f04fb:c37:69b74ea80e,n,
+BRSR_2023-24-3449e65f04fb:c37:d55c4704f0,n,
+BRSR_2023-24-3449e65f04fb:c38:c774485167,n,
+BRSR_2023-24-3449e65f04fb:c78:9a009458f4,y,
+BRSR_2023-24-3449e65f04fb:c78:ebe09ef144,y,
+BRSR_2023-24-3449e65f04fb:c130:8f91deb504,y,
+BRSR_2023-24-3449e65f04fb:c131:39ea28e309,y,
+BRSR_2023-24-3449e65f04fb:c173:5f01dc2abe,y,
+BRSR_2023-24-3449e65f04fb:c173:48096ba017,n,
+BRSR_2023-24-3449e65f04fb:c173:1e2b930409,n,
+BRSR_2023-24-3449e65f04fb:c174:86b11599ec,y,
+BRSR_2023-24-3449e65f04fb:c175:758831e9ff,y,
+BRSR_2023-24-3449e65f04fb:c176:6d16d00e29,y,
+BRSR_2023-24-3449e65f04fb:c201:12b8372df7,n,
+BRSR_2023-24-3449e65f04fb:c201:ab95bd3663,n,
+BRSR_2023-24-3449e65f04fb:c201:0a5c9f9b9c,y,
+BRSR_2023-24-3449e65f04fb:c202:da447da782,n,
+BRSR_2023-24-3449e65f04fb:c202:5efbb22079,n,
+BRSR_2023-24-3449e65f04fb:c202:9a5394261b,n,asserts RE substitution of fossil energy; checkable

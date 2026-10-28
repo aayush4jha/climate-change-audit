@@ -1,0 +1,842 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "JSW Steel Ltd.",
+  "isin": "INE019A01038",
+  "nse_symbol": "JSWSTEEL",
+  "sector": "Metals & Mining"
+ },
+ "risk": {
+  "company_id": "INE019A01038",
+  "n_claims": 10,
+  "mean_vagueness": 0.52529,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.4,
+  "cross_year_flags": 0,
+  "risk": 0.217587,
+  "components": {
+   "vagueness": 0.52529,
+   "contradicted": 0.0,
+   "unverifiable": 0.4,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "We are committed to preventing, abating and mitigating our emissions to air and have dedicated policies addressing point and non-point source emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-46fe3e6c41fa:c29:3f4aa72dfc",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-46fe3e6c41fa",
+    "page": 6,
+    "vagueness_score": 0.7842,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The BRSR material-issues table gives the mitigation approach for the \"Air emissions and air quality\" risk as: \"We are committed to preventing, abating and mitigating our emissions to air and have dedicated policies addressing point and non-point source emissions.\" [report:BRSR_2023-24-46fe3e6c41fa:p6:c33]",
+    "The same table entry adds that annual targets are created, assessment is done monthly, and best available technologies are adopted to mitigate emissions. [report:BRSR_2023-24-46fe3e6c41fa:p6:c33]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p6:c33",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 6\n\nSection: BRSR Section A — General Disclosures > VI. CSR Details\n\nSurrounding Context: 1. 56 JSW One Distribution Limited Joint Venture 69.01% No 2. 57 JSW One Finance Limited Joint Venture 69.01% No 3. 58 JSW JFE Electrical Steel Pvt Ltd Joint Venture 50.00% No 4. 59 JSW Renewable (Vijayanagar) Limited Associate 26.00% No 5.\n\nStructured Table Relationships:\n- | In case of risk, approach to adapt or mitigate We are committed to preventing, abating and mitigating our emissions to air and have dedicated policies addressing point and non-point source: at all our operating sites by 2030. In compliance\n- | Rationale for identifying the risk / opportunity A key parameter for measurement of our environmental performance. Our systems must be in place: biennial disclosure under the 10\n\nKey Values:\n- In case of risk, approach to adapt or mitigate We are committed to preventing, abating and mitigating our emissions to air and have dedicated policies addressing point and non-point source: at all our operating sites by 2030. In compliance ()\n- Rationale for identifying the risk / opportunity A key parameter for measurement of our environmental performance. Our systems must be in place: biennial disclosure under the 10 ()\n\nClimate Quantities:\n- Target year: 2030\n\nOriginal Table:\n| S. No. Material issue identified 1 Air emissions and air quality | Indicate whether risk or opportunity (R/O) Risk | Rationale for identifying the risk / opportunity A key parameter for measurement of our environmental performance. | In case of risk, approach to adapt or mitigate We are committed to preventing, abating and mitigating our emissions to air and have dedicated | Financial implications of the risk or opportunity (Indicate positive or negative implications) Negative |\n| --- | --- | --- | --- | --- |\n| management | | Our systems must be in place | policies addressing point and non-point source | |\n| | | to maintain our emissions under | emissions. Annual targets are created and | |\n| | | statutory limits, which if exceeded | assessment is done monthly. Best available | |\n| | | may lead to negative impact on | technologies are adopted to mitigate this. | |\n| | | local consideration and regulatory | | |\n| | | authority. | | |\n| 2 Biodiversity | Risk | We understand that preserving and | We strive to achieve 'No Net Loss' of biodiversity | Negative |\n| | | restoring biodiversity is critical for | at all our operating site",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 6",
+     "date": "2023-24",
+     "score": 0.9313395619392395,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > VI. CSR Details",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "We have developed clear targets for decarbonisation, have a dedicated climate change policy, and instituted a Climate Action Group to drive the organisation's climate action agenda.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-46fe3e6c41fa:c36:d8409a8848",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-46fe3e6c41fa",
+    "page": 7,
+    "vagueness_score": 0.821,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report cites a decarbonisation target of 1.95 tCO2/tcs by 2030 and a commitment to be Net Neutral by 2050. [report:BRSR_2023-24-46fe3e6c41fa:p7:c41]",
+    "The report states JSW Steel has set aggressive targets for sustainability KPIs related to climate change. [report:BRSR_2023-24-46fe3e6c41fa:p10:c52]",
+    "The evidence describes dedicated policies for point and non-point source air emissions rather than a dedicated climate change policy. [report:BRSR_2023-24-46fe3e6c41fa:p6:c33]",
+    "The provided report evidence contains no mention of a Climate Action Group to drive the organisation's climate action agenda."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p6:c33",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 6\n\nSection: BRSR Section A — General Disclosures > VI. CSR Details\n\nSurrounding Context: 1. 56 JSW One Distribution Limited Joint Venture 69.01% No 2. 57 JSW One Finance Limited Joint Venture 69.01% No 3. 58 JSW JFE Electrical Steel Pvt Ltd Joint Venture 50.00% No 4. 59 JSW Renewable (Vijayanagar) Limited Associate 26.00% No 5.\n\nStructured Table Relationships:\n- | In case of risk, approach to adapt or mitigate We are committed to preventing, abating and mitigating our emissions to air and have dedicated policies addressing point and non-point source: at all our operating sites by 2030. In compliance\n- | Rationale for identifying the risk / opportunity A key parameter for measurement of our environmental performance. Our systems must be in place: biennial disclosure under the 10\n\nKey Values:\n- In case of risk, approach to adapt or mitigate We are committed to preventing, abating and mitigating our emissions to air and have dedicated policies addressing point and non-point source: at all our operating sites by 2030. In compliance ()\n- Rationale for identifying the risk / opportunity A key parameter for measurement of our environmental performance. Our systems must be in place: biennial disclosure under the 10 ()\n\nClimate Quantities:\n- Target year: 2030\n\nOriginal Table:\n| S. No. Material issue identified 1 Air emissions and air quality | Indicate whether risk or opportunity (R/O) Risk | Rationale for identifying the risk / opportunity A key parameter for measurement of our environmental performance. | In case of risk, approach to adapt or mitigate We are committed to preventing, abating and mitigating our emissions to air and have dedicated | Financial implications of the risk or opportunity (Indicate positive or negative implications) Negative |\n| --- | --- | --- | --- | --- |\n| management | | Our systems must be in place | policies addressing point and non-point source | |\n| | | to maintain our emissions under | emissions. Annual targets are created and | |\n| | | statutory limits, which if exceeded | assessment is done monthly. Best available | |\n| | | may lead to negative impact on | technologies are adopted to mitigate this. | |\n| | | local consideration and regulatory | | |\n| | | authority. | | |\n| 2 Biodiversity | Risk | We understand that preserving and | We strive to achieve 'No Net Loss' of biodiversity | Negative |\n| | | restoring biodiversity is critical for | at all our operating site",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 6",
+     "date": "2023-24",
+     "score": 0.15311934053897858,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > VI. CSR Details",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p7:c41",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Financial\n\nSurrounding Context: Financial implications of the risk or opportunity (Indicate positive or negative implications) Indicate whether risk or opportunity (R/O) S. Material issue identified Rationale for identifying the risk / opportunity In case of risk, approach to adapt or mitigate 1. 3 Business Ethics including Anticorruption Risk We believe that a strong and fully embedded commitment to undertaking business ethically brings considerable benefits, including improved consumer perception (leading to increased loyalty), greater investment, reduced costs, and enhanced employee motivation involvement and interaction. The Company has a whistle blower policy for its employees, vendors and channel partners to raise their concern in any such events Negative 2. 4 Climate change and emissions management Risk Steel is hard to abate sector in the world influencing steel makers to pursue decarbonisation actively.\n\nStructured Table Relationships:\n- | Rationale for identifying the risk / opportunity In case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) We believe that a strong and We adhere to a code of conduct along with Negative fully embedded commitment to supplier code of conduct for our partners for undertaking business ethically ethical business. Whistle blower policy is in place.: 1.95 tCO2/tcs by 2030 and committed to be Net Neutral by 2050.\n\nKey Values:\n- Rationale for identifying the risk / opportunity In case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) We believe that a strong and We adhere to a code of conduct along with Negative fully embedded commitment to supplier code of conduct for our partners for undertaking business ethically ethical business. Whistle blower policy is in place.: 1.95 tCO2/tcs by 2030 and committed to be Net Neutral by 2050. ()\n\nClimate Quantities:\n- 1.95 tCO2\n- Target year: 2030\n\nOriginal Table:\n| S. No. Material issue identified 3 Business Ethics including Anti- | Indicate whether risk or opportunity (R/O) Risk | Rationale for identifying the risk / opportunity In case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) We believe that a strong and We ad",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 7",
+     "date": "2023-24",
+     "score": 0.08573521673679352,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p10:c52",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 10\n\nSection: BRSR Section B — Management and Process Disclosures > BUSINESS RESPONSIBILITY AND SUSTAINABILITY REPORT 2023-24\n\nImportant Metrics:\n- 8000,: SA 8000, OHSAS, ISO, BIS) adopted by your entity and mapped to each principle.\n- 9000,, 14000,, 50001,: The policies are based on NGRBC taking account of the requirements of various international standards like ISO 9000, ISO 14000, ISO45001, ISO 50001, ISO26000, SA8000, IFC Performance Standards, OECD Guidelines, UNGC guidelines and ILO Principles, ILO Convention on Human Rights, Report on Affirmative Action by CII, National Action Plan on Climate Change, National Environmental Policy, UN Sustainable Development Goals, Global Reporting Initiative, Carbon Disclosure Project (CDP), Dow Jones Sustainability Index (DJSI) and Task Force on Climate-related Financial Disclosures (TCFD).\n- 5: 5.\n- 6: 6.\n\nSource Text:\nCouncil, Fairtrade, Rainforest Alliance, Trustee) standards (e.g. SA 8000, OHSAS, ISO, BIS) adopted by your entity and mapped to each principle.\nThe policies are based on NGRBC taking account of the requirements of various international standards like ISO 9000, ISO 14000, ISO45001, ISO 50001, ISO26000, SA8000, IFC Performance Standards, OECD Guidelines, UNGC guidelines and ILO Principles, ILO Convention on Human Rights, Report on Affirmative Action by CII, National Action Plan on Climate Change, National Environmental Policy, UN Sustainable Development Goals, Global Reporting Initiative, Carbon Disclosure Project (CDP), Dow Jones Sustainability Index (DJSI) and Task Force on Climate-related Financial Disclosures (TCFD).\n5. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any. JSW Steel has set aggressive targets for Sustainability KPIs related to climate change, energy, water, waste, air emissions, biodiversity, safety, diversity, etc.\n6. 6.",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 10",
+     "date": "2023-24",
+     "score": 0.06660092622041702,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > BUSINESS RESPONSIBILITY AND SUSTAINABILITY REPORT 2023-24",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We have set a target of achieving 1.95 tCO2/tcs by 2030",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": 1.95,
+    "unit": "tCO2/tcs",
+    "claim_id": "BRSR_2023-24-46fe3e6c41fa:c36:aca366aa20",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-46fe3e6c41fa",
+    "page": 7,
+    "vagueness_score": 0.0059,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The page 7 table states \"1.95 tCO2/tcs by 2030 and committed to be Net Neutral by 2050.\" [report:BRSR_2023-24-46fe3e6c41fa:p7:c41]",
+    "Page 28 states the company set a 42% CO2 emission reduction target over base year 2005 till 2030, which will bring CO2 levels below 1.95 tCO2/tcs. [report:BRSR_2023-24-46fe3e6c41fa:p28:c196]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p7:c41",
+     "text": "1.95 tCO2/tcs by 2030 and committed to be Net Neutral by 2050."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p28:c196",
+     "text": "We have set ourselves an ambitious CO2 emission reduction target of 42% reduction over a base year of 2005 till 2030. This will bring down the CO2 levels below 1.95 tCO2/tcs."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p28:c196",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following forma\n\nImportant Metrics:\n- 42%, 2005, 2030: We have set ourselves an ambitious CO2 emission reduction target of 42% reduction over a base year of 2005 till 2030.\n- 1.95: This will bring down the CO2 levels below 1.95 tCO2/tcs.\n\nClimate Quantities:\n- 42%\n- 1.95 tCO2\n- Baseline year: 2005\n- Target year: 2030\n\nSource Text:\nYes, then provide details. Yes, JSW Steel is at the front-runner in incorporating sustainability at the core of its operations and decision making.\nWe have set ourselves an ambitious CO2 emission reduction target of 42% reduction over a base year of 2005 till 2030. This will bring down the CO2 levels below 1.95 tCO2/tcs. This target is aligned with the global sustainable development scenario (SDS) pathway.",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 28",
+     "date": "2023-24",
+     "score": 0.9953427314758301,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following forma",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p7:c41",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Financial\n\nSurrounding Context: Financial implications of the risk or opportunity (Indicate positive or negative implications) Indicate whether risk or opportunity (R/O) S. Material issue identified Rationale for identifying the risk / opportunity In case of risk, approach to adapt or mitigate 1. 3 Business Ethics including Anticorruption Risk We believe that a strong and fully embedded commitment to undertaking business ethically brings considerable benefits, including improved consumer perception (leading to increased loyalty), greater investment, reduced costs, and enhanced employee motivation involvement and interaction. The Company has a whistle blower policy for its employees, vendors and channel partners to raise their concern in any such events Negative 2. 4 Climate change and emissions management Risk Steel is hard to abate sector in the world influencing steel makers to pursue decarbonisation actively.\n\nStructured Table Relationships:\n- | Rationale for identifying the risk / opportunity In case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) We believe that a strong and We adhere to a code of conduct along with Negative fully embedded commitment to supplier code of conduct for our partners for undertaking business ethically ethical business. Whistle blower policy is in place.: 1.95 tCO2/tcs by 2030 and committed to be Net Neutral by 2050.\n\nKey Values:\n- Rationale for identifying the risk / opportunity In case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) We believe that a strong and We adhere to a code of conduct along with Negative fully embedded commitment to supplier code of conduct for our partners for undertaking business ethically ethical business. Whistle blower policy is in place.: 1.95 tCO2/tcs by 2030 and committed to be Net Neutral by 2050. ()\n\nClimate Quantities:\n- 1.95 tCO2\n- Target year: 2030\n\nOriginal Table:\n| S. No. Material issue identified 3 Business Ethics including Anti- | Indicate whether risk or opportunity (R/O) Risk | Rationale for identifying the risk / opportunity In case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) We believe that a strong and We ad",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 7",
+     "date": "2023-24",
+     "score": 0.9670310020446777,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-46fe3e6c41fa:c36:aca366aa20",
+    "status": "insufficient_data",
+    "reason": "not a quantified percentage reduction target",
+    "series": "",
+    "unit": null,
+    "target_reduction": null,
+    "baseline_year": null,
+    "target_year": 2030,
+    "baseline_value": null,
+    "latest_year": null,
+    "latest_value": null,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": null,
+    "values": {},
+    "sources": []
+   },
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "committed to be Net Neutral by 2050",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2050,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-46fe3e6c41fa:c36:e39d48d59d",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-46fe3e6c41fa",
+    "page": 7,
+    "vagueness_score": 0.3133,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report's air emissions risk disclosure commits to preventing, abating and mitigating emissions at all operating sites by 2030, not 2050. [report:BRSR_2023-24-46fe3e6c41fa:p6:c33]",
+    "The GHG emissions disclosure sets a 2030 roadmap to bring CO2 levels below 1.95 tCO2/tcs, with no 2050 target. [report:BRSR_2023-24-46fe3e6c41fa:p28:c197]",
+    "The SBTi Target Dashboard snapshot does not list the company under its own name or ISIN INE019A01038. [registry:sbti:INE019A01038]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p6:c33",
+     "text": "We are committed to preventing, abating and mitigating our emissions to air and have dedicated policies addressing point and non-point source: at all our operating sites by 2030."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p28:c197",
+     "text": "This will bring down the CO2 levels below 1.95 tCO2/tcs."
+    },
+    {
+     "evidence_id": "registry:sbti:INE019A01038",
+     "text": "The listed company (ISIN INE019A01038) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27)."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p6:c33",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 6\n\nSection: BRSR Section A — General Disclosures > VI. CSR Details\n\nSurrounding Context: 1. 56 JSW One Distribution Limited Joint Venture 69.01% No 2. 57 JSW One Finance Limited Joint Venture 69.01% No 3. 58 JSW JFE Electrical Steel Pvt Ltd Joint Venture 50.00% No 4. 59 JSW Renewable (Vijayanagar) Limited Associate 26.00% No 5.\n\nStructured Table Relationships:\n- | In case of risk, approach to adapt or mitigate We are committed to preventing, abating and mitigating our emissions to air and have dedicated policies addressing point and non-point source: at all our operating sites by 2030. In compliance\n- | Rationale for identifying the risk / opportunity A key parameter for measurement of our environmental performance. Our systems must be in place: biennial disclosure under the 10\n\nKey Values:\n- In case of risk, approach to adapt or mitigate We are committed to preventing, abating and mitigating our emissions to air and have dedicated policies addressing point and non-point source: at all our operating sites by 2030. In compliance ()\n- Rationale for identifying the risk / opportunity A key parameter for measurement of our environmental performance. Our systems must be in place: biennial disclosure under the 10 ()\n\nClimate Quantities:\n- Target year: 2030\n\nOriginal Table:\n| S. No. Material issue identified 1 Air emissions and air quality | Indicate whether risk or opportunity (R/O) Risk | Rationale for identifying the risk / opportunity A key parameter for measurement of our environmental performance. | In case of risk, approach to adapt or mitigate We are committed to preventing, abating and mitigating our emissions to air and have dedicated | Financial implications of the risk or opportunity (Indicate positive or negative implications) Negative |\n| --- | --- | --- | --- | --- |\n| management | | Our systems must be in place | policies addressing point and non-point source | |\n| | | to maintain our emissions under | emissions. Annual targets are created and | |\n| | | statutory limits, which if exceeded | assessment is done monthly. Best available | |\n| | | may lead to negative impact on | technologies are adopted to mitigate this. | |\n| | | local consideration and regulatory | | |\n| | | authority. | | |\n| 2 Biodiversity | Risk | We understand that preserving and | We strive to achieve 'No Net Loss' of biodiversity | Negative |\n| | | restoring biodiversity is critical for | at all our operating site",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 6",
+     "date": "2023-24",
+     "score": 0.04744252935051918,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > VI. CSR Details",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p28:c197",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following forma\n\nImportant Metrics:\n- 2030: 2030.\n- 1.95: This will bring down the CO2 levels below 1.95 tCO2/tcs.\n- 1: 1.\n- 2: 2.\n- 2030, 3: Our roadmap to 2030 includes – \u0017 Focus on Energy and Process Efficiency \u0017 Energy Transition for De-carbonisation \u0017 Improving the raw material quality \u0017 Material circularity through increase usage of scrap \u0017 Alternative fuel sources 3.\n- 3: 3.\n- 100: We are operating a CCU of 100TPD capacity where CO2 is captured and refined for use in the food & beverage industry.\n- 4: 4.\n- 5: 5.\n\nGraph or Trend Interpretation From Text:\n- Our roadmap to 2030 includes – \u0017 Focus on Energy and Process Efficiency \u0017 Energy Transition for De-carbonisation \u0017 Improving the raw material quality \u0017 Material circularity through increase usage of scrap \u0017 Alternative fuel sources 3.\n\nClimate Quantities:\n- 1.95 tCO2\n\nSource Text:\n2030. This will bring down the CO2 levels below 1.95 tCO2/tcs. This target is aligned with the global sustainable development scenario (SDS) pathway.\n1. 1. We have adopted the Best Available Technologies (BAT) to improve the of our operations on climate.\n2. 2. Our roadmap to 2030 includes – \u0017 Focus on Energy and Process Efficiency \u0017 Energy Transition for De-carbonisation \u0017 Improving the raw material quality \u0017 Material circularity through increase usage of scrap \u0017 Alternative fuel sources\n3. 3. We are operating a CCU of 100TPD capacity where CO2 is captured and refined for use in the food & beverage industry. The adoption of this technology at a very early stage gives us a head-start in our plans to scale up the utility of CCUS in conjunction with BF-BOF in operations.\n4. 4. We are also operating an EAF wherein waste plastic is injected. This has helped reduce GHG and also plastic menace.\n5. 5.",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 28",
+     "date": "2023-24",
+     "score": 0.02132076770067215,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following forma",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE019A01038",
+     "source_type": "registry",
+     "company_id": "INE019A01038",
+     "text": "The listed company (ISIN INE019A01038) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "our long-term plan, we are evaluating the building of adequate infrastructure to produce green electricity as a part of our overall energy portfolio.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-46fe3e6c41fa:c39:1ec51e803c",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-46fe3e6c41fa",
+    "page": 7,
+    "vagueness_score": 0.6344,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.78,
+   "rationale": [
+    "The reported 2030 roadmap includes Energy Transition for De-carbonisation and Alternative fuel sources, but does not state that the company is evaluating green electricity infrastructure.",
+    "The company reports transitioning to renewable sources of energy and using energy efficient lighting in offices.",
+    "No reported figure, target, or registry record confirms the company is evaluating the building of infrastructure to produce green electricity."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p31:c222",
+     "text": "transitioning to renewable sources of energy"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p28:c197",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following forma\n\nImportant Metrics:\n- 2030: 2030.\n- 1.95: This will bring down the CO2 levels below 1.95 tCO2/tcs.\n- 1: 1.\n- 2: 2.\n- 2030, 3: Our roadmap to 2030 includes – \u0017 Focus on Energy and Process Efficiency \u0017 Energy Transition for De-carbonisation \u0017 Improving the raw material quality \u0017 Material circularity through increase usage of scrap \u0017 Alternative fuel sources 3.\n- 3: 3.\n- 100: We are operating a CCU of 100TPD capacity where CO2 is captured and refined for use in the food & beverage industry.\n- 4: 4.\n- 5: 5.\n\nGraph or Trend Interpretation From Text:\n- Our roadmap to 2030 includes – \u0017 Focus on Energy and Process Efficiency \u0017 Energy Transition for De-carbonisation \u0017 Improving the raw material quality \u0017 Material circularity through increase usage of scrap \u0017 Alternative fuel sources 3.\n\nClimate Quantities:\n- 1.95 tCO2\n\nSource Text:\n2030. This will bring down the CO2 levels below 1.95 tCO2/tcs. This target is aligned with the global sustainable development scenario (SDS) pathway.\n1. 1. We have adopted the Best Available Technologies (BAT) to improve the of our operations on climate.\n2. 2. Our roadmap to 2030 includes – \u0017 Focus on Energy and Process Efficiency \u0017 Energy Transition for De-carbonisation \u0017 Improving the raw material quality \u0017 Material circularity through increase usage of scrap \u0017 Alternative fuel sources\n3. 3. We are operating a CCU of 100TPD capacity where CO2 is captured and refined for use in the food & beverage industry. The adoption of this technology at a very early stage gives us a head-start in our plans to scale up the utility of CCUS in conjunction with BF-BOF in operations.\n4. 4. We are also operating an EAF wherein waste plastic is injected. This has helped reduce GHG and also plastic menace.\n5. 5.",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 28",
+     "date": "2023-24",
+     "score": 0.023777350783348083,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following forma",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p31:c222",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai\n\nImportant Metrics:\n- 75%: Two of our biggest offices are being operated entirely on LED lights which consume ~75% less energy than conventional lighting.\n\nClimate Quantities:\n- 75%\n\nSource Text:\n/ effluent discharge/waste generated, please provide details of the same as well as the outcome of such initiatives, as per the following format:\nThe company is undertaking measures to optimise its energy consumption and reduce carbon emissions through demand side energy management and transitioning to renewable sources of energy. For instance, use of energy efficient equipment and energy efficient lighting in our offices. Two of our biggest offices are being operated entirely on LED lights which consume ~75% less energy than conventional lighting.\n\nWe are undertaking measures to conserve water and promote judicious consumption through use of sensor-based taps and use of aerators in taps to reduce water flow. Additionally, we are promoting resource efficiency through undertaking awareness generation among employees to prevent wastage of water and paper in our offices.\n\nSr. No.\n\nDetails of the initiative (Web-link, if any, may be provided along-with summary)\n\nInitiative undertaken\n\nOutcome of the initiative",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 31",
+     "date": "2023-24",
+     "score": 0.021719859912991524,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Our energy policy predominantly straddles efficient energy use, implementation of innovative projects to reduce energy demand and proactively embracing renewable energy (RE).",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-46fe3e6c41fa:c39:72b490a195",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-46fe3e6c41fa",
+    "page": 7,
+    "vagueness_score": 0.8605,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.7,
+   "rationale": [
+    "The report states the company adopted energy-efficient systems and practices across operations and is evaluating infrastructure to produce green electricity as part of its long-term plan. [report:BRSR_2023-24-46fe3e6c41fa:p7:c38]",
+    "The company describes optimising energy consumption through demand side energy management and transitioning to renewable sources, including LED lights that consume ~75% less energy than conventional lighting. [report:BRSR_2023-24-46fe3e6c41fa:p31:c222]",
+    "Renewable energy consumption was 1,981,229 GJ in FY2023-24 while non-renewable energy consumption was 515,709,506 GJ in the same year. [report:BRSR_2023-24-46fe3e6c41fa:p26:c187]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p31:c222",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai\n\nImportant Metrics:\n- 75%: Two of our biggest offices are being operated entirely on LED lights which consume ~75% less energy than conventional lighting.\n\nClimate Quantities:\n- 75%\n\nSource Text:\n/ effluent discharge/waste generated, please provide details of the same as well as the outcome of such initiatives, as per the following format:\nThe company is undertaking measures to optimise its energy consumption and reduce carbon emissions through demand side energy management and transitioning to renewable sources of energy. For instance, use of energy efficient equipment and energy efficient lighting in our offices. Two of our biggest offices are being operated entirely on LED lights which consume ~75% less energy than conventional lighting.\n\nWe are undertaking measures to conserve water and promote judicious consumption through use of sensor-based taps and use of aerators in taps to reduce water flow. Additionally, we are promoting resource efficiency through undertaking awareness generation among employees to prevent wastage of water and paper in our offices.\n\nSr. No.\n\nDetails of the initiative (Web-link, if any, may be provided along-with summary)\n\nInitiative undertaken\n\nOutcome of the initiative",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 31",
+     "date": "2023-24",
+     "score": 0.29786521196365356,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p7:c38",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Financial\n\nImportant Metrics:\n- 5: Positive 5.\n- 7: 7 Energy use and management Risk As global energy prices and demand continue to grow, it is essential to future-proof ourselves against the availability and affordability of sustainable energy to conduct our operations.\n\nSource Text:\nvision. These processes are to a large extent tech-enabled and leverage realtime data and are guided by the principle of shared responsibility.\nFrom a governance standpoint, our senior management, along with key plant personnel, assumes overall accountability for ensuring that the appropriate safety policies, procedures and safeguards are put into practice. Positive\n5. 7 Energy use and management Risk As global energy prices and demand continue to grow, it is essential to future-proof ourselves against the availability and affordability of sustainable energy to conduct our operations. We have adopted state-of-the-art and energyefficient systems and practices across our operations. This helps us continuously conserve resources and energy and consequently keep our input costs under control. Further, as part of our long-term plan, we are evaluating the building of adequate infrastructure to produce green electricity as a part of our overall energy portfolio.",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 7",
+     "date": "2023-24",
+     "score": 0.2113865464925766,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p26:c187",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Principle 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators\n\nSurrounding Context: Principle 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators 1. Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format: FY 2023-24 Current Financial Year FY 2022-23 Previous Financial Year Parameter From renewable sources Total electricity consumption (A) 1,847,828 GJ 1,427,160 GJ Total fuel consumption (B) 133,401 GJ 0 GJ Energy consumption through other sources (C) 0 GJ 0 GJ Total energy consumed from renewable sources (A+B+C) 1,981,229 GJ 1,427,160 GJ From non-renewable sources Total electricity consumption (D) 10,852,068 GJ 11,223,481 GJ Total fuel consumption (E) 504,857,438 GJ 481,733,789 GJ Energy consumption through other sources (F) 0 GJ 0 GJ Total energy consumption (D+E+F) 515,709,506 GJ 492,957,270 GJ Total energy consumption (A+B+C+D+E+F) 517,690,735 GJ 494,384,430 GJ Energy intensity per rupee of turnover 0.000387 GJ / H 0.00038 GJ / H (Total energy consumption/ Revenue from Operations) Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed / Revenue from operations adjusted for PPP) 0.008679 0.008512 Energy inten\n\nStructured Table Relationships:\n- Total electricity consumption (A) | FY 2023-24 Current Financial Year: 1,847,828 GJ\n- Total electricity consumption (A) | FY 2022-23 Previous Financial Year: 1,427,160 GJ\n- Total fuel consumption (B) | FY 2023-24 Current Financial Year: 133,401 GJ\n- Total fuel consumption (B) | FY 2022-23 Previous Financial Year: 0 GJ\n- Energy consumption through other sources (C) | FY 2023-24 Current Financial Year: 0 GJ\n- Energy consumption through other sources (C) | FY 2022-23 Previous Financial Year: 0 GJ\n- Total energy consumed from renewable sources (A+B+C) | FY 2023-24 Current Financial Year: 1,981,229 GJ\n- Total energy consumed from renewable sources (A+B+C) | FY 2022-23 Previous Financial Year: 1,427,160 GJ\n- Total electricity consumption (D) | FY 2023-24 Current Financial Year: 10,852,068 GJ\n- Total electricity consumption (D) | FY 2022-23 Previous Financial Year: 11,223,481 GJ\n- Total fuel consumption (E) | FY 2023-24 Current Financial Year: 504,857,438 GJ\n- Total fuel consumption (E) | FY 2022-",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 26",
+     "date": "2023-24",
+     "score": 0.09436344355344772,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Principle 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The utilisation of blast furnace slag in JSW Cement operations is a classic example of material circularity which not only reduces the virgin material consumption but also helps in decarbonising another hard to abate sector.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-46fe3e6c41fa:c204:975dba0827",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-46fe3e6c41fa",
+    "page": 29,
+    "vagueness_score": 0.8821,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The page 29 report text describes JSW Steel using granulated blast furnace slag to make paver blocks and as slag sand replacing river sand.",
+    "The same text states JSW Steel became the first steel plant in the country to market processed granulated slag or Slag Sand as replacement of river sand.",
+    "No report evidence addresses JSW Cement operations or JSW Cement's use of blast furnace slag.",
+    "The wording matching the claim is the claim's own statement repeated in the report, which cannot support itself."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p29:c205",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > FY 2023-24 Current Financial Year\n\nSource Text:\nexample of material circularity which not only reduces the virgin material consumption but also helps in decarbonising another hard to abate sector.\nJSW Steel is always at the forefront of innovation. Slag produced during steel-manufacturing in particular, have historically presented great challenges for the steel industry. As a solution to this, JSW Steel is utilising this slag to manufacture paver blocks which negates need for the extraction of natural sand from riverbeds. In addition to this, the slag sand project to utilise the granulated blast furnace slag as an alternative to river sand also has wider applications from plain concrete to reinforced concrete and can be used in roads, highways, paver blocks, bricks, plastering and buildings. JSW steel has become the first steel plant in the country to market and sell processed granulated slag or Slag Sand as replacement of river sand.",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 29",
+     "date": "2023-24",
+     "score": 0.9982228875160217,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > FY 2023-24 Current Financial Year",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p29:c206",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > FY 2023-24 Current Financial Year\n\nGraph or Trend Interpretation From Text:\n- Thus, time and again, JSW Steel has been innovating to reduce waste generation as well as to increase the waste utilisation.\n\nSource Text:\nJSW steel has become the first steel plant in the country to market and sell processed granulated slag or Slag Sand as replacement of river sand.\nVery recently, JSW Steel has started utilising the plastic waste through injection in Electric Arc Furnace which has led to the replacement of coke fines in the EAF. Thus, time and again, JSW Steel has been innovating to reduce waste generation as well as to increase the waste utilisation.",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 29",
+     "date": "2023-24",
+     "score": 0.6399941444396973,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > FY 2023-24 Current Financial Year",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p29:c207",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > FY 2023-24 Current Financial Year\n\nImportant Metrics:\n- 11: 11.\n- 12: 12.\n\nGraph or Trend Interpretation From Text:\n- Thus, time and again, JSW Steel has been innovating to reduce waste generation as well as to increase the waste utilisation.\n\nSource Text:\ncoke fines in the EAF. Thus, time and again, JSW Steel has been innovating to reduce waste generation as well as to increase the waste utilisation.\n11. If the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctuaries, biosphere reserves, wetlands, biodiversity hotspots, forests, coastal regulation zones, etc.) where environmental approvals/clearances are required, please specify details in the following format:\n\nWhether the conditions of environmental approval / clearance are being complied with? (Y/N) If no, the reasons thereof and corrective action taken, if any.\n\nS. No. Location of operations/offices Type of operations\n\nAll our integrated steel plant facilities are compliant with the environmental regulations.\n\n12. Details of Environmental Impact Assessments of projects undertaken by the entity based on applicable laws, in the current financial year:\n\nName and brief details of project\n\nWhether conducted by independent external agency (Yes / No)",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 29",
+     "date": "2023-24",
+     "score": 0.24323990941047668,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > FY 2023-24 Current Financial Year",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "JSW have taken up a Mangrove restoration project at Dolvi and planted more than a million saplings in the span of 4 years thereby bringing 340 hectares of land under forest cover which is estimated to have carbon capture, over a 25-year period, of approximately 185,000 tonnes.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 185000.0,
+    "unit": "tonnes",
+    "claim_id": "BRSR_2023-24-46fe3e6c41fa:c221:1988d2c6c3",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-46fe3e6c41fa",
+    "page": 31,
+    "vagueness_score": 0.0185,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The provided evidence covers report pages 6, 15, 28, 29, 30, and 38, but does not include page 31 where the claim appears.",
+    "None of the provided evidence mentions a mangrove restoration project at Dolvi.",
+    "None of the provided evidence mentions planting more than a million saplings or bringing 340 hectares under forest cover.",
+    "None of the provided evidence mentions an estimated carbon capture of approximately 185,000 tonnes over a 25-year period."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p29:c207",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > FY 2023-24 Current Financial Year\n\nImportant Metrics:\n- 11: 11.\n- 12: 12.\n\nGraph or Trend Interpretation From Text:\n- Thus, time and again, JSW Steel has been innovating to reduce waste generation as well as to increase the waste utilisation.\n\nSource Text:\ncoke fines in the EAF. Thus, time and again, JSW Steel has been innovating to reduce waste generation as well as to increase the waste utilisation.\n11. If the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctuaries, biosphere reserves, wetlands, biodiversity hotspots, forests, coastal regulation zones, etc.) where environmental approvals/clearances are required, please specify details in the following format:\n\nWhether the conditions of environmental approval / clearance are being complied with? (Y/N) If no, the reasons thereof and corrective action taken, if any.\n\nS. No. Location of operations/offices Type of operations\n\nAll our integrated steel plant facilities are compliant with the environmental regulations.\n\n12. Details of Environmental Impact Assessments of projects undertaken by the entity based on applicable laws, in the current financial year:\n\nName and brief details of project\n\nWhether conducted by independent external agency (Yes / No)",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 29",
+     "date": "2023-24",
+     "score": 0.36436259746551514,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > FY 2023-24 Current Financial Year",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p38:c268",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 38\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Introduction and Objective of Work\n\nImportant Metrics:\n- 1, 2023, 31, 2024: Scope, Boundary, and Limitations of Assurance The scope of assurance involves sustainability performance of non-financial disclosures (General and Topic Specific as mentioned below) of the following operations in India for the period 1st April 2023 to 31st March 2024 based on GRI Standards, GHG protocol, and WSA Environmental Performance Indicators.\n- 1: 1.\n- 2: ➢ JSW Steel Limited's Integrated Steel Plants at Vijayanagar, Dolvi, Salem; 2.\n- 3: ➢ JSW Direct Reduced Iron (DRI) plant at Salav; 3.\n- 4: ➢ JSW Operational mines at Vijayanagar; 4.\n\nSource Text:\nvary in nature and timing and are less in extent than for a reasonable assurance engagement.\n\nScope, Boundary, and Limitations of Assurance\nThe scope of assurance involves sustainability performance of non-financial disclosures (General and Topic Specific as mentioned below) of the following operations in India for the period 1st April 2023 to 31st March 2024 based on GRI Standards, GHG protocol, and WSA Environmental Performance Indicators.\n\n1. ➢ JSW Steel Limited's Integrated Steel Plants at Vijayanagar, Dolvi, Salem;\n2. ➢ JSW Direct Reduced Iron (DRI) plant at Salav;\n3. ➢ JSW Operational mines at Vijayanagar;\n4. ➢ JSW Steel Coated Products Limited's (JSW SCPL) operations at Kalmeshwar, Tarapur, and Vasind;",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 38",
+     "date": "2023-24",
+     "score": 0.34940624237060547,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Introduction and Objective of Work",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p28:c196",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following forma\n\nImportant Metrics:\n- 42%, 2005, 2030: We have set ourselves an ambitious CO2 emission reduction target of 42% reduction over a base year of 2005 till 2030.\n- 1.95: This will bring down the CO2 levels below 1.95 tCO2/tcs.\n\nClimate Quantities:\n- 42%\n- 1.95 tCO2\n- Baseline year: 2005\n- Target year: 2030\n\nSource Text:\nYes, then provide details. Yes, JSW Steel is at the front-runner in incorporating sustainability at the core of its operations and decision making.\nWe have set ourselves an ambitious CO2 emission reduction target of 42% reduction over a base year of 2005 till 2030. This will bring down the CO2 levels below 1.95 tCO2/tcs. This target is aligned with the global sustainable development scenario (SDS) pathway.",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 28",
+     "date": "2023-24",
+     "score": 0.3084741234779358,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following forma",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p15:c96",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 15\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Leadership Indicators\n\nSurrounding Context: Leadership Indicators 1. NIC Code Name of Product /Service 24105 Hot Rolled Coils, Vijayanagar 24105 Cold Rolled Closed Annealed Coils, Vijayanagar 24105 Cold Rolled Coated Gl and GL Products, Vijayanagar 24109 Non-Oriented Electrical Steel, Vijayanagar 24105 Hot Rolled Coils, Dolvi 24105 Hot Rolled Flat, Salem 24105 TMT Rebars, Vijayanagar 24105 Wire Rods, Vijayanagar 24109 TMT Rebars, Dolvi 24105 Hot Rolled Wire Rod Coil, Salem 24108 Heat Treated Wire Rod Coil, Salem 24105 Hot Rolled Hexagon Wire Rod Coil, Salem 24105 Hot Rolled Round Cornered Square, Salem 24105 Heat Treated Bar, Salem 24105 Hot Rolled Bar, Salem 24105 Hot Rolled Hexagon Bar, Salem % of total Turnover contributed Boundary for which the Life Cycle Perspective / Assessment was conducted Whether conducted by independent external agency (Yes/No) Results communicated in public domain (Yes/No) If yes, provide the web-link 100% Cradle to Gate Yes Yes, https://www. jsw.in/sustainability/ transparency-customers 2. There are no significant social or environment concerns and/or risks arising from production or disposal of our products / services, as identified in the Life Cycle Perspective / Assessments (LCA) NA 3. FY 2023\n\nStructured Table Relationships:\n- Recycled input material | FY 2023-24 Current Financial Year: 15.23%\n- Recycled input material | FY 2022-23 Previous Financial Year: 11.94%\n\nKey Values:\n- FY 2023-24 Current Financial Year: 15.23% (Recycled input material)\n- FY 2022-23 Previous Financial Year: 11.94% (Recycled input material)\n\nClimate Quantities:\n- 15.23%\n- 11.94%\n\nOriginal Table:\n| Indicate input material | FY 2023-24 Current Financial Year | FY 2022-23 Previous Financial Year |\n| --- | --- | --- |\n| Recycled input material | 15.23% | 11.94% |",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 15",
+     "date": "2023-24",
+     "score": 0.23827172815799713,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Leadership Indicators",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p6:c33",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 6\n\nSection: BRSR Section A — General Disclosures > VI. CSR Details\n\nSurrounding Context: 1. 56 JSW One Distribution Limited Joint Venture 69.01% No 2. 57 JSW One Finance Limited Joint Venture 69.01% No 3. 58 JSW JFE Electrical Steel Pvt Ltd Joint Venture 50.00% No 4. 59 JSW Renewable (Vijayanagar) Limited Associate 26.00% No 5.\n\nStructured Table Relationships:\n- | In case of risk, approach to adapt or mitigate We are committed to preventing, abating and mitigating our emissions to air and have dedicated policies addressing point and non-point source: at all our operating sites by 2030. In compliance\n- | Rationale for identifying the risk / opportunity A key parameter for measurement of our environmental performance. Our systems must be in place: biennial disclosure under the 10\n\nKey Values:\n- In case of risk, approach to adapt or mitigate We are committed to preventing, abating and mitigating our emissions to air and have dedicated policies addressing point and non-point source: at all our operating sites by 2030. In compliance ()\n- Rationale for identifying the risk / opportunity A key parameter for measurement of our environmental performance. Our systems must be in place: biennial disclosure under the 10 ()\n\nClimate Quantities:\n- Target year: 2030\n\nOriginal Table:\n| S. No. Material issue identified 1 Air emissions and air quality | Indicate whether risk or opportunity (R/O) Risk | Rationale for identifying the risk / opportunity A key parameter for measurement of our environmental performance. | In case of risk, approach to adapt or mitigate We are committed to preventing, abating and mitigating our emissions to air and have dedicated | Financial implications of the risk or opportunity (Indicate positive or negative implications) Negative |\n| --- | --- | --- | --- | --- |\n| management | | Our systems must be in place | policies addressing point and non-point source | |\n| | | to maintain our emissions under | emissions. Annual targets are created and | |\n| | | statutory limits, which if exceeded | assessment is done monthly. Best available | |\n| | | may lead to negative impact on | technologies are adopted to mitigate this. | |\n| | | local consideration and regulatory | | |\n| | | authority. | | |\n| 2 Biodiversity | Risk | We understand that preserving and | We strive to achieve 'No Net Loss' of biodiversity | Negative |\n| | | restoring biodiversity is critical for | at all our operating site",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 6",
+     "date": "2023-24",
+     "score": 0.21068839728832245,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > VI. CSR Details",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p30:c215",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > 13. Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India; such as the Water (\n\nSurrounding Context: 13. Corrective action taken, if any 1. All Complied NA 0 NA Leadership Indicators 1. Water withdrawal, consumption and discharge in areas of water stress (in kilolitres): For each facility / plant located in areas of water stress, provide the following information: 1. (i) Name of the area : Vijayanagar and Salem 2.\n\nStructured Table Relationships:\n- 1. All Complied | Any fines / penalties / action taken by regulatory agencies such as pollution control boards or by courts: 0\n\nKey Values:\n- Any fines / penalties / action taken by regulatory agencies such as pollution control boards or by courts: 0 (1. All Complied)\n\nOriginal Table:\n| S. No. Specify the law / regulation / guidelines which was not complied with | Provide details of the non-compliance | Any fines / penalties / action taken by regulatory agencies such as pollution control boards or by courts | Corrective action taken, if any |\n| --- | --- | --- | --- |\n| 1. All Complied | NA | 0 | NA |",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 30",
+     "date": "2023-24",
+     "score": 0.0016723631415516138,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 13. Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India; such as the Water (",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Two of our biggest offices are being operated entirely on LED lights which consume ~75% less energy than conventional lighting.",
+    "claim_type": "pct_reduction",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 75.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-46fe3e6c41fa:c222:315831c7d4",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-46fe3e6c41fa",
+    "page": 31,
+    "vagueness_score": 0.0815,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The energy table for FY 2023-24 and FY 2022-23 reports total electricity and fuel consumption from renewable and non-renewable sources, with no line item for office lighting or LED lights.",
+    "The general disclosure says the company adopted state-of-the-art energy-efficient systems and practices across operations but does not mention LED lights in offices.",
+    "The Scope 1 and Scope 2 emissions table reports emissions totals and intensities with no breakdown for office lighting."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p26:c187",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Principle 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators\n\nSurrounding Context: Principle 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators 1. Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format: FY 2023-24 Current Financial Year FY 2022-23 Previous Financial Year Parameter From renewable sources Total electricity consumption (A) 1,847,828 GJ 1,427,160 GJ Total fuel consumption (B) 133,401 GJ 0 GJ Energy consumption through other sources (C) 0 GJ 0 GJ Total energy consumed from renewable sources (A+B+C) 1,981,229 GJ 1,427,160 GJ From non-renewable sources Total electricity consumption (D) 10,852,068 GJ 11,223,481 GJ Total fuel consumption (E) 504,857,438 GJ 481,733,789 GJ Energy consumption through other sources (F) 0 GJ 0 GJ Total energy consumption (D+E+F) 515,709,506 GJ 492,957,270 GJ Total energy consumption (A+B+C+D+E+F) 517,690,735 GJ 494,384,430 GJ Energy intensity per rupee of turnover 0.000387 GJ / H 0.00038 GJ / H (Total energy consumption/ Revenue from Operations) Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed / Revenue from operations adjusted for PPP) 0.008679 0.008512 Energy inten\n\nStructured Table Relationships:\n- Total electricity consumption (A) | FY 2023-24 Current Financial Year: 1,847,828 GJ\n- Total electricity consumption (A) | FY 2022-23 Previous Financial Year: 1,427,160 GJ\n- Total fuel consumption (B) | FY 2023-24 Current Financial Year: 133,401 GJ\n- Total fuel consumption (B) | FY 2022-23 Previous Financial Year: 0 GJ\n- Energy consumption through other sources (C) | FY 2023-24 Current Financial Year: 0 GJ\n- Energy consumption through other sources (C) | FY 2022-23 Previous Financial Year: 0 GJ\n- Total energy consumed from renewable sources (A+B+C) | FY 2023-24 Current Financial Year: 1,981,229 GJ\n- Total energy consumed from renewable sources (A+B+C) | FY 2022-23 Previous Financial Year: 1,427,160 GJ\n- Total electricity consumption (D) | FY 2023-24 Current Financial Year: 10,852,068 GJ\n- Total electricity consumption (D) | FY 2022-23 Previous Financial Year: 11,223,481 GJ\n- Total fuel consumption (E) | FY 2023-24 Current Financial Year: 504,857,438 GJ\n- Total fuel consumption (E) | FY 2022-",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 26",
+     "date": "2023-24",
+     "score": 0.02987201325595379,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Principle 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p7:c38",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Financial\n\nImportant Metrics:\n- 5: Positive 5.\n- 7: 7 Energy use and management Risk As global energy prices and demand continue to grow, it is essential to future-proof ourselves against the availability and affordability of sustainable energy to conduct our operations.\n\nSource Text:\nvision. These processes are to a large extent tech-enabled and leverage realtime data and are guided by the principle of shared responsibility.\nFrom a governance standpoint, our senior management, along with key plant personnel, assumes overall accountability for ensuring that the appropriate safety policies, procedures and safeguards are put into practice. Positive\n5. 7 Energy use and management Risk As global energy prices and demand continue to grow, it is essential to future-proof ourselves against the availability and affordability of sustainable energy to conduct our operations. We have adopted state-of-the-art and energyefficient systems and practices across our operations. This helps us continuously conserve resources and energy and consequently keep our input costs under control. Further, as part of our long-term plan, we are evaluating the building of adequate infrastructure to produce green electricity as a part of our overall energy portfolio.",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 7",
+     "date": "2023-24",
+     "score": 0.020667267963290215,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p28:c200",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following forma\n\nSurrounding Context: 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following format: Parameter Unit 1. Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 52,106,566 46,941,683 2. Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Total Scope 1 and Scope 2 emissions per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue from operations) Total Scope 1 and Scope 2 emissions intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue from operations adjusted for PPP) Total Scope 1 and Scope 2 emissions intensity in terms of physical output Total Scope 1 and Scope 2 emissions intensity (optional) – the relevant metric may be selected by the entity Metric tonnes of CO2 equivalent FY 2023-24 Current Financial Year FY 2022-23 Previous Financial Year 1,061,079 2,417,702 0.00003979 Ton CO2/H 0.0000378 Ton CO2/H 0.000891 0.000846 2.44 tCO2/tcs 2.36 tCO2/tcs Note: Indicate if any independent assessment/ evaluation/assurance has been carried out\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into / Metric tonnes of CO2 | FY 2023-24 Current Financial Year: 52,106,566\n- Total Scope 1 emissions (Break-up of the GHG into / Metric tonnes of CO2 | FY 2022-23 Previous Financial Year: 46,941,683\n- Total Scope 2 emissions (Break-up of the GHG into / Metric tonnes of CO2 | FY 2023-24 Current Financial Year: 1,061,079\n- Total Scope 2 emissions (Break-up of the GHG into / Metric tonnes of CO2 | FY 2022-23 Previous Financial Year: 2,417,702\n- (Total Scope 1 and Scope 2 GHG emissions / | FY 2023-24 Current Financial Year: 0.00003979 Ton CO2/H\n- (Total Scope 1 and Scope 2 GHG emissions / | FY 2022-23 Previous Financial Year: 0.0000378 Ton CO2/H\n- Total Scope 1 and Scope 2 emissions intensity | FY 2023-24 Current Financial Year: 0.000891\n- Total Scope 1 and Scope 2 emissions intensity | FY 2022-23 Previous Financial Year: 0.000846\n- Total Scope 1 and Scope 2 emissions intensity in | FY 2023-24 Current Financial Year: 2.44 tCO2/tcs\n- Total Scope",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 28",
+     "date": "2023-24",
+     "score": 0.001065454795025289,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following forma",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-46fe3e6c41fa:c222:315831c7d4",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1+scope2_emissions",
+    "unit": "tCO2",
+    "target_reduction": 0.75,
+    "baseline_year": null,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 53167645.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": 0.07715371656271652,
+    "values": {
+     "2022": 49359385.0,
+     "2023": 53167645.0
+    },
+    "sources": [
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2022-23",
+      "page": 28,
+      "doc_id": "BRSR_2023-24-46fe3e6c41fa"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2022-23",
+      "page": 28,
+      "doc_id": "BRSR_2023-24-46fe3e6c41fa"
+     },
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2023-24",
+      "page": 28,
+      "doc_id": "BRSR_2023-24-46fe3e6c41fa"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2023-24",
+      "page": 28,
+      "doc_id": "BRSR_2023-24-46fe3e6c41fa"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "For instance, use of energy efficient equipment and energy efficient lighting in our offices.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-46fe3e6c41fa:c222:1f4123f0ab",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-46fe3e6c41fa",
+    "page": 31,
+    "vagueness_score": 0.8515,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states the company adopted \"state-of-the-art and energyefficient systems and practices across our operations.\" [report:BRSR_2023-24-46fe3e6c41fa:p7:c38]",
+    "The report states its energy policy predominantly straddles efficient energy use, implementation of innovative projects to reduce energy demand and proactively embracing renewable energy (RE). [report:BRSR_2023-24-46fe3e6c41fa:p7:c39]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p7:c38",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Financial\n\nImportant Metrics:\n- 5: Positive 5.\n- 7: 7 Energy use and management Risk As global energy prices and demand continue to grow, it is essential to future-proof ourselves against the availability and affordability of sustainable energy to conduct our operations.\n\nSource Text:\nvision. These processes are to a large extent tech-enabled and leverage realtime data and are guided by the principle of shared responsibility.\nFrom a governance standpoint, our senior management, along with key plant personnel, assumes overall accountability for ensuring that the appropriate safety policies, procedures and safeguards are put into practice. Positive\n5. 7 Energy use and management Risk As global energy prices and demand continue to grow, it is essential to future-proof ourselves against the availability and affordability of sustainable energy to conduct our operations. We have adopted state-of-the-art and energyefficient systems and practices across our operations. This helps us continuously conserve resources and energy and consequently keep our input costs under control. Further, as part of our long-term plan, we are evaluating the building of adequate infrastructure to produce green electricity as a part of our overall energy portfolio.",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 7",
+     "date": "2023-24",
+     "score": 0.07917077094316483,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-46fe3e6c41fa:p7:c39",
+     "source_type": "report",
+     "company_id": "INE019A01038",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-46fe3e6c41fa\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Financial\n\nImportant Metrics:\n- 6: Negative 6.\n- 8: 8 Human Rights Risk We are cognizant of the fact that every individual brings a different and unique set of perspectives and capabilities to our team.\n\nSource Text:\nour long-term plan, we are evaluating the building of adequate infrastructure to produce green electricity as a part of our overall energy portfolio.\nOur energy policy predominantly straddles efficient energy use, implementation of innovative projects to reduce energy demand and proactively embracing renewable energy (RE). Negative\n6. 8 Human Rights Risk We are cognizant of the fact that every individual brings a different and unique set of perspectives and capabilities to our team. We strongly advocate against all kinds of discrimination and stand with our team in the event of any violation.",
+     "url_or_citation": "BRSR_2023-24-46fe3e6c41fa page 7",
+     "date": "2023-24",
+     "score": 0.020738236606121063,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Financial",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

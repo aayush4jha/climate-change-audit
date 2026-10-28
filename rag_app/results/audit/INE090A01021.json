@@ -1,0 +1,348 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "ICICI Bank Ltd.",
+  "isin": "INE090A01021",
+  "nse_symbol": "ICICIBANK",
+  "sector": "Financial Services"
+ },
+ "risk": {
+  "company_id": "INE090A01021",
+  "n_claims": 5,
+  "mean_vagueness": 0.49917999999999996,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.2,
+  "cross_year_flags": 0,
+  "risk": 0.17975399999999997,
+  "components": {
+   "vagueness": 0.49917999999999996,
+   "contradicted": 0.0,
+   "unverifiable": 0.2,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "Yes, the following initiatives pertaining to minimising greenhouse gas emissions were taken up:",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-e4e8ee34a68f:c161:114dd9a60b",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-e4e8ee34a68f",
+    "page": 27,
+    "vagueness_score": 0.8794,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The report describes an initiative to use electric vehicles for phone banking staff, with the bank tying up with a travel agency that provides electric vehicles for transport of Bank's staff at specific locations. [report:BRSR_2022-23-e4e8ee34a68f:p32:c184]",
+    "The outcome of that initiative is 66,000 km covered per month which provides an abatement of 15 tCO2e on a monthly basis. [report:BRSR_2022-23-e4e8ee34a68f:p32:c184]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-e4e8ee34a68f:p32:c184",
+     "text": "The Bank has tied-up with a travel agency that provides electric vehicles for transport of Bank's staff at specific locations"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-e4e8ee34a68f:p32:c184",
+     "text": "66,000 km covered per month which provides an abatement of 15 tCO2e on a monthly basis"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-e4e8ee34a68f:p32:c184",
+     "source_type": "report",
+     "company_id": "INE090A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-e4e8ee34a68f\n\nPage: 32\n\nSection: BRSR Section C — Principle 6: Environment > Annual Report 2022-23\n\nImportant Metrics:\n- 1: 1.\n- 6: 6.\n- 66,000, 15, 2: Initiative undertaken Use of electric vehicles for phone banking staff Details of the initiative (Web-link, if any, may be provided along-with summary) The Bank has tied-up with a travel agency that provides electric vehicles for transport of Bank's staff at specific locations Outcome of the initiative 66,000 km covered per month which provides an abatement of 15 tCO2e on a monthly basis 2.\n\nClimate Quantities:\n- 15 tCO2e\n\nSource Text:\n1. 6. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource efficiency, or reduce impact due to emissions/effluent discharge/waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: Sr. no. 1. Initiative undertaken Use of electric vehicles for phone banking staff Details of the initiative (Web-link, if any, may be provided along-with summary) The Bank has tied-up with a travel agency that provides electric vehicles for transport of Bank's staff at specific locations Outcome of the initiative 66,000 km covered per month which provides an abatement of 15 tCO2e on a monthly basis 2.",
+     "url_or_citation": "BRSR_2022-23-e4e8ee34a68f page 32",
+     "date": "2022-23",
+     "score": 0.17872020602226257,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Annual Report 2022-23",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "66,000 km covered per month which provides an abatement of 15 tCO2e on a monthly basis",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 15.0,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2022-23-e4e8ee34a68f:c184:7e65e41234",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-e4e8ee34a68f",
+    "page": 32,
+    "vagueness_score": 0.0769,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim is attributed to page 32, but the provided evidence is drawn only from report pages 27, 29, and 31.",
+    "Page 27 states that the entity has initiatives to minimise greenhouse gas emissions but gives no distance or monthly abatement figure.",
+    "No evidence item reports 66,000 km covered per month or 15 tCO2e of monthly abatement."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-e4e8ee34a68f:p29:c170",
+     "source_type": "report",
+     "company_id": "INE090A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-e4e8ee34a68f\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > 10. If the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctu\n\nSurrounding Context: 10. NA 11. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year: Name and brief details of the project EIA Notification no. Date Whether conducted by Results communicated in public domain (Yes/No) Relevant web link independent external agency (Yes/No) NA 12. Specify the law/regulation/ guidelines which was not complied with Provide details of the noncompliance Any fines/penalties/action taken by regulatory agencies such as pollution control boards or by courts Corrective action taken, if any NA Leadership Indicators 1.\n\nStructured Table Relationships:\n- Total electricity consumption (A) | FY2023: 49,557.01\n- Total electricity consumption (A) | FY2022: 28,607.29\n- Energy consumption through other sources (C) | FY2023: 11,967.75\n- Energy consumption through other sources (C) | FY2022: 11,569.60\n- Total energy consumed from renewable sources (A+B+C) | FY2023: 61,524.76\n- Total energy consumed from renewable sources (A+B+C) | FY2022: 40,176.89\n- Total electricity consumption (D) | FY2023: 634,156.11\n- Total electricity consumption (D) | FY2022: 530,336.44\n- Total fuel consumption (E) | FY2023: 91,058.90\n- Total fuel consumption (E) | FY2022: 77,581.15\n- Total energy consumed from non-renewable sources (D+E+F) | FY2023: 725,215.01\n- Total energy consumed from non-renewable sources (D+E+F) | FY2022: 607,917.59\n\nKey Values:\n- FY2023: 49,557.01 (Total electricity consumption (A))\n- FY2022: 28,607.29 (Total electricity consumption (A))\n- FY2023: 11,967.75 (Energy consumption through other sources (C))\n- FY2022: 11,569.60 (Energy consumption through other sources (C))\n- FY2023: 61,524.76 (Total energy consumed from renewable sources (A+B+C))\n- FY2022: 40,176.89 (Total energy consumed from renewable sources (A+B+C))\n- FY2023: 634,156.11 (Total electricity consumption (D))\n- FY2022: 530,336.44 (Total electricity consumption (D))\n- FY2023: 91,058.90 (Total fuel consumption (E))\n- FY2022: 77,581.15 (Total fuel consumption (E))\n- FY2023: 725,215.01 (Total energy consumed from non-renewable sources (D+E+F))\n- FY2022: 607,917.59 (Total energy consumed from non-renewable sources (D+E+F))\n\nOriginal Table:\n| Parameter From renewable s",
+     "url_or_citation": "BRSR_2022-23-e4e8ee34a68f page 29",
+     "date": "2022-23",
+     "score": 0.005714662838727236,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 10. If the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctu",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-e4e8ee34a68f:p31:c183",
+     "source_type": "report",
+     "company_id": "INE090A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-e4e8ee34a68f\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > 4. Please provide details of total Scope 3 emissions and its intensity, in the following format:\n\nSurrounding Context: | Parameter Water intensity (optional) – the relevant metric may be selected by the entity Water discharge by destination and level of treatment (in kilolitres) | FY2023 - - | FY2022 - - | | --- | --- | --- | | (i) To Surface water | - | - | | - No treatment | - | - | | - With treatment – please specify level of treatment | - | - | | (ii) To Groundwater | - | - | | - No treatment | - | - | | - With treatment – please specify level of treatment | - | - | | (iii) Into Seawater | - | - | | - No treatment | - | - | | - With treatment – please specify level of treatment | - | - | | (iv) Sent to third-parties | - | - | | - No treatment | - | - | | - With treatment – please specify level of treatment | - | - | | (v) Others | - | - | | - No treatment | - | - | | - With treatment – please specify level of treatment | - | - | | Total water discharged (in kilolitres) | - | - | 1. (Y/N) If yes, name of the external agency NA 4. Please provide details of total Scope 3 emissions and its intensity, in the following format: | Parameter Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Unit tCO2e | FY2023 17,735¹ | FY2022 - | | --- | --- | --- |\n\nStructured Table Relationships:\n- | FY2023: 17,735¹\n- Total Scope 3 emissions per rupee of turnover | FY2023: 0.14\n- Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity (FTE) | FY2023: 0.14\n\nKey Values:\n- FY2023: 17,735¹ ()\n- FY2023: 0.14 (Total Scope 3 emissions per rupee of turnover)\n- FY2023: 0.14 (Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity (FTE))\n\nClimate Quantities:\n- Scopes: 3\n\nOriginal Table:\n| Parameter Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Unit tCO2e | FY2023 | FY2022 - |\n| --- | --- | --- | --- |\n| | | 17,735¹ | |\n| Total Scope 3 emissions per rupee of turnover | tCO2e/INR crore | 0.14 | - |\n| Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity (FTE) | tCO2e/FTE | 0.14 | - |",
+     "url_or_citation": "BRSR_2022-23-e4e8ee34a68f page 31",
+     "date": "2022-23",
+     "score": 0.004519063048064709,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 4. Please provide details of total Scope 3 emissions and its intensity, in the following format:",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-e4e8ee34a68f:p31:c181",
+     "source_type": "report",
+     "company_id": "INE090A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-e4e8ee34a68f\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > 4. Please provide details of total Scope 3 emissions and its intensity, in the following format:\n\nSurrounding Context: | Parameter Water intensity (optional) – the relevant metric may be selected by the entity Water discharge by destination and level of treatment (in kilolitres) | FY2023 - - | FY2022 - - | | --- | --- | --- | | (i) To Surface water | - | - | | - No treatment | - | - | | - With treatment – please specify level of treatment | - | - | | (ii) To Groundwater | - | - | | - No treatment | - | - | | - With treatment – please specify level of treatment | - | - | | (iii) Into Seawater | - | - | | - No treatment | - | - | | - With treatment – please specify level of treatment | - | - | | (iv) Sent to third-parties | - | - | | - No treatment | - | - | | - With treatment – please specify level of treatment | - | - | | (v) Others | - | - | | - No treatment | - | - | | - With treatment – please specify level of treatment | - | - | | Total water discharged (in kilolitres) | - | - | 1. (Y/N) If yes, name of the external agency NA 4. Please provide details of total Scope 3 emissions and its intensity, in the following format: | Parameter Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Unit tCO2e | FY2023 17,735¹ | FY2022 - | | --- | --- | --- |\n\nStructured Table Relationships:\n- Total Scope 3 emissions per rupee of turnover | FY2023 17,735¹: 0.14\n- Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity (FTE) | FY2023 17,735¹: 0.14\n\nKey Values:\n- FY2023 17,735¹: 0.14 (Total Scope 3 emissions per rupee of turnover)\n- FY2023 17,735¹: 0.14 (Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity (FTE))\n\nClimate Quantities:\n- Scopes: 3\n\nOriginal Table:\n| Parameter Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Unit tCO2e | FY2023 17,735¹ | FY2022 - |\n| --- | --- | --- | --- |\n| Total Scope 3 emissions per rupee of turnover | tCO2e/INR crore | 0.14 | - |\n| Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity (FTE) | tCO2e/FTE | 0.14 | - |",
+     "url_or_citation": "BRSR_2022-23-e4e8ee34a68f page 31",
+     "date": "2022-23",
+     "score": 0.004519063048064709,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 4. Please provide details of total Scope 3 emissions and its intensity, in the following format:",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-e4e8ee34a68f:p29:c169",
+     "source_type": "report",
+     "company_id": "INE090A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-e4e8ee34a68f\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > 10. If the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctu\n\nImportant Metrics:\n- 12: Date Whether conducted by Results communicated in public domain (Yes/No) Relevant web link independent external agency (Yes/No) NA 12.\n- 1: Specify the law/regulation/ guidelines which was not complied with Provide details of the noncompliance Any fines/penalties/action taken by regulatory agencies such as pollution control boards or by courts Corrective action taken, if any NA Leadership Indicators 1.\n\nSource Text:\nno.\n\nDate Whether conducted by\n\nResults communicated in public domain (Yes/No)\n\nRelevant web link\n\nindependent external agency (Yes/No)\n\nNA\n12. Is the entity compliant with the applicable environmental law/regulations/guidelines in India; such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder (Y/N). Not applicable If not, provide details of all such non-compliances, in the following format:\n\nSr. no.\n\nSpecify the law/regulation/ guidelines which was not complied with\n\nProvide details of the noncompliance\n\nAny fines/penalties/action taken by regulatory agencies such as pollution control boards or by courts\n\nCorrective action taken, if any\n\nNA\n\nLeadership Indicators\n\n1. Provide break-up of the total energy consumed (in Joules or multiples) from renewable and nonrenewable sources, in the following format:",
+     "url_or_citation": "BRSR_2022-23-e4e8ee34a68f page 29",
+     "date": "2022-23",
+     "score": 0.0030286945402622223,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 10. If the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctu",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-e4e8ee34a68f:p27:c161",
+     "source_type": "report",
+     "company_id": "INE090A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-e4e8ee34a68f\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Annual Report 2022-23\n\nImportant Metrics:\n- 1.16, 1.35: equivalent (FTE) employee 1.16 1.35 Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency?\n- 4: 4.\n- 7: 7.\n\nSource Text:\nequivalent (FTE) employee 1.16 1.35 Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency?\n(Y/N) If yes, name of the external agency. Yes. FY2023: DNV Business Assurance India Private Ltd.; FY2022: TUV India Pvt. Ltd.\n4. 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details. Yes, the following initiatives pertaining to minimising greenhouse gas emissions were taken up:",
+     "url_or_citation": "BRSR_2022-23-e4e8ee34a68f page 27",
+     "date": "2022-23",
+     "score": 0.0026054643094539642,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Annual Report 2022-23",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Capex 1.58% - Replacement of ACs, UPS, DG sets, chillers, etc. to improve energy efficiency and reduce GHG emissions",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1.58,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-37957aacd445:c71:7b7fa860e4",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-37957aacd445",
+    "page": 14,
+    "vagueness_score": 0.0519,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The page 14 BRSR table reports Capex of 1.58% for FY2024.",
+    "The corresponding detail is \"Replacement of ACs, UPS, DG sets, chillers, etc. to improve energy efficiency and reduce GHG emissions.\""
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-37957aacd445:p14:c72",
+     "text": "Capex | 1.58% | - | Replacement of ACs, UPS, DG sets, chillers, etc. to improve energy efficiency and reduce GHG emissions"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-37957aacd445:p14:c72",
+     "source_type": "report",
+     "company_id": "INE090A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-37957aacd445\n\nPage: 14\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 1. Awareness programmes conducted for value chain partners on any of the Principles during the financial year:\n\nSurrounding Context: Leadership Indicators 1. Awareness programmes conducted for value chain partners on any of the Principles during the financial year: %age of value chain partners covered (by value of business done with such partners) under the awareness programme Total number of awareness programmes held Topics/principles covered under the training Nil 2. Weblink to the policy: https://www.icicibank.com/content/dam/icicibank/managed-assets/docs/investor/policy-fordetermining-material-subsidiaries/framework-for-managing-conflicts-of-interest-abridged-version.pdf Businesses should provide goods and services in a manner that is sustainable and safe PRINCIPLE 2 Essential Indicators 1. 1. R&D FY2024 NA FY2023 NA Details of improvements in environmental and social impacts Capex 1.58% - Replacement of ACs, UPS, DG sets, chillers, etc.\n\nStructured Table Relationships:\n- Capex | FY2024 NA: 1.58%\n\nKey Values:\n- FY2024 NA: 1.58% (Capex)\n\nClimate Quantities:\n- 1.58%\n\nOriginal Table:\n| R&D | FY2024 NA | FY2023 NA | Details of improvements in environmental and social impacts |\n| --- | --- | --- | --- |\n| Capex | 1.58% | - | Replacement of ACs, UPS, DG sets, chillers, etc. to improve energy efficiency and reduce GHG emissions |",
+     "url_or_citation": "BRSR_2023-24-37957aacd445 page 14",
+     "date": "2023-24",
+     "score": 0.9567092061042786,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 1. Awareness programmes conducted for value chain partners on any of the Principles during the financial year:",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The installation of improved energy efficient equipment results in reduced energy consumption and subsequent reduction in GHG emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-37957aacd445:c194:4f5add7c83",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-37957aacd445",
+    "page": 33,
+    "vagueness_score": 0.7791,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.85,
+   "rationale": [
+    "The company reported 1.58% of capex for replacement of ACs, UPS, DG sets and chillers to improve energy efficiency and reduce GHG emissions. [report:BRSR_2023-24-37957aacd445:p14:c71]",
+    "During FY2024, sourcing green power avoided 148 kgCO2e of Scope 2 emissions. [report:BRSR_2023-24-37957aacd445:p37:c212]",
+    "Digital initiatives saved paper equivalent to abating 217.5 tCO2e of emissions. [report:BRSR_2023-24-37957aacd445:p37:c212]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-37957aacd445:p14:c71",
+     "source_type": "report",
+     "company_id": "INE090A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-37957aacd445\n\nPage: 14\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 1. Awareness programmes conducted for value chain partners on any of the Principles during the financial year:\n\nImportant Metrics:\n- 2, 1: should provide goods and services in a manner that is sustainable and safe PRINCIPLE 2 Essential Indicators 1.\n- 1: 1.\n- 1.58%: R&D FY2024 NA FY2023 NA Details of improvements in environmental and social impacts Capex 1.58% - Replacement of ACs, UPS, DG sets, chillers, etc.\n- 2: to improve energy efficiency and reduce GHG emissions 2.\n- 2: 2.\n- 0.37%: 0.37%\n\nClimate Quantities:\n- 1.58%\n- 0.37%\n\nSource Text:\nshould provide goods and services in a manner that is sustainable and safe\n\nPRINCIPLE 2\n\nEssential Indicators\n1. 1. Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes to total R&D and capex investments made by the entity, respectively. R&D FY2024 NA FY2023 NA Details of improvements in environmental and social impacts Capex 1.58% - Replacement of ACs, UPS, DG sets, chillers, etc. to improve energy efficiency and reduce GHG emissions\n2. 2. a. Does the entity have procedures in place for sustainable sourcing? (Yes/No) Yes\n\nb. If yes, what percentage of inputs were sourced sustainably?\n\n0.37%",
+     "url_or_citation": "BRSR_2023-24-37957aacd445 page 14",
+     "date": "2023-24",
+     "score": 0.8187510371208191,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 1. Awareness programmes conducted for value chain partners on any of the Principles during the financial year:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-37957aacd445:p37:c212",
+     "source_type": "report",
+     "company_id": "INE090A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-37957aacd445\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > BUSINESS RESPONSIBILITY AND SUSTAINABILITY REPORT\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions and its intensity, in the following format: Parameter Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Unit tCO2e FY2024 161,2502 FY2023 17,735¹ Total Scope 3 emissions per rupees crore of turnover tCO2e/` crore 0.97 0.14 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity tCO2e/FTE 1.14 0.14 1 Emissions for FY2023 is estimated only for business travel 2 Emissions for FY2024 includes capital goods, business travel, employee commuting Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency? No 2. 3.\n\nStructured Table Relationships:\n- 2. | Outcome of the initiative Increase proportion of renewable energy in total energy consumption to reduce Scope 2 emissions: During FY2024, 148 kgCO2e emissions have been avoided\n- 6. | Outcome of the initiative Increase proportion of renewable energy in total energy consumption to reduce Scope 2 emissions: During FY2024, we saved about 27.5 million A4-sized paper through ongoing and new digital initiatives. This is equivalent to saving 2,044 trees resulting in abatement of emissions of 217.5 tCO2e\n\nKey Values:\n- Outcome of the initiative Increase proportion of renewable energy in total energy consumption to reduce Scope 2 emissions: During FY2024, 148 kgCO2e emissions have been avoided (2.)\n- Outcome of the initiative Increase proportion of renewable energy in total energy consumption to reduce Scope 2 emissions: During FY2024, we saved about 27.5 million A4-sized paper through ongoing and new digital initiatives. This is equivalent to saving 2,044 trees resulting in abatement of emissions of 217.5 tCO2e (6.)\n\nClimate Quantities:\n- 148 kgCO2e [=0.148 tCO2e]\n- 217.5 tCO2e\n- Scopes: 2\n\nOriginal Table:\n| Sr. no. 1. | Initiative undertaken Sourcing green power from utilities at some locations by paying Green tariff | Details of the initiative (Web-link, if any, may be provided along with summary) Refer the ESG report for FY2024 available at: https://www.icicibank. com/about-us/annual | Outcome of the initiative Increase proportion of renewable energy in total energy consumption to reduce Scope 2 emissions |\n| --- | --- | --- | --- |\n| 2.",
+     "url_or_citation": "BRSR_2023-24-37957aacd445 page 37",
+     "date": "2023-24",
+     "score": 0.4570406377315521,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > BUSINESS RESPONSIBILITY AND SUSTAINABILITY REPORT",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Bank is also evaluating the feasibility of other interventions to manage its GHG emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-37957aacd445:c194:641d3d94d1",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-37957aacd445",
+    "page": 33,
+    "vagueness_score": 0.7086,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The page 33 evidence is only a GHG emissions table reporting Scope 1 of 25,085.20 and Scope 2 of 101,164.93 metric tonnes of CO2 equivalent for FY2024, and it contains no statement about evaluating interventions.",
+    "No other provided evidence states that the bank is evaluating the feasibility of other interventions to manage GHG emissions.",
+    "The SBTi registry does not list the company under its own name or ISIN, which neither confirms nor contradicts the claim."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-37957aacd445:p33:c195",
+     "source_type": "report",
+     "company_id": "INE090A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-37957aacd445\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency? (Y/N) If y\n\nSurrounding Context: Not applicable 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following format: | Parameter Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Unit Metric tonnes of CO2 equivalent | FY2024 25,085.20 | FY2023 23,815.21 | | --- | --- | --- | --- | | Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Metric tonnes of CO2 equivalent | 101,164.93 | 125,950.45 | | Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions/Revenue in rupees crore from operations) | Metric tonnes of CO2 equivalent per rupees crore of turnover | 0.79 | 1.21 | | Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP)1 (Total Scope 1 and Scope 2 GHG emissions/Revenue in rupees crore from operations adjusted for PPP) | Metric tonnes of CO2 equivalent per rupees crore of turnover adjusted for PPP | 17 | 25 | | Total Scope 1 and Scope 2 emissions intensity in terms of physical output | | - | - | | Total Scope 1 and Scope 2 emissions intensity (optional\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | FY2024: 25,085.20\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | FY2023: 23,815.21\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | FY2024: 101,164.93\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | FY2023: 125,950.45\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions/Revenue in rupees crore from operations) | FY2024: 0.79\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions/Revenue in rupees crore from operations) | FY2023: 1.21\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP)1 (Total Scope 1 and Scope 2 GHG emissions/Revenue in rupees cror",
+     "url_or_citation": "BRSR_2023-24-37957aacd445 page 33",
+     "date": "2023-24",
+     "score": 0.17994321882724762,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency? (Y/N) If y",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE090A01021",
+     "source_type": "registry",
+     "company_id": "INE090A01021",
+     "text": "The listed company (ISIN INE090A01021) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

@@ -1,0 +1,1756 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "UltraTech Cement Ltd.",
+  "isin": "INE481G01011",
+  "nse_symbol": "ULTRACEMCO",
+  "sector": "Construction Materials"
+ },
+ "risk": {
+  "company_id": "INE481G01011",
+  "n_claims": 21,
+  "mean_vagueness": 0.48464285714285715,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.2857142857142857,
+  "cross_year_flags": 0,
+  "risk": 0.18824999999999997,
+  "components": {
+   "vagueness": 0.48464285714285715,
+   "contradicted": 0.0,
+   "unverifiable": 0.2857142857142857,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "Using alternative fuels, help the Company in lowering the clinker factor and alternative fuels help reduce the use of fossil fuels and reduce GHG emission.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c32:c668abaeb7",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 4,
+    "vagueness_score": 0.7316,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 7 of the BRSR lists alternative fuels use and clinker content reduction as separate numbered initiatives.",
+    "Page 17 describes low carbon products as production of blended cements by substituting clinker with supplementary cementitious materials like fly ash and slag.",
+    "Page 4 identifies GHG emissions as a risk in the carbon intensive sector."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p7:c77",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 7\n\nSection: BRSR Section C — Principle 3: Employee Well-being > 228 229\n\nImportant Metrics:\n- 5,925, 5,925, 100, 5,925, 100, 377, 377, 100, 377, 100, 377, 100, 6,302, 6,302, 100, 6,302, 100, 377, 6, 1: Male 5,925 5,925 100 5,925 100 - - - - - Female 377 377 100 377 100 377 100 - - - Total 6,302 6,302 100 6,302 100 377 6 - - - - Name of product/ service Description of the risk/ concern Action Taken Ordinary Portland Cement, Portland Pozzolana Cement, Portland Slag Cement, Portland Composite Cement 1.\n- 2: • Abiotic depletion - elements and fossils 2.\n- 1: • Global warming potential – high Green House Gases (GHG) emissions 1.\n- 2: • Use of alternative fuels and raw materials, including waste and recycled materials to reduce dependence on natural resources 2.\n- 3: 3.\n- 4: • Low carbon products - Reducing clinker content in cement 4.\n\nSource Text:\nmitigate the same.\n\nMale 5,925 5,925 100 5,925 100 - - - - - Female 377 377 100 377 100 377 100 - - - Total 6,302 6,302 100 6,302 100 377 6 - - - -\nName of product/ service Description of the risk/ concern Action Taken\n\nOrdinary Portland Cement, Portland Pozzolana Cement, Portland Slag Cement, Portland Composite Cement\n\n1. • Abiotic depletion - elements and fossils\n2. • Global warming potential – high Green House Gases (GHG) emissions\n\n1. • Use of alternative fuels and raw materials, including waste and recycled materials to reduce dependence on natural resources\n2. • Transition to renewable energy and recovery of waste heat to produce power and reducing dependence on Thermal Power Plants.\n3. • Low carbon products - Reducing clinker content in cement\n4. • Investment in R&D for technological advancements to achieve carbon neutrality\n\n#Data specific to India",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 7",
+     "date": "2023-24",
+     "score": 0.9691489338874817,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 3: Employee Well-being > 228 229",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p4:c33",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 4\n\nSection: BRSR Section A — General Disclosures > 222 223\n\nImportant Metrics:\n- 4: and reducing its consumption provides an opportunity to reduce CO2 emissions Positive 4.\n- 5, 1: 5 GHG Emissions (Carbon Intensive Sector; Carbon Tax) 1.\n- 6, 3: 6 Sustainable Supply Chain (Local sourcing) Opportunity Scope 3 reduction and implementation of sustainable mining practices.\n- 2: Positive 2.\n- 7: 7 Customer Centricity Opportunity Customer focus is paramount for the Company.\n- 3: Positive 3.\n- 8: 8 Technology Transformation Opportunity Greater brand value and customer preference for the Company's products.\n\nClimate Quantities:\n- Scopes: 3\n\nSource Text:\nand reducing its consumption provides an opportunity to reduce CO2 emissions Positive\n4. 5 GHG Emissions (Carbon Intensive Sector; Carbon Tax)\n1. 6 Sustainable Supply Chain (Local sourcing) Opportunity Scope 3 reduction and implementation of sustainable mining practices. Positive\n2. 7 Customer Centricity Opportunity Customer focus is paramount for the Company. Meeting the demands of the customers and engaging with them help the Company maintain goodwill and enhance brand value. Positive\n3. 8 Technology Transformation\n\nOpportunity Greater brand value and customer preference for the Company's products.\n\nPositive\n\nSECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nThis section is aimed at helping businesses demonstrate the structures, policies and processes put in place towards adopting the NGRBC Principles and Core Elements.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 4",
+     "date": "2023-24",
+     "score": 0.5783630013465881,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 222 223",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p17:c199",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 248 249\n\nImportant Metrics:\n- 1: No Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1 Transition to green energy – Utilisation of renewable energy and recovered waste heat to substitute electricity generated though thermal power plants.\n- 1, 7,18,666, 1, 24, 16,04,6416, 2: - Avoided Scope 1 GHG emissions renewable energy in FY 7,18,666 tCO2 Avoided Scope 1 GHG emissions through waste heat recovery in FY 24: 16,04,6416 tCO2 2 Low carbon products: production of blended cements by substituting clinker with supplementary cementitious materials like fly ash, slag etc.\n- 1, 1,97,14,158, 24, 3, 3: - Avoided Scope 1 GHG emissions through blended cements in FY 1,97,14,158 24: 3 Recycle and reuse of water at all sites - Zero liquid discharge 3.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nClimate Quantities:\n- 7,18,666 tCO2\n- 16,04,6416 tCO2\n- Scopes: 1\n\nSource Text:\n/ effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: Sr.\nNo Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1 Transition to green energy – Utilisation of renewable energy and recovered waste heat to substitute electricity generated though thermal power plants. - Avoided Scope 1 GHG emissions renewable energy in FY 7,18,666 tCO2 Avoided Scope 1 GHG emissions through waste heat recovery in FY 24: 16,04,6416 tCO2 2 Low carbon products: production of blended cements by substituting clinker with supplementary cementitious materials like fly ash, slag etc. - Avoided Scope 1 GHG emissions through blended cements in FY 1,97,14,158 24: 3 Recycle and reuse of water at all sites - Zero liquid discharge\n3. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 17",
+     "date": "2023-24",
+     "score": 0.43704119324684143,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 248 249",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Enhancing the energy efficiency and reducing its consumption provides an opportunity to reduce CO2 emissions",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c32:68ee516578",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 4,
+    "vagueness_score": 0.8601,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 4 contains the claim wording \"and reducing its consumption provides an opportunity to reduce CO2 emissions\" but attaches no number, scope, baseline year, or target year to it.",
+    "Page 11 states the decarbonisation framework includes \"driving efficiency improvements\" and \"reducing carbon footprint\" as general approaches without figures that verify the specific claim.",
+    "With no numeric value, scope, or date, the claim is too unspecific to check against the evidence."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p4:c33",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 4\n\nSection: BRSR Section A — General Disclosures > 222 223\n\nImportant Metrics:\n- 4: and reducing its consumption provides an opportunity to reduce CO2 emissions Positive 4.\n- 5, 1: 5 GHG Emissions (Carbon Intensive Sector; Carbon Tax) 1.\n- 6, 3: 6 Sustainable Supply Chain (Local sourcing) Opportunity Scope 3 reduction and implementation of sustainable mining practices.\n- 2: Positive 2.\n- 7: 7 Customer Centricity Opportunity Customer focus is paramount for the Company.\n- 3: Positive 3.\n- 8: 8 Technology Transformation Opportunity Greater brand value and customer preference for the Company's products.\n\nClimate Quantities:\n- Scopes: 3\n\nSource Text:\nand reducing its consumption provides an opportunity to reduce CO2 emissions Positive\n4. 5 GHG Emissions (Carbon Intensive Sector; Carbon Tax)\n1. 6 Sustainable Supply Chain (Local sourcing) Opportunity Scope 3 reduction and implementation of sustainable mining practices. Positive\n2. 7 Customer Centricity Opportunity Customer focus is paramount for the Company. Meeting the demands of the customers and engaging with them help the Company maintain goodwill and enhance brand value. Positive\n3. 8 Technology Transformation\n\nOpportunity Greater brand value and customer preference for the Company's products.\n\nPositive\n\nSECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nThis section is aimed at helping businesses demonstrate the structures, policies and processes put in place towards adopting the NGRBC Principles and Core Elements.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 4",
+     "date": "2023-24",
+     "score": 0.9776468873023987,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 222 223",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p11:c131",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 11\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > 236 237\n\nSource Text:\ntraining programs, among others. The Company is committed to driving sustainability. It is focusing on reducing the carbon emissions by several ways.\nThe decarbonisation framework includes driving efficiency improvements, introducing new technologies for reducing carbon footprint, using alternative energy, recovering waste heat, increasing renewables in the energy mix, introducing green product continuously in the portfolio, adopting circularity, reducing water usage, and improving biodiversity. It also has effective community management and human rights management. The Company benchmarks its sustainability practices with global players through Global Cement and Concrete Association (GCCA). As the founding member of the GCCA, the Company has played a pivotal role in launching GCCA's India operations and exploring the new technology adoption possibilities. The Company undertakes its social initiatives under the aegis of The Aditya Birla Centre for Community Initiatives and Rural Development, under the able leadership of Mrs.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 11",
+     "date": "2023-24",
+     "score": 0.3485031723976135,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > 236 237",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "To mitigate the risk, the Company has set voluntary targets to reduce emissions by 27% and 69% for scope 1 and scope 2, respectively, by 2032 from 2017 as the base year, which SBTi validates.",
+    "claim_type": "pct_reduction",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": 2017,
+    "target_year": 2032,
+    "value": 27.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c37:69b74ea80e",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 4,
+    "vagueness_score": 0.0022,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The report states the company has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).",
+    "The SBTi registry confirms UltraTech Cement Limited commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year and scope 2 GHG emissions 69% per ton of cementitious material within the same time frame.",
+    "The page 4 risk table repeats the same 27% and 69% for scope 1 and scope 2 by 2032 from 2017."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "text": "The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi)."
+    },
+    {
+     "evidence_id": "registry:sbti:INE481G01011",
+     "text": "UltraTech Cement Limited commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year. UltraTech Cement Limited also commits to reduce scope 2 GHG emissions 69% per ton of cementitious material within the same time frame."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 3.1: 3.1.\n- 2023, 24, 8: Category of waste FY 2023-24 8.\n- 1: 1.\n- 52,564, 2: (i) Recycled 52,564 2.\n- 26,57,830, 3: (ii) Re-used 26,57,830 3.\n- 27,10,394, 2050: (iii) Other recovery operations Total 27,10,394 The Company is committed to GCCA's net-zero concrete roadmap by 2050.\n- 27%, 1, 69%, 2, 2032, 2017,: The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).\n\nClimate Quantities:\n- 27%\n- 69%\n- Scopes: 1, 2\n- Baseline year: 2017\n- Target year: 2050\n\nSource Text:\n3.1.\n\nCategory of waste FY 2023-24\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n1. (i) Recycled 52,564\n2. (ii) Re-used 26,57,830\n3. (iii) Other recovery operations Total 27,10,394\n\nThe Company is committed to GCCA's net-zero concrete roadmap by 2050. The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi). Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.989109992980957,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p4:c39",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 4\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > 222 223\n\nSurrounding Context: 222 223 Statutory Reports S. Material Issue Identified Indicate whether risk or opportunity (R/O) Rationale for identifying the risk/opportunity In case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) S. Material Issue Identified Indicate whether risk or opportunity (R/O) Rationale for identifying the risk/opportunity In case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) 1. 2 Circularity/ Sustainable Material Innovation Opportunity Circularity helps the Company to save on natural resources. Positive 2.\n\nStructured Table Relationships:\n- | In case of risk, approach to adapt or mitigate: by 27% and 69% for\n- | In case of risk, approach to adapt or mitigate: scope 1 and scope\n- | In case of risk, approach to adapt or mitigate: 2, respectively, by\n- | In case of risk, approach to adapt or mitigate: 2032 from 2017 as the\n- | In case of risk, approach to adapt or mitigate: circular economy, 100%\n- | In case of risk, approach to adapt or mitigate: 2050.\n\nKey Values:\n- In case of risk, approach to adapt or mitigate: by 27% and 69% for ()\n- In case of risk, approach to adapt or mitigate: scope 1 and scope ()\n- In case of risk, approach to adapt or mitigate: 2, respectively, by ()\n- In case of risk, approach to adapt or mitigate: 2032 from 2017 as the ()\n- In case of risk, approach to adapt or mitigate: circular economy, 100% ()\n- In case of risk, approach to adapt or mitigate: 2050. ()\n\nClimate Quantities:\n- 27%\n- 69%\n- 100%\n- Scopes: 1\n\nOriginal Table:\n| S. No. | Material Issue Identified | Indicate whether risk or opportunity (R/O) | Rationale for identifying the risk/opportunity | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative implications) |\n| --- | --- | --- | --- | --- | --- |\n| 2 | Circularity/ | Opportunity | Circularity helps the | | Positive |\n| | Sustainable | | Company to save on | | |\n| | Material | | natural resources. | | |\n| | Innovation | | Using alternative fuels, | | |\n| | | | help the Company in | | |\n| | | | lowering the clinker factor | | |\n| | | | and alternative fuels help | | |\n| | | | reduce the use of fossil | | |\n| ",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 4",
+     "date": "2023-24",
+     "score": 0.9837168455123901,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > 222 223",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE481G01011",
+     "source_type": "registry",
+     "company_id": "INE481G01011",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists UltraTech Cement Limited; near-term status: Validated Targets; near-term classification Well-below 2°C, target year FY2032; target language: UltraTech Cement Limited commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year. UltraTech Cement Limited also commits to reduce scope 2 GHG emissions 69% per ton of cementitious material within the same time frame. *The target boundary includes biogenic emissions and removals from bioenergy feedstocks..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2021-03-11"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c37:69b74ea80e",
+    "status": "insufficient_data",
+    "reason": "baseline FY2017-18 not reported (reported: FY2022-23, FY2023-24)",
+    "series": "scope1+scope2_emissions",
+    "unit": "tCO2",
+    "target_reduction": 0.27,
+    "baseline_year": 2017,
+    "target_year": 2032,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 73122246.58,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": 0.1385237507981354,
+    "values": {
+     "2022": 64225490.71,
+     "2023": 73122246.58
+    },
+    "sources": [
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2022-23",
+      "page": 14,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2022-23",
+      "page": 14,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     },
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2023-24",
+      "page": 14,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2023-24",
+      "page": 14,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     }
+    ]
+   },
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company focuses on an enhanced circular economy, 100% energy transition, a new product portfolio, and exploring and piloting the CCU technologies through the GCCA consortium to find economical and technical viable options to achieve net Zero by 2050.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2050,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c37:d55c4704f0",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 4,
+    "vagueness_score": 0.5381,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "The decarbonisation framework includes adopting circularity and introducing green product continuously in the portfolio. [report:BRSR_2023-24-3449e65f04fb:p11:c131]",
+    "The framework also includes using alternative energy and increasing renewables in the energy mix. [report:BRSR_2023-24-3449e65f04fb:p11:c131]",
+    "The company is committed to \"GCCA's net-zero concrete roadmap by 2050.\" [report:BRSR_2023-24-3449e65f04fb:p15:c173]",
+    "The company joined industry consortiums to explore and pilot new technologies through \"carbon capture, utilisation.\" [report:BRSR_2023-24-3449e65f04fb:p15:c174]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p11:c131",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 11\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > 236 237\n\nSource Text:\ntraining programs, among others. The Company is committed to driving sustainability. It is focusing on reducing the carbon emissions by several ways.\nThe decarbonisation framework includes driving efficiency improvements, introducing new technologies for reducing carbon footprint, using alternative energy, recovering waste heat, increasing renewables in the energy mix, introducing green product continuously in the portfolio, adopting circularity, reducing water usage, and improving biodiversity. It also has effective community management and human rights management. The Company benchmarks its sustainability practices with global players through Global Cement and Concrete Association (GCCA). As the founding member of the GCCA, the Company has played a pivotal role in launching GCCA's India operations and exploring the new technology adoption possibilities. The Company undertakes its social initiatives under the aegis of The Aditya Birla Centre for Community Initiatives and Rural Development, under the able leadership of Mrs.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 11",
+     "date": "2023-24",
+     "score": 0.9299196600914001,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > 236 237",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c174",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 100%: Using 100% renewable energy, the heat-generating capabilities of RDHTM units were demonstrated in real-time in the lab trial conducted by Coolbrook.\n- 1: 1.\n- 2, 2: (i) Incineration 2 2.\n- 3: (ii) Landfilling - 3.\n- 2: (iii) Other disposal operations Total 2 We are also engaging with various start-ups through the GCCA Innovation Challenge program.\n\nClimate Quantities:\n- 100%\n\nSource Text:\ncapture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste\nWe have signed an agreement with Coolbrook, a Finnish company, to deploy their patented RotoDynamic HeaterTM (RDH) for large-scale kiln electrification technology. Using 100% renewable energy, the heat-generating capabilities of RDHTM units were demonstrated in real-time in the lab trial conducted by Coolbrook.\n\n1. (i) Incineration 2\n2. (ii) Landfilling -\n3. (iii) Other disposal operations Total 2\n\nWe are also engaging with various start-ups through the GCCA Innovation Challenge program. We have joined several industry consortium to explore and pilot new technologies to accelerate our decarbonisation journey through carbon capture, utilisation and development of alternative supplementary cementing materials (SCMs), as well as alternative calcination technologies and processes.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.7992345690727234,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 3.1: 3.1.\n- 2023, 24, 8: Category of waste FY 2023-24 8.\n- 1: 1.\n- 52,564, 2: (i) Recycled 52,564 2.\n- 26,57,830, 3: (ii) Re-used 26,57,830 3.\n- 27,10,394, 2050: (iii) Other recovery operations Total 27,10,394 The Company is committed to GCCA's net-zero concrete roadmap by 2050.\n- 27%, 1, 69%, 2, 2032, 2017,: The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).\n\nClimate Quantities:\n- 27%\n- 69%\n- Scopes: 1, 2\n- Baseline year: 2017\n- Target year: 2050\n\nSource Text:\n3.1.\n\nCategory of waste FY 2023-24\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n1. (i) Recycled 52,564\n2. (ii) Re-used 26,57,830\n3. (iii) Other recovery operations Total 27,10,394\n\nThe Company is committed to GCCA's net-zero concrete roadmap by 2050. The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi). Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.7245432138442993,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "options to achieve net Zero by 2050.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2050,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c38:c774485167",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 4,
+    "vagueness_score": 0.3486,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.8,
+   "rationale": [
+    "The report states the company is committed to GCCA's net-zero concrete roadmap by 2050.",
+    "The company's decarbonisation framework includes multiple initiatives such as energy efficiency, alternative energy, waste heat recovery, renewables, green products, circularity, and water usage reduction."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "text": "The Company is committed to GCCA's net-zero concrete roadmap by 2050."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 3.1: 3.1.\n- 2023, 24, 8: Category of waste FY 2023-24 8.\n- 1: 1.\n- 52,564, 2: (i) Recycled 52,564 2.\n- 26,57,830, 3: (ii) Re-used 26,57,830 3.\n- 27,10,394, 2050: (iii) Other recovery operations Total 27,10,394 The Company is committed to GCCA's net-zero concrete roadmap by 2050.\n- 27%, 1, 69%, 2, 2032, 2017,: The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).\n\nClimate Quantities:\n- 27%\n- 69%\n- Scopes: 1, 2\n- Baseline year: 2017\n- Target year: 2050\n\nSource Text:\n3.1.\n\nCategory of waste FY 2023-24\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n1. (i) Recycled 52,564\n2. (ii) Re-used 26,57,830\n3. (iii) Other recovery operations Total 27,10,394\n\nThe Company is committed to GCCA's net-zero concrete roadmap by 2050. The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi). Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.5768612623214722,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p11:c131",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 11\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > 236 237\n\nSource Text:\ntraining programs, among others. The Company is committed to driving sustainability. It is focusing on reducing the carbon emissions by several ways.\nThe decarbonisation framework includes driving efficiency improvements, introducing new technologies for reducing carbon footprint, using alternative energy, recovering waste heat, increasing renewables in the energy mix, introducing green product continuously in the portfolio, adopting circularity, reducing water usage, and improving biodiversity. It also has effective community management and human rights management. The Company benchmarks its sustainability practices with global players through Global Cement and Concrete Association (GCCA). As the founding member of the GCCA, the Company has played a pivotal role in launching GCCA's India operations and exploring the new technology adoption possibilities. The Company undertakes its social initiatives under the aegis of The Aditya Birla Centre for Community Initiatives and Rural Development, under the able leadership of Mrs.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 11",
+     "date": "2023-24",
+     "score": 0.005626659374684095,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > 236 237",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "- Reducing clinker content in cement",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c78:9a009458f4",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 7,
+    "vagueness_score": 0.8231,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The report's page 7 table lists \"Low carbon products - Reducing clinker content in cement\" as an action taken for cement products.",
+    "Page 17 describes low carbon products as production of blended cements by substituting clinker with supplementary cementitious materials like fly ash, slag etc."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p17:c199",
+     "text": "Low carbon products: production of blended cements by substituting clinker with supplementary cementitious materials like fly ash, slag etc."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p7:c85",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 7\n\nSection: BRSR Section C — Principle 3: Employee Well-being > 228 229\n\nSurrounding Context: 228 229 Statutory Reports 4. 5. PRINCIPLE 3 Businesses should respect and promote the well-being of all employees, including those in their value chains. Leadership Indicators: 1. If yes, provide details in the following format: Essential Indicators: 1.\n\nOriginal Table:\n| Name of product/ service Ordinary Portland Cement, Portland Pozzolana Cement, Portland Slag Cement, Portland Composite | Description of the risk/ concern • Abiotic depletion - elements and fossils • Global warming potential – high Green House Gases (GHG) emissions | Action Taken • Use of alternative fuels and raw materials, including waste and recycled materials to reduce dependence on natural resources • Transition to renewable energy and recovery of waste heat to produce power and reducing |\n| --- | --- | --- |\n| Cement | | dependence on Thermal Power Plants. • Low carbon products - Reducing clinker content |\n| | | in cement |",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 7",
+     "date": "2023-24",
+     "score": 0.9661843776702881,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 3: Employee Well-being > 228 229",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p17:c199",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 248 249\n\nImportant Metrics:\n- 1: No Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1 Transition to green energy – Utilisation of renewable energy and recovered waste heat to substitute electricity generated though thermal power plants.\n- 1, 7,18,666, 1, 24, 16,04,6416, 2: - Avoided Scope 1 GHG emissions renewable energy in FY 7,18,666 tCO2 Avoided Scope 1 GHG emissions through waste heat recovery in FY 24: 16,04,6416 tCO2 2 Low carbon products: production of blended cements by substituting clinker with supplementary cementitious materials like fly ash, slag etc.\n- 1, 1,97,14,158, 24, 3, 3: - Avoided Scope 1 GHG emissions through blended cements in FY 1,97,14,158 24: 3 Recycle and reuse of water at all sites - Zero liquid discharge 3.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nClimate Quantities:\n- 7,18,666 tCO2\n- 16,04,6416 tCO2\n- Scopes: 1\n\nSource Text:\n/ effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: Sr.\nNo Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1 Transition to green energy – Utilisation of renewable energy and recovered waste heat to substitute electricity generated though thermal power plants. - Avoided Scope 1 GHG emissions renewable energy in FY 7,18,666 tCO2 Avoided Scope 1 GHG emissions through waste heat recovery in FY 24: 16,04,6416 tCO2 2 Low carbon products: production of blended cements by substituting clinker with supplementary cementitious materials like fly ash, slag etc. - Avoided Scope 1 GHG emissions through blended cements in FY 1,97,14,158 24: 3 Recycle and reuse of water at all sites - Zero liquid discharge\n3. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 17",
+     "date": "2023-24",
+     "score": 0.1661422997713089,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 248 249",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    },
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Investment in R&D for technological advancements to achieve carbon neutrality",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c78:ebe09ef144",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 7,
+    "vagueness_score": 0.6762,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "In FY 2023-24 the company allocated 39.37 of R&D investment to specific technologies improving environmental and social impacts, citing green concrete, low water requirement concrete and energy efficiency.",
+    "The company states it is exploring technological advancements including kiln electrification and carbon capture and storage under its GHG emission reduction initiatives.",
+    "It signed an agreement with Coolbrook for kiln electrification using 100% renewable energy and is piloting carbon capture, utilisation, alternative SCMs and alternative calcination technologies to accelerate decarbonisation."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p6:c63",
+     "text": "Details of improvements in environmental and social impacts R&D 39.37 23 Green concrete, low water requirement concrete, improvement in energy efficiency, and others."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "text": "Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c174",
+     "text": "We have signed an agreement with Coolbrook, a Finnish company, to deploy their patented RotoDynamic HeaterTM (RDH) for large-scale kiln electrification technology. Using 100% renewable energy, the heat-generating capabilities of RDHTM units were demonstrated in real-time in the lab trial conducted by Coolbrook."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 3.1: 3.1.\n- 2023, 24, 8: Category of waste FY 2023-24 8.\n- 1: 1.\n- 52,564, 2: (i) Recycled 52,564 2.\n- 26,57,830, 3: (ii) Re-used 26,57,830 3.\n- 27,10,394, 2050: (iii) Other recovery operations Total 27,10,394 The Company is committed to GCCA's net-zero concrete roadmap by 2050.\n- 27%, 1, 69%, 2, 2032, 2017,: The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).\n\nClimate Quantities:\n- 27%\n- 69%\n- Scopes: 1, 2\n- Baseline year: 2017\n- Target year: 2050\n\nSource Text:\n3.1.\n\nCategory of waste FY 2023-24\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n1. (i) Recycled 52,564\n2. (ii) Re-used 26,57,830\n3. (iii) Other recovery operations Total 27,10,394\n\nThe Company is committed to GCCA's net-zero concrete roadmap by 2050. The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi). Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.19339999556541443,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p6:c63",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 6\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 226 227\n\nImportant Metrics:\n- 2, 1: 2 Businesses should provide goods and services in a manner that is sustainable and safe Essential Indicators: 1.\n- 1: 1.\n- 2023, 24, 2022, 23, 39.37, 23: FY 2023-24 FY 2022-23 Details of improvements in environmental and social impacts R&D 39.37 23 Green concrete, low water requirement concrete, improvement in energy efficiency, and others.\n- 2.44, 12: Capex 2.44 12 Energy efficiency, waste heat recovery, renewable energy, air emission control, alternative fuel handling systems, rainwater harvesting, STP installments and enhanced safety systems.\n- 2: 2.\n- 42%, 3: 42% 3.\n- 3: 3.\n\nClimate Quantities:\n- 42%\n\nSource Text:\n2 Businesses should provide goods and services in a manner that is sustainable and safe\n\nEssential Indicators:\n1. 1. Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes to total R&D and capex investments made by the entity, respectively. FY 2023-24 FY 2022-23 Details of improvements in environmental and social impacts R&D 39.37 23 Green concrete, low water requirement concrete, improvement in energy efficiency, and others. Capex 2.44 12 Energy efficiency, waste heat recovery, renewable energy, air emission control, alternative fuel handling systems, rainwater harvesting, STP installments and enhanced safety systems.\n2. 2. a. Does the entity have procedures in place for sustainable sourcing? (Yes/No): Yes b. If yes, what percentage of inputs were sourced sustainably? 42%\n3. 3.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 6",
+     "date": "2023-24",
+     "score": 0.15967243909835815,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 226 227",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c174",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 100%: Using 100% renewable energy, the heat-generating capabilities of RDHTM units were demonstrated in real-time in the lab trial conducted by Coolbrook.\n- 1: 1.\n- 2, 2: (i) Incineration 2 2.\n- 3: (ii) Landfilling - 3.\n- 2: (iii) Other disposal operations Total 2 We are also engaging with various start-ups through the GCCA Innovation Challenge program.\n\nClimate Quantities:\n- 100%\n\nSource Text:\ncapture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste\nWe have signed an agreement with Coolbrook, a Finnish company, to deploy their patented RotoDynamic HeaterTM (RDH) for large-scale kiln electrification technology. Using 100% renewable energy, the heat-generating capabilities of RDHTM units were demonstrated in real-time in the lab trial conducted by Coolbrook.\n\n1. (i) Incineration 2\n2. (ii) Landfilling -\n3. (iii) Other disposal operations Total 2\n\nWe are also engaging with various start-ups through the GCCA Innovation Challenge program. We have joined several industry consortium to explore and pilot new technologies to accelerate our decarbonisation journey through carbon capture, utilisation and development of alternative supplementary cementing materials (SCMs), as well as alternative calcination technologies and processes.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.03853693976998329,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "It is focusing on reducing the carbon emissions by several ways.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c130:8f91deb504",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 11,
+    "vagueness_score": 0.5786,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states that under GHG emission reduction initiatives, the Company has implemented various projects in energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery.",
+    "The Company is also exploring technological advancements including kiln electrification and carbon capture and storage.",
+    "The Company has SBTi-validated targets to reduce Scope 1 emission intensity by 27% and Scope 2 emission intensity by 69% by 2032 from base year 2017."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 3.1: 3.1.\n- 2023, 24, 8: Category of waste FY 2023-24 8.\n- 1: 1.\n- 52,564, 2: (i) Recycled 52,564 2.\n- 26,57,830, 3: (ii) Re-used 26,57,830 3.\n- 27,10,394, 2050: (iii) Other recovery operations Total 27,10,394 The Company is committed to GCCA's net-zero concrete roadmap by 2050.\n- 27%, 1, 69%, 2, 2032, 2017,: The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).\n\nClimate Quantities:\n- 27%\n- 69%\n- Scopes: 1, 2\n- Baseline year: 2017\n- Target year: 2050\n\nSource Text:\n3.1.\n\nCategory of waste FY 2023-24\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n1. (i) Recycled 52,564\n2. (ii) Re-used 26,57,830\n3. (iii) Other recovery operations Total 27,10,394\n\nThe Company is committed to GCCA's net-zero concrete roadmap by 2050. The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi). Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.3438878655433655,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The decarbonisation framework includes driving efficiency improvements, introducing new technologies for reducing carbon footprint, using alternative energy, recovering waste heat, increasing renewables in the energy mix, introducing green product continuously in the portfolio, adopting circularity, reducing water usage, and improving biodiversity.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c131:39ea28e309",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 11,
+    "vagueness_score": 0.7671,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "The company's GHG emission reduction initiatives include projects in energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery, and it is exploring technological advancements including kiln electrification and carbon capture and storage. \"Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.\" [report:BRSR_2023-24-3449e65f04fb:p15:c173]",
+    "The company utilises renewable energy and recovered waste heat to substitute thermal power electricity, and recycles and reuses water at all sites with zero liquid discharge. \"Transition to green energy – Utilisation of renewable energy and recovered waste heat to substitute electricity generated though thermal power plants.\" and \"Recycle and reuse of water at all sites - Zero liquid discharge\" [report:BRSR_2023-24-3449e65f04fb:p17:c199]",
+    "The company focuses on an enhanced circular economy, 100% energy transition, and a new product portfolio. \"The Company focuses on an enhanced circular economy, 100% energy transition, a new product portfolio, and exploring and piloting the CCU technologies through the GCCA consortium to find economical and technical viable options to achieve net Zero by 2050.\" [report:BRSR_2023-24-3449e65f04fb:p4:c37]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 3.1: 3.1.\n- 2023, 24, 8: Category of waste FY 2023-24 8.\n- 1: 1.\n- 52,564, 2: (i) Recycled 52,564 2.\n- 26,57,830, 3: (ii) Re-used 26,57,830 3.\n- 27,10,394, 2050: (iii) Other recovery operations Total 27,10,394 The Company is committed to GCCA's net-zero concrete roadmap by 2050.\n- 27%, 1, 69%, 2, 2032, 2017,: The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).\n\nClimate Quantities:\n- 27%\n- 69%\n- Scopes: 1, 2\n- Baseline year: 2017\n- Target year: 2050\n\nSource Text:\n3.1.\n\nCategory of waste FY 2023-24\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n1. (i) Recycled 52,564\n2. (ii) Re-used 26,57,830\n3. (iii) Other recovery operations Total 27,10,394\n\nThe Company is committed to GCCA's net-zero concrete roadmap by 2050. The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi). Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.558077335357666,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p17:c199",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 248 249\n\nImportant Metrics:\n- 1: No Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1 Transition to green energy – Utilisation of renewable energy and recovered waste heat to substitute electricity generated though thermal power plants.\n- 1, 7,18,666, 1, 24, 16,04,6416, 2: - Avoided Scope 1 GHG emissions renewable energy in FY 7,18,666 tCO2 Avoided Scope 1 GHG emissions through waste heat recovery in FY 24: 16,04,6416 tCO2 2 Low carbon products: production of blended cements by substituting clinker with supplementary cementitious materials like fly ash, slag etc.\n- 1, 1,97,14,158, 24, 3, 3: - Avoided Scope 1 GHG emissions through blended cements in FY 1,97,14,158 24: 3 Recycle and reuse of water at all sites - Zero liquid discharge 3.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nClimate Quantities:\n- 7,18,666 tCO2\n- 16,04,6416 tCO2\n- Scopes: 1\n\nSource Text:\n/ effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: Sr.\nNo Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1 Transition to green energy – Utilisation of renewable energy and recovered waste heat to substitute electricity generated though thermal power plants. - Avoided Scope 1 GHG emissions renewable energy in FY 7,18,666 tCO2 Avoided Scope 1 GHG emissions through waste heat recovery in FY 24: 16,04,6416 tCO2 2 Low carbon products: production of blended cements by substituting clinker with supplementary cementitious materials like fly ash, slag etc. - Avoided Scope 1 GHG emissions through blended cements in FY 1,97,14,158 24: 3 Recycle and reuse of water at all sites - Zero liquid discharge\n3. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 17",
+     "date": "2023-24",
+     "score": 0.19548854231834412,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 248 249",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p4:c37",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 4\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > 222 223\n\nImportant Metrics:\n- 27%, 69%, 1, 2,, 2032, 2017: To mitigate the risk, the Company has set voluntary targets to reduce emissions by 27% and 69% for scope 1 and scope 2, respectively, by 2032 from 2017 as the base year, which SBTi validates.\n- 100%, 2050: The Company focuses on an enhanced circular economy, 100% energy transition, a new product portfolio, and exploring and piloting the CCU technologies through the GCCA consortium to find economical and technical viable options to achieve net Zero by 2050.\n- 1, 2, 3, 4, 5, 6, 7, 8, 9: Negative P 1 P 2 P 3 P 4 P 5 P 6 P 7 P 8 P 9 Disclosure Questions Policy and management processes\n\nClimate Quantities:\n- 27%\n- 69%\n- 100%\n- Scopes: 1, 2\n- Target year: 2032\n\nSource Text:\nanner\nRisk In cement manufacturing limestone is major material and fuel is required for heating. CO2 is released from calcination of limestone and combustion of fuel, which lead to global warming. GHG emission may impact business continuity and cause business disruption.\n\nTo mitigate the risk, the Company has set voluntary targets to reduce emissions by 27% and 69% for scope 1 and scope 2, respectively, by 2032 from 2017 as the base year, which SBTi validates. The Company focuses on an enhanced circular economy, 100% energy transition, a new product portfolio, and exploring and piloting the CCU technologies through the GCCA consortium to find economical and technical viable options to achieve net Zero by 2050.\n\nNegative\n\nP 1\n\nP 2\n\nP 3\n\nP 4\n\nP 5\n\nP 6\n\nP 7\n\nP 8\n\nP 9\n\nDisclosure Questions\n\nPolicy and management processes",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 4",
+     "date": "2023-24",
+     "score": 0.14469456672668457,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > 222 223",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c173:5f01dc2abe",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 15,
+    "vagueness_score": 0.6822,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The report's decarbonisation framework includes driving efficiency improvements, adopting circularity, introducing green products continuously, using alternative energy, increasing renewables in the energy mix, and recovering waste heat.",
+    "The company signed an agreement with Coolbrook to deploy its RotoDynamic Heater technology for large-scale kiln electrification.",
+    "The company joined industry consortiums to explore and pilot carbon capture and utilisation technologies."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p11:c131",
+     "text": "The decarbonisation framework includes driving efficiency improvements, introducing new technologies for reducing carbon footprint, using alternative energy, recovering waste heat, increasing renewables in the energy mix, introducing green product continuously in the portfolio, adopting circularity, reducing water usage, and improving biodiversity."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c174",
+     "text": "We have signed an agreement with Coolbrook, a Finnish company, to deploy their patented RotoDynamic HeaterTM (RDH) for large-scale kiln electrification technology."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c174",
+     "text": "We have joined several industry consortium to explore and pilot new technologies to accelerate our decarbonisation journey through carbon capture, utilisation and development of alternative supplementary cementing materials (SCMs), as well as alternative calcination technologies and processes."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c174",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 100%: Using 100% renewable energy, the heat-generating capabilities of RDHTM units were demonstrated in real-time in the lab trial conducted by Coolbrook.\n- 1: 1.\n- 2, 2: (i) Incineration 2 2.\n- 3: (ii) Landfilling - 3.\n- 2: (iii) Other disposal operations Total 2 We are also engaging with various start-ups through the GCCA Innovation Challenge program.\n\nClimate Quantities:\n- 100%\n\nSource Text:\ncapture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste\nWe have signed an agreement with Coolbrook, a Finnish company, to deploy their patented RotoDynamic HeaterTM (RDH) for large-scale kiln electrification technology. Using 100% renewable energy, the heat-generating capabilities of RDHTM units were demonstrated in real-time in the lab trial conducted by Coolbrook.\n\n1. (i) Incineration 2\n2. (ii) Landfilling -\n3. (iii) Other disposal operations Total 2\n\nWe are also engaging with various start-ups through the GCCA Innovation Challenge program. We have joined several industry consortium to explore and pilot new technologies to accelerate our decarbonisation journey through carbon capture, utilisation and development of alternative supplementary cementing materials (SCMs), as well as alternative calcination technologies and processes.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.8307362198829651,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p11:c131",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 11\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > 236 237\n\nSource Text:\ntraining programs, among others. The Company is committed to driving sustainability. It is focusing on reducing the carbon emissions by several ways.\nThe decarbonisation framework includes driving efficiency improvements, introducing new technologies for reducing carbon footprint, using alternative energy, recovering waste heat, increasing renewables in the energy mix, introducing green product continuously in the portfolio, adopting circularity, reducing water usage, and improving biodiversity. It also has effective community management and human rights management. The Company benchmarks its sustainability practices with global players through Global Cement and Concrete Association (GCCA). As the founding member of the GCCA, the Company has played a pivotal role in launching GCCA's India operations and exploring the new technology adoption possibilities. The Company undertakes its social initiatives under the aegis of The Aditya Birla Centre for Community Initiatives and Rural Development, under the able leadership of Mrs.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 11",
+     "date": "2023-24",
+     "score": 0.7865917086601257,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > 236 237",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).",
+    "claim_type": "intensity",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": 2017,
+    "target_year": 2032,
+    "value": 27.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c173:48096ba017",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 15,
+    "vagueness_score": 0.0021,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The report states the company set voluntary targets to reduce emissions by 27% and 69% for scope 1 and scope 2, respectively, by 2032 from 2017 as the base year, which SBTi validates. [report:BRSR_2023-24-3449e65f04fb:p4:c37]",
+    "The SBTi registry confirms UltraTech Cement Limited commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year and scope 2 GHG emissions 69% per ton of cementitious material within the same time frame. [registry:sbti:INE481G01011]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p4:c37",
+     "text": "To mitigate the risk, the Company has set voluntary targets to reduce emissions by 27% and 69% for scope 1 and scope 2, respectively, by 2032 from 2017 as the base year, which SBTi validates."
+    },
+    {
+     "evidence_id": "registry:sbti:INE481G01011",
+     "text": "UltraTech Cement Limited commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year. UltraTech Cement Limited also commits to reduce scope 2 GHG emissions 69% per ton of cementitious material within the same time frame."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p4:c37",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 4\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > 222 223\n\nImportant Metrics:\n- 27%, 69%, 1, 2,, 2032, 2017: To mitigate the risk, the Company has set voluntary targets to reduce emissions by 27% and 69% for scope 1 and scope 2, respectively, by 2032 from 2017 as the base year, which SBTi validates.\n- 100%, 2050: The Company focuses on an enhanced circular economy, 100% energy transition, a new product portfolio, and exploring and piloting the CCU technologies through the GCCA consortium to find economical and technical viable options to achieve net Zero by 2050.\n- 1, 2, 3, 4, 5, 6, 7, 8, 9: Negative P 1 P 2 P 3 P 4 P 5 P 6 P 7 P 8 P 9 Disclosure Questions Policy and management processes\n\nClimate Quantities:\n- 27%\n- 69%\n- 100%\n- Scopes: 1, 2\n- Target year: 2032\n\nSource Text:\nanner\nRisk In cement manufacturing limestone is major material and fuel is required for heating. CO2 is released from calcination of limestone and combustion of fuel, which lead to global warming. GHG emission may impact business continuity and cause business disruption.\n\nTo mitigate the risk, the Company has set voluntary targets to reduce emissions by 27% and 69% for scope 1 and scope 2, respectively, by 2032 from 2017 as the base year, which SBTi validates. The Company focuses on an enhanced circular economy, 100% energy transition, a new product portfolio, and exploring and piloting the CCU technologies through the GCCA consortium to find economical and technical viable options to achieve net Zero by 2050.\n\nNegative\n\nP 1\n\nP 2\n\nP 3\n\nP 4\n\nP 5\n\nP 6\n\nP 7\n\nP 8\n\nP 9\n\nDisclosure Questions\n\nPolicy and management processes",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 4",
+     "date": "2023-24",
+     "score": 0.9983243346214294,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > 222 223",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE481G01011",
+     "source_type": "registry",
+     "company_id": "INE481G01011",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists UltraTech Cement Limited; near-term status: Validated Targets; near-term classification Well-below 2°C, target year FY2032; target language: UltraTech Cement Limited commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year. UltraTech Cement Limited also commits to reduce scope 2 GHG emissions 69% per ton of cementitious material within the same time frame. *The target boundary includes biogenic emissions and removals from bioenergy feedstocks..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2021-03-11"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c173:48096ba017",
+    "status": "insufficient_data",
+    "reason": "baseline FY2017-18 not reported (reported: FY2022-23, FY2023-24)",
+    "series": "scope1_2_intensity_physical",
+    "unit": null,
+    "target_reduction": 0.27,
+    "baseline_year": 2017,
+    "target_year": 2032,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 618.17,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": 0.00027508090614869474,
+    "values": {
+     "2022": 618.0,
+     "2023": 618.17
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2022-23",
+      "page": 15,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     },
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2023-24",
+      "page": 15,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     }
+    ]
+   },
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company is committed to GCCA's net-zero concrete roadmap by 2050.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2050,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c173:1e2b930409",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 15,
+    "vagueness_score": 0.2878,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 15 states that long-term mitigation measures are evident in a net zero road map in alignment with GCCA: \"Long term mitigation measures are being worked on, which is evident in net zero road map in alignment with GCCA.\"",
+    "Page 4 states the company works through the GCCA consortium to find viable options to achieve net Zero by 2050: \"exploring and piloting the CCU technologies through the GCCA consortium to find economical and technical viable options to achieve net Zero by 2050.\"",
+    "Together these statements show the company's net zero roadmap is aligned with GCCA and targets 2050."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p4:c37",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 4\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > 222 223\n\nImportant Metrics:\n- 27%, 69%, 1, 2,, 2032, 2017: To mitigate the risk, the Company has set voluntary targets to reduce emissions by 27% and 69% for scope 1 and scope 2, respectively, by 2032 from 2017 as the base year, which SBTi validates.\n- 100%, 2050: The Company focuses on an enhanced circular economy, 100% energy transition, a new product portfolio, and exploring and piloting the CCU technologies through the GCCA consortium to find economical and technical viable options to achieve net Zero by 2050.\n- 1, 2, 3, 4, 5, 6, 7, 8, 9: Negative P 1 P 2 P 3 P 4 P 5 P 6 P 7 P 8 P 9 Disclosure Questions Policy and management processes\n\nClimate Quantities:\n- 27%\n- 69%\n- 100%\n- Scopes: 1, 2\n- Target year: 2032\n\nSource Text:\nanner\nRisk In cement manufacturing limestone is major material and fuel is required for heating. CO2 is released from calcination of limestone and combustion of fuel, which lead to global warming. GHG emission may impact business continuity and cause business disruption.\n\nTo mitigate the risk, the Company has set voluntary targets to reduce emissions by 27% and 69% for scope 1 and scope 2, respectively, by 2032 from 2017 as the base year, which SBTi validates. The Company focuses on an enhanced circular economy, 100% energy transition, a new product portfolio, and exploring and piloting the CCU technologies through the GCCA consortium to find economical and technical viable options to achieve net Zero by 2050.\n\nNegative\n\nP 1\n\nP 2\n\nP 3\n\nP 4\n\nP 5\n\nP 6\n\nP 7\n\nP 8\n\nP 9\n\nDisclosure Questions\n\nPolicy and management processes",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 4",
+     "date": "2023-24",
+     "score": 0.9137734174728394,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > 222 223",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c172",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 618.17, 618.00, 0.023: CO2/tonne of cementitious 618.17 618.00 Waste intensity in terms of physical output (tonnes/ tonne of cementitious materials 0.023 - material Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n- 1, 2: Scope 1 & 2 have increased due to increased production WHICH in line with growth aspirations of UltraTech.\n- 3.1: Waste intensity (optional) – the relevant metric may be selected by the entity - - For each category of waste generated, total waste recovered through recycling, re-using or other recovery operations (in metric tonnes) *Reporting criteria derived from GHG Protocol and GCCA's Cement CO2 and Energy Protocol, Version 3.1.\n- 2023, 24, 8: Category of waste FY 2023-24 8.\n\nGraph or Trend Interpretation From Text:\n- Scope 1 & 2 have increased due to increased production WHICH in line with growth aspirations of UltraTech.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nCO2/tonne of cementitious\n\n618.17 618.00\n\nWaste intensity in terms of physical output (tonnes/ tonne of cementitious materials\n\n0.023 -\n\nmaterial\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes, BDO India LLP. Scope 1 & 2 have increased due to increased production WHICH in line with growth aspirations of UltraTech. Long term mitigation measures are being worked on, which is evident in net zero road map in alignment with GCCA.\n\nWaste intensity (optional) – the relevant metric may be selected by the entity\n\n- -\n\nFor each category of waste generated, total waste recovered through recycling, re-using or other recovery operations (in metric tonnes)\n\n*Reporting criteria derived from GHG Protocol and GCCA's Cement CO2 and Energy Protocol, Version 3.1.\n\nCategory of waste FY 2023-24\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.3501136302947998,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "We have joined several industry consortium to explore and pilot new technologies to accelerate our decarbonisation journey through carbon capture, utilisation and development of alternative supplementary cementing materials (SCMs), as well as alternative calcination technologies and processes.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c174:86b11599ec",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 15,
+    "vagueness_score": 0.8484,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.75,
+   "rationale": [
+    "The only industry consortium named for decarbonisation technology work is the Global Cement and Concrete Association (GCCA); no second consortium is cited anywhere in the evidence. [report:BRSR_2023-24-3449e65f04fb:p4:c37] [report:BRSR_2023-24-3449e65f04fb:p11:c131]",
+    "Page 4 states the company is \"exploring and piloting the CCU technologies through the GCCA consortium,\" which covers carbon capture/utilisation but does not mention SCMs or alternative calcination. [report:BRSR_2023-24-3449e65f04fb:p4:c37]",
+    "Page 15's text on SCMs and alternative calcination repeats the claim's own wording and is not independent evidence. [report:BRSR_2023-24-3449e65f04fb:p15:c175]",
+    "Because \"several\" consortiums and consortium-linked alternative calcination are not established by the evidence, the full claim cannot be verified."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c175",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 10: Yes, BDO India LLP 10.\n\nSource Text:\nutilisation and development of alternative supplementary cementing materials (SCMs), as well as alternative calcination technologies and processes.\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes, BDO India LLP\n\n10. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your company to reduce usage of hazardous and toxic chemicals in your products and processes and the practices adopted to manage such wastes.\n\nOur R&D is also focused on developing low-carbon cement and concrete products. Our researchers are exploring new ways to develop green concrete, aimed at reducing our carbon footprint and conserving natural resources by using various SCMs, including C&D wastes.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.9829981327056885,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p11:c131",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 11\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > 236 237\n\nSource Text:\ntraining programs, among others. The Company is committed to driving sustainability. It is focusing on reducing the carbon emissions by several ways.\nThe decarbonisation framework includes driving efficiency improvements, introducing new technologies for reducing carbon footprint, using alternative energy, recovering waste heat, increasing renewables in the energy mix, introducing green product continuously in the portfolio, adopting circularity, reducing water usage, and improving biodiversity. It also has effective community management and human rights management. The Company benchmarks its sustainability practices with global players through Global Cement and Concrete Association (GCCA). As the founding member of the GCCA, the Company has played a pivotal role in launching GCCA's India operations and exploring the new technology adoption possibilities. The Company undertakes its social initiatives under the aegis of The Aditya Birla Centre for Community Initiatives and Rural Development, under the able leadership of Mrs.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 11",
+     "date": "2023-24",
+     "score": 0.5496426224708557,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > 236 237",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p4:c37",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 4\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > 222 223\n\nImportant Metrics:\n- 27%, 69%, 1, 2,, 2032, 2017: To mitigate the risk, the Company has set voluntary targets to reduce emissions by 27% and 69% for scope 1 and scope 2, respectively, by 2032 from 2017 as the base year, which SBTi validates.\n- 100%, 2050: The Company focuses on an enhanced circular economy, 100% energy transition, a new product portfolio, and exploring and piloting the CCU technologies through the GCCA consortium to find economical and technical viable options to achieve net Zero by 2050.\n- 1, 2, 3, 4, 5, 6, 7, 8, 9: Negative P 1 P 2 P 3 P 4 P 5 P 6 P 7 P 8 P 9 Disclosure Questions Policy and management processes\n\nClimate Quantities:\n- 27%\n- 69%\n- 100%\n- Scopes: 1, 2\n- Target year: 2032\n\nSource Text:\nanner\nRisk In cement manufacturing limestone is major material and fuel is required for heating. CO2 is released from calcination of limestone and combustion of fuel, which lead to global warming. GHG emission may impact business continuity and cause business disruption.\n\nTo mitigate the risk, the Company has set voluntary targets to reduce emissions by 27% and 69% for scope 1 and scope 2, respectively, by 2032 from 2017 as the base year, which SBTi validates. The Company focuses on an enhanced circular economy, 100% energy transition, a new product portfolio, and exploring and piloting the CCU technologies through the GCCA consortium to find economical and technical viable options to achieve net Zero by 2050.\n\nNegative\n\nP 1\n\nP 2\n\nP 3\n\nP 4\n\nP 5\n\nP 6\n\nP 7\n\nP 8\n\nP 9\n\nDisclosure Questions\n\nPolicy and management processes",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 4",
+     "date": "2023-24",
+     "score": 0.5487578511238098,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > 222 223",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Our researchers are exploring new ways to develop green concrete, aimed at reducing our carbon footprint and conserving natural resources by using various SCMs, including C&D wastes.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c175:758831e9ff",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 15,
+    "vagueness_score": 0.8058,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The BRSR report page 15 states the company is pursuing ways to develop green concrete aimed at reducing its carbon footprint and conserving natural resources by using various SCMs including C&D wastes.",
+    "Page 15 also states the company joined industry consortiums to explore and pilot new technologies including development of alternative supplementary cementing materials (SCMs)."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c176",
+     "text": "ways to develop green concrete, aimed at reducing our carbon footprint and conserving natural resources by using various SCMs, including C&D wastes."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c174",
+     "text": "development of alternative supplementary cementing materials (SCMs)"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c176",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 1: 1.\n- 98%: 98% of the waste generated by the Company (including fly ash, STP sludge and rejected screening material) is reused in its operations and production process.\n- 1.9%: The remaining 1.9% waste is recycled through authorized recyclers in an eco-friendly manner.\n- 2, 0.0001%: A miniscule quantity of 2 metric tonnes of bio- medical waste (~0.0001% of total waste generated) is disposed through incineration.\n- 2: 2.\n- 0.05%: – Hazardous waste generated by the Company constitutes only 0.05% of the total waste.\n\nClimate Quantities:\n- 98%\n- 1.9%\n- 0.0001%\n- 0.05%\n\nSource Text:\nways to develop green concrete, aimed at reducing our carbon footprint and conserving natural resources by using various SCMs, including C&D wastes.\n1. – The Company encourages circularity across its operations. 98% of the waste generated by the Company (including fly ash, STP sludge and rejected screening material) is reused in its operations and production process. The remaining 1.9% waste is recycled through authorized recyclers in an eco-friendly manner. A miniscule quantity of 2 metric tonnes of bio- medical waste (~0.0001% of total waste generated) is disposed through incineration.\n2. – Hazardous waste generated by the Company constitutes only 0.05% of the total waste. Through rigorous trainings and capacity building, the Company has been able to reduce its hazardous waste generation to minimum quantity possible in industrial operations.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.9304810762405396,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c174",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 100%: Using 100% renewable energy, the heat-generating capabilities of RDHTM units were demonstrated in real-time in the lab trial conducted by Coolbrook.\n- 1: 1.\n- 2, 2: (i) Incineration 2 2.\n- 3: (ii) Landfilling - 3.\n- 2: (iii) Other disposal operations Total 2 We are also engaging with various start-ups through the GCCA Innovation Challenge program.\n\nClimate Quantities:\n- 100%\n\nSource Text:\ncapture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste\nWe have signed an agreement with Coolbrook, a Finnish company, to deploy their patented RotoDynamic HeaterTM (RDH) for large-scale kiln electrification technology. Using 100% renewable energy, the heat-generating capabilities of RDHTM units were demonstrated in real-time in the lab trial conducted by Coolbrook.\n\n1. (i) Incineration 2\n2. (ii) Landfilling -\n3. (iii) Other disposal operations Total 2\n\nWe are also engaging with various start-ups through the GCCA Innovation Challenge program. We have joined several industry consortium to explore and pilot new technologies to accelerate our decarbonisation journey through carbon capture, utilisation and development of alternative supplementary cementing materials (SCMs), as well as alternative calcination technologies and processes.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.3330639898777008,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "ways to develop green concrete, aimed at reducing our carbon footprint and conserving natural resources by using various SCMs, including C&D wastes.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c176:6d16d00e29",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 15,
+    "vagueness_score": 0.6484,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 15 states the company implements projects in low carbon products development and circular economy as part of its GHG emission reduction initiatives.",
+    "Page 7 states the company uses alternative fuels and raw materials including waste and recycled materials to reduce dependence on natural resources, and develops low carbon products by reducing clinker content in cement.",
+    "No cited evidence mentions SCMs or C&D wastes specifically."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p11:c131",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 11\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > 236 237\n\nSource Text:\ntraining programs, among others. The Company is committed to driving sustainability. It is focusing on reducing the carbon emissions by several ways.\nThe decarbonisation framework includes driving efficiency improvements, introducing new technologies for reducing carbon footprint, using alternative energy, recovering waste heat, increasing renewables in the energy mix, introducing green product continuously in the portfolio, adopting circularity, reducing water usage, and improving biodiversity. It also has effective community management and human rights management. The Company benchmarks its sustainability practices with global players through Global Cement and Concrete Association (GCCA). As the founding member of the GCCA, the Company has played a pivotal role in launching GCCA's India operations and exploring the new technology adoption possibilities. The Company undertakes its social initiatives under the aegis of The Aditya Birla Centre for Community Initiatives and Rural Development, under the able leadership of Mrs.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 11",
+     "date": "2023-24",
+     "score": 0.24154727160930634,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > 236 237",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 3.1: 3.1.\n- 2023, 24, 8: Category of waste FY 2023-24 8.\n- 1: 1.\n- 52,564, 2: (i) Recycled 52,564 2.\n- 26,57,830, 3: (ii) Re-used 26,57,830 3.\n- 27,10,394, 2050: (iii) Other recovery operations Total 27,10,394 The Company is committed to GCCA's net-zero concrete roadmap by 2050.\n- 27%, 1, 69%, 2, 2032, 2017,: The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).\n\nClimate Quantities:\n- 27%\n- 69%\n- Scopes: 1, 2\n- Baseline year: 2017\n- Target year: 2050\n\nSource Text:\n3.1.\n\nCategory of waste FY 2023-24\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n1. (i) Recycled 52,564\n2. (ii) Re-used 26,57,830\n3. (iii) Other recovery operations Total 27,10,394\n\nThe Company is committed to GCCA's net-zero concrete roadmap by 2050. The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi). Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.06115696206688881,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p7:c77",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 7\n\nSection: BRSR Section C — Principle 3: Employee Well-being > 228 229\n\nImportant Metrics:\n- 5,925, 5,925, 100, 5,925, 100, 377, 377, 100, 377, 100, 377, 100, 6,302, 6,302, 100, 6,302, 100, 377, 6, 1: Male 5,925 5,925 100 5,925 100 - - - - - Female 377 377 100 377 100 377 100 - - - Total 6,302 6,302 100 6,302 100 377 6 - - - - Name of product/ service Description of the risk/ concern Action Taken Ordinary Portland Cement, Portland Pozzolana Cement, Portland Slag Cement, Portland Composite Cement 1.\n- 2: • Abiotic depletion - elements and fossils 2.\n- 1: • Global warming potential – high Green House Gases (GHG) emissions 1.\n- 2: • Use of alternative fuels and raw materials, including waste and recycled materials to reduce dependence on natural resources 2.\n- 3: 3.\n- 4: • Low carbon products - Reducing clinker content in cement 4.\n\nSource Text:\nmitigate the same.\n\nMale 5,925 5,925 100 5,925 100 - - - - - Female 377 377 100 377 100 377 100 - - - Total 6,302 6,302 100 6,302 100 377 6 - - - -\nName of product/ service Description of the risk/ concern Action Taken\n\nOrdinary Portland Cement, Portland Pozzolana Cement, Portland Slag Cement, Portland Composite Cement\n\n1. • Abiotic depletion - elements and fossils\n2. • Global warming potential – high Green House Gases (GHG) emissions\n\n1. • Use of alternative fuels and raw materials, including waste and recycled materials to reduce dependence on natural resources\n2. • Transition to renewable energy and recovery of waste heat to produce power and reducing dependence on Thermal Power Plants.\n3. • Low carbon products - Reducing clinker content in cement\n4. • Investment in R&D for technological advancements to achieve carbon neutrality\n\n#Data specific to India",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 7",
+     "date": "2023-24",
+     "score": 0.04812169820070267,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 3: Employee Well-being > 228 229",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Our net CO2 emission intensity has decreased from 632 kg/tonne of cementitious products (in 2017) to 556kg/tonne of cementitious products (12% reduction from base year) this year",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": 2017,
+    "target_year": null,
+    "value": 556.0,
+    "unit": "kg/tonne",
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c201:12b8372df7",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 17,
+    "vagueness_score": 0.0576,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.92,
+   "rationale": [
+    "The report's table reports FY 2023-24 Total Scope 1 and Scope 2 emission intensity as 618.17 kg CO2/tonne of cementitious material, which conflicts with the claimed 556 kg/tonne for the same year.",
+    "The page 17 text states a 12% reduction from base year but does not provide the claimed 632 kg/tonne 2017 baseline or 556 kg/tonne current value.",
+    "The report's tables show FY 2022-23 intensity as 618.00 kg CO2/tonne of cementitious material, with no 2017 value of 632 provided."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c178",
+     "text": "Total Scope 1 and Scope 2 emission intensity in terms of physical output kg CO2/tonne of cementitious material | FY 2023-24: 618.17"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p17:c202",
+     "text": "of cementitious products (12% reduction from base year) this year"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c178",
+     "text": "Total Scope 1 and Scope 2 emission intensity in terms of physical output kg CO2/tonne of cementitious material | FY 2022-23: 618.00"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p17:c202",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 248 249\n\nImportant Metrics:\n- 12%, 27%, 2032: of cementitious products (12% reduction from base year) this year, which is in line with our target reducing 27% carbon intensity by 2032.\n- 24: The Company has also launched Sustainable supply chain framework and code of conduct for our suppliers in FY 24.\n- 2: 2.\n- 7: 7.\n- 42%: - 42%\n\nClimate Quantities:\n- 12%\n- 27%\n- 42%\n- Target year: 2032\n\nSource Text:\nof cementitious products (12% reduction from base year) this year, which is in line with our target reducing 27% carbon intensity by 2032.\nThis has been possible due large influx of Renewable energy to substitute the fossil fuel-based energy and optimization of our manufacturing process. Transportation related environmental impact is a major point in our downstream operation. The Company is working to deploy electric trucks for the same which will nullify the environmental impacts in a large way. The Company has also launched Sustainable supply chain framework and code of conduct for our suppliers in FY 24. This is aided by self-assessment questionnaire (SAQ) which is monitored by third party. Based on the responses in SAQ, corrective and preventive action plan is formulated with the supplier to minimize the impact on environment and biodiversity.\n2. 7. Percentage of value chain partners (by value of business done with such partners) that were assessed for environmental impacts. - 42%",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 17",
+     "date": "2023-24",
+     "score": 0.9925157427787781,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 248 249",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c178",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nSurrounding Context: 244 245 Statutory Reports Parameter Unit FY 2023-24 FY 2022-23 Parameter FY 2023-24 FY 2022-23 Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue from operations adjusted for PPP kg CO2/USD 2.286 2.292 Waste intensity per rupee of turnover (Total waste generated/ Revenue from operations) (kg/rupee) 0.0038 - Waste intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total waste generated / Revenue from operations adjusted for PPP) (kg/USD) 0.085 - Total Scope 1 and Scope 2 emission intensity in terms of physical output kg CO2/tonne of cementitious 618.17 618.00 Waste intensity in terms of physical output (tonnes/ tonne of cementitious materials 0.023 - material Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Scope 1 & 2 have increased due to increased production WHICH in line with growth aspirations of UltraTech. Waste intensity (optional) – the relevant metric may be selected by the entity - - For each category of waste generated, total waste recovered through recycling, re-using or other\n\nStructured Table Relationships:\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue from operations adjusted for PPP kg CO2/USD | FY 2023-24: 2.286\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue from operations adjusted for PPP kg CO2/USD | FY 2022-23: 2.292\n- Total Scope 1 and Scope 2 emission intensity in terms of physical output kg CO2/tonne of cementitious material | FY 2023-24: 618.17\n- Total Scope 1 and Scope 2 emission intensity in terms of physical output kg CO2/tonne of cementitious material | FY 2022-23: 618.00\n\nKey Values:\n- FY 2023-24: 2.286 (Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue from operations adjusted for PPP kg CO2/USD)\n- FY 2022-23: 2.292 (Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scop",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.7755581736564636,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c201:12b8372df7",
+    "status": "insufficient_data",
+    "reason": "not a quantified percentage reduction target",
+    "series": "",
+    "unit": null,
+    "target_reduction": null,
+    "baseline_year": 2017,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": null,
+    "latest_value": null,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": null,
+    "values": {},
+    "sources": []
+   },
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "our target reducing 27% carbon intensity by 2032",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": 2017,
+    "target_year": 2032,
+    "value": 27.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c201:ab95bd3663",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 17,
+    "vagueness_score": 0.0052,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report states the company has targets to reduce 27% of its Scope 1 emission intensity by 2032 from base year 2017, validated by SBTi.",
+    "The SBTi registry confirms UltraTech Cement Limited commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year.",
+    "These figures match the claim's 27% reduction, 2017 baseline, and 2032 target year."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "text": "The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi)."
+    },
+    {
+     "evidence_id": "registry:sbti:INE481G01011",
+     "text": "UltraTech Cement Limited commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 3.1: 3.1.\n- 2023, 24, 8: Category of waste FY 2023-24 8.\n- 1: 1.\n- 52,564, 2: (i) Recycled 52,564 2.\n- 26,57,830, 3: (ii) Re-used 26,57,830 3.\n- 27,10,394, 2050: (iii) Other recovery operations Total 27,10,394 The Company is committed to GCCA's net-zero concrete roadmap by 2050.\n- 27%, 1, 69%, 2, 2032, 2017,: The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).\n\nClimate Quantities:\n- 27%\n- 69%\n- Scopes: 1, 2\n- Baseline year: 2017\n- Target year: 2050\n\nSource Text:\n3.1.\n\nCategory of waste FY 2023-24\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n1. (i) Recycled 52,564\n2. (ii) Re-used 26,57,830\n3. (iii) Other recovery operations Total 27,10,394\n\nThe Company is committed to GCCA's net-zero concrete roadmap by 2050. The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi). Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.9624059200286865,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE481G01011",
+     "source_type": "registry",
+     "company_id": "INE481G01011",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists UltraTech Cement Limited; near-term status: Validated Targets; near-term classification Well-below 2°C, target year FY2032; target language: UltraTech Cement Limited commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year. UltraTech Cement Limited also commits to reduce scope 2 GHG emissions 69% per ton of cementitious material within the same time frame. *The target boundary includes biogenic emissions and removals from bioenergy feedstocks..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2021-03-11"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c201:ab95bd3663",
+    "status": "insufficient_data",
+    "reason": "baseline FY2017-18 not reported (reported: FY2022-23, FY2023-24)",
+    "series": "scope1_2_intensity_physical",
+    "unit": null,
+    "target_reduction": 0.27,
+    "baseline_year": 2017,
+    "target_year": 2032,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 618.17,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": 0.00027508090614869474,
+    "values": {
+     "2022": 618.0,
+     "2023": 618.17
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2022-23",
+      "page": 15,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     },
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2023-24",
+      "page": 15,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We are committed to reduce our GHG emissions from our process",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": 2017,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c201:0a5c9f9b9c",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 17,
+    "vagueness_score": 0.5007,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.85,
+   "rationale": [
+    "The claim specifies no reduction value, unit, scope, or target year (value, unit, scope, and target_year are all null; only a 2017 baseline year is given).",
+    "The report states SBTi-validated targets to reduce Scope 1 emission intensity by 27% and Scope 2 emission intensity by 69% by 2032 from base year 2017: \"The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).\" [report:BRSR_2023-24-3449e65f04fb:p15:c173]",
+    "The report also states: \"The Company is committed to GCCA's net-zero concrete roadmap by 2050.\" [report:BRSR_2023-24-3449e65f04fb:p15:c173]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 3.1: 3.1.\n- 2023, 24, 8: Category of waste FY 2023-24 8.\n- 1: 1.\n- 52,564, 2: (i) Recycled 52,564 2.\n- 26,57,830, 3: (ii) Re-used 26,57,830 3.\n- 27,10,394, 2050: (iii) Other recovery operations Total 27,10,394 The Company is committed to GCCA's net-zero concrete roadmap by 2050.\n- 27%, 1, 69%, 2, 2032, 2017,: The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).\n\nClimate Quantities:\n- 27%\n- 69%\n- Scopes: 1, 2\n- Baseline year: 2017\n- Target year: 2050\n\nSource Text:\n3.1.\n\nCategory of waste FY 2023-24\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n1. (i) Recycled 52,564\n2. (ii) Re-used 26,57,830\n3. (iii) Other recovery operations Total 27,10,394\n\nThe Company is committed to GCCA's net-zero concrete roadmap by 2050. The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi). Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.751063346862793,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "12% reduction from base year",
+    "claim_type": "pct_reduction",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 12.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c202:da447da782",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 17,
+    "vagueness_score": 0.0826,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The report states targets to reduce Scope 1 emission intensity by 27% and Scope 2 emission intensity by 69% by 2032 from base year 2017.",
+    "The SBTi registry validates a 27% scope 1 reduction and a 69% scope 2 reduction per ton of cementitious material by FY2032 from FY2017 and lists no 12% target.",
+    "The claim gives no metric, scope, baseline year, or target year, so it cannot be matched to any reported figure."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 3.1: 3.1.\n- 2023, 24, 8: Category of waste FY 2023-24 8.\n- 1: 1.\n- 52,564, 2: (i) Recycled 52,564 2.\n- 26,57,830, 3: (ii) Re-used 26,57,830 3.\n- 27,10,394, 2050: (iii) Other recovery operations Total 27,10,394 The Company is committed to GCCA's net-zero concrete roadmap by 2050.\n- 27%, 1, 69%, 2, 2032, 2017,: The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).\n\nClimate Quantities:\n- 27%\n- 69%\n- Scopes: 1, 2\n- Baseline year: 2017\n- Target year: 2050\n\nSource Text:\n3.1.\n\nCategory of waste FY 2023-24\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n1. (i) Recycled 52,564\n2. (ii) Re-used 26,57,830\n3. (iii) Other recovery operations Total 27,10,394\n\nThe Company is committed to GCCA's net-zero concrete roadmap by 2050. The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi). Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.39271748065948486,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE481G01011",
+     "source_type": "registry",
+     "company_id": "INE481G01011",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists UltraTech Cement Limited; near-term status: Validated Targets; near-term classification Well-below 2°C, target year FY2032; target language: UltraTech Cement Limited commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year. UltraTech Cement Limited also commits to reduce scope 2 GHG emissions 69% per ton of cementitious material within the same time frame. *The target boundary includes biogenic emissions and removals from bioenergy feedstocks..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2021-03-11"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c202:da447da782",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1+scope2_emissions",
+    "unit": "tCO2",
+    "target_reduction": 0.12,
+    "baseline_year": null,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 73122246.58,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": 0.1385237507981354,
+    "values": {
+     "2022": 64225490.71,
+     "2023": 73122246.58
+    },
+    "sources": [
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2022-23",
+      "page": 14,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2022-23",
+      "page": 14,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     },
+     {
+      "metric": "scope1_emissions",
+      "fiscal_year": "2023-24",
+      "page": 14,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     },
+     {
+      "metric": "scope2_emissions",
+      "fiscal_year": "2023-24",
+      "page": 14,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "reducing 27% carbon intensity by 2032",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2032,
+    "value": 27.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c202:5efbb22079",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 17,
+    "vagueness_score": 0.0124,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The company report states targets to reduce 27% of its Scope 1 emission intensity by 2032 from base year 2017, validated by the Science Based Targets initiative. The SBTi target dashboard confirms UltraTech Cement commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year. The claim's 27% reduction and 2032 target year match these reported and registry figures."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "text": "The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi)."
+    },
+    {
+     "evidence_id": "registry:sbti:INE481G01011",
+     "text": "UltraTech Cement Limited commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p15:c173",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 15\n\nSection: BRSR Section C — Principle 6: Environment > 244 245\n\nImportant Metrics:\n- 3.1: 3.1.\n- 2023, 24, 8: Category of waste FY 2023-24 8.\n- 1: 1.\n- 52,564, 2: (i) Recycled 52,564 2.\n- 26,57,830, 3: (ii) Re-used 26,57,830 3.\n- 27,10,394, 2050: (iii) Other recovery operations Total 27,10,394 The Company is committed to GCCA's net-zero concrete roadmap by 2050.\n- 27%, 1, 69%, 2, 2032, 2017,: The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi).\n\nClimate Quantities:\n- 27%\n- 69%\n- Scopes: 1, 2\n- Baseline year: 2017\n- Target year: 2050\n\nSource Text:\n3.1.\n\nCategory of waste FY 2023-24\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n1. (i) Recycled 52,564\n2. (ii) Re-used 26,57,830\n3. (iii) Other recovery operations Total 27,10,394\n\nThe Company is committed to GCCA's net-zero concrete roadmap by 2050. The Company also has targets to reduce 27% of its Scope 1 emission intensity and 69% of its Scope 2 emission intensity by 2032 from base year 2017, validated by Science Based Targets initiative (SBTi). Under GHG emission reduction initiatives, Company has implemented various projects in areas of energy efficiency, circular economy, low carbon products development, renewable energy and waste heat recovery and is exploring other technological advancements including kiln electrification, carbon capture and storage.\n\nFor each category of waste generated, total waste disposed by nature of disposal method (in metric tonnes)\n\nCategory of waste",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 15",
+     "date": "2023-24",
+     "score": 0.9594126343727112,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 244 245",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE481G01011",
+     "source_type": "registry",
+     "company_id": "INE481G01011",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists UltraTech Cement Limited; near-term status: Validated Targets; near-term classification Well-below 2°C, target year FY2032; target language: UltraTech Cement Limited commits to reduce scope 1 GHG emissions 27% per ton of cementitious material by FY2032 from a FY2017 base year. UltraTech Cement Limited also commits to reduce scope 2 GHG emissions 69% per ton of cementitious material within the same time frame. *The target boundary includes biogenic emissions and removals from bioenergy feedstocks..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2021-03-11"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c202:5efbb22079",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1_2_intensity_physical",
+    "unit": null,
+    "target_reduction": 0.27,
+    "baseline_year": null,
+    "target_year": 2032,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 618.17,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": 0.00027508090614869474,
+    "values": {
+     "2022": 618.0,
+     "2023": 618.17
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2022-23",
+      "page": 15,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     },
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2023-24",
+      "page": 15,
+      "doc_id": "BRSR_2023-24-3449e65f04fb"
+     }
+    ]
+   },
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "This has been possible due large influx of Renewable energy to substitute the fossil fuel-based energy and optimization of our manufacturing process.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3449e65f04fb:c202:9a5394261b",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3449e65f04fb",
+    "page": 17,
+    "vagueness_score": 0.9187,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.92,
+   "rationale": [
+    "Page 17 reports a “Transition to green energy” initiative using renewable energy and recovered waste heat to substitute electricity generated through thermal power plants, avoiding 7,18,666 tCO2 from renewable energy and 16,04,6416 tCO2 from waste heat recovery of Scope 1 GHG emissions in FY24 [report:BRSR_2023-24-3449e65f04fb:p17:c199][report:BRSR_2023-24-3449e65f04fb:p17:c207].",
+    "Page 17 reports net CO2 emission intensity fell from 632 kg/tonne of cementitious products in 2017 to 556 kg/tonne in FY2023-24, a 12% reduction from the base year [report:BRSR_2023-24-3449e65f04fb:p17:c201].",
+    "The claim states no number, scope, baseline year, target year, metric, value, or unit, so it identifies no specific result, boundary, or date to verify against the evidence."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p17:c199",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 248 249\n\nImportant Metrics:\n- 1: No Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1 Transition to green energy – Utilisation of renewable energy and recovered waste heat to substitute electricity generated though thermal power plants.\n- 1, 7,18,666, 1, 24, 16,04,6416, 2: - Avoided Scope 1 GHG emissions renewable energy in FY 7,18,666 tCO2 Avoided Scope 1 GHG emissions through waste heat recovery in FY 24: 16,04,6416 tCO2 2 Low carbon products: production of blended cements by substituting clinker with supplementary cementitious materials like fly ash, slag etc.\n- 1, 1,97,14,158, 24, 3, 3: - Avoided Scope 1 GHG emissions through blended cements in FY 1,97,14,158 24: 3 Recycle and reuse of water at all sites - Zero liquid discharge 3.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nClimate Quantities:\n- 7,18,666 tCO2\n- 16,04,6416 tCO2\n- Scopes: 1\n\nSource Text:\n/ effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: Sr.\nNo Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1 Transition to green energy – Utilisation of renewable energy and recovered waste heat to substitute electricity generated though thermal power plants. - Avoided Scope 1 GHG emissions renewable energy in FY 7,18,666 tCO2 Avoided Scope 1 GHG emissions through waste heat recovery in FY 24: 16,04,6416 tCO2 2 Low carbon products: production of blended cements by substituting clinker with supplementary cementitious materials like fly ash, slag etc. - Avoided Scope 1 GHG emissions through blended cements in FY 1,97,14,158 24: 3 Recycle and reuse of water at all sites - Zero liquid discharge\n3. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 17",
+     "date": "2023-24",
+     "score": 0.14804241061210632,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 248 249",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p17:c201",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 17\n\nSection: BRSR Section C — Principle 6: Environment > 248 249\n\nImportant Metrics:\n- 33.64 million, 24, 100%: We have able to utilize 33.64 million tonnes of recycled and alternative raw materials in cement production in FY 24 along with 100% fly ash utilisation from own power plants in cement making thus saving environment in a big way.\n- 2017: We are committed to reduce our GHG emissions from our process and we have made significant process as compared to base year of 2017.\n- 632, in 2017, 556, 12%, 27%, 2032: Our net CO2 emission intensity has decreased from 632 kg/tonne of cementitious products (in 2017) to 556kg/tonne of cementitious products (12% reduction from base year) this year, which is in line with our target reducing 27% carbon intensity by 2032.\n\nClimate Quantities:\n- 100%\n- 12%\n- 27%\n- Baseline year: 2017\n- Target year: 2032\n\nSource Text:\nenvironment during cement manufacturing process too. The Company has continuously followed circularity principles and continues to work towards it.\nThis helps us to be more sustainable in terms of low natural resource utilisation, save on the extraction, environmental impact of transportation on GHG and air pollution. We have able to utilize 33.64 million tonnes of recycled and alternative raw materials in cement production in FY 24 along with 100% fly ash utilisation from own power plants in cement making thus saving environment in a big way. We are committed to reduce our GHG emissions from our process and we have made significant process as compared to base year of 2017. Our net CO2 emission intensity has decreased from 632 kg/tonne of cementitious products (in 2017) to 556kg/tonne of cementitious products (12% reduction from base year) this year, which is in line with our target reducing 27% carbon intensity by 2032.",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 17",
+     "date": "2023-24",
+     "score": 0.08379650861024857,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 248 249",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3449e65f04fb:p17:c207",
+     "source_type": "report",
+     "company_id": "INE481G01011",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3449e65f04fb\n\nPage: 17\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > 248 249\n\nSurrounding Context: 248 249 Statutory Reports 1. 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. 2. 4.\n\nStructured Table Relationships:\n- 1 | Outcome of the initiative: Avoided Scope 1 GHG emissions renewable\n- | Outcome of the initiative: energy in FY 7,18,666 tCO2\n- | Outcome of the initiative: Avoided Scope 1 GHG emissions through\n- | Outcome of the initiative: waste heat recovery in FY 24: 16,04,6416\n- 2 | Outcome of the initiative: Avoided Scope 1 GHG emissions through blended cements in FY 1,97,14,158 24:\n\nKey Values:\n- Outcome of the initiative: Avoided Scope 1 GHG emissions renewable (1)\n- Outcome of the initiative: energy in FY 7,18,666 tCO2 ()\n- Outcome of the initiative: Avoided Scope 1 GHG emissions through ()\n- Outcome of the initiative: waste heat recovery in FY 24: 16,04,6416 ()\n- Outcome of the initiative: Avoided Scope 1 GHG emissions through blended cements in FY 1,97,14,158 24: (2)\n\nClimate Quantities:\n- 7,18,666 tCO2\n- Scopes: 1\n\nOriginal Table:\n| Sr. No | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along-with summary) | Outcome of the initiative |\n| --- | --- | --- | --- |\n| 1 | Transition to green energy – Utilisation | | Avoided Scope 1 GHG emissions renewable |\n| | of renewable energy and recovered | | energy in FY 7,18,666 tCO2 |\n| | waste heat to substitute electricity | - | Avoided Scope 1 GHG emissions through |\n| | generated though thermal power | | waste heat recovery in FY 24: 16,04,6416 |\n| | plants. | | tCO2 |\n| 2 | Low carbon products: production of blended cements by substituting clinker with supplementary cementitious materials like fly ash, slag etc. | - | Avoided Scope 1 GHG emissions through blended cements in FY 1,97,14,158 24: |\n| 3 | Recycle and reuse of water at all sites | - | Zero liquid discharge |",
+     "url_or_citation": "BRSR_2023-24-3449e65f04fb page 17",
+     "date": "2023-24",
+     "score": 0.05380627140402794,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > 248 249",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

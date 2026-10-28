@@ -1,0 +1,664 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Adani Ports and Special Economic Zone Ltd.",
+  "isin": "INE742F01042",
+  "nse_symbol": "ADANIPORTS",
+  "sector": "Services"
+ },
+ "risk": {
+  "company_id": "INE742F01042",
+  "n_claims": 9,
+  "mean_vagueness": 0.2838888888888889,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.5555555555555556,
+  "cross_year_flags": 0,
+  "risk": 0.16849999999999998,
+  "components": {
+   "vagueness": 0.2838888888888889,
+   "contradicted": 0.0,
+   "unverifiable": 0.5555555555555556,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "Carbon neutrality by 2025, and net zero thereafter.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2025,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-bed02ae49857:c51:030fe94eda",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-bed02ae49857",
+    "page": 14,
+    "vagueness_score": 0.3482,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.8,
+   "rationale": [
+    "The report's climate-risk table states: \"We have set our road map to achieve Carbon Neutrality by 2025 and achieve net zero.\"",
+    "This matches the claim's 2025 target year and its sequence of carbon neutrality followed by net zero."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p11:c42",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 11\n\nSection: ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED\n\nSurrounding Context: Material issue Rationale for identifying the In case of risk, approach to adapt or mitigate Indicate whether risk or opportunity Financial implications of the risk or opportunity | 2 | Climate Change | Risk | Our port operations are impacted by any natural | We have set our road map to achieve Carbon Neutrality by | Negative | | --- | --- | --- | --- | --- | --- | | | | | phenomenon like cyclone, | 2025 and achieve net zero | | | | | | heavy rains, wind etc. | Reduce energy intensity by 50% in 2025 from the level in 2016. | | | | | | | With a target to have 100% | | | | | | | renewable in electricity | | | | | | | mix by 2025, we plan to | | | | | | | install around 250 MW | | | | | | | renewable capacity. A broad | | | | | | | Adaptation Plan was | | | | | | | developed to address the | | | | | | | through adaptation measures | | | | | | | for each of the 4 most | | | | | | | vulnerable ports. | | | 3 | Biodiversity | Risk | We recognize that our | APSEZL is committed towards | Negative | | | and | | operations are likely to | protecting biodiversity in our | | | | Land Use | | cause adverse effects on | operations with an aim to | | | | | | the marine ecosystem and | achieve over\n\nStructured Table Relationships:\n- | We have set our road map to achieve Carbon Neutrality by: 2025 and achieve net zero\n- | We have set our road map to achieve Carbon Neutrality by: Reduce energy intensity by 50% in 2025 from the level in 2016.\n- | We have set our road map to achieve Carbon Neutrality by: With a target to have 100%\n- | We have set our road map to achieve Carbon Neutrality by: mix by 2025, we plan to\n- | We have set our road map to achieve Carbon Neutrality by: install around 250 MW\n- | We have set our road map to achieve Carbon Neutrality by: for each of the 4 most\n- | We have set our road map to achieve Carbon Neutrality by: 2050.\n\nKey Values:\n- We have set our road map to achieve Carbon Neutrality by: 2025 and achieve net zero ()\n- We have set our road map to achieve Carbon Neutrality by: Reduce energy intensity by 50% in 2025 from the level in 2016. ()\n- We have set our road map to achieve Carbon Neutrality by: With a target to have 100% ()\n- We have set our road map to achieve Carbon Neutrality by: mix by 2025, we plan to ()\n- We have set our road map to achieve Carbon Neutrality by: install around 250 MW ()\n- We h",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 11",
+     "date": "2022-23",
+     "score": 0.8961107134819031,
+     "direction": "both",
+     "meta": {
+      "section": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    },
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "50% Energy intensity reduction by 2025",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2025,
+    "value": 50.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-bed02ae49857:c51:f8d056b266",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-bed02ae49857",
+    "page": 14,
+    "vagueness_score": 0.0075,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report's climate-risk table contains the target \"Reduce energy intensity by 50% in 2025 from the level in 2016.\" [report:BRSR_2022-23-bed02ae49857:p11:c42]",
+    "This specifies a 50% energy-intensity reduction with a 2025 target year and a 2016 baseline, matching the claim."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p11:c42",
+     "text": "Reduce energy intensity by 50% in 2025 from the level in 2016."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p11:c42",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 11\n\nSection: ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED\n\nSurrounding Context: Material issue Rationale for identifying the In case of risk, approach to adapt or mitigate Indicate whether risk or opportunity Financial implications of the risk or opportunity | 2 | Climate Change | Risk | Our port operations are impacted by any natural | We have set our road map to achieve Carbon Neutrality by | Negative | | --- | --- | --- | --- | --- | --- | | | | | phenomenon like cyclone, | 2025 and achieve net zero | | | | | | heavy rains, wind etc. | Reduce energy intensity by 50% in 2025 from the level in 2016. | | | | | | | With a target to have 100% | | | | | | | renewable in electricity | | | | | | | mix by 2025, we plan to | | | | | | | install around 250 MW | | | | | | | renewable capacity. A broad | | | | | | | Adaptation Plan was | | | | | | | developed to address the | | | | | | | through adaptation measures | | | | | | | for each of the 4 most | | | | | | | vulnerable ports. | | | 3 | Biodiversity | Risk | We recognize that our | APSEZL is committed towards | Negative | | | and | | operations are likely to | protecting biodiversity in our | | | | Land Use | | cause adverse effects on | operations with an aim to | | | | | | the marine ecosystem and | achieve over\n\nStructured Table Relationships:\n- | We have set our road map to achieve Carbon Neutrality by: 2025 and achieve net zero\n- | We have set our road map to achieve Carbon Neutrality by: Reduce energy intensity by 50% in 2025 from the level in 2016.\n- | We have set our road map to achieve Carbon Neutrality by: With a target to have 100%\n- | We have set our road map to achieve Carbon Neutrality by: mix by 2025, we plan to\n- | We have set our road map to achieve Carbon Neutrality by: install around 250 MW\n- | We have set our road map to achieve Carbon Neutrality by: for each of the 4 most\n- | We have set our road map to achieve Carbon Neutrality by: 2050.\n\nKey Values:\n- We have set our road map to achieve Carbon Neutrality by: 2025 and achieve net zero ()\n- We have set our road map to achieve Carbon Neutrality by: Reduce energy intensity by 50% in 2025 from the level in 2016. ()\n- We have set our road map to achieve Carbon Neutrality by: With a target to have 100% ()\n- We have set our road map to achieve Carbon Neutrality by: mix by 2025, we plan to ()\n- We have set our road map to achieve Carbon Neutrality by: install around 250 MW ()\n- We h",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 11",
+     "date": "2022-23",
+     "score": 0.9866184592247009,
+     "direction": "supporting",
+     "meta": {
+      "section": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-bed02ae49857:c51:f8d056b266",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1_2_intensity",
+    "unit": "tCO2e/₹ crore",
+    "target_reduction": 0.5,
+    "baseline_year": null,
+    "target_year": 2025,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 17.1,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.0393258426966292,
+    "values": {
+     "2021": 17.8,
+     "2022": 17.1
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2021-22",
+      "page": 38,
+      "doc_id": "BRSR_2022-23-bed02ae49857"
+     },
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2022-23",
+      "page": 38,
+      "doc_id": "BRSR_2022-23-bed02ae49857"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "60% Emission intensity reduction by 2025",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2025,
+    "value": 60.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-bed02ae49857:c51:1368be9b50",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-bed02ae49857",
+    "page": 14,
+    "vagueness_score": 0.0091,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.88,
+   "rationale": [
+    "The report's 2025 roadmap states \"Reduce energy intensity by 50% in 2025 from the level in 2016,\" which is a 50% energy-intensity target from a 2016 baseline, not a 60% emission-intensity target.",
+    "Reported Scope 1 and Scope 2 emission intensity was 17.8 tCO2e/₹ crore in 2021 and 17.10 in 2022, with no 2025 emission-intensity target or baseline year stated in the table.",
+    "The separate FY23 metric reads \"intensity reduction FY23 – Target: 58% FY23 – Status:60%,\" which concerns FY23 rather than a 2025 target and gives no baseline year."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p11:c42",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 11\n\nSection: ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED\n\nSurrounding Context: Material issue Rationale for identifying the In case of risk, approach to adapt or mitigate Indicate whether risk or opportunity Financial implications of the risk or opportunity | 2 | Climate Change | Risk | Our port operations are impacted by any natural | We have set our road map to achieve Carbon Neutrality by | Negative | | --- | --- | --- | --- | --- | --- | | | | | phenomenon like cyclone, | 2025 and achieve net zero | | | | | | heavy rains, wind etc. | Reduce energy intensity by 50% in 2025 from the level in 2016. | | | | | | | With a target to have 100% | | | | | | | renewable in electricity | | | | | | | mix by 2025, we plan to | | | | | | | install around 250 MW | | | | | | | renewable capacity. A broad | | | | | | | Adaptation Plan was | | | | | | | developed to address the | | | | | | | through adaptation measures | | | | | | | for each of the 4 most | | | | | | | vulnerable ports. | | | 3 | Biodiversity | Risk | We recognize that our | APSEZL is committed towards | Negative | | | and | | operations are likely to | protecting biodiversity in our | | | | Land Use | | cause adverse effects on | operations with an aim to | | | | | | the marine ecosystem and | achieve over\n\nStructured Table Relationships:\n- | We have set our road map to achieve Carbon Neutrality by: 2025 and achieve net zero\n- | We have set our road map to achieve Carbon Neutrality by: Reduce energy intensity by 50% in 2025 from the level in 2016.\n- | We have set our road map to achieve Carbon Neutrality by: With a target to have 100%\n- | We have set our road map to achieve Carbon Neutrality by: mix by 2025, we plan to\n- | We have set our road map to achieve Carbon Neutrality by: install around 250 MW\n- | We have set our road map to achieve Carbon Neutrality by: for each of the 4 most\n- | We have set our road map to achieve Carbon Neutrality by: 2050.\n\nKey Values:\n- We have set our road map to achieve Carbon Neutrality by: 2025 and achieve net zero ()\n- We have set our road map to achieve Carbon Neutrality by: Reduce energy intensity by 50% in 2025 from the level in 2016. ()\n- We have set our road map to achieve Carbon Neutrality by: With a target to have 100% ()\n- We have set our road map to achieve Carbon Neutrality by: mix by 2025, we plan to ()\n- We have set our road map to achieve Carbon Neutrality by: install around 250 MW ()\n- We h",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 11",
+     "date": "2022-23",
+     "score": 0.9181616902351379,
+     "direction": "supporting",
+     "meta": {
+      "section": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p15:c56",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 15\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Sr. No. Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 58%, 60%, 3800: intensity reduction FY23 – Target: 58% FY23 – Status:60% Afforestation Mangrove afforestation FY23 – Target: 3800 Ha.\n- 3990: FY23 – Status: 3990 Ha.\n- 23, 265, 23, 338: P8: Community Number of enrollments in Community based skill development Programmes as of FY22-23=265 Number of Women's self-help groups as of FY22-23=338\n\nClimate Quantities:\n- 58%\n- 60%\n\nSource Text:\nintensity reduction FY23 – Target: 58% FY23 – Status:60%\n\nAfforestation Mangrove afforestation FY23 – Target: 3800 Ha. FY23 – Status: 3990 Ha.\nP8: Community Number of enrollments in Community based skill development Programmes as of FY22-23=265 Number of Women's self-help groups as of FY22-23=338",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 15",
+     "date": "2022-23",
+     "score": 0.8650399446487427,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Sr. No. Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p38:c222",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > following format:\n\nSurrounding Context: | Parameter NOx | Please specify unit μg/m3 14.09 20.55 | | --- | --- | | SOx | μg/m3 12.46 11.43 | | Particulate matter (PM) | μg/m3 41.36 56.99 | | Persistent organic pollutants (POP) | - - | | Volatile organic compounds (VOC) | - - | | Hazardous air pollutants (HAP) | - - | | Others – please specify | - - | Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? These are also audited as part of following format: | Parameter Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Unit Metric tonnes of CO2 equivalent 1,21,102 1,29,438 | | --- | --- | | Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | Metric tonnes of CO2 equivalent 2,61,951 1,93,063 | | Total Scope 1 and Scope 2 emissions per rupee of turnover | Metric tonnes of CO2 equivalent / Crore 17.10 17.8 | | Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity. 7. APSEZL has saved 42,283 tCO2e emissions through renewable energy projects and power purchase agreements during FY22-23. Some of the major GHG emissions r\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | \u0007\u001a\u0003ĤĢĤĤíĤĥ: 1,21,102\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | \u0007\u001a\u0003ĤĢĤģíĤĤ: 1,29,438\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | \u0007\u001a\u0003ĤĢĤĤíĤĥ: 2,61,951\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | \u0007\u001a\u0003ĤĢĤģíĤĤ: 1,93,063\n- Total Scope 1 and Scope 2 emissions per rupee of turnover | \u0007\u001a\u0003ĤĢĤĤíĤĥ: 17.10\n- Total Scope 1 and Scope 2 emissions per rupee of turnover | \u0007\u001a\u0003ĤĢĤģíĤĤ: 17.8\n\nKey Values:\n- \u0007\u001a\u0003ĤĢĤĤíĤĥ: 1,21,102 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available))\n- \u0007\u001a\u0003ĤĢĤģíĤĤ: 1,29,438 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available))\n- \u0007\u001a\u0003ĤĢĤĤíĤĥ: 2,61,951 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available))\n- \u0007\u001a\u0003ĤĢĤģíĤĤ: 1,93,063 (Total Scope 2 emissions (Br",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 38",
+     "date": "2022-23",
+     "score": 0.1266079694032669,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > following format:",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-bed02ae49857:c51:1368be9b50",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1_2_intensity",
+    "unit": "tCO2e/₹ crore",
+    "target_reduction": 0.6,
+    "baseline_year": null,
+    "target_year": 2025,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 17.1,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.0393258426966292,
+    "values": {
+     "2021": 17.8,
+     "2022": 17.1
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2021-22",
+      "page": 38,
+      "doc_id": "BRSR_2022-23-bed02ae49857"
+     },
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2022-23",
+      "page": 38,
+      "doc_id": "BRSR_2022-23-bed02ae49857"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "100% RE share in total electricity by 2025",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2025,
+    "value": 100.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-bed02ae49857:c51:ca9435e84d",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-bed02ae49857",
+    "page": 14,
+    "vagueness_score": 0.007,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.93,
+   "rationale": [
+    "The report states \"With a target to have 100%\" renewable in the electricity \"mix by 2025, we plan to install around 250 MW\" renewable capacity [report:BRSR_2022-23-bed02ae49857:p11:c42]. Reported FY23 performance was \"RE share in total electricity FY23 – Target :14% FY23 – Status :14%\", confirming 100% is a future 2025 target rather than current status [report:BRSR_2022-23-bed02ae49857:p15:c57].",
+    "confidence: 0.93"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p15:c57",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 15\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Sr. No. Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nSurrounding Context: Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9 1. 6 Performance of the entity against 1. P3: Employees: Number of fatalities in FY22-23= 2 Number of LTI = 21 Voluntary attrition rate = 10% % of women workforce as of FY22-23= 2.39% 2. P4: Stakeholder Engagement: Employee Satisfaction Rate in FY22-23= 4.11/5 Supplier Satisfaction Rate in FY22-23=4.25/5 Customer Satisfaction Rate in FY22-23= 4.3/5 targets along-with reasons in case the same are not met. P6: Environment Energy & Emission: RE share in total electricity FY23 – Target :14% FY23 – Status :14% Energy intensity reduction FY23 – Target: 45% FY23 – Status: 46% Waste and Water: FY23 – Target: 6 sites FY23 – Status :6 Sites Water consumption intensity reduction FY23 – Target: 58% FY23 – Status:60% Afforestation Mangrove afforestation FY23 – Target: 3800 Ha.\n\nOriginal Table:\n| Sr. No. | Disclosure Questions | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 6 | Performance of the entity against | | | | | | | | |\n| | sp\u0003~{pntŀn\u0003nzxxtxpy~æ\u0003rzlw~\u0003lyo\u0003 | | | | | | | | |\n| | targets along-with reasons in case | | | | | | | | |\n| | the same are not met. | | | | | | | | |",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 15",
+     "date": "2022-23",
+     "score": 0.6851326823234558,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Sr. No. Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p11:c42",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 11\n\nSection: ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED\n\nSurrounding Context: Material issue Rationale for identifying the In case of risk, approach to adapt or mitigate Indicate whether risk or opportunity Financial implications of the risk or opportunity | 2 | Climate Change | Risk | Our port operations are impacted by any natural | We have set our road map to achieve Carbon Neutrality by | Negative | | --- | --- | --- | --- | --- | --- | | | | | phenomenon like cyclone, | 2025 and achieve net zero | | | | | | heavy rains, wind etc. | Reduce energy intensity by 50% in 2025 from the level in 2016. | | | | | | | With a target to have 100% | | | | | | | renewable in electricity | | | | | | | mix by 2025, we plan to | | | | | | | install around 250 MW | | | | | | | renewable capacity. A broad | | | | | | | Adaptation Plan was | | | | | | | developed to address the | | | | | | | through adaptation measures | | | | | | | for each of the 4 most | | | | | | | vulnerable ports. | | | 3 | Biodiversity | Risk | We recognize that our | APSEZL is committed towards | Negative | | | and | | operations are likely to | protecting biodiversity in our | | | | Land Use | | cause adverse effects on | operations with an aim to | | | | | | the marine ecosystem and | achieve over\n\nStructured Table Relationships:\n- | We have set our road map to achieve Carbon Neutrality by: 2025 and achieve net zero\n- | We have set our road map to achieve Carbon Neutrality by: Reduce energy intensity by 50% in 2025 from the level in 2016.\n- | We have set our road map to achieve Carbon Neutrality by: With a target to have 100%\n- | We have set our road map to achieve Carbon Neutrality by: mix by 2025, we plan to\n- | We have set our road map to achieve Carbon Neutrality by: install around 250 MW\n- | We have set our road map to achieve Carbon Neutrality by: for each of the 4 most\n- | We have set our road map to achieve Carbon Neutrality by: 2050.\n\nKey Values:\n- We have set our road map to achieve Carbon Neutrality by: 2025 and achieve net zero ()\n- We have set our road map to achieve Carbon Neutrality by: Reduce energy intensity by 50% in 2025 from the level in 2016. ()\n- We have set our road map to achieve Carbon Neutrality by: With a target to have 100% ()\n- We have set our road map to achieve Carbon Neutrality by: mix by 2025, we plan to ()\n- We have set our road map to achieve Carbon Neutrality by: install around 250 MW ()\n- We h",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 11",
+     "date": "2022-23",
+     "score": 0.6276054978370667,
+     "direction": "supporting",
+     "meta": {
+      "section": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "25% RE share in total energy by 2025",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2025,
+    "value": 25.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-bed02ae49857:c51:cdff2d9d47",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-bed02ae49857",
+    "page": 14,
+    "vagueness_score": 0.0087,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The P6 performance table gives an RE share in total electricity FY23 target of 14% with status 14%, which concerns electricity for FY23 rather than total energy for 2025. [report:BRSR_2022-23-bed02ae49857:p15:c55]",
+    "The climate-risk table states a target to have 100% renewable in the electricity mix by 2025, not 25% of total energy. [report:BRSR_2022-23-bed02ae49857:p11:c43]",
+    "Neither table states a 25% renewable share in total energy by 2025, so the claim cannot be confirmed or denied from the available evidence."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p15:c55",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 15\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Sr. No. Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 1: Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9 1.\n- 6, 1: 6 Performance of the entity against 1.\n- 23, 2, 21, 10%, 23, 2.39%, 2: P3: Employees: Number of fatalities in FY22-23= 2 Number of LTI = 21 Voluntary attrition rate = 10% % of women workforce as of FY22-23= 2.39% 2.\n- 23, 4.11, 5, 23, 4.25, 5, 23, 4.3, 5: P4: Stakeholder Engagement: Employee Satisfaction Rate in FY22-23= 4.11/5 Supplier Satisfaction Rate in FY22-23=4.25/5 Customer Satisfaction Rate in FY22-23= 4.3/5 targets along-with reasons in case the same are not met.\n- 14%, 14%, 45%, 46%, 6, 6, 58%, 60%, 3800: P6: Environment Energy & Emission: RE share in total electricity FY23 – Target :14% FY23 – Status :14% Energy intensity reduction FY23 – Target: 45% FY23 – Status: 46% Waste and Water: FY23 – Target: 6 sites FY23 – Status :6 Sites Water consumption intensity reduction FY23 – Target: 58% FY23 – Status:60% Afforestation Mangrove afforestation FY23 – Target: 3800 Ha.\n- 3990: FY23 – Status: 3990 Ha.\n\nClimate Quantities:\n- 10%\n- 2.39%\n- 14%\n- 45%\n- 46%\n- 58%\n- 60%\n\nSource Text:\nSr. No. Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\n1. 6 Performance of the entity against\n\n1. P3: Employees: Number of fatalities in FY22-23= 2 Number of LTI = 21 Voluntary attrition rate = 10% % of women workforce as of FY22-23= 2.39%\n2. P4: Stakeholder Engagement: Employee Satisfaction Rate in FY22-23= 4.11/5 Supplier Satisfaction Rate in FY22-23=4.25/5 Customer Satisfaction Rate in FY22-23= 4.3/5\n\ntargets along-with reasons in case the same are not met.\n\nP6: Environment Energy & Emission: RE share in total electricity FY23 – Target :14% FY23 – Status :14%\n\nEnergy intensity reduction FY23 – Target: 45% FY23 – Status: 46%\n\nWaste and Water:\n\nFY23 – Target: 6 sites FY23 – Status :6 Sites\n\nWater consumption intensity reduction FY23 – Target: 58% FY23 – Status:60%\n\nAfforestation Mangrove afforestation FY23 – Target: 3800 Ha. FY23 – Status: 3990 Ha.",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 15",
+     "date": "2022-23",
+     "score": 0.5020849704742432,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Sr. No. Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p11:c43",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 11\n\nSection: ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED\n\nSurrounding Context: Material issue Rationale for identifying the In case of risk, approach to adapt or mitigate Indicate whether risk or opportunity Financial implications of the risk or opportunity | 2 | Climate Change | Risk | Our port operations are impacted by any natural | We have set our road map to achieve Carbon Neutrality by | Negative | | --- | --- | --- | --- | --- | --- | | | | | phenomenon like cyclone, | 2025 and achieve net zero | | | | | | heavy rains, wind etc. | Reduce energy intensity by 50% in 2025 from the level in 2016. | | | | | | | With a target to have 100% | | | | | | | renewable in electricity | | | | | | | mix by 2025, we plan to | | | | | | | install around 250 MW | | | | | | | renewable capacity. A broad | | | | | | | Adaptation Plan was | | | | | | | developed to address the | | | | | | | through adaptation measures | | | | | | | for each of the 4 most | | | | | | | vulnerable ports. | | | 3 | Biodiversity | Risk | We recognize that our | APSEZL is committed towards | Negative | | | and | | operations are likely to | protecting biodiversity in our | | | | Land Use | | cause adverse effects on | operations with an aim to | | | | | | the marine ecosystem and | achieve over\n\nStructured Table Relationships:\n- | }}: 2025 and achieve net zero\n- | }}: by 50% in 2025 from the\n- | }}: level in 2016.\n- | }}:  With a target to have 100%\n- | }}: mix by 2025, we plan to\n- | }}: install around 250 MW\n- | }}: for each of the 4 most\n- | }}: 2050.\n\nKey Values:\n- }}: 2025 and achieve net zero ()\n- }}: by 50% in 2025 from the ()\n- }}: level in 2016. ()\n- }}:  With a target to have 100% ()\n- }}: mix by 2025, we plan to ()\n- }}: install around 250 MW ()\n- }}: for each of the 4 most ()\n- }}: 2050. ()\n\nClimate Quantities:\n- 50%\n- 100%\n- Target year: 2025\n\nOriginal Table:\n| Sr. No. | Material issue vqr{vłrq | Indicate whether risk or | Rationale for identifying the vx\u0003ü\u0003|}}|{v | In case of risk, approach to adapt or mitigate | Financial implications of the risk or |\n| --- | --- | --- | --- | --- | --- |\n| | | opportunity | | | opportunity |\n| | | Ă\u0013ü\u0010ă | | | Ă {qvpnr\u0003ur\u0003 |\n| | | | | | }|vvrü{rtnvr |\n| | | | | | vz}yvpnv|{ă |\n| 2 | Climate | Risk | Our port operations are | We have set our road map to | Negative |\n| | Change | | impacted by any natural | achieve Carbon Neutrality by | |\n| | | | phenomenon lik",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 11",
+     "date": "2022-23",
+     "score": 0.2475835531949997,
+     "direction": "supporting",
+     "meta": {
+      "section": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "APSEZL has taken various GHG emission reduction initiatives in line with our target to become a Carbon neutral port, SBTi commitment, and to meet India's Climate change (NDC commitments).",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-bed02ae49857:c219:c2040ba8ef",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-bed02ae49857",
+    "page": 38,
+    "vagueness_score": 0.6234,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.9,
+   "rationale": [
+    "The report sets a roadmap to achieve carbon neutrality by 2025 and net zero by 2050.",
+    "The report also lists carbon neutrality by 2025 and net zero thereafter as an energy and emission target.",
+    "The SBTi Target Dashboard lists Adani Ports and Special Economic Zone Limited with near-term status Commitment Removed and net-zero status Commitment Removed due to an expired commitment."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p14:c51",
+     "text": "-Carbon neutrality by 2025, and net zero thereafter."
+    },
+    {
+     "evidence_id": "registry:sbti:INE742F01042",
+     "text": "near-term status: Commitment Removed; net-zero status: Commitment Removed; status reason: Expired commitment."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p11:c42",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 11\n\nSection: ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED\n\nSurrounding Context: Material issue Rationale for identifying the In case of risk, approach to adapt or mitigate Indicate whether risk or opportunity Financial implications of the risk or opportunity | 2 | Climate Change | Risk | Our port operations are impacted by any natural | We have set our road map to achieve Carbon Neutrality by | Negative | | --- | --- | --- | --- | --- | --- | | | | | phenomenon like cyclone, | 2025 and achieve net zero | | | | | | heavy rains, wind etc. | Reduce energy intensity by 50% in 2025 from the level in 2016. | | | | | | | With a target to have 100% | | | | | | | renewable in electricity | | | | | | | mix by 2025, we plan to | | | | | | | install around 250 MW | | | | | | | renewable capacity. A broad | | | | | | | Adaptation Plan was | | | | | | | developed to address the | | | | | | | through adaptation measures | | | | | | | for each of the 4 most | | | | | | | vulnerable ports. | | | 3 | Biodiversity | Risk | We recognize that our | APSEZL is committed towards | Negative | | | and | | operations are likely to | protecting biodiversity in our | | | | Land Use | | cause adverse effects on | operations with an aim to | | | | | | the marine ecosystem and | achieve over\n\nStructured Table Relationships:\n- | We have set our road map to achieve Carbon Neutrality by: 2025 and achieve net zero\n- | We have set our road map to achieve Carbon Neutrality by: Reduce energy intensity by 50% in 2025 from the level in 2016.\n- | We have set our road map to achieve Carbon Neutrality by: With a target to have 100%\n- | We have set our road map to achieve Carbon Neutrality by: mix by 2025, we plan to\n- | We have set our road map to achieve Carbon Neutrality by: install around 250 MW\n- | We have set our road map to achieve Carbon Neutrality by: for each of the 4 most\n- | We have set our road map to achieve Carbon Neutrality by: 2050.\n\nKey Values:\n- We have set our road map to achieve Carbon Neutrality by: 2025 and achieve net zero ()\n- We have set our road map to achieve Carbon Neutrality by: Reduce energy intensity by 50% in 2025 from the level in 2016. ()\n- We have set our road map to achieve Carbon Neutrality by: With a target to have 100% ()\n- We have set our road map to achieve Carbon Neutrality by: mix by 2025, we plan to ()\n- We have set our road map to achieve Carbon Neutrality by: install around 250 MW ()\n- We h",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 11",
+     "date": "2022-23",
+     "score": 0.7476782202720642,
+     "direction": "both",
+     "meta": {
+      "section": "ADANI PORTS AND SPECIAL ECONOMIC ZONE LIMITED",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p14:c51",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 14\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Sr. No. Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9 5\n\nImportant Metrics:\n- 5, 1: Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9 5 P3: Employees: 1.\n- 2025, 2: -Zero fatalities and Zero Incidents by 2025 2.\n- 4%, 2025, 3: -Employee Turnover: <4% Voluntary Attrition by 2025 3.\n- -5%, 2025, 4: -5% women in the workforce by 2025 P4: Stakeholder Engagement: 4.\n- 4.5, 5, 2025, 5: -Employee Satisfaction Rate of 4.5/5 by 2025 5.\n- 4.75, 5, 2025, 6: -Supplier Satisfaction Rate of 4.75/5 by 2025 6.\n- 4.75, 5, 2025, 7: -Customer Satisfaction Rate of 4.75/5 by 2025 P6: Energy & Emission: 7.\n- 2025,: -Carbon neutrality by 2025, and net zero thereafter.\n- 8: 8.\n- -50%, 2025, 9: -50% Energy intensity reduction by 2025 9.\n- -60%, 2025, 10: -60% Emission intensity reduction by 2025 10.\n- -100%, 2025, 11: -100% RE share in total electricity by 2025 11.\n- -25%, 2025, 12: -25% RE share in total energy by 2025 P6: Water and Waste: 12.\n- -60%, 13: -60% Water consumption intensity reduction 13.\n- 12, 4, 14, 2025, 14: -Single use plastic free sites (12 Ports + 4 ICDs + 14 Silo sites) by 2025 14.\n- 15: -Zero Unauthorized Waste Disposal (ZUWD) 15.\n\nClimate Quantities:\n- 4%\n- -5%\n- -50%\n- -60%\n- -100%\n- -25%\n- Target year: 2025\n\nSource Text:\nNo. Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9 5\n\nP3: Employees:\n1. -Zero fatalities and Zero Incidents by 2025\n2. -Employee Turnover: <4% Voluntary Attrition by 2025\n3. -5% women in the workforce by 2025 P4: Stakeholder Engagement:\n4. -Employee Satisfaction Rate of 4.5/5 by 2025\n5. -Supplier Satisfaction Rate of 4.75/5 by 2025\n6. -Customer Satisfaction Rate of 4.75/5 by 2025 P6: Energy & Emission:\n7. -Carbon neutrality by 2025, and net zero thereafter.\n8. -50% Energy intensity reduction by 2025\n9. -60% Emission intensity reduction by 2025\n10. -100% RE share in total electricity by 2025\n11. -25% RE share in total energy by 2025 P6: Water and Waste:\n12. -60% Water consumption intensity reduction\n13. -Single use plastic free sites (12 Ports + 4 ICDs + 14 Silo sites) by 2025\n14. -Zero Unauthorized Waste Disposal (ZUWD)\n15. -Zero Effluent Discharge (ZED) P6: Afforestation\n16. -5000 Ha Mangrove afforestation by 2025\n17. -1200 Ha Terrestrial plantation by 2",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 14",
+     "date": "2022-23",
+     "score": 0.03744501993060112,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Sr. No. Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9 5",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE742F01042",
+     "source_type": "registry",
+     "company_id": "INE742F01042",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Adani Ports and Special Economic Zone Limited; near-term status: Commitment Removed; net-zero status: Commitment Removed; status reason: Expired commitment.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2020-06-19"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "APSEZL has saved 42,283 tCO2e emissions through renewable energy projects and power purchase agreements during FY22-23.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2022,
+    "value": 42283.0,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2022-23-bed02ae49857:c219:bea07e6f97",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-bed02ae49857",
+    "page": 38,
+    "vagueness_score": 0.0056,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 38 refers to \"energy projects and power purchase agreements during FY22-23\" but states no figure for emissions saved.",
+    "No provided evidence contains the value 42,283 tCO2e.",
+    "Page 44 reports Scope 3 emissions of 20,23,072 and 4,71,649 metric tonnes of CO2 equivalent, which does not confirm the claimed savings."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p38:c220",
+     "text": "energy projects and power purchase agreements during FY22-23."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p38:c220",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > following format:\n\nImportant Metrics:\n- 23: energy projects and power purchase agreements during FY22-23.\n- 9: Some of the major GHG emissions reduction projects are undertaken in FY2023 are: Conversion of the conventional lights to LED lights 9 Electric cars introduced across the sites.\n- 23: Further details on these initiatives can be seen under environment stewardship section of our Integrated Annual Report FY22-23 (page no.\n- 142: 142).\n\nSource Text:\nenergy projects and power purchase agreements during FY22-23. Some of the major GHG emissions reduction projects are undertaken in FY2023 are:\nConversion of the conventional lights to LED lights 9 Electric cars introduced across the sites. Automation of the process to reduce the energy consumption hence the emissions.\n\nFurther details on these initiatives can be seen under environment stewardship section of our Integrated Annual Report FY22-23 (page no. 142).",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 38",
+     "date": "2022-23",
+     "score": 0.9675218462944031,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > following format:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p44:c247",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 44\n\nSection: BRSR Section C — Principle 6: Environment > Parameter\n\nImportant Metrics:\n- 0, 0, 3: of treatment 0 0 3.\n- 0, 0, 0, 0, 4: (iii) Into Seawater - No treatment 0 0 - With treatment – please specify level of treatment 0 0 4.\n- 0, 0, 1: (iv) Sent to third-parties 0 0 1.\n- 4: 4.\n- 3, 3, N2, 20,23,072, 4,71,649, 3, 90, 26, 3: Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Unit Metric tonnes of CO2 equivalent 20,23,072 4,71,649 Total Scope 3 emissions per rupee of turnover Metric tonnes of CO2 equivalent 90 26 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity N/A N/A Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n- 2: 2.\n- 5: 5.\n- 10: With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, prevention and remediation activities.\n\nClimate Quantities:\n- Scopes: 3\n\nSource Text:\nof treatment 0 0\n3. (iii) Into Seawater - No treatment 0 0 - With treatment – please specify level of treatment 0 0\n4. (iv) Sent to third-parties 0 0\n1. 4. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Unit Metric tonnes of CO2 equivalent 20,23,072 4,71,649 Total Scope 3 emissions per rupee of turnover Metric tonnes of CO2 equivalent 90 26 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity N/A N/A Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes, this data has been subject to independent assurance by Ernst & Young and its report shall form part of this Integrated Annual Report.\n2. 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above,\n\nprevention and remediation activities.",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 44",
+     "date": "2022-23",
+     "score": 0.0628969594836235,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Automation of the process to reduce the energy consumption hence the emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-bed02ae49857:c220:ea5a686455",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-bed02ae49857",
+    "page": 38,
+    "vagueness_score": 0.9088,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim gives no number, scope, baseline year, or target year for automation reducing energy consumption and emissions.",
+    "Page 38 evidence reports APSEZL saved 42,283 tCO2e emissions through renewable energy projects and power purchase agreements during FY22-23 and describes GHG reduction projects undertaken in FY2023, but does not mention automation.",
+    "No report evidence connects automation to lower energy consumption or emissions."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p38:c219",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > following format:\n\nImportant Metrics:\n- 7: 7.\n- 42,283, 23: APSEZL has saved 42,283 tCO2e emissions through renewable energy projects and power purchase agreements during FY22-23.\n\nClimate Quantities:\n- 42,283 tCO2e\n\nSource Text:\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes, this data has been subject to independent assurance by Ernst & Young and its report shall form part of this Integrated Annual Report.\n\n7. Does the entity have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nYes. APSEZL has taken various GHG emission reduction initiatives in line with our target to become a Carbon neutral port, SBTi commitment, and to meet India's Climate change (NDC commitments). APSEZL has saved 42,283 tCO2e emissions through renewable energy projects and power purchase agreements during FY22-23. Some of the major GHG emissions reduction projects are undertaken in FY2023 are:",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 38",
+     "date": "2022-23",
+     "score": 0.07048261165618896,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > following format:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The company has provided waste reception facilities for incoming vessels to avoid marine lines to minimize emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-bed02ae49857:c253:0a5de6be84",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-bed02ae49857",
+    "page": 45,
+    "vagueness_score": 0.6367,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states \"The company has provided waste reception facilities for incoming vessels to avoid marine\" (c252), directly matching the claim.",
+    "The same passage says none of the vessels entering the port limit are allowed to discharge any waste, bilge, or ballast into the water (c252).",
+    "Under MARPOL 73/78, vessels calling at the port deliver their waste safely to the company's facility at a nominal charge (c256)."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p45:c252",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 45\n\nSection: BRSR Section C — Principle 6: Environment > link.\n\nImportant Metrics:\n- 1: Mundra port onsite emergency plan can be seen at: https://www.adaniports.com/-/media/Project/Ports/ PortsAndTerminals/Mundra-Documents/Environment-Compliance-Report/Current-Environment-ComplianceReport/1-EC-Compliance-ReportApr22-to-Sep22MPT-APSEZ-Mundra.pdf What mitigation or adaptation measures have been taken by the entity in this regard.\n\nSource Text:\nlink.\n\nAll our ports have on-site and off-site disaster management plan in place. The same is submitted to MOEF & CC as part of half yearly EC & CRZ compliance report.\n\nMundra port onsite emergency plan can be seen at: https://www.adaniports.com/-/media/Project/Ports/ PortsAndTerminals/Mundra-Documents/Environment-Compliance-Report/Current-Environment-ComplianceReport/1-EC-Compliance-ReportApr22-to-Sep22MPT-APSEZ-Mundra.pdf\n\nWhat mitigation or adaptation measures have been taken by the entity in this regard.\n\nWe make sure to take all the necessary measures to reduce any adverse environmental impacts arising from our value chain. For instance, none of the vessels entering the port limit are allowed to discharge any waste, bilge, ballast into the water. The company has provided waste reception facilities for incoming vessels to avoid marine",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 45",
+     "date": "2022-23",
+     "score": 0.9842928051948547,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > link.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-bed02ae49857:p45:c256",
+     "source_type": "report",
+     "company_id": "INE742F01042",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-bed02ae49857\n\nPage: 45\n\nSection: BRSR Section C — Principle 6: Environment > link.\n\nSurrounding Context: Mundra port onsite emergency plan can be seen at: https://www.adaniports.com/-/media/Project/Ports/ PortsAndTerminals/Mundra-Documents/Environment-Compliance-Report/Current-Environment-ComplianceReport/1-EC-Compliance-ReportApr22-to-Sep22MPT-APSEZ-Mundra.pdf What mitigation or adaptation measures have been taken by the entity in this regard. Under the International Maritime Organization's MARPOL 73/78 convention, vessels that call at our port deliver their waste safely to our facility at a nominal charge, in alignment with the 'polluter pays' principle. Details of assessment of value chain partners for assessed for ESG has been provided under Supplier section in our Integrated Annual Report FY22-23 (page no. 180) DO SO IN A MANNER THAT IS RESPONSIBLE AND TRANSPARENT. | | Reach of trade and industry | | --- | --- | --- | | 1 | Confederation of Indian Industry (CII) | National | | 2 | Federation of Indian Export Organizations (FIEO) | National | | 3 | World Economic Forum (WEF) | National | | 4 | Federation of Indian Chamber of Commerce and Industry (FICCI) | National | | 5 | The Associated Chambers of Commerce and Industry of India (ASSOCHAM) | National | | 6 | National Safety Counc\n\nOriginal Table:\n| Name of the authority Nil | Brief of the case Nil | Corrective action taken Nil |\n| --- | --- | --- |",
+     "url_or_citation": "BRSR_2022-23-bed02ae49857 page 45",
+     "date": "2022-23",
+     "score": 0.13512945175170898,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > link.",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  }
+ ]
+}

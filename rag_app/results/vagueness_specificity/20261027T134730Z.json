@@ -1,0 +1,89 @@
+{
+  "experiment": "vagueness_specificity",
+  "split": "test",
+  "timestamp": "2026-10-27T13:47:30+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": 13,
+  "chunker_version": "opendataloader-pdf-json-v6-brsr-tables",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "nvidia",
+    "embed": "nvidia/nemotron-3-embed-1b",
+    "embed_revision": "",
+    "rerank_backend": "none",
+    "rerank": "",
+    "rerank_revision": "",
+    "rerank_status": "disabled"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "dataset": "climatebert/climate_specificity",
+    "model": "climatebert/distilroberta-base-climate-specificity",
+    "threshold": 0.5
+  },
+  "metrics": {
+    "specific": {
+      "precision": {
+        "value": 0.7912087912087912,
+        "ci95": [
+          0.7092781007751938,
+          0.8732438937422
+        ]
+      },
+      "recall": {
+        "value": 0.5853658536585366,
+        "ci95": [
+          0.49606299212598426,
+          0.6666666666666666
+        ]
+      },
+      "f1": {
+        "value": 0.6728971962616822,
+        "ci95": [
+          0.5937318313953488,
+          0.7343243819266837
+        ]
+      }
+    },
+    "non_specific": {
+      "precision": {
+        "value": 0.777292576419214,
+        "ci95": [
+          0.7276684253246753,
+          0.8257351614649107
+        ]
+      },
+      "recall": {
+        "value": 0.9035532994923858,
+        "ci95": [
+          0.8631578947368421,
+          0.9441925064599482
+        ]
+      },
+      "f1": {
+        "value": 0.8356807511737089,
+        "ci95": [
+          0.7969356701229341,
+          0.8707607077165631
+        ]
+      }
+    },
+    "ece": 0.09687602655612863,
+    "macro_f1": 0.7542889737176955
+  },
+  "n": 320
+}

@@ -3,10 +3,11 @@
 Documents live under ./storage/<doc_id>/  containing:
   - source.pdf       the original upload
   - meta.json        { id, name, pages, chunks, status, error?, backend, model }
-  - faiss.index      built by HybridRetriever.save()
+  - vectors.npy      dense vectors, written by HybridRetriever.save()
   - bm25.pkl
   - chunks.json
   - summaries.json   deterministic page + document summaries
+  - metric_rows.json structured climate rows (emissions, energy, water) — climate.py
   - images/          extracted page images, served back by the API
   - page_index/, document_index/   the other two retrieval tiers
 
@@ -49,14 +50,17 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional
 
+from . import brsr as _brsr
+from . import companies as _companies
 from . import embeddings as _embeddings
 from . import observability as _obs
 from . import vision as _vision
 from .chunker import CHUNKER_VERSION, chunk_pdf
+from .climate import extract_document_metric_rows
 from .enrichment import enrich_chunks
 from .hierarchical import HierarchicalRetriever, MultiDocumentRetriever
 from .ingest import extract_pdf
-from .retriever import HybridRetriever
+from .retriever import HybridRetriever, section_prefix_enabled
 from .summarizer import (
     build_document_summary,
     build_page_summaries,
@@ -93,6 +97,20 @@ class DocMeta:
     model: str = ""
     chunker: str = ""
     created_at: float = field(default_factory=time.time)
+    # Climate-pipeline provenance. Values passed to ingest_pdf() win; anything
+    # left empty is detected from BRSR Section A during indexing.
+    company_id: str = ""       # ISIN, resolved through data/companies.csv
+    company_name: str = ""
+    cin: str = ""
+    fiscal_year: str = ""      # "2023-24"
+    report_type: str = ""      # "brsr" | "sustainability" | "annual"
+    source_type: str = "report"
+    brsr_chunks: int = 0       # chunks placed in a BRSR section
+    metric_rows: int = 0       # rows written to metric_rows.json
+    section_prefix: bool = True
+
+
+_METADATA_FIELDS = ("company_id", "company_name", "cin", "fiscal_year", "report_type", "source_type")
 
 
 def _doc_dir(doc_id: str) -> Path:
@@ -242,6 +260,11 @@ def _do_index(doc_id: str) -> None:
         meta.chunker = CHUNKER_VERSION
         _write_meta(meta)
 
+        # Claims point at chunk ids, which a rebuild can renumber: drop them so
+        # they are re-extracted from the new chunks rather than silently misaligned.
+        for derived in ("claims.jsonl", "claims_stats.json"):
+            (_doc_dir(doc_id) / derived).unlink(missing_ok=True)
+
         pdf = _doc_dir(doc_id) / "source.pdf"
         pages = extract_pdf(pdf, with_images=_vision.is_enabled(), doc_id=doc_id)
         meta.pages = len(pages)
@@ -288,6 +311,21 @@ def _do_index(doc_id: str) -> None:
         meta.stage = "chunking"
         _write_meta(meta)
         chunks = chunk_pdf(pdf, pages, image_captions=image_captions, image_filenames=image_filenames)
+
+        # ---- Report metadata, BRSR sections, climate rows ----
+        # Runs before enrich_chunks(), which rewrites chunk.text: section
+        # detection and table parsing need the text as extracted.
+        _resolve_report_metadata(meta, pages)
+        if meta.report_type == "brsr":
+            meta.brsr_chunks = _brsr.assign_brsr_sections(chunks)
+        _stamp_provenance(chunks, meta)
+        metric_rows = extract_document_metric_rows(
+            chunks, pages, report_fy=meta.fiscal_year or None, company_id=meta.company_id,
+        )
+        _save_json(_doc_dir(doc_id) / "metric_rows.json", metric_rows)
+        meta.metric_rows = len(metric_rows)
+        _write_meta(meta)
+
         chunks = enrich_chunks(chunks, pages)
         meta.chunks = len(chunks)
         meta.table_chunks = sum(1 for c in chunks if c.kind == "table")
@@ -301,6 +339,7 @@ def _do_index(doc_id: str) -> None:
         doc_summary = build_document_summary(doc_id, pages, page_summaries)
         save_summaries(_doc_dir(doc_id) / "summaries.json", page_summaries, doc_summary)
         page_summary_chunks, document_summary_chunks = summaries_to_chunks(page_summaries, doc_summary)
+        _stamp_provenance(page_summary_chunks + document_summary_chunks, meta)
         meta.page_summaries = len(page_summary_chunks)
         meta.document_summaries = len(document_summary_chunks)
         _write_meta(meta)
@@ -311,6 +350,7 @@ def _do_index(doc_id: str) -> None:
             f"{meta.page_summaries} page summaries, "
             f"{meta.document_summaries} document summaries"
         )
+        meta.section_prefix = section_prefix_enabled()
         _write_meta(meta)
         retriever = HierarchicalRetriever.build(
             doc_id,
@@ -332,16 +372,76 @@ def _do_index(doc_id: str) -> None:
         _write_meta(meta)
 
 
-def ingest_pdf(name: str, pdf_bytes: bytes) -> DocMeta:
-    """Persist + kick off background indexing. Returns meta immediately."""
+def _resolve_report_metadata(meta: DocMeta, pages: list) -> None:
+    """Fill empty provenance fields from the report itself, then resolve the ISIN.
+
+    Explicit values (from ingest_pdf's metadata argument) are never overwritten.
+    The ISIN comes only from data/companies.csv — a BRSR states its CIN, not its
+    ISIN — so an unregistered company keeps company_id empty and is logged.
+    """
+    detected = _brsr.extract_report_metadata([p.text for p in pages])
+    for key in ("report_type", "cin", "company_name", "fiscal_year"):
+        if not getattr(meta, key) and detected.get(key):
+            setattr(meta, key, detected[key])
+    if not meta.company_id:
+        company = _companies.lookup(cin=meta.cin or None, name=meta.company_name or None)
+        if company:
+            meta.company_id = company.isin
+            meta.company_name = meta.company_name or company.name
+        elif meta.report_type == "brsr":
+            _obs.log.warning("company not in data/companies.csv; company_id left empty",
+                             extra={"doc_id": meta.id, "cin": meta.cin, "company_name": meta.company_name})
+    # A registered company always shows its registry name: the name parsed from
+    # Section A can run into the next field ("... 3 Year of incorporation: ...").
+    company = _companies.lookup(isin=meta.company_id) if meta.company_id else None
+    if company:
+        meta.company_name = company.name
+
+
+def _stamp_provenance(chunks: list, meta: DocMeta) -> None:
+    """Copy document-level provenance onto every chunk."""
+    for chunk in chunks:
+        chunk.company_id = meta.company_id
+        chunk.fiscal_year = meta.fiscal_year
+        chunk.report_type = meta.report_type
+        chunk.source_type = meta.source_type
+
+
+def _save_json(path: Path, data) -> None:
+    """Write JSON next to the index."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+
+
+def get_metric_rows(doc_id: str) -> List[dict]:
+    """Structured climate rows extracted at indexing time ([] if none)."""
+    p = _doc_dir(doc_id) / "metric_rows.json"
+    if not p.exists():
+        return []
+    with open(p, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def ingest_pdf(name: str, pdf_bytes: bytes, metadata: Optional[dict] = None, force: bool = False) -> DocMeta:
+    """Persist + kick off background indexing. Returns meta immediately.
+
+    `metadata` may set company_id, company_name, cin, fiscal_year, report_type
+    and source_type; whatever it leaves out is detected from the report.
+    `force` re-indexes even when an identical, current index exists — needed
+    when extraction logic changed without a CHUNKER_VERSION bump.
+    """
     h = hashlib.sha1(pdf_bytes).hexdigest()[:12]
     doc_id = f"{Path(name).stem.replace(' ', '_')[:40]}-{h}"
     d = _doc_dir(doc_id)
 
     existing = _read_meta(doc_id)
+    supplied_id = (metadata or {}).get("company_id")
     if (
-        existing
+        not force
+        and existing
         and existing.status == "ready"
+        and not (supplied_id and supplied_id != existing.company_id)
         and existing.chunker == CHUNKER_VERSION
         and not index_stale_reason(existing)
         and HierarchicalRetriever.index_exists(d)
@@ -358,6 +458,7 @@ def ingest_pdf(name: str, pdf_bytes: bytes) -> DocMeta:
         backend=_embeddings.active_backend(),
         model=_embeddings.active_model(),
         chunker=CHUNKER_VERSION,
+        **{k: str(v) for k, v in (metadata or {}).items() if k in _METADATA_FIELDS and v},
     )
     _write_meta(meta)
 

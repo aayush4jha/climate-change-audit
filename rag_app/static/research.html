@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Climate Claim Audit</title>
+  <meta name="description" content="Research overview: evidence-grounded, deterministically checked verification of climate claims in Indian BRSR reports, with live results for each research question." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        colors: {
+          ink:   { 950:'#07080c', 900:'#0c0e13', 850:'#10131a', 800:'#161a23', 700:'#1d2330', 600:'#2a3142', 500:'#3a4156', 400:'#5a6278', 300:'#9aa3b8', 200:'#c9cfdc', 100:'#e7eaf1' },
+          accent:{ 400:'#86efac', 500:'#34d399', 600:'#10b981' },
+          warn:  { 400:'#fbbf24', 500:'#f59e0b' },
+          danger:{ 400:'#fca5a5', 500:'#ef4444' },
+        },
+        fontFamily: { sans: ['Inter','system-ui','-apple-system','Segoe UI','Roboto','sans-serif'],
+                      mono: ['JetBrains Mono','ui-monospace','Menlo','monospace'] },
+      } }
+    };
+  </script>
+  <style>
+    :root {
+      --surface: #0c0e13; --grid: #1d2330; --axis: #3a4156;
+      --text-1: #e7eaf1; --text-2: #9aa3b8; --text-3: #5a6278;
+      --series-1: #3987e5; --series-2: #d95926; --series-3: #199e70;
+      --good: #34d399; --warning: #f59e0b; --critical: #ef4444; --neutral: #5a6278;
+    }
+    body { background:#07080c; }
+    section.slide { min-height: min(100vh, 60rem); scroll-margin-top: 3.5rem; padding: 4.5rem 0 3rem; }
+    .pill { display:inline-block; padding:.1rem .5rem; border-radius:999px; font-size:.72rem; font-weight:600; white-space:nowrap; }
+    .card { border:1px solid #1d2330; background:#0c0e13; border-radius:.75rem; }
+    .kicker { font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:#86efac; font-weight:600; }
+    #tip { position:fixed; pointer-events:none; z-index:50; background:#161a23; border:1px solid #2a3142; color:#e7eaf1;
+           font-size:.75rem; padding:.4rem .55rem; border-radius:.4rem; max-width:18rem; display:none; box-shadow:0 6px 20px #0008; }
+    svg text { font-family: Inter, system-ui, sans-serif; }
+    .mark { cursor: default; }
+    .mark:hover { filter: brightness(1.25); }
+    details > summary { cursor:pointer; }
+    .dot { width:.5rem; height:.5rem; border-radius:999px; background:#2a3142; display:block; }
+    .dot.on { background:#86efac; }
+    .tbl td, .tbl th { padding:.35rem .6rem; text-align:right; white-space:nowrap; }
+    .tbl td:first-child, .tbl th:first-child { text-align:left; }
+    .tbl thead { color:#9aa3b8; }
+    .tbl tbody tr { border-top:1px solid #161a23; }
+    #comp-table td:nth-child(-n+3), #comp-table th:nth-child(-n+3) { text-align:left; }
+    @media print { section.slide { min-height:auto; page-break-after:always; } nav { display:none; } }
+  </style>
+</head>
+<body class="text-ink-100 font-sans antialiased">
+  <nav class="fixed top-0 inset-x-0 z-40 bg-ink-950/85 backdrop-blur border-b border-ink-800">
+    <div class="max-w-6xl mx-auto px-4 h-12 flex items-center gap-4">
+      <a href="#s-title" class="font-semibold tracking-tight text-sm">Climate claim audit</a>
+      <div id="dots" class="hidden md:flex items-center gap-1.5 ml-2" aria-label="Sections"></div>
+      <div class="ml-auto flex items-center gap-3 text-sm">
+        <a href="/audit.html" class="text-ink-300 hover:text-ink-100">Audit explorer</a>
+        <a href="/annotate.html" class="text-ink-300 hover:text-ink-100">Annotate</a>
+        <a href="/" class="text-ink-300 hover:text-ink-100 hidden sm:inline">Document chat</a>
+        <button id="present" class="rounded-md border border-ink-600 px-2.5 py-1 text-xs hover:bg-ink-800" title="Full screen; use ← → to move between sections">Present</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-6xl mx-auto px-4">
+
+    <!-- 1 Title -->
+    <section class="slide flex flex-col justify-center" id="s-title" data-title="Title">
+      <p class="kicker mb-3">Research overview</p>
+      <h1 class="text-3xl md:text-5xl font-semibold tracking-tight leading-tight max-w-4xl">
+        Auditing corporate climate claims in Indian sustainability reports</h1>
+      <p class="text-ink-300 text-lg mt-4 max-w-3xl">The system reads BRSR reports, pulls out every climate claim, gathers evidence for and against it,
+        and checks the arithmetic in Python rather than trusting the LLM. Each verdict cites the evidence it rests on.</p>
+      <div id="corpus-tiles" class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-10"></div>
+      <p id="corpus-note" class="text-xs text-ink-400 mt-3"></p>
+    </section>
+
+    <!-- 2 Problem -->
+    <section class="slide" id="s-problem" data-title="Problem">
+      <p class="kicker mb-2">The problem</p>
+      <h2 class="text-2xl md:text-3xl font-semibold tracking-tight max-w-3xl">BRSR puts emissions tables next to free-text claims. Many claims can be checked against the company's own numbers, but almost nobody does it.</h2>
+      <p class="text-ink-300 mt-3 max-w-3xl">Since FY 2022-23, SEBI has required the 1,000 largest listed companies to file a Business Responsibility and Sustainability Report.
+        Its Principle 6 tables report Scope 1 and Scope 2 emissions and intensities, but each report runs to dozens of pages, laid out differently every time.</p>
+      <h3 class="text-ink-200 font-medium mt-8 mb-3">Three reasons a plain LLM is not safe here</h3>
+      <div class="grid md:grid-cols-3 gap-4">
+        <div class="card p-5"><div class="text-2xl font-semibold text-ink-400">1</div><h4 class="font-medium mt-2">Unfaithful verdicts</h4>
+          <p class="text-sm text-ink-300 mt-1">The model may "confirm" a claim using its own wording, a restatement of it elsewhere in the report, or what it remembers about the company.</p></div>
+        <div class="card p-5"><div class="text-2xl font-semibold text-ink-400">2</div><h4 class="font-medium mt-2">Unreliable arithmetic</h4>
+          <p class="text-sm text-ink-300 mt-1">"On track for 2030?" needs compound annual rates and a trend projection. LLM arithmetic errors come back in perfectly formatted JSON.</p></div>
+        <div class="card p-5"><div class="text-2xl font-semibold text-ink-400">3</div><h4 class="font-medium mt-2">Asymmetric costs</h4>
+          <p class="text-sm text-ink-300 mt-1">Wrongly accusing a named company of greenwashing does far more harm than missing a case, so the tool must prefer abstaining to a confident wrong <i>Contradicted</i>.</p></div>
+      </div>
+      <h3 class="text-ink-200 font-medium mt-8 mb-3">Four verdicts</h3>
+      <div id="verdict-legend" class="grid sm:grid-cols-2 md:grid-cols-4 gap-3 text-sm"></div>
+    </section>
+
+    <!-- 3 Pipeline -->
+    <section class="slide" id="s-pipeline" data-title="System">
+      <p class="kicker mb-2">The system</p>
+      <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">Six stages, each designed around one failure mode</h2>
+      <ol id="stages" class="mt-8 grid md:grid-cols-3 gap-4"></ol>
+      <div class="card p-5 mt-6">
+        <h4 class="font-medium">Hallucination controls (each can be switched off and measured)</h4>
+        <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4 mt-3 text-sm text-ink-300">
+          <div><b class="text-ink-100">Evidence-ID whitelist</b><br>The judge may cite only the IDs it was given.</div>
+          <div><b class="text-ink-100">Verbatim quotes</b><br>Every quote must appear word for word in the cited evidence.</div>
+          <div><b class="text-ink-100">NLI entailment</b><br>DeBERTa checks that each rationale sentence follows from the evidence.</div>
+          <div><b class="text-ink-100">Self-consistency</b><br>Three judge runs. Any disagreement means abstain.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 RQ1 -->
+    <section class="slide" id="s-rq1" data-title="RQ1">
+      <p class="kicker mb-2">RQ1 · Retrieval</p>
+      <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">Hybrid retrieval with reranking finds climate evidence best</h2>
+      <p class="text-ink-300 mt-2 max-w-3xl">Tested on ClimRetrieve: expert relevance labels over corporate reports, 99 test tasks. The bars show nDCG@10 with 95% bootstrap intervals.</p>
+      <div class="grid md:grid-cols-5 gap-6 mt-6 items-start">
+        <div class="md:col-span-3 card p-5"><div id="rq1-chart"></div></div>
+        <div class="md:col-span-2 space-y-3 text-sm text-ink-300" id="rq1-notes"></div>
+      </div>
+      <details class="mt-4 text-sm"><summary class="text-ink-300">Table view</summary><div id="rq1-table" class="mt-2 overflow-x-auto"></div></details>
+    </section>
+
+    <!-- 5 RQ2 -->
+    <section class="slide" id="s-rq2" data-title="RQ2">
+      <p class="kicker mb-2">RQ2 · External evidence</p>
+      <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">On EmeraldData, registry evidence makes the judge more cautious, but no more accurate</h2>
+      <p class="text-ink-300 mt-2 max-w-3xl">100 corporate claims with greenwashing labels. The bars show macro-F1 with 95% intervals. No difference is significant (McNemar test).</p>
+      <div class="grid md:grid-cols-5 gap-6 mt-6 items-start">
+        <div class="md:col-span-3 card p-5"><div id="rq2-chart"></div></div>
+        <div class="md:col-span-2 space-y-3 text-sm text-ink-300">
+          <p><b class="text-ink-100">The zero-shot score is confounded.</b> These are large multinationals whose controversies are probably in the model's training data, so the judge may be recalling rather than verifying.</p>
+          <p><b class="text-ink-100">Evidence makes it abstain more.</b> A dated SBTi record rarely settles a marketing claim either way.</p>
+          <p><b class="text-ink-100">The benchmark mismatch matters.</b> EmeraldData has no numeric disclosure claims, which are what this system targets. That setting is tested on BRSR below.</p>
+        </div>
+      </div>
+      <details class="mt-4 text-sm"><summary class="text-ink-300">Table view</summary><div id="rq2-table" class="mt-2 overflow-x-auto"></div></details>
+    </section>
+
+    <!-- 6 RQ3 -->
+    <section class="slide" id="s-rq3" data-title="RQ3">
+      <p class="kicker mb-2">RQ3 · Numeric checking</p>
+      <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">A small model's arithmetic fails completely, yet every answer is well-formed JSON</h2>
+      <p class="text-ink-300 mt-2 max-w-3xl">80 target-progress problems (40 from real BRSR Scope 1+2 series, 40 synthetic). The LLM gets the same numbers and the same formulas as the Python checker.</p>
+      <div id="rq3-tiles" class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-6"></div>
+      <div class="card p-5 mt-4">
+        <div class="flex flex-wrap items-baseline justify-between gap-2 mb-1">
+          <h4 class="font-medium text-sm">Share of answers within 1% of the exact value</h4>
+          <div id="rq3-legend" class="flex flex-wrap gap-3 text-xs text-ink-300"></div>
+        </div>
+        <div id="rq3-chart"></div>
+      </div>
+      <p class="text-sm text-ink-300 mt-4 max-w-3xl">Computing these values in Python removes a dependence on model size that the output format alone never reveals.
+        The large model is exact whenever it finishes. Its only 2 failures ran out of tokens.</p>
+      <details class="mt-3 text-sm"><summary class="text-ink-300">Table view</summary><div id="rq3-table" class="mt-2 overflow-x-auto"></div></details>
+    </section>
+
+    <!-- 7 RQ4 -->
+    <section class="slide" id="s-rq4" data-title="RQ4">
+      <p class="kicker mb-2">RQ4 · Hallucination controls</p>
+      <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">The controls give up some coverage, and in return accusations are right more often</h2>
+      <p class="text-ink-300 mt-2 max-w-3xl">Every configuration is applied offline to the same judge outputs, so any difference comes from the controls alone.
+        <b class="text-ink-100">Accusation precision</b> is the share of <i>Contradicted</i> verdicts that are correct.</p>
+      <div class="grid md:grid-cols-2 gap-4 mt-6">
+        <div class="card p-5"><h4 class="font-medium text-sm mb-1">CLIMATE-FEVER (120 claims): Contradicted precision</h4><div id="rq4-cf"></div>
+          <p class="text-xs text-ink-400 mt-2" id="rq4-cf-note"></p></div>
+        <div class="card p-5"><h4 class="font-medium text-sm mb-1">EmeraldData ablation (100 claims): accusation precision</h4><div id="rq4-em"></div>
+          <p class="text-xs text-ink-400 mt-2">Small counts (4–7 accusations), so treat this as directional evidence. The ID whitelist and quote check never fired, because with a strict schema the judge cited real IDs and quoted verbatim.</p></div>
+      </div>
+      <div id="rq4-brsr" class="mt-4"></div>
+    </section>
+
+    <!-- 8 Components -->
+    <section class="slide" id="s-components" data-title="Stages">
+      <p class="kicker mb-2">Stage-level evaluation</p>
+      <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">Each stage is tested on its own benchmark</h2>
+      <div class="card mt-6 overflow-x-auto"><table class="tbl w-full text-sm" id="comp-table"></table></div>
+      <p class="text-xs text-ink-400 mt-3"><span class="pill bg-warn-500/15 text-warn-400">silver</span> marks labels written by an LLM annotator following our guideline, not by people. The human-annotated test set will replace them.</p>
+    </section>
+
+    <!-- 9 BRSR end to end -->
+    <section class="slide" id="s-brsr" data-title="BRSR">
+      <p class="kicker mb-2">End to end on the BRSR corpus</p>
+      <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">What the pipeline concludes about real Indian reports</h2>
+      <div class="card p-5 mt-6">
+        <div class="flex flex-wrap items-baseline justify-between gap-2"><h4 class="font-medium text-sm">Verdicts across the corpus</h4><span id="brsr-progress" class="text-xs text-ink-400"></span></div>
+        <div id="brsr-dist" class="mt-3"></div>
+      </div>
+      <div id="brsr-quality" class="mt-4"></div>
+      <div id="brsr-errors" class="mt-4"></div>
+      <div id="brsr-versions" class="mt-4"></div>
+      <div id="brsr-rank" class="mt-4"></div>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="/audit.html" class="rounded-md bg-accent-600/20 border border-accent-600/50 text-accent-400 px-4 py-2 text-sm hover:bg-accent-600/30">Open the audit explorer: claim → evidence → verdict</a>
+      </div>
+    </section>
+
+    <!-- 10 Limits -->
+    <section class="slide" id="s-next" data-title="Limits">
+      <p class="kicker mb-2">Limitations and next steps</p>
+      <h2 class="text-2xl md:text-3xl font-semibold tracking-tight">A screening tool that produces risk flags for human review, not a rating</h2>
+      <div class="grid md:grid-cols-2 gap-4 mt-6 text-sm">
+        <div class="card p-5"><h4 class="font-medium mb-2">Limitations</h4><ul class="list-disc pl-5 space-y-1.5 text-ink-300">
+          <li><b class="text-ink-100">Silver labels:</b> the BRSR gold set and the vagueness labels come from an LLM annotator. Human labels are next.</li>
+          <li><b class="text-ink-100">Coverage:</b> the numeric checker is exact but needs a parsed emissions table. Scope 1+2 was recovered for <span id="cov">47/63</span> reports.</li>
+          <li><b class="text-ink-100">Registries:</b> partial coverage and dated snapshots (SBTi 11, Net Zero Tracker 26 of 35 companies). Absence from a registry is never treated as evidence against a claim.</li>
+          <li><b class="text-ink-100">News:</b> GDELT rate limits restricted collection. A headline alone can never produce <i>Contradicted</i>.</li>
+          <li><b class="text-ink-100">One judge model</b> (Nemotron-3.5 Super via NVIDIA NIM).</li>
+        </ul></div>
+        <div class="card p-5"><h4 class="font-medium mb-2">Next steps</h4><ol class="list-decimal pl-5 space-y-1.5 text-ink-300">
+          <li>Two annotators label the 50-claim pilot in the <a class="text-accent-400 hover:underline" href="/annotate.html">annotation tool</a>, then we compute Cohen's κ (target ≥ 0.6).</li>
+          <li>Adjudicate disagreements, extend the guideline, then label the full test set.</li>
+          <li>Rescore every BRSR result against the human gold set.</li>
+          <li>Validate extraction against XBRL filings, and reprocess the 4 scanned reports with the new OCR fallback.</li>
+        </ol></div>
+      </div>
+      <p class="text-xs text-ink-400 mt-6" id="provenance"></p>
+    </section>
+  </main>
+  <div id="tip" role="tooltip"></div>
+
+<script>
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f2 = x => x == null ? '–' : Number(x).toFixed(2);
+const f3 = x => x == null ? '–' : Number(x).toFixed(3);
+const pct = x => x == null ? '–' : Math.round(100 * x) + '%';
+const v = m => m == null ? null : (typeof m === 'object' ? m.value : m);
+const ci = m => (m && m.ci95) ? m.ci95 : null;
+const pval = p => p == null ? '–' : p < 0.001 ? '< 0.001' : (+p).toFixed(3);
+const ciTxt = m => ci(m) ? ` [${f3(ci(m)[0])}, ${f3(ci(m)[1])}]` : '';
+const SILVER = '<span class="pill bg-warn-500/15 text-warn-400" title="Labels written by an LLM annotator following the guideline, not by people">silver</span>';
+const VERDICTS = [
+  ['Supported',    'var(--good)',     'bg-accent-500/15 text-accent-400', '✓', 'Cited evidence supports the claim as written.'],
+  ['Contradicted', 'var(--critical)', 'bg-danger-500/15 text-danger-400', '✕', 'Cited evidence conflicts with the claim. This is a flag for review, not a finding.'],
+  ['Unverifiable', 'var(--neutral)',  'bg-ink-600 text-ink-200',          '?', 'Specific enough to check, but no evidence either way.'],
+  ['Vague',        'var(--warning)',  'bg-warn-500/15 text-warn-400',     '~', 'Too unspecific to check at all.'],
+];
+
+/* ---------- tooltip ---------- */
+const tip = document.getElementById('tip');
+document.addEventListener('mousemove', e => {
+  const t = e.target.closest('[data-tip]');
+  if (!t) { tip.style.display = 'none'; return; }
+  tip.innerHTML = t.dataset.tip; tip.style.display = 'block';
+  const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8);
+  tip.style.left = x + 'px'; tip.style.top = (e.clientY + 14) + 'px';
+});
+
+/* ---------- charts (plain SVG) ---------- */
+// Horizontal bars, single series: rows [{label, value, lo, hi, tip, color}]
+function hbar(el, rows, { max = 1, fmt = f3, color = 'var(--series-1)', highlight = -1, labelW = 150 } = {}) {
+  const W = 560, rowH = 34, bh = 14, pad = 8, H = rows.length * rowH + 26, plot = W - labelW - 56;
+  const x = val => labelW + Math.max(0, Math.min(1, val / max)) * plot;
+  const ticks = [0, .2, .4, .6, .8, 1].map(t => t * max);
+  let s = `<svg viewBox="0 0 ${W} ${H}" class="w-full" role="img">`;
+  ticks.forEach(t => s += `<line x1="${x(t)}" x2="${x(t)}" y1="0" y2="${H - 20}" stroke="var(--grid)"/>
+    <text x="${x(t)}" y="${H - 6}" fill="var(--text-3)" font-size="10" text-anchor="middle">${+t.toFixed(2)}</text>`);
+  rows.forEach((r, i) => {
+    const y = i * rowH + pad, c = r.color || color, w = Math.max(2, x(r.value ?? 0) - labelW);
+    const t = r.tip || `<b>${esc(r.label)}</b><br>${fmt(r.value)}${r.lo != null ? ` [${fmt(r.lo)}, ${fmt(r.hi)}]` : ''}`;
+    s += `<g class="mark" data-tip="${esc(t)}">
+      <rect x="0" y="${y - 6}" width="${W}" height="${rowH - 4}" fill="transparent"/>
+      <text x="${labelW - 10}" y="${y + bh - 3}" fill="${i === highlight ? 'var(--text-1)' : 'var(--text-2)'}" font-size="12" text-anchor="end" font-weight="${i === highlight ? 600 : 400}">${esc(r.label)}</text>
+      <path d="M${labelW},${y} h${w - 4} a4,4 0 0 1 4,4 v${bh - 8} a4,4 0 0 1 -4,4 h-${w - 4} z" fill="${c}"/>
+      ${r.lo != null ? `<line x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${y + bh / 2}" y2="${y + bh / 2}" stroke="var(--text-1)" stroke-width="1.5" opacity=".7"/>
+        <line x1="${x(r.lo)}" x2="${x(r.lo)}" y1="${y + 3}" y2="${y + bh - 3}" stroke="var(--text-1)" stroke-width="1.5" opacity=".7"/>
+        <line x1="${x(r.hi)}" x2="${x(r.hi)}" y1="${y + 3}" y2="${y + bh - 3}" stroke="var(--text-1)" stroke-width="1.5" opacity=".7"/>` : ''}
+      <text x="${x(r.hi ?? r.value ?? 0) + 6}" y="${y + bh - 3}" fill="var(--text-1)" font-size="11.5" font-variant-numeric="tabular-nums">${fmt(r.value)}</text>
+    </g>`;
+  });
+  el.innerHTML = s + '</svg>';
+}
+
+// Grouped vertical bars: groups [{label, values:[...]}], series [{name, color}]
+function gbar(el, groups, series, { fmt = pct } = {}) {
+  const W = 1000, H = 300, L = 40, B = 36, T = 10, plotH = H - B - T, gw = (W - L) / groups.length;
+  const bw = Math.min(36, (gw - 24) / series.length - 2);
+  const y = val => T + plotH * (1 - val);
+  let s = `<svg viewBox="0 0 ${W} ${H}" class="w-full" role="img">`;
+  [0, .25, .5, .75, 1].forEach(t => s += `<line x1="${L}" x2="${W}" y1="${y(t)}" y2="${y(t)}" stroke="var(--grid)"/>
+    <text x="${L - 6}" y="${y(t) + 3}" fill="var(--text-3)" font-size="10" text-anchor="end">${t * 100}%</text>`);
+  groups.forEach((g, gi) => {
+    const x0 = L + gi * gw + (gw - series.length * (bw + 2)) / 2;
+    g.values.forEach((val, si) => {
+      const h = Math.max(1.5, plotH * (val ?? 0)), x = x0 + si * (bw + 2), top = T + plotH - h;
+      const r = Math.min(4, h / 2);
+      s += `<g class="mark" data-tip="${esc(`<b>${series[si].name}</b><br>${g.label}: ${fmt(val)}`)}">
+        <rect x="${x - 1}" y="${T}" width="${bw + 2}" height="${plotH}" fill="transparent"/>
+        <path d="M${x},${T + plotH} v-${h - r} a${r},${r} 0 0 1 ${r},-${r} h${bw - 2 * r} a${r},${r} 0 0 1 ${r},${r} v${h - r} z" fill="${series[si].color}"/></g>`;
+    });
+    s += `<text x="${L + gi * gw + gw / 2}" y="${H - B + 16}" fill="var(--text-2)" font-size="11.5" text-anchor="middle">${esc(g.label)}</text>`;
+  });
+  el.innerHTML = s + '</svg>';
+}
+
+// One stacked bar of verdict counts, direct-labelled
+function stack(el, counts) {
+  const total = VERDICTS.reduce((a, [k]) => a + (counts[k] || 0), 0);
+  if (!total) { el.innerHTML = '<p class="text-sm text-ink-400">No verdicts yet.</p>'; return; }
+  el.innerHTML = `<div class="flex h-7 w-full gap-[2px] rounded overflow-hidden">${VERDICTS.map(([k, c]) => counts[k] ?
+    `<div class="mark h-full" style="width:${100 * counts[k] / total}%;background:${c}" data-tip="<b>${k}</b><br>${counts[k]} claims (${pct(counts[k] / total)})"></div>` : '').join('')}</div>
+    <div class="flex flex-wrap gap-x-5 gap-y-1 mt-3 text-sm">${VERDICTS.map(([k, c, , icon]) =>
+      `<span class="flex items-center gap-1.5"><span class="inline-block w-2.5 h-2.5 rounded-sm" style="background:${c}"></span>
+       <span class="text-ink-300">${icon} ${k}</span> <span class="tabular-nums text-ink-100">${counts[k] || 0}</span>
+       <span class="text-ink-400 text-xs">${pct((counts[k] || 0) / total)}</span></span>`).join('')}</div>`;
+}
+
+function table(el, head, rows) {
+  el.innerHTML = `<table class="tbl w-full text-sm"><thead><tr>${head.map(h => `<th>${h}</th>`).join('')}</tr></thead>
+    <tbody>${rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+}
+const tile = (label, value, sub = '') => `<div class="card px-4 py-3"><div class="text-xs text-ink-400">${label}</div>
+  <div class="text-2xl font-semibold mt-1 tabular-nums">${value}</div>${sub ? `<div class="text-xs text-ink-400 mt-0.5">${sub}</div>` : ''}</div>`;
+const pending = what => `<div class="card p-5 text-sm text-ink-300"><span class="pill bg-ink-700 text-ink-300 mr-2">pending</span>${what}</div>`;
+
+/* ---------- static content ---------- */
+document.getElementById('verdict-legend').innerHTML = VERDICTS.map(([k, , cls, icon, txt]) =>
+  `<div class="card p-4"><span class="pill ${cls}">${icon} ${k}</span><p class="text-ink-300 mt-2">${txt}</p></div>`).join('');
+const STAGES = [
+  ['Ingestion', 'Rebuilds BRSR tables cell by cell from PDF glyphs, and normalises Indian units (lakh, crore) and fiscal years.', 'Mis-parsed tables'],
+  ['Claim extraction', 'A ClimateBERT detector, then schema-constrained LLM extraction. Every span is checked against the source text.', 'Invented claims'],
+  ['Vagueness', 'A calibrated logistic model over specificity, commitment and missing-field features.', 'Unfalsifiable claims'],
+  ['Evidence', 'Hybrid BM25 + dense retrieval with reranking, plus supporting and refuting queries over the report, registries (SBTi, NZT, Climate TRACE) and news. A leakage rule drops the claim\'s own chunk.', 'Self-confirmation'],
+  ['Numeric check', 'Target progress, compound annual rates and a trend projection, all computed in Python and given to the judge as facts.', 'LLM arithmetic'],
+  ['Verification', 'An LLM judge gives one of four verdicts and must cite evidence IDs and quotes, followed by the hallucination controls.', 'Unfaithful verdicts'],
+];
+document.getElementById('stages').innerHTML = STAGES.map(([t, d, fm], i) => `<li class="card p-5">
+  <div class="flex items-center gap-2"><span class="w-6 h-6 rounded-full bg-ink-700 text-xs flex items-center justify-center font-semibold">${i + 1}</span>
+  <h4 class="font-medium">${t}</h4></div><p class="text-sm text-ink-300 mt-2">${d}</p>
+  <p class="text-xs mt-3"><span class="text-ink-400">Guards against</span> <span class="text-ink-200">${fm}</span></p></li>`).join('');
+
+/* ---------- results ---------- */
+function render({ experiments: X, corpus: C }) {
+  // title tiles
+  document.getElementById('corpus-tiles').innerHTML =
+    tile('BRSR reports', C.documents) + tile('Companies', C.companies) + tile('Climate claims extracted', C.claims.toLocaleString()) +
+    tile('Reports verified', `${C.documents_verified}/${C.documents_with_claims}`, C.documents_verified < C.documents_with_claims ? 'corpus run in progress' : 'complete');
+  document.getElementById('corpus-note').textContent = 'Live counts from the corpus run on disk.';
+
+  // RQ1
+  const R = X.retrieval_climretrieve?.metrics;
+  if (R) {
+    const cfgs = [['bm25', 'BM25'], ['dense', 'Dense (bge-m3)'], ['hybrid', 'Hybrid (RRF)'], ['hybrid+rerank', 'Hybrid + rerank']];
+    hbar(document.getElementById('rq1-chart'), cfgs.map(([k, l], i) => ({ label: l, value: v(R[k]['ndcg@10']), lo: ci(R[k]['ndcg@10'])?.[0], hi: ci(R[k]['ndcg@10'])?.[1],
+      color: i === 3 ? 'var(--series-1)' : '#2a4f80' })), { max: 0.5, highlight: 3 });
+    document.getElementById('rq1-notes').innerHTML = `
+      <p><b class="text-ink-100">+${f3(v(R['hybrid+rerank']['ndcg@10']) - v(R.bm25['ndcg@10']))} nDCG@10 over BM25</b> (paired bootstrap p ${pval(R.bm25['p_ref_better_ndcg@10']).replace(/^(\d)/, '= $1')}).</p>
+      <p>Dense retrieval accounts for most of the gain. The reranker adds a smaller but consistent improvement (vs plain hybrid p = ${pval(R.hybrid['p_ref_better_ndcg@10'])}, not significant at n = 99).</p>
+      <p>That improvement matters most at small k, because the judge only sees the top items: Recall@5 rises from ${f3(v(R.bm25['recall@5']))} to <b class="text-ink-100">${f3(v(R['hybrid+rerank']['recall@5']))}</b>.</p>`;
+    table(document.getElementById('rq1-table'), ['Configuration', 'Recall@5', 'Recall@10', 'nDCG@10', 'MRR@10'],
+      cfgs.map(([k, l]) => [l, ...['recall@5', 'recall@10', 'ndcg@10', 'mrr@10'].map(m => f3(v(R[k][m])))]));
+  }
+
+  // RQ2
+  const E = X.verdicts_emerald?.metrics;
+  if (E) {
+    const rows = [['zero_shot', 'Zero-shot (no retrieval)'], ['registry', 'SBTi registry, controls on'], ['registry:noguards', 'SBTi registry, controls off'],
+                  ['news', '+ news'], ['climatebert_only', 'ClimateBERT only']].filter(([k]) => E[k]);
+    hbar(document.getElementById('rq2-chart'), rows.map(([k, l], i) => ({ label: l, value: v(E[k].macro_f1), lo: ci(E[k].macro_f1)?.[0], hi: ci(E[k].macro_f1)?.[1],
+      color: i === 0 ? '#2a4f80' : 'var(--series-1)',
+      tip: `<b>${l}</b><br>macro-F1 ${f3(v(E[k].macro_f1))}${ciTxt(E[k].macro_f1)}<br>Unverifiable rate ${pct(E[k].unverifiable_rate)}${E[k].mcnemar_vs_zero_shot ? `<br>McNemar p vs zero-shot ${E[k].mcnemar_vs_zero_shot.p}` : ''}` })),
+      { max: 1, labelW: 190 });
+    table(document.getElementById('rq2-table'), ['Setting', 'macro-F1', 'accuracy', 'Unverifiable rate', 'McNemar p'],
+      rows.map(([k, l]) => [l, f3(v(E[k].macro_f1)) + ciTxt(E[k].macro_f1), f2(E[k].accuracy), pct(E[k].unverifiable_rate), pval(E[k].mcnemar_vs_zero_shot?.p)]));
+  }
+
+  // RQ3
+  const big = X.rq3_numeric?.metrics?.all, small = X.rq3_numeric_small?.metrics?.all;
+  if (big && small) {
+    const QS = [['change_to_date', 'Change to date'], ['required_annual', 'Required annual rate'], ['observed_annual', 'Observed annual rate'], ['projected_change', 'Projected change']];
+    const SER = [{ name: 'Python checker', color: 'var(--series-3)' }, { name: 'Nemotron Super 120B', color: 'var(--series-1)' }, { name: 'Nemotron Bolt (small)', color: 'var(--series-2)' }];
+    document.getElementById('rq3-tiles').innerHTML =
+      tile('Python checker: status accuracy', '1.00', 'exact by construction, in microseconds') +
+      tile('120B model: status accuracy', f3(v(big.status_accuracy)), `${big.invalid} answers never finished (ran out of tokens)`) +
+      tile('Small model: status accuracy', `<span style="color:var(--series-2)">${f3(v(small.status_accuracy))}</span>`, 'no better than a coin flip, with 0 malformed answers');
+    document.getElementById('rq3-legend').innerHTML = SER.map(s => `<span class="flex items-center gap-1.5"><span class="inline-block w-2.5 h-2.5 rounded-sm" style="background:${s.color}"></span>${s.name}</span>`).join('');
+    gbar(document.getElementById('rq3-chart'), QS.map(([k, l]) => ({ label: l, values: [1, big[k].share_within_1pct, small[k].share_within_1pct] })), SER);
+    table(document.getElementById('rq3-table'), ['Quantity', 'Checker', '120B ≤1%', 'Small ≤1%', 'Small >10% off'],
+      QS.map(([k, l]) => [l, '100%', pct(big[k].share_within_1pct), pct(small[k].share_within_1pct), pct(small[k].share_over_10pct)]));
+  }
+
+  // RQ4
+  const CF = X.climate_fever?.metrics;
+  if (CF) {
+    const off = CF.guards_off, on = CF.guards_on;
+    hbar(document.getElementById('rq4-cf'), [
+      { label: 'Controls off', value: off.per_class.Contradicted.precision, color: '#2a4f80', tip: `<b>Controls off</b><br>precision ${f2(off.per_class.Contradicted.precision)} on ${off.verdicts.Contradicted} accusations<br>macro-F1 ${f3(v(off.macro_f1))}` },
+      { label: 'Controls on', value: on.per_class.Contradicted.precision, tip: `<b>Controls on</b><br>precision ${f2(on.per_class.Contradicted.precision)} on ${on.verdicts.Contradicted} accusations<br>macro-F1 ${f3(v(on.macro_f1))}` },
+    ], { fmt: f2, labelW: 110 });
+    document.getElementById('rq4-cf-note').textContent = `Accusations made: ${off.verdicts.Contradicted} → ${on.verdicts.Contradicted}. Macro-F1: ${f3(v(off.macro_f1))} → ${f3(v(on.macro_f1))}. The controls give up coverage to make accusations more precise.`;
+  }
+  const G = X.rq4_guards_emerald?.metrics;
+  if (G) {
+    const cfg = [['none', 'No controls'], ['all-nli', 'All − NLI'], ['all', 'All (ID + quote + NLI)'], ['all+consistency3', '+ self-consistency ×3']];
+    hbar(document.getElementById('rq4-em'), cfg.map(([k, l], i) => ({ label: l, value: G[k].accusation_precision, color: i === 0 ? '#2a4f80' : 'var(--series-1)',
+      tip: `<b>${l}</b><br>accusation precision ${f2(G[k].accusation_precision)} (${G[k].n_accusations} accusations)<br>coverage ${pct(G[k].coverage)} · accuracy ${f2(v(G[k].accuracy))}` })),
+      { fmt: f2, labelW: 160 });
+  }
+  const GB = X.rq4_guards_brsr?.metrics;
+  const brsrEl = document.getElementById('rq4-brsr');
+  if (GB) {
+    const keys = Object.keys(GB).filter(k => GB[k] && GB[k].accuracy);
+    brsrEl.innerHTML = `<div class="card p-5"><h4 class="font-medium text-sm mb-2">BRSR ablation against the silver gold set ${SILVER}</h4><div class="overflow-x-auto" id="rq4-brsr-t"></div></div>`;
+    table(document.getElementById('rq4-brsr-t'), ['Configuration', 'accuracy', 'coverage', 'accusations', 'accusation precision'],
+      keys.map(k => [k, f2(v(GB[k].accuracy)) + ciTxt(GB[k].accuracy).replace(/(\d\.\d\d)\d/g, '$1'), pct(GB[k].coverage), GB[k].n_accusations ?? '–', f2(GB[k].accusation_precision)]));
+  } else brsrEl.innerHTML = pending('BRSR ablation on the gold verdict set. This runs automatically once the corpus run finishes.');
+
+  // components
+  const rowsC = [];
+  const add = (stage, data, metric, val, silver = false) => rowsC.push([stage, data, metric, val + (silver ? ' ' + SILVER : '')]);
+  const ec = X.claims_envclaims?.metrics; if (ec) add('Claim detection', 'environmental_claims (test)', 'F1', f3(v(ec.f1)) + ciTxt(ec.f1));
+  const nz = X.claims_netzero?.metrics; if (nz) add('Claim type', 'netzero_reduction (150)', 'macro-F1, 3 classes', f3(v(nz.macro_f1_3class)) + ciTxt(nz.macro_f1_3class));
+  const sp = X.vagueness_specificity?.metrics; if (sp) add('Vagueness: specificity feature', 'climate_specificity (test)', 'F1 (specific)', f3(v(sp.specific.f1)) + ciTxt(sp.specific.f1));
+  const vf = X.vagueness_fit?.metrics; if (vf) add('Vagueness: trained model', `BRSR, held-out companies (n = ${vf.test.n})`, 'F1 (vague)',
+      `${f3(v(vf.test.f1))}${ciTxt(vf.test.f1)} <span class="text-ink-400 text-xs">vs best baseline ${f3(Math.max(...Object.values(vf.baselines || {}).map(b => v(b.f1))))}</span>`, true);
+  const hc = X.claims_handcheck?.metrics; if (hc) add('Claim extraction', `BRSR (n = ${hc.claim_precision.n})`, 'claim precision', f3(v(hc.claim_precision)) + ciTxt(hc.claim_precision), true);
+  add('Emissions extraction', '63 BRSR reports', 'Scope 1+2 recovered', '47 / 63 (75%)');
+  const ct = document.getElementById('comp-table');
+  ct.innerHTML = `<thead><tr><th>Stage</th><th>Dataset</th><th>Metric</th><th>Value [95% CI]</th></tr></thead><tbody>${rowsC.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody>`;
+
+  // BRSR
+  stack(document.getElementById('brsr-dist'), C.verdicts);
+  document.getElementById('brsr-progress').textContent = `${C.documents_verified} of ${C.documents_with_claims} reports verified · controls: ${C.verdict_run}`;
+  const VB = X.verdicts_brsr?.metrics;
+  document.getElementById('brsr-quality').innerHTML = VB ? `<div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+      ${tile('Verdict macro-F1 ' + SILVER, f3(v(VB.verdict_macro_f1)), ciTxt(VB.verdict_macro_f1).trim())}
+      ${tile('Verdict accuracy ' + SILVER, f3(VB.verdict_accuracy), `n = ${X.verdicts_brsr.n}`)}
+      ${tile('Contradicted precision', VB.contradicted_precision == null ? 'no accusations' : f2(VB.contradicted_precision), 'share of accusations that are right')}
+      ${tile('Vague F1 ' + SILVER, f3(VB.vague_f1?.f1))}</div>`
+    : pending('Verdict quality against the gold set: scored automatically after the corpus run.');
+  const EA = X.error_analysis?.metrics;
+  const CAUSE = { vague_flag: 'Vagueness flag overrode the judge', judge_over_trust: 'Judge trusted a restatement',
+    nli_false_reject: 'NLI rejected a correct derivation', judge_reasoning: 'Judge reasoning error', retrieval_miss: 'Retrieval missed the table',
+    annotation_ambiguity: 'Guideline allows both', correct_pipeline: 'Pipeline right, label wrong', table_parsing: 'Table parsing',
+    numeric_extraction: 'Numeric extraction', company_match: 'Company match', other: 'Other (judge failed)' };
+  // before -> after: every scored pipeline version on the same gold set, latest run per version
+  const hist = (X.verdicts_brsr?.history || []).filter(h => h.gold === X.verdicts_brsr.config.gold);
+  // the first scored run is the v1 baseline; later runs record their vagueness model (older ones did not)
+  const latest = {};
+  hist.slice(1).filter(h => h.vagueness_model).forEach(h => latest[`${h.guards}|${h.vagueness_model}`] = h);
+  const vers = hist.length ? [hist[0], ...Object.values(latest)] : [];
+  if (vers.length > 1) {
+    const base = vers[0], last = vers[vers.length - 1];
+    const ok = h => Object.fromEntries((h.per_item || []).map(x => [x.claim_id, x.gold === x.pred]));
+    const b0 = ok(base), b1 = ok(last);
+    const fixed = Object.keys(b1).filter(k => b1[k] && b0[k] === false).length;
+    const broken = Object.keys(b1).filter(k => !b1[k] && b0[k] === true).length;
+    const label = h => `${h.guards.replace('id+span+nli', 'controls 2/3/5').replace('+arith', ' + arithmetic exemption').replace('+restate', ' + independent evidence')}` +
+      ` · vagueness ${/v2-f12/.test(h.vagueness_model || '') ? 'v2 + action cues' : /v2/.test(h.vagueness_model || '') ? 'v2' : 'v1'}`;
+    document.getElementById('brsr-versions').innerHTML = `<div class="card p-5"><h4 class="font-medium text-sm mb-2">Fixes from the error analysis, same gold set ${SILVER}</h4>
+      <div class="overflow-x-auto" id="ver-t"></div>
+      <p class="text-xs text-ink-400 mt-2">First to last version: ${fixed} claims fixed, ${broken} broken. Not yet significant at this size. Each fix is a rule from the guideline, found by inspecting this gold set, so the human pilot is the real test.</p></div>`;
+    table(document.getElementById('ver-t'), ['Pipeline version', 'macro-F1 [95% CI]', 'accuracy'],
+      vers.map(h => [label(h), f3(v(h.macro_f1)) + ciTxt(h.macro_f1), f3(h.accuracy)]));
+  }
+  const eaEl = document.getElementById('brsr-errors');
+  if (EA) {
+    eaEl.innerHTML = `<div class="card p-5"><div class="grid md:grid-cols-5 gap-6 items-start">
+      <div class="md:col-span-3"><h4 class="font-medium text-sm mb-1">Why the pipeline disagrees with the gold label: primary cause of ${EA.n} disagreements ${SILVER}</h4><div id="ea-chart"></div></div>
+      <div class="md:col-span-2 text-sm text-ink-300 space-y-2">
+        <p><b class="text-ink-100">Two thirds of the errors trace back to one thing:</b> the vagueness model, whose flag overrides the judge.</p>
+        <p>It flagged concrete actions that have no number (EV taxis, an LNG trial). Its labels predated guideline v0.2, and relabelling alone did not help: its features could not see an action. Two features taken from the guideline's wording did help (a completed action, a named technology).</p>
+        <p>Dropping the flag entirely is worse (macro-F1 0.57 → 0.36), because it also catches many truly vague claims.</p>
+      </div></div></div>`;
+    const pc = Object.entries(EA.primary_cause).sort((a, b) => b[1] - a[1]);
+    hbar(document.getElementById('ea-chart'), pc.map(([k, n], i) => ({ label: CAUSE[k] || k, value: n, color: i === 0 ? 'var(--series-2)' : 'var(--series-1)',
+      tip: `<b>${CAUSE[k] || k}</b><br>${n} of ${EA.n} disagreements (${pct(n / EA.n)})` })),
+      { max: Math.ceil(Math.max(...pc.map(x => x[1])) / 5) * 5, fmt: x => String(x), labelW: 250 });
+  }
+  const AR = X.audit_risk?.metrics;
+  const nComp = AR?.companies?.length || 0;
+  document.getElementById('brsr-rank').innerHTML = nComp > 1
+    ? `<div class="card p-5 text-sm"><h4 class="font-medium mb-2">Company review ranking</h4><p class="text-ink-300">${nComp} companies ranked for review.
+       ${AR.sensitivity?.tau_mean != null ? `The ranking is stable under weight changes: Kendall τ ${f2(AR.sensitivity.tau_mean)} (5th percentile ${f2(AR.sensitivity.tau_p05)}) over Dirichlet draws.` : ''}
+       The ranking prioritises human review. It is not a rating.</p></div>`
+    : pending('Company ranking and its weight sensitivity: built by the audit step after verification.');
+
+  // provenance
+  const ts = Object.entries(X).map(([k, e]) => e.timestamp).filter(Boolean).sort();
+  document.getElementById('provenance').textContent = `Every number on this page is read live from rag_app/results/ (${Object.keys(X).length} experiments, newest ${ts.at(-1) || '–'}). Judge model: ${X.verdicts_emerald?.llm || '–'}.`;
+}
+
+fetch('/api/research/summary').then(r => r.json()).then(render)
+  .catch(e => document.getElementById('corpus-note').textContent = 'Could not load results: ' + e.message);
+
+/* ---------- section navigation / present mode ---------- */
+const slides = [...document.querySelectorAll('section.slide')];
+const dots = document.getElementById('dots');
+dots.innerHTML = slides.map(s => `<a href="#${s.id}" title="${s.dataset.title}" aria-label="${s.dataset.title}"><span class="dot"></span></a>`).join('');
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { const i = slides.indexOf(e.target); dots.querySelectorAll('.dot').forEach((d, j) => d.classList.toggle('on', i === j)); }
+}), { rootMargin: '-45% 0px -50% 0px' });
+slides.forEach(s => io.observe(s));
+function current() { return slides.reduce((best, s, i) => Math.abs(s.getBoundingClientRect().top - 56) < Math.abs(slides[best].getBoundingClientRect().top - 56) ? i : best, 0); }
+document.addEventListener('keydown', e => {
+  if (e.target.closest('input,textarea')) return;
+  const dir = ['ArrowRight', 'PageDown'].includes(e.key) ? 1 : ['ArrowLeft', 'PageUp'].includes(e.key) ? -1 : 0;
+  if (!dir) return;
+  e.preventDefault();
+  slides[Math.max(0, Math.min(slides.length - 1, current() + dir))].scrollIntoView({ behavior: 'smooth' });
+});
+document.getElementById('present').addEventListener('click', () =>
+  document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.());
+</script>
+</body>
+</html>

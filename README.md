@@ -1,7 +1,41 @@
-<p align="center">
-  <h1 align="center"> PS2 QuantX — Financial Document Intelligence RAG</h1>
-  <p align="center"><em>Production-grade hierarchical Retrieval-Augmented Generation for complex financial reports</em></p>
-</p>
+# AIFS: Auditing Corporate Climate Claims in Indian BRSR Reports
+
+Climate claims in India's Business Responsibility and Sustainability Reports (BRSR) are extracted,
+scored for vagueness, checked against evidence (the report's own tables, SBTi, Net Zero Tracker,
+Climate TRACE, news), and given one of four verdicts: Supported, Contradicted, Unverifiable or Vague.
+Target arithmetic is done in Python, not by the LLM, and a set of switchable hallucination controls
+guards every verdict. The output is a set of **risk flags for human review**, not a finding of
+greenwashing.
+
+The system is built on the QuantX financial-document RAG engine documented further below.
+
+## Repository layout
+
+```
+AIFS-project/
+├── rag_app/              # the code: ingestion, RAG engine, climate-audit pipeline, evaluation
+│   ├── src/              #   claims/, evidence/, verify/, audit/, climate.py, brsr.py, ocr.py, ...
+│   ├── eval/             #   one script per experiment (RQ1-RQ4, stage benchmarks, annotation)
+│   ├── scripts/          #   corpus pipeline: index, extract, evidence, verify, audit
+│   ├── static/           #   web UI: research.html, audit.html, annotate.html, index.html (chat)
+│   ├── data/             #   annotation guideline and sheets, registry snapshots, models
+│   ├── results/          #   every experiment's JSON output; RESULTS.md is generated from it
+│   ├── tests/            #   pytest suite
+│   └── RUN.md            #   how to run everything
+├── paper/                # workshop-paper drafts and references.bib
+├── docs/                 # implementation plan, build plan, presentations
+├── website/              # static project website (GitHub Pages)
+└── testing_files/        # sample financial PDFs used by the QuantX tests
+```
+
+**Start here:** `rag_app/RUN.md` (setup and commands) and `docs/CLIMATE_AUDIT_IMPLEMENTATION_PLAN.md`
+(design and status). Run the server and open `/research.html` for an overview of the results.
+
+---
+
+# Foundation: QuantX Financial Document Intelligence RAG
+
+*Production-grade hierarchical Retrieval-Augmented Generation for complex financial reports.*
 
 ---
 

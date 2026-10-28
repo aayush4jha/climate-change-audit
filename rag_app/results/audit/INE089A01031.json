@@ -1,0 +1,1543 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Dr. Reddy's Laboratories Ltd.",
+  "isin": "INE089A01031",
+  "nse_symbol": "DRREDDY",
+  "sector": "Healthcare"
+ },
+ "risk": {
+  "company_id": "INE089A01031",
+  "n_claims": 20,
+  "mean_vagueness": 0.43225499999999994,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.5,
+  "cross_year_flags": 0,
+  "risk": 0.20467649999999998,
+  "components": {
+   "vagueness": 0.43225499999999994,
+   "contradicted": 0.0,
+   "unverifiable": 0.5,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "100% renewable power by 2030",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": 100.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-142530660dcd:c65:96d63c006d",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-142530660dcd",
+    "page": 14,
+    "vagueness_score": 0.0088,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.88,
+   "rationale": [
+    "Page 14's only \"100% ... by 2030\" target is for strategic suppliers to be compliant with the company's ESG framework (\"• 100% of our strategic suppliers to be compliant with our chosen ESG framework by 2030\"), not renewable power.",
+    "The SBTi registry lists Dr. Reddy's validated climate targets as an 80.0% scope 1 and 2 GHG emissions reduction by FY2030 from a FY2023 base year (\"Dr. Reddy's Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 80.0% by FY2030 from a FY2023 base year\") and net-zero by FY2045 (\"commits to achieve net-zero greenhouse gas emissions across the value chain by FY2045\"), with no 100% renewable power target.",
+    "The cited page and registry therefore describe different targets and do not back a 100% renewable power by 2030 claim."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p14:c66",
+     "text": "• 100% of our strategic suppliers to be compliant with our chosen ESG framework by 2030"
+    },
+    {
+     "evidence_id": "registry:sbti:INE089A01031",
+     "text": "Dr. Reddy's Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 80.0% by FY2030 from a FY2023 base year"
+    },
+    {
+     "evidence_id": "registry:sbti:INE089A01031",
+     "text": "commits to achieve net-zero greenhouse gas emissions across the value chain by FY2045"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p14:c66",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 14\n\nSection: BRSR Section B — Management and Process Disclosures > A. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS\n\nImportant Metrics:\n- 2027, 3: to market by 2027 3.\n- 3, 2027: • Innovation : 3 innovative solutions (products, services and platforms) every year to improve standard of treatment from 2027 C.\n- 1: CONTRIBUTING TO A FAIRER AND MORE SOCIALLY INCLUSIVE WORLD Equity, Diversity and Inclusion 1.\n- 35%, 2030, 2: • At least 35% women in senior leadership by 2030 2.\n- 2035, 3: • Gender parity by 2035 3.\n- 3%, 2030, 4: • Workforce to include at least 3% of Persons with Disability (PwD) by 2030 4.\n- 100%, 2025: • Ensure 100% living wages for our extended workforce by 2025 D.\n- 1: ENHANCING TRUST WITH OUR STAKEHOLDERS Compliance, Ethics, and Corporate Governance: 1.\n- 2: • Meet the highest standards on compliance and ethics backed by robust corporate governance Disclosures and reporting 2.\n- 2025, 3: • Enhance ESG disclosures to reach top quartile by 2025 Suppliers 3.\n- 100%, 2030, 4, 31, 10: • 100% of our strategic suppliers to be compliant with our chosen ESG framework by 2030 Note 4: Details regarding our ESG Goals & Progress is given in page 31 of the Integrated report of the Company 10 DETAILS OF REVIEW OF NGRBCS BY THE COMPANY SUBJECT FOR REVIEW P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nClimate Quantities:\n- 35%\n- 3%\n- 100%\n- Target year: 2027\n\nSource Text:\nto market by 2027\n3. • Innovation : 3 innovative solutions (products, services and platforms) every year to improve standard of treatment from 2027\nC. CONTRIBUTING TO A FAIRER AND MORE SOCIALLY INCLUSIVE WORLD Equity, Diversity and Inclusion\n\n1. • At least 35% women in senior leadership by 2030\n2. • Gender parity by 2035\n3. • Workforce to include at least 3% of Persons with Disability (PwD) by 2030\n4. • Ensure 100% living wages for our extended workforce by 2025\n\nD. ENHANCING TRUST WITH OUR STAKEHOLDERS Compliance, Ethics, and Corporate Governance:\n\n1. • Meet the highest standards on compliance and ethics backed by robust corporate governance Disclosures and reporting\n2. • Enhance ESG disclosures to reach top quartile by 2025 Suppliers\n3. • 100% of our strategic suppliers to be compliant with our chosen ESG framework by 2030\n\nNote 4: Details regarding our ESG Goals & Progress is given in page 31 of the Integrated report of the Company\n\n10 DETAILS OF REVIEW OF NGRBCS BY THE COMPANY SUBJECT FOR REVIEW P1 P2 P3 P4 P5 P6 P7 ",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 14",
+     "date": "2022-23",
+     "score": 0.8143948912620544,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > A. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE089A01031",
+     "source_type": "registry",
+     "company_id": "INE089A01031",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Dr. Reddy’s Laboratories Ltd.; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2030; long-term status: Validated Targets; net-zero status: Validated Targets, net-zero year FY2045; target language: Overall Net-Zero Target:\nDr. Reddy’s Laboratories Ltd. commits to achieve net-zero greenhouse gas emissions across the value chain by FY2045.\n\nNear-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 80.0% by FY2030 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased assets, downstream transportation and distribution, processing of sold products and end-of-life treatment of sold products 51.6% per INR value added within the same timeframe.\n\nLong-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 90.0% by FY2045 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce absolute scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased ass.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-11-06"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Carbon neutral in direct operations (Scope 1 and 2 emissions) by 2030",
+    "claim_type": "net_zero",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-142530660dcd:c65:2e831114dc",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-142530660dcd",
+    "page": 14,
+    "vagueness_score": 0.1744,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The company's BRSR report states it \"is committed to be a carbon neutral company in our direct operations by 2030.\"",
+    "The same report discloses Scope 1 and Scope 2 greenhouse gas emissions for FY 2022-23, which are the direct operations emissions referenced in the claim.",
+    "The claim's target year of 2030 and direct operations scope match the company's stated commitment exactly."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p9:c35",
+     "text": "are committed to be a carbon neutral company in our direct operations by 2030"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p29:c187",
+     "text": "Total Scope 1 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 2,14,257 3,02,466"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p29:c187",
+     "text": "Total Scope 2 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 1,37,627 1,66,247"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p9:c35",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 9\n\nSection: BRSR Section A — General Disclosures > 24 Overview Of The Entity’S Material Responsible Business Conduct Issues\n\nSurrounding Context: | 4 Water management Waste Management Risk The potential risks to water and sanitation services posed by climate change include damage to infrastructure, leading to the loss of services, and deterioration in water quality – impacts that all increase risks to health. | Negative | | --- | --- | --- | | 5 Energy and emissions management Risk The close relationship between health and climate is undeniable, as illustrated by the consequences of extreme weather events on food security, the harmful air pollution resulting from wildfires, and the rising prevalence of infectious diseases. As a pharmaceutical company, the bulk of direct emissions come | • We have an opportunity to reduce GHG emissions from our manufacturing, operations and facilities and we announced our commitment to lead the energy transition with a goal to be 100% powered by renewable sources by 2030, and are committed to be a carbon neutral company in our direct operations by 2030. | | | 6 Talent attraction and retention Risk Ability to attract and retain the right technical talent with differing skill sets is a difficult challenge to address.\n\nStructured Table Relationships:\n- 5 | IN CASE OF RISK, APPROACH TO ADAPT OR MITIGATE: • \u0007We have an opportunity to reduce GHG emissions from our manufacturing, operations and facilities and we announced our commitment to lead the energy transition with a goal to be 100% powered by renewable sources by 2030, and are committed to be a carbon neutral company in our direct operations by 2030.\n\nKey Values:\n- IN CASE OF RISK, APPROACH TO ADAPT OR MITIGATE: • \u0007We have an opportunity to reduce GHG emissions from our manufacturing, operations and facilities and we announced our commitment to lead the energy transition with a goal to be 100% powered by renewable sources by 2030, and are committed to be a carbon neutral company in our direct operations by 2030. (5)\n\nClimate Quantities:\n- 100%\n- Target year: 2030\n\nOriginal Table:\n| SL. NO. | MATERIAL ISSUE IDENTIFIED INDICATE WHETHER RISK OR OPPORTUNITY (R/O) RATIONALE FOR IDENTIFYING THE RISK/ OPPORTUNITY | IN CASE OF RISK, APPROACH TO ADAPT OR MITIGATE | FINANCIAL IMPLICATIONS OF THE RISK OR OPPORTUNITY (INDICATE POSITIVE OR NEGATIVE IMPLICATIONS) |\n| --- | --- | --- | --- |\n| 4 | Water management Waste Manag",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 9",
+     "date": "2022-23",
+     "score": 0.9469859600067139,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 24 Overview Of The Entity’S Material Responsible Business Conduct Issues",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p29:c187",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If \n\nSurrounding Context: Yes, independent assurance is carried out by DNV Business Assurance India Private Limited (DNV) PROVIDE DETAILS OF GREENHOUSE GAS EMISSIONS (SCOPE 1 AND SCOPE 2 EMISSIONS) & ITS INTENSITY PARAMETERS UNITS FY 2022-23 FY 2021 – 22 1. Total Scope 1 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 2,14,257 3,02,466 2. Total Scope 2 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 1,37,627 1,66,247 Total Scope 1 and Scope 2 emissions per rupee of turnover (MT/INR Million) ‑ 1.4 2.2 Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity Not available 0 0 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Yes, independent assurance is carried out by DNV Business Assurance India Private Limited (DNV) 1. 6.\n\nStructured Table Relationships:\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | 2,14,257: 1,37,627\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | 3,02,466: 1,66,247\n- Total Scope 1 and Scope 2 emissions per rupee of turnover (MT/INR Million) - | 2,14,257: 1.4\n- Total Scope 1 and Scope 2 emissions per rupee of turnover (MT/INR Million) - | 3,02,466: 2.2\n- Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity Not available | 2,14,257: 0\n- Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity Not available | 3,02,466: 0\n\nKey Values:\n- 2,14,257: 1,37,627 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent)\n- 3,02,466: 1,66,247 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent)\n- 2,14,257: 1.4 (Total Scope 1 and Scope 2 emissions per rupee of turnover (MT/INR Million) -)\n- 3,02,466: 2.2 (Total Scope 1 and Scope 2 e",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 29",
+     "date": "2022-23",
+     "score": 0.6601877212524414,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If ",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "12.5% reduction in our indirect carbon emissions (Scope 3) by 2030",
+    "claim_type": "pct_reduction",
+    "scope": [
+     "3"
+    ],
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": 12.5,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-142530660dcd:c65:6a25a98b43",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-142530660dcd",
+    "page": 14,
+    "vagueness_score": 0.0031,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.85,
+   "rationale": [
+    "Page 14 lists the company's 2030 environmental goals as \"100% renewable power by 2030\" and \"Carbon neutral in direct operations (Scope 1 and 2 emissions) by 2030,\" with no 12.5% Scope 3 reduction target. [report:BRSR_2022-23-142530660dcd:p14:c70]",
+    "The Scope 3 emissions table reports actuals of 9,21,055 tCO2e (FY 2022-23) and 9,20,609 tCO2e (FY 2021-22) only, with no target or baseline year. [report:BRSR_2022-23-142530660dcd:p32:c211]",
+    "The computed facts mark the Scope 3 series as insufficient_data because the baseline or target year is not stated, with baseline_value null. [COMPUTED FACTS]",
+    "The SBTi registry shows the validated Scope 3 near-term target is 51.6% per INR value added by FY2030 from FY2023, not a 12.5% absolute reduction. [registry:sbti:INE089A01031]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p14:c70",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 14\n\nSection: BRSR Section B — Management and Process Disclosures > A. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS\n\nSurrounding Context: 1. Note 3: We strengthened our commitment to sustainability and announced renewed Environmental, Social, and Governance (ESG) goals for 2030 to make more meaningful impact through our sustainable development strategy. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS 1. • 100% renewable power by 2030 2. • Carbon neutral in direct operations (Scope 1 and 2 emissions) by 2030 3.\n\nOriginal Table:\n| 10 | DETAILS OF REVIEW OF NGRBCS BY THE COMPANY SUBJECT FOR REVIEW P1 P2 P3 P4 P5 P6 P7 P8 P9 Performance against above policies and follow up action The Sustainability and CSR Committee reviews the performance against the ESG goals and targets of the Company. The Committee also updates the Board regarding deliberation and reviews on such matters. The Company has also constituted internal Sustainability Council which drives the implementation and program on the ESG goals and targets. The policies of the Company are reviewed periodically or on need basis by the respective department heads/ business heads/ Executive Directors. During such assessment, the efficacy of the policies is reviewed and necessary changes to policies and procedures are implemented. |\n| --- | --- |\n| | The Sustainability and CSR Committee reviews the performance on quarterly basis. |\n| | Compliance with statutory requirements of relevance to the principles and rectification of any non-compliances In its governance role, the Sustainability Council reviews Compliance with the statutory requirements of relevance to the principles and rectification of any non-compliances, if any. The Council reviews the compliances periodically. The same is also reviewed by the Sustainability and CSR Committee on a quarterly basis. |",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 14",
+     "date": "2022-23",
+     "score": 0.7231494188308716,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > A. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p32:c211",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 32\n\nSection: BRSR Section C — Principle 6: Environment > LOCATED IN AREAS OF WATER STRESS, PROVIDE THE FOLLOWING INFORMATION\n\nSurrounding Context: 1. 3 WATER WITHDRAWAL, CONSUMPTION AND DISCHARGE IN AREAS OF WATER STRESS (IN KILOLITRES): FOR EACH FACILITY / PLANT LOCATED IN AREAS OF WATER STRESS, PROVIDE THE FOLLOWING INFORMATION (v) Others 0 0 ‑ No treatment 0 0 ‑ With treatment – please specify level of treatment 0 0 Total water discharged (in kilolitres) 3,830 3,775 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency Yes, independent assurance is carried out by DNV Business Assurance India Private Limited (DNV) 2. 4 PLEASE PROVIDE DETAILS OF TOTAL SCOPE 3 EMISSIONS & ITS INTENSITY PARAMETERS UNITS FY 2022-23 FY 2021 – 22 Total Scope 3 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 9,21,055 9,20,609 Total Scope 3 emissions per rupee of turnover 3.8 4.3 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity 0 0 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency Yes, independent assurance is carried out by DNV Business Assurance India Private Limited (DNV) 3. 5. WITH RESPECT TO THE ECOLOGICALLY SENSI\n\nStructured Table Relationships:\n- Total Scope 3 emissions per rupee of turnover | 9,21,055: 3.8\n- Total Scope 3 emissions per rupee of turnover | 9,20,609: 4.3\n- Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity | 9,21,055: 0\n- Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity | 9,20,609: 0\n\nKey Values:\n- 9,21,055: 3.8 (Total Scope 3 emissions per rupee of turnover)\n- 9,20,609: 4.3 (Total Scope 3 emissions per rupee of turnover)\n- 9,21,055: 0 (Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity)\n- 9,20,609: 0 (Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity)\n\nClimate Quantities:\n- Scopes: 3\n\nOriginal Table:\n| Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | 9,21,055 | 9,20,609 |\n| --- | --- | --- |\n| Total Scope 3 emissions per rupee of turnover | 3.8 | 4.3 |\n| Total Scope 3 emission intensity (optional) –",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 32",
+     "date": "2022-23",
+     "score": 0.6505861282348633,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > LOCATED IN AREAS OF WATER STRESS, PROVIDE THE FOLLOWING INFORMATION",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE089A01031",
+     "source_type": "registry",
+     "company_id": "INE089A01031",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Dr. Reddy’s Laboratories Ltd.; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2030; long-term status: Validated Targets; net-zero status: Validated Targets, net-zero year FY2045; target language: Overall Net-Zero Target:\nDr. Reddy’s Laboratories Ltd. commits to achieve net-zero greenhouse gas emissions across the value chain by FY2045.\n\nNear-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 80.0% by FY2030 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased assets, downstream transportation and distribution, processing of sold products and end-of-life treatment of sold products 51.6% per INR value added within the same timeframe.\n\nLong-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 90.0% by FY2045 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce absolute scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased ass.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-11-06"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-142530660dcd:c65:6a25a98b43",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope3_emissions",
+    "unit": "tCO2e",
+    "target_reduction": 0.125,
+    "baseline_year": null,
+    "target_year": 2030,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 921055.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": 0.0004844619159707353,
+    "values": {
+     "2021": 920609.0,
+     "2022": 921055.0
+    },
+    "sources": [
+     {
+      "metric": "scope3_emissions",
+      "fiscal_year": "2021-22",
+      "page": 32,
+      "doc_id": "BRSR_2022-23-142530660dcd"
+     },
+     {
+      "metric": "scope3_emissions",
+      "fiscal_year": "2022-23",
+      "page": 32,
+      "doc_id": "BRSR_2022-23-142530660dcd"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We are investing in solar, wind and hydel projects, acquiring solar plants through joint ventures, moving from coal to cogeneration systems, and using briquette‑based boilers rather than fuel oil‑based boilers to reduce our greenhouse gas emissions and accelerate our green transition.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-142530660dcd:c184:a883c8058f",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-142530660dcd",
+    "page": 29,
+    "vagueness_score": 0.4886,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 29 reports Total Scope 1 emissions of 2,14,257 metric tonnes of CO2 equivalent for FY 2022-23 and 3,02,466 for FY 2021-22. [report:BRSR_2022-23-142530660dcd:p29:c182]",
+    "Page 29 reports Total Scope 2 emissions of 1,37,627 metric tonnes of CO2 equivalent for FY 2022-23 and 1,66,247 for FY 2021-22. [report:BRSR_2022-23-142530660dcd:p29:c182]",
+    "Page 9 states a goal to be 100% powered by renewable sources by 2030 and carbon neutral in direct operations by 2030. [report:BRSR_2022-23-142530660dcd:p9:c35]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p29:c182",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If \n\nImportant Metrics:\n- 1, 2, 2022, 23, 2021, 22, 1: Yes, independent assurance is carried out by DNV Business Assurance India Private Limited (DNV) PROVIDE DETAILS OF GREENHOUSE GAS EMISSIONS (SCOPE 1 AND SCOPE 2 EMISSIONS) & ITS INTENSITY PARAMETERS UNITS FY 2022-23 FY 2021 – 22 1.\n- 1, N2, 2,14,257, 3,02,466, 2: Total Scope 1 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 2,14,257 3,02,466 2.\n- 2, N2, 1,37,627, 1,66,247, 1, 2, 1.4, 2.2, 1, 2: Total Scope 2 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 1,37,627 1,66,247 Total Scope 1 and Scope 2 emissions per rupee of turnover (MT/INR Million) ‑ 1.4 2.2 Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes, independent assurance is carried out by DNV Business Assurance India Private Limited (DNV)\n\nPROVIDE DETAILS OF GREENHOUSE GAS EMISSIONS (SCOPE 1 AND SCOPE 2 EMISSIONS) & ITS INTENSITY\n\nPARAMETERS UNITS FY 2022-23 FY 2021 – 22\n\n1. Total Scope 1 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 2,14,257 3,02,466\n2. Total Scope 2 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available)\n\nMetric tonnes of CO2 equivalent\n\n1,37,627 1,66,247\n\nTotal Scope 1 and Scope 2 emissions per rupee of turnover (MT/INR Million)\n\n‑\n\n1.4 2.2\n\nTotal Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 29",
+     "date": "2022-23",
+     "score": 0.41501882672309875,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If ",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p29:c187",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If \n\nSurrounding Context: Yes, independent assurance is carried out by DNV Business Assurance India Private Limited (DNV) PROVIDE DETAILS OF GREENHOUSE GAS EMISSIONS (SCOPE 1 AND SCOPE 2 EMISSIONS) & ITS INTENSITY PARAMETERS UNITS FY 2022-23 FY 2021 – 22 1. Total Scope 1 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 2,14,257 3,02,466 2. Total Scope 2 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 1,37,627 1,66,247 Total Scope 1 and Scope 2 emissions per rupee of turnover (MT/INR Million) ‑ 1.4 2.2 Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity Not available 0 0 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Yes, independent assurance is carried out by DNV Business Assurance India Private Limited (DNV) 1. 6.\n\nStructured Table Relationships:\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | 2,14,257: 1,37,627\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | 3,02,466: 1,66,247\n- Total Scope 1 and Scope 2 emissions per rupee of turnover (MT/INR Million) - | 2,14,257: 1.4\n- Total Scope 1 and Scope 2 emissions per rupee of turnover (MT/INR Million) - | 3,02,466: 2.2\n- Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity Not available | 2,14,257: 0\n- Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity Not available | 3,02,466: 0\n\nKey Values:\n- 2,14,257: 1,37,627 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent)\n- 3,02,466: 1,66,247 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent)\n- 2,14,257: 1.4 (Total Scope 1 and Scope 2 emissions per rupee of turnover (MT/INR Million) -)\n- 3,02,466: 2.2 (Total Scope 1 and Scope 2 e",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 29",
+     "date": "2022-23",
+     "score": 0.4048563838005066,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If ",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p9:c35",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 9\n\nSection: BRSR Section A — General Disclosures > 24 Overview Of The Entity’S Material Responsible Business Conduct Issues\n\nSurrounding Context: | 4 Water management Waste Management Risk The potential risks to water and sanitation services posed by climate change include damage to infrastructure, leading to the loss of services, and deterioration in water quality – impacts that all increase risks to health. | Negative | | --- | --- | --- | | 5 Energy and emissions management Risk The close relationship between health and climate is undeniable, as illustrated by the consequences of extreme weather events on food security, the harmful air pollution resulting from wildfires, and the rising prevalence of infectious diseases. As a pharmaceutical company, the bulk of direct emissions come | • We have an opportunity to reduce GHG emissions from our manufacturing, operations and facilities and we announced our commitment to lead the energy transition with a goal to be 100% powered by renewable sources by 2030, and are committed to be a carbon neutral company in our direct operations by 2030. | | | 6 Talent attraction and retention Risk Ability to attract and retain the right technical talent with differing skill sets is a difficult challenge to address.\n\nStructured Table Relationships:\n- 5 | IN CASE OF RISK, APPROACH TO ADAPT OR MITIGATE: • \u0007We have an opportunity to reduce GHG emissions from our manufacturing, operations and facilities and we announced our commitment to lead the energy transition with a goal to be 100% powered by renewable sources by 2030, and are committed to be a carbon neutral company in our direct operations by 2030.\n\nKey Values:\n- IN CASE OF RISK, APPROACH TO ADAPT OR MITIGATE: • \u0007We have an opportunity to reduce GHG emissions from our manufacturing, operations and facilities and we announced our commitment to lead the energy transition with a goal to be 100% powered by renewable sources by 2030, and are committed to be a carbon neutral company in our direct operations by 2030. (5)\n\nClimate Quantities:\n- 100%\n- Target year: 2030\n\nOriginal Table:\n| SL. NO. | MATERIAL ISSUE IDENTIFIED INDICATE WHETHER RISK OR OPPORTUNITY (R/O) RATIONALE FOR IDENTIFYING THE RISK/ OPPORTUNITY | IN CASE OF RISK, APPROACH TO ADAPT OR MITIGATE | FINANCIAL IMPLICATIONS OF THE RISK OR OPPORTUNITY (INDICATE POSITIVE OR NEGATIVE IMPLICATIONS) |\n| --- | --- | --- | --- |\n| 4 | Water management Waste Manag",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 9",
+     "date": "2022-23",
+     "score": 0.3608076870441437,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 24 Overview Of The Entity’S Material Responsible Business Conduct Issues",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p14:c70",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 14\n\nSection: BRSR Section B — Management and Process Disclosures > A. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS\n\nSurrounding Context: 1. Note 3: We strengthened our commitment to sustainability and announced renewed Environmental, Social, and Governance (ESG) goals for 2030 to make more meaningful impact through our sustainable development strategy. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS 1. • 100% renewable power by 2030 2. • Carbon neutral in direct operations (Scope 1 and 2 emissions) by 2030 3.\n\nOriginal Table:\n| 10 | DETAILS OF REVIEW OF NGRBCS BY THE COMPANY SUBJECT FOR REVIEW P1 P2 P3 P4 P5 P6 P7 P8 P9 Performance against above policies and follow up action The Sustainability and CSR Committee reviews the performance against the ESG goals and targets of the Company. The Committee also updates the Board regarding deliberation and reviews on such matters. The Company has also constituted internal Sustainability Council which drives the implementation and program on the ESG goals and targets. The policies of the Company are reviewed periodically or on need basis by the respective department heads/ business heads/ Executive Directors. During such assessment, the efficacy of the policies is reviewed and necessary changes to policies and procedures are implemented. |\n| --- | --- |\n| | The Sustainability and CSR Committee reviews the performance on quarterly basis. |\n| | Compliance with statutory requirements of relevance to the principles and rectification of any non-compliances In its governance role, the Sustainability Council reviews Compliance with the statutory requirements of relevance to the principles and rectification of any non-compliances, if any. The Council reviews the compliances periodically. The same is also reviewed by the Sustainability and CSR Committee on a quarterly basis. |",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 14",
+     "date": "2022-23",
+     "score": 0.14083021879196167,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > A. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE089A01031",
+     "source_type": "registry",
+     "company_id": "INE089A01031",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Dr. Reddy’s Laboratories Ltd.; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2030; long-term status: Validated Targets; net-zero status: Validated Targets, net-zero year FY2045; target language: Overall Net-Zero Target:\nDr. Reddy’s Laboratories Ltd. commits to achieve net-zero greenhouse gas emissions across the value chain by FY2045.\n\nNear-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 80.0% by FY2030 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased assets, downstream transportation and distribution, processing of sold products and end-of-life treatment of sold products 51.6% per INR value added within the same timeframe.\n\nLong-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 90.0% by FY2045 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce absolute scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased ass.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-11-06"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "85% transition from air to sea shipment was observed.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 85.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-142530660dcd:c209:2761fe8dfe",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-142530660dcd",
+    "page": 32,
+    "vagueness_score": 0.1451,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Report page 3 lists employee and stakeholder metrics such as 83% retention post parental leave and 80% of value chain partners in the ESG capacity building program.",
+    "Report page 9 describes a commitment to 100% renewable power by 2030 and carbon neutrality in direct operations by 2030.",
+    "Report page 14 covers ESG policy review and compliance governance.",
+    "The SBTi registry entry lists absolute scope 1, 2, and 3 emissions reduction targets but no air-to-sea shipment metric."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p3:c3",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 3\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > Principle 1 Principle 2 Principle 3\n\nImportant Metrics:\n- 83%, 3: to work rate and 83% retention rate for our permanent employees post parental leave 3.\n- 97%, 1: • 97% of employees were provided skill upgradation training 1.\n- 92%, 2: • 92% of our employees received periodic training, viz., on business, business conduct and ethics, compliance regulations, and ESG parameter 2.\n- 3: • No disciplinary action against Directors/ KMPs/ Employees/ Workers by any law enforcement agencies for charges of bribery/ corruption 3.\n- 80%, 4, 1: • 80% of value chain partners in terms of value was were part of our ESG capacity building program Principle 4 RESPECT THE INTERESTS OF AND BE RESPONSIVE TO ALL ITS STAKEHOLDERS 1.\n- 2: • Comprehensive stakeholder engagement to understand their expectations, inform our strategy and communicate our progress 2.\n\nClimate Quantities:\n- 83%\n- 97%\n- 92%\n- 80%\n\nSource Text:\nto work rate and 83% retention rate for our permanent employees post parental leave\n3. • 97% of employees were provided skill upgradation training\n1. • 92% of our employees received periodic training, viz., on business, business conduct and ethics, compliance regulations, and ESG parameter\n2. • No disciplinary action against Directors/ KMPs/ Employees/ Workers by any law enforcement agencies for charges of bribery/ corruption\n3. • 80% of value chain partners in terms of value was were part of our ESG capacity building program\n\nPrinciple 4\n\nRESPECT THE INTERESTS OF AND BE RESPONSIVE TO ALL ITS STAKEHOLDERS\n\n1. • Comprehensive stakeholder engagement to understand their expectations, inform our strategy and communicate our progress\n2. • National award for the empowerment of persons with disabilities through our community focussed program",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 3",
+     "date": "2022-23",
+     "score": 0.0031914087012410164,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > Principle 1 Principle 2 Principle 3",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p14:c70",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 14\n\nSection: BRSR Section B — Management and Process Disclosures > A. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS\n\nSurrounding Context: 1. Note 3: We strengthened our commitment to sustainability and announced renewed Environmental, Social, and Governance (ESG) goals for 2030 to make more meaningful impact through our sustainable development strategy. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS 1. • 100% renewable power by 2030 2. • Carbon neutral in direct operations (Scope 1 and 2 emissions) by 2030 3.\n\nOriginal Table:\n| 10 | DETAILS OF REVIEW OF NGRBCS BY THE COMPANY SUBJECT FOR REVIEW P1 P2 P3 P4 P5 P6 P7 P8 P9 Performance against above policies and follow up action The Sustainability and CSR Committee reviews the performance against the ESG goals and targets of the Company. The Committee also updates the Board regarding deliberation and reviews on such matters. The Company has also constituted internal Sustainability Council which drives the implementation and program on the ESG goals and targets. The policies of the Company are reviewed periodically or on need basis by the respective department heads/ business heads/ Executive Directors. During such assessment, the efficacy of the policies is reviewed and necessary changes to policies and procedures are implemented. |\n| --- | --- |\n| | The Sustainability and CSR Committee reviews the performance on quarterly basis. |\n| | Compliance with statutory requirements of relevance to the principles and rectification of any non-compliances In its governance role, the Sustainability Council reviews Compliance with the statutory requirements of relevance to the principles and rectification of any non-compliances, if any. The Council reviews the compliances periodically. The same is also reviewed by the Sustainability and CSR Committee on a quarterly basis. |",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 14",
+     "date": "2022-23",
+     "score": 0.0018265723483636975,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > A. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p9:c35",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 9\n\nSection: BRSR Section A — General Disclosures > 24 Overview Of The Entity’S Material Responsible Business Conduct Issues\n\nSurrounding Context: | 4 Water management Waste Management Risk The potential risks to water and sanitation services posed by climate change include damage to infrastructure, leading to the loss of services, and deterioration in water quality – impacts that all increase risks to health. | Negative | | --- | --- | --- | | 5 Energy and emissions management Risk The close relationship between health and climate is undeniable, as illustrated by the consequences of extreme weather events on food security, the harmful air pollution resulting from wildfires, and the rising prevalence of infectious diseases. As a pharmaceutical company, the bulk of direct emissions come | • We have an opportunity to reduce GHG emissions from our manufacturing, operations and facilities and we announced our commitment to lead the energy transition with a goal to be 100% powered by renewable sources by 2030, and are committed to be a carbon neutral company in our direct operations by 2030. | | | 6 Talent attraction and retention Risk Ability to attract and retain the right technical talent with differing skill sets is a difficult challenge to address.\n\nStructured Table Relationships:\n- 5 | IN CASE OF RISK, APPROACH TO ADAPT OR MITIGATE: • \u0007We have an opportunity to reduce GHG emissions from our manufacturing, operations and facilities and we announced our commitment to lead the energy transition with a goal to be 100% powered by renewable sources by 2030, and are committed to be a carbon neutral company in our direct operations by 2030.\n\nKey Values:\n- IN CASE OF RISK, APPROACH TO ADAPT OR MITIGATE: • \u0007We have an opportunity to reduce GHG emissions from our manufacturing, operations and facilities and we announced our commitment to lead the energy transition with a goal to be 100% powered by renewable sources by 2030, and are committed to be a carbon neutral company in our direct operations by 2030. (5)\n\nClimate Quantities:\n- 100%\n- Target year: 2030\n\nOriginal Table:\n| SL. NO. | MATERIAL ISSUE IDENTIFIED INDICATE WHETHER RISK OR OPPORTUNITY (R/O) RATIONALE FOR IDENTIFYING THE RISK/ OPPORTUNITY | IN CASE OF RISK, APPROACH TO ADAPT OR MITIGATE | FINANCIAL IMPLICATIONS OF THE RISK OR OPPORTUNITY (INDICATE POSITIVE OR NEGATIVE IMPLICATIONS) |\n| --- | --- | --- | --- |\n| 4 | Water management Waste Manag",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 9",
+     "date": "2022-23",
+     "score": 0.001668643206357956,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 24 Overview Of The Entity’S Material Responsible Business Conduct Issues",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE089A01031",
+     "source_type": "registry",
+     "company_id": "INE089A01031",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Dr. Reddy’s Laboratories Ltd.; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2030; long-term status: Validated Targets; net-zero status: Validated Targets, net-zero year FY2045; target language: Overall Net-Zero Target:\nDr. Reddy’s Laboratories Ltd. commits to achieve net-zero greenhouse gas emissions across the value chain by FY2045.\n\nNear-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 80.0% by FY2030 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased assets, downstream transportation and distribution, processing of sold products and end-of-life treatment of sold products 51.6% per INR value added within the same timeframe.\n\nLong-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 90.0% by FY2045 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce absolute scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased ass.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-11-06"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "With appropriate planning and management, we have optimized the utilization of trucks resulting in a reduction of trips and overall carbon footprint.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-142530660dcd:c209:f925f3a644",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-142530660dcd",
+    "page": 32,
+    "vagueness_score": 0.7649,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.97,
+   "rationale": [
+    "Page 32 of the BRSR report states the company measures Scope 3 emissions and has driven major projects to reduce carbon footprint, but the source text does not mention trucks, truck trips, or truck utilization optimization.",
+    "The SBTi registry data for INE089A01031 covers Scope 1, 2, and 3 emissions targets and renewable power, with no mention of trucking or transportation trip reduction.",
+    "The remaining report pages address governance, LCA findings, and recycled input material, but none reference truck utilization or trip reduction."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p32:c208",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 32\n\nSection: BRSR Section C — Principle 6: Environment > LOCATED IN AREAS OF WATER STRESS, PROVIDE THE FOLLOWING INFORMATION\n\nImportant Metrics:\n- 100%: 100% of our critical and strategic suppliers have valid air, water & waste consent.\n- 66%, 14001: 66% of our strategic partner's are also certified under ISO 14001 – Environmental Management System.\n- 3: However, we also measure our Scope 3 emissions to address the emission hotspots in the value chain.\n\nClimate Quantities:\n- 100%\n- 66%\n- Scopes: 3\n\nSource Text:\nTO THE ENVIRONMENT, ARISING FROM THE VALUE CHAIN OF THE ENTITY. WHAT MITIGATION OR ADAPTATION MEASURES HAVE BEEN TAKEN BY THE ENTITY IN THIS REGARD\nThere is no significant adverse impact to the environment, arising from the value chain partners. 100% of our critical and strategic suppliers have valid air, water & waste consent. 66% of our strategic partner's are also certified under ISO 14001 – Environmental Management System.\n\nHowever, we also measure our Scope 3 emissions to address the emission hotspots in the value chain. To address the reduction in carbon footprint we have driven major projects around:",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 32",
+     "date": "2022-23",
+     "score": 0.17385762929916382,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > LOCATED IN AREAS OF WATER STRESS, PROVIDE THE FOLLOWING INFORMATION",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p14:c67",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 14\n\nSection: BRSR Section B — Management and Process Disclosures > A. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS\n\nImportant Metrics:\n- 31, 10: given in page 31 of the Integrated report of the Company 10 DETAILS OF REVIEW OF NGRBCS BY THE COMPANY SUBJECT FOR REVIEW P1 P2 P3 P4 P5 P6 P7 P8 P9 Performance against above policies and follow up action The Sustainability and CSR Committee reviews the performance against the ESG goals and targets of the Company.\n\nSource Text:\ngiven in page 31 of the Integrated report of the Company\n\n10 DETAILS OF REVIEW OF NGRBCS BY THE COMPANY SUBJECT FOR REVIEW P1 P2 P3 P4 P5 P6 P7 P8 P9\nPerformance against above policies and follow up action\n\nThe Sustainability and CSR Committee reviews the performance against the ESG goals and targets of the Company. The Committee also updates the Board regarding deliberation and reviews on such matters. The Company has also constituted internal Sustainability Council which drives the implementation and program on the ESG goals and targets. The policies of the Company are reviewed periodically or on need basis by the respective department heads/ business heads/ Executive Directors. During such assessment, the efficacy of the policies is reviewed and necessary changes to policies and procedures are implemented.\n\nThe Sustainability and CSR Committee reviews the performance on quarterly basis.\n\nCompliance with statutory requirements of relevance to the principles and rectification of any non‑compliances",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 14",
+     "date": "2022-23",
+     "score": 0.046171918511390686,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > A. BEING COMMITTED TO ENVIRONMENTAL STEWARDSHIP: REDUCING CARBON EMISSIONS",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p9:c33",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 9\n\nSection: BRSR Section A — General Disclosures > 24 Overview Of The Entity’S Material Responsible Business Conduct Issues\n\nSurrounding Context: | 4 Water management Waste Management Risk The potential risks to water and sanitation services posed by climate change include damage to infrastructure, leading to the loss of services, and deterioration in water quality – impacts that all increase risks to health. | Negative | | --- | --- | --- | | 5 Energy and emissions management Risk The close relationship between health and climate is undeniable, as illustrated by the consequences of extreme weather events on food security, the harmful air pollution resulting from wildfires, and the rising prevalence of infectious diseases. As a pharmaceutical company, the bulk of direct emissions come | • We have an opportunity to reduce GHG emissions from our manufacturing, operations and facilities and we announced our commitment to lead the energy transition with a goal to be 100% powered by renewable sources by 2030, and are committed to be a carbon neutral company in our direct operations by 2030. | | | 6 Talent attraction and retention Risk Ability to attract and retain the right technical talent with differing skill sets is a difficult challenge to address.\n\nStructured Table Relationships:\n- 5 Energy and emissions management Risk The close relationship between health and climate is undeniable, as illustrated by the consequences of extreme weather events on food security, the harmful air pollution resulting from wildfires, and the rising prevalence of infectious diseases. As a pharmaceutical company, the bulk of direct emissions come | Water risks are assessed as part of an established enterprise risk management framework periodically. We conducted thorough water risk and evaluation studies in at all of our watersheds to identify alternative rich water resources. Our water management strategy involves key focus areas including water efficiency and optimization, identifying alternate water sources for water security, and creating freshwater potential beyond the fence. This year, we achieved our goal of turning into a water positive company. We have waste management systems in place at all our facilities.: • We have an opportunity to reduce GHG emissions from our manufacturing, operations and facilities and we announced our commitment to lead the energy transition with a goal to be 100% powered by renewabl",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 9",
+     "date": "2022-23",
+     "score": 0.0372159369289875,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 24 Overview Of The Entity’S Material Responsible Business Conduct Issues",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p18:c95",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 18\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2 IF THERE ARE ANY SIGNIFICANT SOCIAL OR ENVIRONMENTAL CONCERNS AND/OR RISKS ARISING FROM PRODUCTION OR DISPOSAL OF YOUR\n\nImportant Metrics:\n- 2: 2 IF THERE ARE ANY SIGNIFICANT SOCIAL OR ENVIRONMENTAL CONCERNS AND/OR RISKS ARISING FROM PRODUCTION OR DISPOSAL OF YOUR PRODUCTS/ SERVICES, AS IDENTIFIED IN THE LIFE CYCLE PERSPECTIVE/ ASSESSMENTS (LCA) OR THROUGH ANY OTHER MEANS, BRIEFLY DESCRIBE THE SAME ALONG-WITH ACTION TAKEN TO MITIGATE THE SAME Action taken to mitigate significant social or environmental concerns and/or risks arising from production or disposal of products/ services SR.\n- 3: 3.\n\nSource Text:\n2 IF THERE ARE ANY SIGNIFICANT SOCIAL OR ENVIRONMENTAL CONCERNS AND/OR RISKS ARISING FROM PRODUCTION OR DISPOSAL OF YOUR PRODUCTS/ SERVICES, AS IDENTIFIED IN THE LIFE CYCLE PERSPECTIVE/ ASSESSMENTS (LCA) OR THROUGH ANY OTHER MEANS, BRIEFLY DESCRIBE THE SAME ALONG-WITH ACTION TAKEN TO MITIGATE THE SAME\n\nAction taken to mitigate significant social or environmental concerns and/or risks arising from production or disposal of products/ services\n\nSR. NAME OF PRODUCT/ SERVICE DESCRIPTION OF THE RISK/ CONCERN ACTION TAKEN\n\nThere were no significant social or environmental concerns raised from the LCA analysis of our three API products.\n\n3. PERCENTAGE OF RECYCLED OR REUSED INPUT MATERIAL TO TOTAL MATERIAL (BY VALUE) USED IN PRODUCTION (FOR MANUFACTURING INDUSTRY) OR PROVIDING SERVICES (FOR SERVICE INDUSTRY)",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 18",
+     "date": "2022-23",
+     "score": 0.007276367396116257,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2 IF THERE ARE ANY SIGNIFICANT SOCIAL OR ENVIRONMENTAL CONCERNS AND/OR RISKS ARISING FROM PRODUCTION OR DISPOSAL OF YOUR",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE089A01031",
+     "source_type": "registry",
+     "company_id": "INE089A01031",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Dr. Reddy’s Laboratories Ltd.; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2030; long-term status: Validated Targets; net-zero status: Validated Targets, net-zero year FY2045; target language: Overall Net-Zero Target:\nDr. Reddy’s Laboratories Ltd. commits to achieve net-zero greenhouse gas emissions across the value chain by FY2045.\n\nNear-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 80.0% by FY2030 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased assets, downstream transportation and distribution, processing of sold products and end-of-life treatment of sold products 51.6% per INR value added within the same timeframe.\n\nLong-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 90.0% by FY2045 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce absolute scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased ass.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-11-06"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We encourage dedicated transporters to shift to CNG vehicles from diesel.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-142530660dcd:c209:26feeccd0d",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-142530660dcd",
+    "page": 32,
+    "vagueness_score": 0.5711,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The report's stakeholder section describes engaging third party logistics service providers and transporters through annual meets, driver management centres and virtual meetings, with rewards for road safety practices and training on behavioural safety plus vehicle inspections for hardware compliance, but it does not mention CNG vehicles or a shift from diesel.",
+    "Page 30's leadership indicators cover packaging changes and environmental impact assessments with no reference to transporters adopting CNG.",
+    "The SBTi registry entry lists scope 1, 2 and 3 emissions reduction targets but contains no commitment about dedicated transporters switching to CNG vehicles."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p24:c148",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 24\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > 2 LIST STAKEHOLDER GROUPS IDENTIFIED AS KEY FOR YOUR ENTITY AND THE FREQUENCY OF ENGAGEMENT WITH EACH STAKEHOLDER GROUP\n\nImportant Metrics:\n- 5: 5.\n- 9: 9 Third Party logistics service provider's and CFA's No Annual meet at Campus, Driver Management centre, Virtual Meetings Frequent We provide rewards and recognition to third party logistics service providers for road safety practices.\n- 6: Through the driver management centre, we train and counsel the transporters on behavioural safety to ensure zero road accidents, and condu.ct vehicle inspections for improved hardware compliance 6.\n- 10: 10 Contract Workforce\n\nSource Text:\nsustainability through partners and local NGOs around the world. Additionally, we also run training, awareness and empowerment programmes.\nWe engage with local community to understand their challenges and work for their sustainable development.\n5. 9 Third Party logistics service provider's and CFA's No Annual meet at Campus, Driver Management centre, Virtual Meetings Frequent We provide rewards and recognition to third party logistics service providers for road safety practices. Through the driver management centre, we train and counsel the transporters on behavioural safety to ensure zero road accidents, and condu.ct vehicle inspections for improved hardware compliance\n6. 10 Contract Workforce",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 24",
+     "date": "2022-23",
+     "score": 0.008558913134038448,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > 2 LIST STAKEHOLDER GROUPS IDENTIFIED AS KEY FOR YOUR ENTITY AND THE FREQUENCY OF ENGAGEMENT WITH EACH STAKEHOLDER GROUP",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p30:c191",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > LEADERSHIP INDICATORS\n\nImportant Metrics:\n- 2: 2.\n- 9: 9.\n- 3: IF THE ENTITY HAS OPERATIONS/OFFICES IN/AROUND ECOLOGICALLY SENSITIVE AREAS (SUCH AS NATIONAL PARKS, WILDLIFE SANCTUARIES, BIOSPHERE RESERVES, WETLANDS, BIODIVERSITY HOTSPOTS, FORESTS, COASTAL REGULATION ZONES ETC.) WHERE ENVIRONMENTAL APPROVALS / CLEARANCES ARE REQUIRED, PLEASE SPECIFY DETAILS IN THE FOLLOWING FORMAT Nil 3.\n- 10, 4: 10 DETAILS OF ENVIRONMENTAL IMPACT ASSESSMENTS OF PROJECTS UNDERTAKEN BY THE ENTITY BASED ON APPLICABLE LAWS, IN THE CURRENT FINANCIAL YEAR NAME AND BRIEF DETAIL OF PROJECT EIA NOTIFICATION NUMBER DATE WHETHER CONDUCTED BY INDEPENDENT EXTERNAL AGENCY (YES / NO) RESULTS COMMUNICATED IN PUBLIC DOMAIN (YES / NO) RELEVANT WEB LINK Nil 4.\n- 11: 11.\n\nSource Text:\nboxes for commercialized products (Practin tablets), removed triple laminated films and LDPE bags from primary packaging (Ibandronate tablets).\n2. 9.\nIF THE ENTITY HAS OPERATIONS/OFFICES IN/AROUND ECOLOGICALLY SENSITIVE AREAS (SUCH AS NATIONAL PARKS, WILDLIFE SANCTUARIES, BIOSPHERE RESERVES, WETLANDS, BIODIVERSITY HOTSPOTS, FORESTS, COASTAL REGULATION ZONES ETC.) WHERE ENVIRONMENTAL APPROVALS / CLEARANCES ARE REQUIRED, PLEASE SPECIFY DETAILS IN THE FOLLOWING FORMAT Nil\n3. 10 DETAILS OF ENVIRONMENTAL IMPACT ASSESSMENTS OF PROJECTS UNDERTAKEN BY THE ENTITY BASED ON APPLICABLE LAWS, IN THE CURRENT FINANCIAL YEAR NAME AND BRIEF DETAIL OF PROJECT EIA NOTIFICATION NUMBER DATE WHETHER CONDUCTED BY INDEPENDENT EXTERNAL AGENCY (YES / NO) RESULTS COMMUNICATED IN PUBLIC DOMAIN (YES / NO) RELEVANT WEB LINK Nil\n4. 11.",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 30",
+     "date": "2022-23",
+     "score": 0.0004637323145288974,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > LEADERSHIP INDICATORS",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE089A01031",
+     "source_type": "registry",
+     "company_id": "INE089A01031",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Dr. Reddy’s Laboratories Ltd.; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2030; long-term status: Validated Targets; net-zero status: Validated Targets, net-zero year FY2045; target language: Overall Net-Zero Target:\nDr. Reddy’s Laboratories Ltd. commits to achieve net-zero greenhouse gas emissions across the value chain by FY2045.\n\nNear-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 80.0% by FY2030 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased assets, downstream transportation and distribution, processing of sold products and end-of-life treatment of sold products 51.6% per INR value added within the same timeframe.\n\nLong-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 90.0% by FY2045 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce absolute scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased ass.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-11-06"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We drive supplier engagement programs to help them opt for projects resulting in reduction of Carbon footprint.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-142530660dcd:c209:c7beacee1a",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-142530660dcd",
+    "page": 32,
+    "vagueness_score": 0.6408,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.8,
+   "rationale": [
+    "Page 32 states the company has driven major projects to address the reduction in carbon footprint. [report:BRSR_2022-23-142530660dcd:p32:c208]",
+    "Page 32 reports that 100% of critical and strategic suppliers have valid air, water and waste consent and 66% of strategic partners are ISO 14001 certified. [report:BRSR_2022-23-142530660dcd:p32:c208]",
+    "Page 24 describes supplier engagement as including capability building programmes and discussions on ESG goals and efficiency. [report:BRSR_2022-23-142530660dcd:p24:c150]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p32:c208",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 32\n\nSection: BRSR Section C — Principle 6: Environment > LOCATED IN AREAS OF WATER STRESS, PROVIDE THE FOLLOWING INFORMATION\n\nImportant Metrics:\n- 100%: 100% of our critical and strategic suppliers have valid air, water & waste consent.\n- 66%, 14001: 66% of our strategic partner's are also certified under ISO 14001 – Environmental Management System.\n- 3: However, we also measure our Scope 3 emissions to address the emission hotspots in the value chain.\n\nClimate Quantities:\n- 100%\n- 66%\n- Scopes: 3\n\nSource Text:\nTO THE ENVIRONMENT, ARISING FROM THE VALUE CHAIN OF THE ENTITY. WHAT MITIGATION OR ADAPTATION MEASURES HAVE BEEN TAKEN BY THE ENTITY IN THIS REGARD\nThere is no significant adverse impact to the environment, arising from the value chain partners. 100% of our critical and strategic suppliers have valid air, water & waste consent. 66% of our strategic partner's are also certified under ISO 14001 – Environmental Management System.\n\nHowever, we also measure our Scope 3 emissions to address the emission hotspots in the value chain. To address the reduction in carbon footprint we have driven major projects around:",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 32",
+     "date": "2022-23",
+     "score": 0.89418625831604,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > LOCATED IN AREAS OF WATER STRESS, PROVIDE THE FOLLOWING INFORMATION",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-142530660dcd:p24:c150",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-142530660dcd\n\nPage: 24\n\nSection: BRSR Section C — Principle 4: Stakeholder Responsiveness > 2 LIST STAKEHOLDER GROUPS IDENTIFIED AS KEY FOR YOUR ENTITY AND THE FREQUENCY OF ENGAGEMENT WITH EACH STAKEHOLDER GROUP\n\nSurrounding Context: 2 LIST STAKEHOLDER GROUPS IDENTIFIED AS KEY FOR YOUR ENTITY AND THE FREQUENCY OF ENGAGEMENT WITH EACH STAKEHOLDER GROUP WHETHER IDENTIFIED AS VULNERABLE & MARGINALIZED GROUP PURPOSE AND SCOPE OF ENGAGEMENT INCLUDING KEY TOPICS AND CONCERNS RAISED DURING SUCH ENGAGEMENT CHANNELS OF COMMUNICATION FREQUENCY OF ENGAGEMENT STAKEHOLDER GROUP SR. 1. 5 Customers No Physical and virtual meetings, customer events, calls, e‑mail, website Daily We engage with our customers to ensure regular supply of the products, keep them informed about new products, participate in the bids/ tenders and maximize the outreach of our products. 2. 6 Suppliers & Partners No On site meetings, virtual meeting, business partners meet, supplier forums, partner events, calls, e‑mail, website Frequent/ Quarterly Governance calls/ Annual meet Making a holistic impact on the health of patients worldwide requires us to work with partners across the healthcare value chain.\n\nOriginal Table:\n| SR. | STAKEHOLDER GROUP | WHETHER IDENTIFIED AS VULNERABLE & MARGINALIZED GROUP | CHANNELS OF COMMUNICATION FREQUENCY OF ENGAGEMENT | PURPOSE AND SCOPE OF ENGAGEMENT INCLUDING KEY TOPICS AND CONCERNS RAISED DURING SUCH ENGAGEMENT |\n| --- | --- | --- | --- | --- |\n| 5 | Customers | No | Physical and virtual meetings, customer events, calls, e-mail, website Daily | We engage with our customers to ensure regular supply of the products, keep them informed about new products, participate in the bids/ tenders and maximize the outreach of our products. |\n| 6 | Suppliers & Partners | No | On site meetings, virtual meeting, business partners meet, supplier forums, partner events, calls, e-mail, website Frequent/ Quarterly Governance calls/ Annual meet | Making a holistic impact on the health of patients worldwide requires us to work with partners across the healthcare value chain. We emphasize fair, transparent, and ethical practices and seek partners who share the same commitment towards compliance with laws, regulations, published standards and environmental practices. Our supplier engagement includes capability building programmes, audit CAPA governance and tracking, business partner meets and includes discussions on our ESG goals, efficiency",
+     "url_or_citation": "BRSR_2022-23-142530660dcd page 24",
+     "date": "2022-23",
+     "score": 0.029988933354616165,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 4: Stakeholder Responsiveness > 2 LIST STAKEHOLDER GROUPS IDENTIFIED AS KEY FOR YOUR ENTITY AND THE FREQUENCY OF ENGAGEMENT WITH EACH STAKEHOLDER GROUP",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "100% powered by renewable sources by 2030",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": 100.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c46:5670a540f1",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3be0f35ac686",
+    "page": 11,
+    "vagueness_score": 0.0092,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.96,
+   "rationale": [
+    "The report's announced 2030 ESG goals include \"100% renewable power (RE100) by 2030\" under reducing carbon emissions. [report:BRSR_2023-24-3be0f35ac686:p20:c99]",
+    "Current figures show 56% of electricity consumption through renewable power and 48% of total energy consumption from renewable sources, describing present performance rather than the 2030 target. [report:BRSR_2023-24-3be0f35ac686:p5:c9]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p20:c99",
+     "text": "100% renewable power (RE100) by 2030"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p5:c9",
+     "text": "56% of electricity consumption through renewable power"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p5:c9",
+     "text": "48% of total energy consumption is from renewable sources"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p20:c99",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 20\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Integrated Annual Report 2023-24\n\nImportant Metrics:\n- 993225, 3: https://www.drreddys.com/media/993225/csr-policy.pdf https://www.drreddys.com/cms/cms/sites/default/files/static/supplier-code-of-conduct-new.pdf 3.\n- 3, 2030: Note 3: We strengthened our commitment to sustainability and announced new environmental, social, and governance (ESG) goals for 2030 to make more meaningful impact through our sustainable development strategy.\n- 100%, 2030, 1, 2, 2030, 12.5%, 3, 2030, 2025: Being committed to environmental stewardship: Reducing carbon emissions • 100% renewable power (RE100) by 2030 • Carbon neutral in direct operations (Scope 1 and 2 emissions) by 2030 • 12.5% reduction in our indirect carbon emissions (Scope 3) by 2030 Water positivity: • Water positive by 2025 B.\n- 1.5 bn, 2030, 25%, 2027, 3, 2027: Making our products accessible and affordable for patients Access: • Serve 1.5 bn+ patients by 2030 Affordability: • 25% of our new launches to be the first to market by 2027 Innovation: • 3 innovative solutions (products, services and platforms) every year to improve standard of treatment from 2027 C.\n\nClimate Quantities:\n- 100%\n- 12.5%\n- 25%\n- Scopes: 1, 2, 3\n- Target year: 2030\n\nSource Text:\nhttps://www.drreddys.com/media/993225/csr-policy.pdf https://www.drreddys.com/cms/cms/sites/default/files/static/supplier-code-of-conduct-new.pdf\n3.\nNote 3: We strengthened our commitment to sustainability and announced new environmental, social, and governance (ESG) goals for 2030 to make more meaningful impact through our sustainable development strategy. A. Being committed to environmental stewardship: Reducing carbon emissions • 100% renewable power (RE100) by 2030 • Carbon neutral in direct operations (Scope 1 and 2 emissions) by 2030 • 12.5% reduction in our indirect carbon emissions (Scope 3) by 2030 Water positivity: • Water positive by 2025 B. Making our products accessible and affordable for patients Access: • Serve 1.5 bn+ patients by 2030 Affordability: • 25% of our new launches to be the first to market by 2027 Innovation: • 3 innovative solutions (products, services and platforms) every year to improve standard of treatment from 2027 C.",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 20",
+     "date": "2023-24",
+     "score": 0.9757915735244751,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Integrated Annual Report 2023-24",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p5:c9",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 5\n\nSection: BRSR Section C — Principle 6: Environment > Respect the interests of and be responsive to all its stakeholders\n\nImportant Metrics:\n- 100%, 6, 48%, 7%, 14%, 1, 2, 56%, 102,582, 6%, 3, 7: annum y 100% of plant or offices were assessed for human rights issues Principle 6 Respect and make efforts to protect and restore the environment y 48% of total energy consumption is from renewable sources y 7% reduction in fresh water intensity from previous financial year y 14% absolute reduction in Scope 1 & 2 emissions from previous financial year y 56% of electricity consumption through renewable power y 102,582 KL of harvested rainwater consumed y 6% absolute reduction in Scope 3 emissions from previous financial year Principle 7 Influencing public and regulatory policy, in a responsible and transparent manner y Associated with eight trade and industry chambers/associations to foster dialogue on industry growth drivers, innovation and shaping public policy y Public policy advocacy on important issues such as regulatory changes, R&D and intellectual property protection, access and affordability, and marketing practices y No adverse order/action from regulatory authorities in issues related to anti‑competitive conduct\n\nGraph or Trend Interpretation From Text:\n- annum y 100% of plant or offices were assessed for human rights issues Principle 6 Respect and make efforts to protect and restore the environment y 48% of total energy consumption is from renewable sources y 7% reduction in fresh water intensity from previous financial year y 14% absolute reduction in Scope 1 & 2 emissions from previous financial year y 56% of electricity consumption through renewable power y 102,582 KL of harvested rainwater consumed y 6% absolute reduction in Scope 3 emissions from previous financial year Principle 7 Influencing public and regulatory policy, in a responsible and transparent manner y Associated with eight trade and industry chambers/associations to foster dialogue on industry growth drivers, innovation and shaping public policy y Public policy advocacy on important issues such as regulatory changes, R&D and intellectual property protection, access and affordability, and marketing practices y No adverse order/action from regulatory authorities in issues related to anti‑competitive conduct\n\nClimate Quantities:\n- 100%\n- 48%\n- 7%\n- 14%\n- 56%\n- 102,582 KL\n- 6%\n- Scopes: 1, 2, 3\n\nSource Text:\nannum\n\ny 100% of",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 5",
+     "date": "2023-24",
+     "score": 0.3715169131755829,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Respect the interests of and be responsive to all its stakeholders",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "to be a carbon neutral company in our direct operations by 2030",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c46:4e2e62f730",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3be0f35ac686",
+    "page": 11,
+    "vagueness_score": 0.2727,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report's stated 2030 ESG goals include \"Carbon neutral in direct operations (Scope 1 and 2 emissions) by 2030.\" [report:BRSR_2023-24-3be0f35ac686:p20:c99]",
+    "This matches the claim's direct operations scope and 2030 target year."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p20:c99",
+     "text": "Carbon neutral in direct operations (Scope 1 and 2 emissions) by 2030"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p20:c99",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 20\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Integrated Annual Report 2023-24\n\nImportant Metrics:\n- 993225, 3: https://www.drreddys.com/media/993225/csr-policy.pdf https://www.drreddys.com/cms/cms/sites/default/files/static/supplier-code-of-conduct-new.pdf 3.\n- 3, 2030: Note 3: We strengthened our commitment to sustainability and announced new environmental, social, and governance (ESG) goals for 2030 to make more meaningful impact through our sustainable development strategy.\n- 100%, 2030, 1, 2, 2030, 12.5%, 3, 2030, 2025: Being committed to environmental stewardship: Reducing carbon emissions • 100% renewable power (RE100) by 2030 • Carbon neutral in direct operations (Scope 1 and 2 emissions) by 2030 • 12.5% reduction in our indirect carbon emissions (Scope 3) by 2030 Water positivity: • Water positive by 2025 B.\n- 1.5 bn, 2030, 25%, 2027, 3, 2027: Making our products accessible and affordable for patients Access: • Serve 1.5 bn+ patients by 2030 Affordability: • 25% of our new launches to be the first to market by 2027 Innovation: • 3 innovative solutions (products, services and platforms) every year to improve standard of treatment from 2027 C.\n\nClimate Quantities:\n- 100%\n- 12.5%\n- 25%\n- Scopes: 1, 2, 3\n- Target year: 2030\n\nSource Text:\nhttps://www.drreddys.com/media/993225/csr-policy.pdf https://www.drreddys.com/cms/cms/sites/default/files/static/supplier-code-of-conduct-new.pdf\n3.\nNote 3: We strengthened our commitment to sustainability and announced new environmental, social, and governance (ESG) goals for 2030 to make more meaningful impact through our sustainable development strategy. A. Being committed to environmental stewardship: Reducing carbon emissions • 100% renewable power (RE100) by 2030 • Carbon neutral in direct operations (Scope 1 and 2 emissions) by 2030 • 12.5% reduction in our indirect carbon emissions (Scope 3) by 2030 Water positivity: • Water positive by 2025 B. Making our products accessible and affordable for patients Access: • Serve 1.5 bn+ patients by 2030 Affordability: • 25% of our new launches to be the first to market by 2027 Innovation: • 3 innovative solutions (products, services and platforms) every year to improve standard of treatment from 2027 C.",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 20",
+     "date": "2023-24",
+     "score": 0.9296906590461731,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Integrated Annual Report 2023-24",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Our decarbonisation strategy focusses on energy mix, conservation, performance, transition, and eventually carbon sequestration with meaningful investments in afforestation and sustainable agriculture.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c47:0bcd660a34",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3be0f35ac686",
+    "page": 11,
+    "vagueness_score": 0.8635,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.82,
+   "rationale": [
+    "Page 11 states the company is committed to being 100% powered by renewable sources by 2030 and carbon neutral in its direct operations by 2030 [report:BRSR_2023-24-3be0f35ac686:p11:c46].",
+    "Page 11 presents energy and emissions management as a material risk whose mitigation approach is transitioning to 100% renewable power by 2030 [report:BRSR_2023-24-3be0f35ac686:p11:c48].",
+    "The provided evidence does not mention carbon sequestration, afforestation investments, or sustainable agriculture [report:BRSR_2023-24-3be0f35ac686:p11:c46; report:BRSR_2023-24-3be0f35ac686:p11:c48; report:BRSR_2023-24-3be0f35ac686:p15:c71]."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p11:c46",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 11\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nImportant Metrics:\n- 2: Our non‑hazardous waste is either recycled, reused, or recovered through other means Negative/Positive 2.\n- 5: 5 Energy and emissions management Risk The close relationship between health and climate is undeniable, as illustrated by the consequences of extreme weather events on food security, the harmful air pollution resulting from wildfires, and the rising prevalence of infectious diseases.\n- 100%, 2030,, 2030: y We are committed to leading the energy transition with a goal to be 100% powered by renewable sources by 2030, and to be a carbon neutral company in our direct operations by 2030\n\nClimate Quantities:\n- 100%\n- Target year: 2030\n\nSource Text:\nOur non‑hazardous waste is either recycled, reused, or recovered through other means Negative/Positive\n2. 5 Energy and emissions management\nRisk The close relationship between health and climate is undeniable, as illustrated by the consequences of extreme weather events on food security, the harmful air pollution resulting from wildfires, and the rising prevalence of infectious diseases. As a pharmaceutical company, the bulk of direct emissions come from running boilers and indirect emissions from purchased electricity.\n\ny We are committed to leading the energy transition with a goal to be 100% powered by renewable sources by 2030, and to be a carbon neutral company in our direct operations by 2030",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 11",
+     "date": "2023-24",
+     "score": 0.10988269001245499,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p11:c48",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 11\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nSurrounding Context: Material responsible business conduct and sustainability issues pertaining to environmental and social matters that present a risk or an opportunity to your business, rationale for identifying the same, approach to adapt or mitigate the risk along with its financial implications Sl. Material issue identified Indicate whether risk or opportunity (R/O) Rationale for identifying the risk/ opportunity In case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) 1. 4 Water Management Waste Management Risk/ Opportunity The potential risks to water and sanitation services posed by climate change include damage to infrastructure, leading to the loss of services, and deterioration in water quality – impacts that all increase risks to health. Our non‑hazardous waste is either recycled, reused, or recovered through other means Negative/Positive 2. 5 Energy and emissions management Risk The close relationship between health and climate is undeniable, as illustrated by the consequences of extreme weather events on food security, the harmful air pollution resulting from wildfires, and the rising prevalence of infect\n\nStructured Table Relationships:\n- emissions / health and climate is undeniable, | In case of risk, approach to adapt or mitigate: transition with a goal to be 100%\n- management / as illustrated by the consequences | In case of risk, approach to adapt or mitigate: powered by renewable sources by 2030,\n- security, the harmful air pollution | In case of risk, approach to adapt or mitigate: our direct operations by 2030\n\nKey Values:\n- In case of risk, approach to adapt or mitigate: transition with a goal to be 100% (emissions / health and climate is undeniable,)\n- In case of risk, approach to adapt or mitigate: powered by renewable sources by 2030, (management / as illustrated by the consequences)\n- In case of risk, approach to adapt or mitigate: our direct operations by 2030 (security, the harmful air pollution)\n\nClimate Quantities:\n- 100%\n- Target year: 2030\n\nOriginal Table:\n| Sl. No. | Material issue identified | Indicate whether risk or opportunity | Rationale for identifying the risk/ opportunity | Column 5 | In case of risk, approach to adapt or miti",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 11",
+     "date": "2023-24",
+     "score": 0.0970495343208313,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p15:c71",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 15\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nSurrounding Context: Material responsible business conduct and sustainability issues pertaining to environmental and social matters that present a risk or an opportunity to your business, rationale for identifying the same, approach to adapt or mitigate the risk along with its financial implications Sl. Material issue identified Indicate whether risk or opportunity (R/O) Rationale for identifying the risk/ opportunity In case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) 1. 12 Investment in new sustainable technologies Opportunity Along with helping reduce our impact on the climate, investment in sustainable technologies also helps us improve resource efficiency, productivity, and yield while cutting down costs, and waste. y At our API manufacturing sites, we implement technologies such as Low Temperature Evaporator (LTE) to recover clean water from RO reject water, Brown's gas in boilers to reduce fuel consumption, and Closed Circuit Reverse Osmosis for a smaller footprint than conventional RO systems y We used technologies such as Membrane Bio Reactor to reduce the overall footprint of our wastewater treatment fac\n\nOriginal Table:\n| Sl. No. | Material issue identified | Indicate whether risk or opportunity | Rationale for identifying the risk/ opportunity | Column 5 | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative |\n| --- | --- | --- | --- | --- | --- | --- |\n| | | (R/O) | | | | implications) |\n| 12 | Investment in | Opportunity | Along with helping reduce our | y | At our API manufacturing sites, we | Positive |\n| | new | | impact on the climate, investment in | | implement technologies such as Low | |\n| | sustainable | | sustainable technologies also helps | | Temperature Evaporator (LTE) to recover | |\n| | technologies | | us improve resource efficiency, productivity, and yield while cutting down costs, and waste. | | clean water from RO reject water, Brown's gas in boilers to reduce fuel consumption, and Closed Circuit Reverse Osmosis for a smaller footprint than | |\n| | | | | | conventional RO systems | |\n| | | | | y | We used technologies such as | |\n| | | | | | Membrane Bio ",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 15",
+     "date": "2023-24",
+     "score": 0.06922689080238342,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "This includes reducing our energy consumption with energy-efficient technologies and processes, adopting low or no carbon fuels, substituting fossil fuels in boilers with alternate biomass fuel sources such as rice husk and sawdust briquettes, purchasing energy from renewable sources, and realigning our business operations to lower emissions",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c47:7c9189dae0",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3be0f35ac686",
+    "page": 11,
+    "vagueness_score": 0.6206,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.85,
+   "rationale": [
+    "Page 15 reports energy-saving technologies including \"Brown's gas in boilers to reduce fuel consumption,\" Low Temperature Evaporator, and Closed Circuit Reverse Osmosis.",
+    "Page 11 states a commitment to be \"100% powered by renewable sources by 2030\" and \"carbon neutral company in our direct operations by 2030,\" and notes direct emissions largely come from \"running boilers.\"",
+    "The evidence contains no mention of rice husk, sawdust briquettes, low or no carbon fuels, or realigning business operations, so those specific elements of the claim are neither confirmed nor denied."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p15:c71",
+     "text": "Brown's gas in boilers to reduce fuel consumption"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p11:c46",
+     "text": "100% powered by renewable sources by 2030"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p11:c46",
+     "text": "carbon neutral company in our direct operations by 2030"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p11:c46",
+     "text": "running boilers"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p11:c46",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 11\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nImportant Metrics:\n- 2: Our non‑hazardous waste is either recycled, reused, or recovered through other means Negative/Positive 2.\n- 5: 5 Energy and emissions management Risk The close relationship between health and climate is undeniable, as illustrated by the consequences of extreme weather events on food security, the harmful air pollution resulting from wildfires, and the rising prevalence of infectious diseases.\n- 100%, 2030,, 2030: y We are committed to leading the energy transition with a goal to be 100% powered by renewable sources by 2030, and to be a carbon neutral company in our direct operations by 2030\n\nClimate Quantities:\n- 100%\n- Target year: 2030\n\nSource Text:\nOur non‑hazardous waste is either recycled, reused, or recovered through other means Negative/Positive\n2. 5 Energy and emissions management\nRisk The close relationship between health and climate is undeniable, as illustrated by the consequences of extreme weather events on food security, the harmful air pollution resulting from wildfires, and the rising prevalence of infectious diseases. As a pharmaceutical company, the bulk of direct emissions come from running boilers and indirect emissions from purchased electricity.\n\ny We are committed to leading the energy transition with a goal to be 100% powered by renewable sources by 2030, and to be a carbon neutral company in our direct operations by 2030",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 11",
+     "date": "2023-24",
+     "score": 0.545593798160553,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p15:c71",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 15\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nSurrounding Context: Material responsible business conduct and sustainability issues pertaining to environmental and social matters that present a risk or an opportunity to your business, rationale for identifying the same, approach to adapt or mitigate the risk along with its financial implications Sl. Material issue identified Indicate whether risk or opportunity (R/O) Rationale for identifying the risk/ opportunity In case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) 1. 12 Investment in new sustainable technologies Opportunity Along with helping reduce our impact on the climate, investment in sustainable technologies also helps us improve resource efficiency, productivity, and yield while cutting down costs, and waste. y At our API manufacturing sites, we implement technologies such as Low Temperature Evaporator (LTE) to recover clean water from RO reject water, Brown's gas in boilers to reduce fuel consumption, and Closed Circuit Reverse Osmosis for a smaller footprint than conventional RO systems y We used technologies such as Membrane Bio Reactor to reduce the overall footprint of our wastewater treatment fac\n\nOriginal Table:\n| Sl. No. | Material issue identified | Indicate whether risk or opportunity | Rationale for identifying the risk/ opportunity | Column 5 | In case of risk, approach to adapt or mitigate | Financial implications of the risk or opportunity (Indicate positive or negative |\n| --- | --- | --- | --- | --- | --- | --- |\n| | | (R/O) | | | | implications) |\n| 12 | Investment in | Opportunity | Along with helping reduce our | y | At our API manufacturing sites, we | Positive |\n| | new | | impact on the climate, investment in | | implement technologies such as Low | |\n| | sustainable | | sustainable technologies also helps | | Temperature Evaporator (LTE) to recover | |\n| | technologies | | us improve resource efficiency, productivity, and yield while cutting down costs, and waste. | | clean water from RO reject water, Brown's gas in boilers to reduce fuel consumption, and Closed Circuit Reverse Osmosis for a smaller footprint than | |\n| | | | | | conventional RO systems | |\n| | | | | y | We used technologies such as | |\n| | | | | | Membrane Bio ",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 15",
+     "date": "2023-24",
+     "score": 0.48879846930503845,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "minimise energy consumption",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c69:d87358571a",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3be0f35ac686",
+    "page": 15,
+    "vagueness_score": 0.8819,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim \"minimise energy consumption\" includes no numeric value, unit, scope, baseline year, or target year.",
+    "The report's energy table reports total energy consumed of 4,040,012 GJ in FY2023 and 4,873,328 GJ in FY2024."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p38:c234",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > Integrated Annual Report 2023-24\n\nSurrounding Context: 1. PRINCIPLE 6: BUSINESSES SHOULD RESPECT AND MAKE EFFORTS TO PROTECT AND RESTORE THE ENVIRONMENT Essential Indicators 1. 1. Details of total energy consumption (in Joules or multiples) and energy intensity Parameters FY2024 (GJ) FY2023 (GJ) From renewable sources (in GJ) Total electricity consumption (A) 963,642 618,954 Total fuel consumption (B) 1,358,825 530,555 Energy consumption through other sources (C) 0 0 Total energy consumed from renewable sources (A+B+C) 2,322,468 1,149,509 From non-renewable sources (in GJ) Total electricity consumption (D) 604,565 728,792 Total fuel consumption (E) 1,946,295 2,161,711 Energy consumption through other sources (F) 0 0 Total energy consumed from non‑renewable sources (D+E+F) 2,550,861 2,890,503 Total energy consumed (A+B+C+D+E+F) 4,873,328 4,040,012 Energy intensity per rupee of turnover1 (Total energy consumed/Revenue from operations) GJ/` mn 17.5 16.4 Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP)2 (Total energy consumed/Revenue from operations adjusted for PPP) GJ/Revenue adjusted to PPP 391.0 364.3 Energy intensity in terms of physical output GJ/Tonne of Product 69.7 57.1 Energy intensity (optional)\n\nStructured Table Relationships:\n- Total electricity consumption (A) | FY2024 (GJ): 963,642\n- Total electricity consumption (A) | FY2023 (GJ): 618,954\n- Total fuel consumption (B) | FY2024 (GJ): 1,358,825\n- Total fuel consumption (B) | FY2023 (GJ): 530,555\n- Energy consumption through other sources (C) | FY2024 (GJ): 0\n- Energy consumption through other sources (C) | FY2023 (GJ): 0\n- Total energy consumed from renewable sources (A+B+C) | FY2024 (GJ): 2,322,468\n- Total energy consumed from renewable sources (A+B+C) | FY2023 (GJ): 1,149,509\n- Total electricity consumption (D) | FY2024 (GJ): 604,565\n- Total electricity consumption (D) | FY2023 (GJ): 728,792\n- Total fuel consumption (E) | FY2024 (GJ): 1,946,295\n- Total fuel consumption (E) | FY2023 (GJ): 2,161,711\n- Energy consumption through other sources (F) | FY2024 (GJ): 0\n- Energy consumption through other sources (F) | FY2023 (GJ): 0\n- Total energy consumed from non-renewable sources (D+E+F) | FY2024 (GJ): 2,550,861\n- Total energy consumed from non-renewable sources (D+E+F) | FY2023 (GJ): 2,890,503\n- Total energy consumed (A+B+C+D+E+F) | FY2024 (GJ): 4,87",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 38",
+     "date": "2023-24",
+     "score": 0.05968779698014259,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Integrated Annual Report 2023-24",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Carbon neutral in direct operations (Scope 1 and 2 emissions) by 2030",
+    "claim_type": "net_zero",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c99:eb3f44b349",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3be0f35ac686",
+    "page": 20,
+    "vagueness_score": 0.1744,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The report states the company is committed \"to be a carbon neutral company in our direct operations by 2030\" (evidence p11 c46).",
+    "This matches the claim's scope (direct operations, Scope 1 and 2) and target year (2030).",
+    "Reported Scope 1 and Scope 2 emissions for FY2024 were 189,530 and 114,655 metric tonnes of CO2 equivalent respectively (evidence p40 c245)."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p11:c46",
+     "text": "We are committed to leading the energy transition with a goal to be 100% powered by renewable sources by 2030, and to be a carbon neutral company in our direct operations by 2030"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p11:c46",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 11\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nImportant Metrics:\n- 2: Our non‑hazardous waste is either recycled, reused, or recovered through other means Negative/Positive 2.\n- 5: 5 Energy and emissions management Risk The close relationship between health and climate is undeniable, as illustrated by the consequences of extreme weather events on food security, the harmful air pollution resulting from wildfires, and the rising prevalence of infectious diseases.\n- 100%, 2030,, 2030: y We are committed to leading the energy transition with a goal to be 100% powered by renewable sources by 2030, and to be a carbon neutral company in our direct operations by 2030\n\nClimate Quantities:\n- 100%\n- Target year: 2030\n\nSource Text:\nOur non‑hazardous waste is either recycled, reused, or recovered through other means Negative/Positive\n2. 5 Energy and emissions management\nRisk The close relationship between health and climate is undeniable, as illustrated by the consequences of extreme weather events on food security, the harmful air pollution resulting from wildfires, and the rising prevalence of infectious diseases. As a pharmaceutical company, the bulk of direct emissions come from running boilers and indirect emissions from purchased electricity.\n\ny We are committed to leading the energy transition with a goal to be 100% powered by renewable sources by 2030, and to be a carbon neutral company in our direct operations by 2030",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 11",
+     "date": "2023-24",
+     "score": 0.9687424302101135,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p40:c245",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 40\n\nSection: BRSR Section C — Principle 6: Environment > Integrated Annual Report 2023-24\n\nSurrounding Context: 1. 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity Parameters Units FY2024 FY2023 Total Scope 1 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 189,530 214,257 Total Scope 2 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 114,655 137,627 Total Scope 1 and Scope 2 emission intensity per rupee of turnover1 (Total Scope 1 and Scope 2 GHG emissions/Revenue from operations) MT/` mn 1.1 1.4 Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP)2 (Total Scope 1 and Scope 2 GHG emissions/Revenue from operations adjusted for PPP) MT/Revenue adjusted to PPP 24.4 31.8 Total Scope 1 and Scope 2 emission intensity in terms of physical output MT/Tonne of Product 4.3 5.0 Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity ‑‑ ‑ ‑ 1 Revenue as per IFRS Consolidated for FY2024 & FY2023 2 PPP – IMF conversion factors for FY2024: 22.4 and FY2023: 22.17 (Source - https://www.imf.org/external/datamapper/PPPEX\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | FY2024: 189,530\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | FY2023: 214,257\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | FY2024: 114,655\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | FY2023: 137,627\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover1 (Total Scope 1 and Scope 2 GHG emissions/Revenue from operations) MT/` mn | FY2024: 1.1\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover1 (Total Scope 1 and Scope 2 GHG emissions/Revenue from operations) MT/` mn | FY2023: 1.4\n- Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP)2 (Total Scope 1 and Scope 2 GHG emissions/Revenue ",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 40",
+     "date": "2023-24",
+     "score": 0.7236976027488708,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Integrated Annual Report 2023-24",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "12.5% reduction in our indirect carbon emissions (Scope 3) by 2030",
+    "claim_type": "pct_reduction",
+    "scope": [
+     "3"
+    ],
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": 12.5,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c99:7ff8772359",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3be0f35ac686",
+    "page": 20,
+    "vagueness_score": 0.0031,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.85,
+   "rationale": [
+    "The report's Scope 3 emissions table reports FY2024 emissions of 866,992 tCO2e and FY2023 emissions of 921,055 tCO2e and lists no 2030 reduction target.",
+    "The report's key metrics cite a 6% absolute reduction in Scope 3 emissions from the previous financial year, which is a year-over-year result rather than a 2030 target.",
+    "The SBTi registry lists a validated Scope 3 commitment of a 51.6% reduction per INR value added by FY2030 from a FY2023 base year."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p5:c9",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 5\n\nSection: BRSR Section C — Principle 6: Environment > Respect the interests of and be responsive to all its stakeholders\n\nImportant Metrics:\n- 100%, 6, 48%, 7%, 14%, 1, 2, 56%, 102,582, 6%, 3, 7: annum y 100% of plant or offices were assessed for human rights issues Principle 6 Respect and make efforts to protect and restore the environment y 48% of total energy consumption is from renewable sources y 7% reduction in fresh water intensity from previous financial year y 14% absolute reduction in Scope 1 & 2 emissions from previous financial year y 56% of electricity consumption through renewable power y 102,582 KL of harvested rainwater consumed y 6% absolute reduction in Scope 3 emissions from previous financial year Principle 7 Influencing public and regulatory policy, in a responsible and transparent manner y Associated with eight trade and industry chambers/associations to foster dialogue on industry growth drivers, innovation and shaping public policy y Public policy advocacy on important issues such as regulatory changes, R&D and intellectual property protection, access and affordability, and marketing practices y No adverse order/action from regulatory authorities in issues related to anti‑competitive conduct\n\nGraph or Trend Interpretation From Text:\n- annum y 100% of plant or offices were assessed for human rights issues Principle 6 Respect and make efforts to protect and restore the environment y 48% of total energy consumption is from renewable sources y 7% reduction in fresh water intensity from previous financial year y 14% absolute reduction in Scope 1 & 2 emissions from previous financial year y 56% of electricity consumption through renewable power y 102,582 KL of harvested rainwater consumed y 6% absolute reduction in Scope 3 emissions from previous financial year Principle 7 Influencing public and regulatory policy, in a responsible and transparent manner y Associated with eight trade and industry chambers/associations to foster dialogue on industry growth drivers, innovation and shaping public policy y Public policy advocacy on important issues such as regulatory changes, R&D and intellectual property protection, access and affordability, and marketing practices y No adverse order/action from regulatory authorities in issues related to anti‑competitive conduct\n\nClimate Quantities:\n- 100%\n- 48%\n- 7%\n- 14%\n- 56%\n- 102,582 KL\n- 6%\n- Scopes: 1, 2, 3\n\nSource Text:\nannum\n\ny 100% of",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 5",
+     "date": "2023-24",
+     "score": 0.6240241527557373,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Respect the interests of and be responsive to all its stakeholders",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p43:c263",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 43\n\nSection: BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity Parameters Units FY2024 FY2023 Total Scope 3 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 866,992 921,055 Total Scope 3 emissions per rupee of turnover1 MT/` mn 3.1 3.7 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity ‑ ‑ 1 Revenue as per IFRS Consolidated for FY2024 & FY2023 Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency Yes, independent assurance was carried out by DNV 2. 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along with prevention and remediation activities Not applicable 3.\n\nStructured Table Relationships:\n- Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | FY2024: 866,992\n- Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | FY2023: 921,055\n- Total Scope 3 emissions per rupee of turnover1 MT/` mn | FY2024: 3.1\n- Total Scope 3 emissions per rupee of turnover1 MT/` mn | FY2023: 3.7\n\nKey Values:\n- FY2024: 866,992 (Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent)\n- FY2023: 921,055 (Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent)\n- FY2024: 3.1 (Total Scope 3 emissions per rupee of turnover1 MT/` mn)\n- FY2023: 3.7 (Total Scope 3 emissions per rupee of turnover1 MT/` mn)\n\nClimate Quantities:\n- Scopes: 3\n\nOriginal Table:\n| Parameters Units | FY2024 | FY2023 |\n| --- | --- | --- |\n| Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent | 866,992 | 921,055 |\n| Total Scope 3 emissions per rupee of turnover1 MT/` mn | 3.1 | 3.7 |\n| Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 43",
+     "date": "2023-24",
+     "score": 0.6092643141746521,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE089A01031",
+     "source_type": "registry",
+     "company_id": "INE089A01031",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Dr. Reddy’s Laboratories Ltd.; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2030; long-term status: Validated Targets; net-zero status: Validated Targets, net-zero year FY2045; target language: Overall Net-Zero Target:\nDr. Reddy’s Laboratories Ltd. commits to achieve net-zero greenhouse gas emissions across the value chain by FY2045.\n\nNear-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 80.0% by FY2030 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased assets, downstream transportation and distribution, processing of sold products and end-of-life treatment of sold products 51.6% per INR value added within the same timeframe.\n\nLong-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 90.0% by FY2045 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce absolute scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased ass.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-11-06"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c99:7ff8772359",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope3_emissions",
+    "unit": "tCO2e",
+    "target_reduction": 0.125,
+    "baseline_year": null,
+    "target_year": 2030,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 866992.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.058696820493890134,
+    "values": {
+     "2022": 921055.0,
+     "2023": 866992.0
+    },
+    "sources": [
+     {
+      "metric": "scope3_emissions",
+      "fiscal_year": "2022-23",
+      "page": 43,
+      "doc_id": "BRSR_2023-24-3be0f35ac686"
+     },
+     {
+      "metric": "scope3_emissions",
+      "fiscal_year": "2023-24",
+      "page": 43,
+      "doc_id": "BRSR_2023-24-3be0f35ac686"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We are investing in solar, wind and hydel projects, acquiring solar plants through joint ventures",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c243:c3a87c750d",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3be0f35ac686",
+    "page": 40,
+    "vagueness_score": 0.5032,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The BRSR Principle 2 section reports 100% of R&D expenditure and 2.0% of FY2024 capex target environmental and social impacts, citing reduction in non-renewable energy usage and grey water reuse, with no mention of solar, wind, or hydel projects.",
+    "The BRSR Principle 6 section lists carbon footprint projects as air to sea shipment, truck loadability, low carbon transport fuels, and supplier engagement, with no mention of solar, wind, hydel, or joint ventures.",
+    "The SBTi registry entry for INE089A01031 describes emissions reduction targets but contains no mention of solar, wind, hydel projects or joint venture solar acquisitions."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p24:c130",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 24\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Leadership Indicators\n\nImportant Metrics:\n- 1: 1.\n- 2, 1: PRINCIPLE 2: BUSINESSES SHOULD PROVIDE GOODS AND SERVICES IN A MANNER THAT IS SUSTAINABLE AND SAFE Essential Indicators 1.\n- 100, 100, 2.0, 3.3: Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes to total R&D and capex investments made by the entity, respectively FY2024 FY2023 Details of improvements in environmental and social impacts R&D 100 100 R&D expenditure in various technologies is focussed on improving the environmental and social impacts of our products/processes Capex 2.0 3.3 Reduction in usage of non‑renewable energy sources.\n- 2: 2.\n\nSource Text:\nfor decision-making on conflict of interest disclosed to the Board for any business decisions, wherein any of the Directors are interested.\n1. PRINCIPLE 2: BUSINESSES SHOULD PROVIDE GOODS AND SERVICES IN A MANNER THAT IS SUSTAINABLE AND SAFE\n\nEssential Indicators\n\n1. 1. Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes to total R&D and capex investments made by the entity, respectively FY2024 FY2023 Details of improvements in environmental and social impacts R&D 100 100 R&D expenditure in various technologies is focussed on improving the environmental and social impacts of our products/processes Capex 2.0 3.3 Reduction in usage of non‑renewable energy sources. Reduction of freshwater footprint in plants by reusing grey water.\n2. 2. a. Does the entity have procedures in place for sustainable sourcing Yes, the Company has procedures in place for sustainable sourcing.",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 24",
+     "date": "2023-24",
+     "score": 0.011449097655713558,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Leadership Indicators",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p43:c262",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 43\n\nSection: BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nImportant Metrics:\n- 100%: 100% of our critical and strategic suppliers have valid air, water & waste consent.\n- 3: However, we also measure our Scope 3 emissions to address the emission hotspots in the value chain.\n- 1: To address the reduction in carbon footprint, we have driven major projects around: 1.\n- 2:  Air to sea shipment 2.\n- 3:  Truck Loadability: With appropriate planning and management, we have optimised the utilisation of trucks resulting in a reduction of trips and overall carbon footprint 3.\n- 4:  We encourage dedicated transporters to shift to low carbon fuels 4.\n\nClimate Quantities:\n- 100%\n- Scopes: 3\n\nSource Text:\nimpact to the environment, arising from the value chain partners. 100% of our critical and strategic suppliers have valid air, water & waste consent.\nHowever, we also measure our Scope 3 emissions to address the emission hotspots in the value chain. To address the reduction in carbon footprint, we have driven major projects around:\n\n1.  Air to sea shipment\n2.  Truck Loadability: With appropriate planning and management, we have optimised the utilisation of trucks resulting in a reduction of trips and overall carbon footprint\n3.  We encourage dedicated transporters to shift to low carbon fuels\n4.  We drive supplier engagement programmes to help them opt for projects resulting in reduction of Carbon footprint",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 43",
+     "date": "2023-24",
+     "score": 0.009599926881492138,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE089A01031",
+     "source_type": "registry",
+     "company_id": "INE089A01031",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Dr. Reddy’s Laboratories Ltd.; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2030; long-term status: Validated Targets; net-zero status: Validated Targets, net-zero year FY2045; target language: Overall Net-Zero Target:\nDr. Reddy’s Laboratories Ltd. commits to achieve net-zero greenhouse gas emissions across the value chain by FY2045.\n\nNear-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 80.0% by FY2030 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased assets, downstream transportation and distribution, processing of sold products and end-of-life treatment of sold products 51.6% per INR value added within the same timeframe.\n\nLong-Term Targets:\nDr. Reddy’s Laboratories Ltd. commits to reduce absolute scope 1 and 2 GHG emissions 90.0% by FY2045 from a FY2023 base year.* Dr. Reddy’s Laboratories Ltd. also commits to reduce absolute scope 3 GHG emissions from purchased goods and services, capital goods, fuel- and energy-related activities, upstream transportation and distribution, waste generated in operations, business travel, employee commuting, upstream leased ass.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-11-06"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Thus reducing overall carbon footprint in wastewater treatment plant.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c260:c617d4c549",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3be0f35ac686",
+    "page": 43,
+    "vagueness_score": 0.6637,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 43 gives the Low Temperature Evaporator outcome as \"Reduced steam & electrical energy consumption in wastewater treatment\" and provides no emissions quantity, baseline, or date.",
+    "The same page repeats \"Thus reducing overall carbon footprint in wastewater treatment plant,\" which is the company's own statement rather than independent evidence.",
+    "The evidence contains no quantified carbon footprint or energy-use figure for the wastewater treatment plant for any year, so the claim is neither backed nor contradicted."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p43:c264",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 43\n\nSection: BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity Parameters Units FY2024 FY2023 Total Scope 3 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 866,992 921,055 Total Scope 3 emissions per rupee of turnover1 MT/` mn 3.1 3.7 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity ‑ ‑ 1 Revenue as per IFRS Consolidated for FY2024 & FY2023 Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency Yes, independent assurance was carried out by DNV 2. 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along with prevention and remediation activities Not applicable 3.\n\nOriginal Table:\n| Sl. No. | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along with summary) | Outcome of the initiative |\n| --- | --- | --- | --- |\n| 1 | Installation of | In the wastewater & recycling system, there are multiple equipment's for | Reduced steam & electrical |\n| | Low temperature | treating wastewater. Traditionally, multiple effect evaporator (MEE) is being | energy consumption in |\n| | Evaporator (LTE) | used as tertiary treatment which we replaced by LTE. Thus reducing overall | wastewater treatment |\n| | | carbon footprint in wastewater treatment plant. | |\n| 2 | Baling Press | A baling press is a dedicated waste management machine that compresses | Reduce the volume, thereby |\n| | | materials into dense manageable bundles (bales) | decreasing no. of trucks for |\n| | | | transportation of waste |",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 43",
+     "date": "2023-24",
+     "score": 0.9888856410980225,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "we have optimised the utilisation of trucks resulting in a reduction of trips and overall carbon footprint",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c262:9ffc0e2a03",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3be0f35ac686",
+    "page": 43,
+    "vagueness_score": 0.566,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.7,
+   "rationale": [
+    "The baling press initiative compresses waste into dense bales, reducing volume and \"decreasing no. of trucks for transportation of waste.\"",
+    "The report links an overall carbon footprint reduction to replacing the multiple effect evaporator with an LTE in the wastewater treatment plant, not to truck operations.",
+    "No reported figure gives truck trips, truck utilisation, or transport-related emissions before and after any initiative."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p43:c260",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 43\n\nSection: BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nImportant Metrics:\n- 1: 1 Installation of Low temperature Evaporator (LTE) In the wastewater & recycling system, there are multiple equipment's for treating wastewater.\n- 2: Reduced steam & electrical energy consumption in wastewater treatment 2 Baling Press A baling press is a dedicated waste management machine that compresses materials into dense manageable bundles (bales) Reduce the volume, thereby decreasing no.\n- 4: of trucks for transportation of waste 4.\n- 5: 5.\n- in 100: Give details in 100 words/web-link Yes.\n\nSource Text:\n1 Installation of Low temperature Evaporator (LTE) In the wastewater & recycling system, there are multiple equipment's for treating wastewater.\nTraditionally, multiple effect evaporator (MEE) is being used as tertiary treatment which we replaced by LTE. Thus reducing overall carbon footprint in wastewater treatment plant. Reduced steam & electrical energy consumption in wastewater treatment 2 Baling Press A baling press is a dedicated waste management machine that compresses materials into dense manageable bundles (bales) Reduce the volume, thereby decreasing no. of trucks for transportation of waste\n4. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/web-link Yes. the Company has adopted a resilience strategy focussing on the ability to provide and maintain an acceptable level of service in the face of any planned or unplanned interruption related emergencies at its manufacturing facilities, IT, supply chain etc.",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 43",
+     "date": "2023-24",
+     "score": 0.30989962816238403,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p43:c264",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 43\n\nSection: BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity Parameters Units FY2024 FY2023 Total Scope 3 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 866,992 921,055 Total Scope 3 emissions per rupee of turnover1 MT/` mn 3.1 3.7 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity ‑ ‑ 1 Revenue as per IFRS Consolidated for FY2024 & FY2023 Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency Yes, independent assurance was carried out by DNV 2. 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along with prevention and remediation activities Not applicable 3.\n\nOriginal Table:\n| Sl. No. | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along with summary) | Outcome of the initiative |\n| --- | --- | --- | --- |\n| 1 | Installation of | In the wastewater & recycling system, there are multiple equipment's for | Reduced steam & electrical |\n| | Low temperature | treating wastewater. Traditionally, multiple effect evaporator (MEE) is being | energy consumption in |\n| | Evaporator (LTE) | used as tertiary treatment which we replaced by LTE. Thus reducing overall | wastewater treatment |\n| | | carbon footprint in wastewater treatment plant. | |\n| 2 | Baling Press | A baling press is a dedicated waste management machine that compresses | Reduce the volume, thereby |\n| | | materials into dense manageable bundles (bales) | decreasing no. of trucks for |\n| | | | transportation of waste |",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 43",
+     "date": "2023-24",
+     "score": 0.09535952657461166,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We encourage dedicated transporters to shift to low carbon fuels",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c262:ad2bb51258",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3be0f35ac686",
+    "page": 43,
+    "vagueness_score": 0.6531,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.92,
+   "rationale": [
+    "The page 43 table's transportation-related initiative (baling press) aims to reduce the number of trucks for waste transportation, with no mention of low carbon fuels or dedicated transporters.",
+    "Page 11 describes the company's own adoption of low or no carbon fuels and boiler substitution with biomass such as rice husk and sawdust briquettes, referring to its own operations rather than transporters.",
+    "No provided evidence mentions dedicated transporters or a program to encourage them to shift to low carbon fuels."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p11:c47",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 11\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nImportant Metrics:\n- 100%, 2030,, 2030: energy transition with a goal to be 100% powered by renewable sources by 2030, and to be a carbon neutral company in our direct operations by 2030 y \u0007Our decarbonisation strategy focusses on energy mix, conservation, performance, transition, and eventually carbon sequestration with meaningful investments in afforestation and sustainable agriculture.\n\nGraph or Trend Interpretation From Text:\n- This includes reducing our energy consumption with energy-efficient technologies and processes, adopting low or no carbon fuels, substituting fossil fuels in boilers with alternate biomass fuel sources such as rice husk and sawdust briquettes, purchasing energy from renewable sources, and realigning our business operations to lower emissions Negative\n\nClimate Quantities:\n- 100%\n- Target year: 2030\n\nSource Text:\nenergy transition with a goal to be 100% powered by renewable sources by 2030, and to be a carbon neutral company in our direct operations by 2030\ny \u0007Our decarbonisation strategy focusses on energy mix, conservation, performance, transition, and eventually carbon sequestration with meaningful investments in afforestation and sustainable agriculture. This includes reducing our energy consumption with energy-efficient technologies and processes, adopting low or no carbon fuels, substituting fossil fuels in boilers with alternate biomass fuel sources such as rice husk and sawdust briquettes, purchasing energy from renewable sources, and realigning our business operations to lower emissions\n\nNegative",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 11",
+     "date": "2023-24",
+     "score": 0.03678731992840767,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p43:c264",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 43\n\nSection: BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity Parameters Units FY2024 FY2023 Total Scope 3 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 866,992 921,055 Total Scope 3 emissions per rupee of turnover1 MT/` mn 3.1 3.7 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity ‑ ‑ 1 Revenue as per IFRS Consolidated for FY2024 & FY2023 Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency Yes, independent assurance was carried out by DNV 2. 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along with prevention and remediation activities Not applicable 3.\n\nOriginal Table:\n| Sl. No. | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along with summary) | Outcome of the initiative |\n| --- | --- | --- | --- |\n| 1 | Installation of | In the wastewater & recycling system, there are multiple equipment's for | Reduced steam & electrical |\n| | Low temperature | treating wastewater. Traditionally, multiple effect evaporator (MEE) is being | energy consumption in |\n| | Evaporator (LTE) | used as tertiary treatment which we replaced by LTE. Thus reducing overall | wastewater treatment |\n| | | carbon footprint in wastewater treatment plant. | |\n| 2 | Baling Press | A baling press is a dedicated waste management machine that compresses | Reduce the volume, thereby |\n| | | materials into dense manageable bundles (bales) | decreasing no. of trucks for |\n| | | | transportation of waste |",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 43",
+     "date": "2023-24",
+     "score": 0.004680698271840811,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We drive supplier engagement programmes to help them opt for projects resulting in reduction of Carbon footprint",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-3be0f35ac686:c262:8938a8ec56",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-3be0f35ac686",
+    "page": 43,
+    "vagueness_score": 0.6369,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.8,
+   "rationale": [
+    "The claim provides no number, scope, or date for the supplier engagement programmes it describes.",
+    "Page 24 reports an ESG Capability Building Programme for value chain partners with 8 programmes held and 11% of value chain partners covered [report:BRSR_2023-24-3be0f35ac686:p24:c132], but it does not describe helping suppliers opt for carbon footprint reduction projects.",
+    "Page 43 describes the company's own internal initiatives, such as a Low temperature Evaporator and a baling press [report:BRSR_2023-24-3be0f35ac686:p43:c264], that reduce its own carbon footprint rather than engaging suppliers."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p43:c264",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 43\n\nSection: BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity Parameters Units FY2024 FY2023 Total Scope 3 emissions (Break‑up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 866,992 921,055 Total Scope 3 emissions per rupee of turnover1 MT/` mn 3.1 3.7 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity ‑ ‑ 1 Revenue as per IFRS Consolidated for FY2024 & FY2023 Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency Yes, independent assurance was carried out by DNV 2. 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along with prevention and remediation activities Not applicable 3.\n\nOriginal Table:\n| Sl. No. | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along with summary) | Outcome of the initiative |\n| --- | --- | --- | --- |\n| 1 | Installation of | In the wastewater & recycling system, there are multiple equipment's for | Reduced steam & electrical |\n| | Low temperature | treating wastewater. Traditionally, multiple effect evaporator (MEE) is being | energy consumption in |\n| | Evaporator (LTE) | used as tertiary treatment which we replaced by LTE. Thus reducing overall | wastewater treatment |\n| | | carbon footprint in wastewater treatment plant. | |\n| 2 | Baling Press | A baling press is a dedicated waste management machine that compresses | Reduce the volume, thereby |\n| | | materials into dense manageable bundles (bales) | decreasing no. of trucks for |\n| | | | transportation of waste |",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 43",
+     "date": "2023-24",
+     "score": 0.07697059214115143,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Corporate Overview Strategic Review Statutory Reports Financial Statements",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-3be0f35ac686:p24:c132",
+     "source_type": "report",
+     "company_id": "INE089A01031",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-3be0f35ac686\n\nPage: 24\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Leadership Indicators\n\nSurrounding Context: Leadership Indicators 1. Awareness programmes conducted for value chain partners on any of the principles during the financial year Sr. Total number of awareness programmes held Topics/principles covered under the training Percentage of value chain partners covered (by value of business done with such partners) under the awareness programmes 1. 1 545 Defensive Driving training & Road safety awareness 98 2. 2 8 ESG Capability Building Programme 11 2.\n\nStructured Table Relationships:\n- R&D | FY2024: 100\n- R&D | FY2023 Details of improvements in environmental and social impacts: 100 R&D expenditure in various technologies is focussed on improving the environmental and social impacts of our products/processes\n- Capex | FY2024: 2.0\n- Capex | FY2023 Details of improvements in environmental and social impacts: 3.3 Reduction in usage of non-renewable energy sources. Reduction of freshwater footprint in plants by reusing grey water.\n\nKey Values:\n- FY2024: 100 (R&D)\n- FY2023 Details of improvements in environmental and social impacts: 100 R&D expenditure in various technologies is focussed on improving the environmental and social impacts of our products/processes (R&D)\n- FY2024: 2.0 (Capex)\n- FY2023 Details of improvements in environmental and social impacts: 3.3 Reduction in usage of non-renewable energy sources. Reduction of freshwater footprint in plants by reusing grey water. (Capex)\n\nOriginal Table:\n| | FY2024 | FY2023 Details of improvements in environmental and social impacts |\n| --- | --- | --- |\n| R&D | 100 | 100 R&D expenditure in various technologies is focussed on improving the environmental and social impacts of our products/processes |\n| Capex | 2.0 | 3.3 Reduction in usage of non-renewable energy sources. Reduction of freshwater footprint in plants by reusing grey water. |",
+     "url_or_citation": "BRSR_2023-24-3be0f35ac686 page 24",
+     "date": "2023-24",
+     "score": 0.06863876432180405,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Leadership Indicators",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

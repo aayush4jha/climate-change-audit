@@ -1,0 +1,271 @@
+{
+  "experiment": "golden_qa",
+  "split": "all",
+  "timestamp": "2026-10-26T18:34:35+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": 13,
+  "chunker_version": "opendataloader-pdf-json-v3-brsr",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "local",
+    "embed": "BAAI/bge-m3",
+    "embed_revision": "",
+    "rerank_backend": "local",
+    "rerank": "BAAI/bge-reranker-v2-m3",
+    "rerank_revision": "",
+    "rerank_status": "active"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "pdf": "AEL_Earnings_Presentation_Q2-FY26.pdf",
+    "golden": "golden_AEL.jsonl",
+    "top_k": 10,
+    "pipeline": "DocumentIntelligenceRAG",
+    "doc_id": "AEL_Earnings_Presentation_Q2-FY26-16935aea06ca"
+  },
+  "metrics": {
+    "pass": {
+      "value": 0.75,
+      "ci95": [
+        0.4968750000000002,
+        1.0
+      ],
+      "n": 8
+    },
+    "recall_at_k": {
+      "value": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "n": 8
+    },
+    "precision": {
+      "value": 0.21999999999999997,
+      "ci95": [
+        0.2,
+        0.26
+      ],
+      "n": 5
+    },
+    "refusal_ok": {
+      "value": 0.875,
+      "ci95": [
+        0.625,
+        1.0
+      ],
+      "n": 8
+    },
+    "faithful": {
+      "value": 0.75,
+      "ci95": [
+        0.4968750000000002,
+        1.0
+      ],
+      "n": 8
+    },
+    "errors": 0,
+    "seconds": 578.6
+  },
+  "n": 8,
+  "per_item": [
+    {
+      "recall_at_k": true,
+      "precision": 0.2,
+      "refusal_ok": true,
+      "faithful": false,
+      "pass": false,
+      "answer": "## Answer\n\nThe consolidated total income in H1-26 is **₹44,281 crore** [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p2:c0][",
+      "refused": false,
+      "pages": [
+        22,
+        23,
+        25,
+        2,
+        17,
+        26,
+        25,
+        26,
+        3,
+        25
+      ],
+      "intent": "factual",
+      "q": "What is the consolidated total income in H1-26?"
+    },
+    {
+      "recall_at_k": true,
+      "precision": 0.3,
+      "refusal_ok": true,
+      "faithful": true,
+      "pass": true,
+      "answer": "## Answer\n\nThe document discusses the following major business segments under the **AEL Business Portfolio** (Adani Enterprises Limited):\n\n**Infrastructure & Utility Core Portfolio**\n- Primary Industry\n- Energy & Utility\n- Transport & Logistics Services\n- New Industries (End to end Green H2 chain)\n  - Data Center\n  - Airports\n  - Roads\n  - Mining Services\n  - Integrated Resource Management\n  - Water\n\n**Direct Consumer Businesses**\n- Mining\n- Commercial Mining\n- Metals (Copper, Aluminium)\n- PVC\n- Industrials\n- Specialized Manufacturing (including Defense and Aerospace Equipment)\n- Others\n- Direct to consumer\n- Food\n- FMCG (Fast-moving consumer goods)\n- Media\n\n[Source: AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p11:c17, p11:c18]\n\n## Supporting Evidence\n\n* [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p11:c17] — \"AEL Business Portfolio Infrastructure & Utility Core Portfolio Primary Industry Energy & Utility Transport & Logistics Services New Industries (End to end Green H2 chain) Data Center Airports Roads Mining Services Integrated Resource Management Water Direct Consumer Businesses Mining Commercial Mining Metals Copper, Aluminium PVC Industrials Specialized Manufacturing2 Others Direct to consumer Food FMCG1 Media\"\n* [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p11:c18] — \"Includes the manufacturing of Defense and Aerospace Equipment\" and footnotes defining H2 (Hydrogen), FMCG (Fast-moving consumer goods), and PVC (Poly Vinyl Chloride)",
+      "refused": false,
+      "pages": [
+        4,
+        8,
+        40,
+        11,
+        11,
+        40,
+        40,
+        39,
+        26,
+        6
+      ],
+      "intent": "factual",
+      "q": "What are the major business segments discussed in the document?"
+    },
+    {
+      "recall_at_k": true,
+      "precision": 0.2,
+      "refusal_ok": true,
+      "faithful": true,
+      "pass": true,
+      "answer": "## Answer\n\nThe document mentions the following drivers for EBITDA changes in H1-26:\n\n**Established Businesses (overall EBITDA impact):**\n- EBITDA was impacted primarily on account of **decrease in trade volume and price volatility in IRM and Commercial Mining** [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p2:c0]\n\n**Segment-specific drivers (H1-26 Y-o-Y):**\n- **IRM:** Impacted due to low export and levy of tariff [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p22:c58]\n- **Mining Service:** Impacted due to low volume and prices [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p22:c58]\n- **Airports:** Increased in line with revenue (and tariff revision and non-aero growth) [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p22:c58]\n\n**Incubating Businesses:**\n- Incubating businesses EBITDA continues growth momentum led by **Airports** [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p2:c0]\n- Large Infra assets comprising **Navi Mumbai Airport, Copper Plant and Ganga Expressway** are expected to unlock EBITDA from Q4 FY26 [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p2:c0]\n\n## Supporting Evidence\n\n* [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p2:c0] — \"EBITDA impacted primarily on account of decrease in trade volume and price volatility in IRM and Commercial Mining\"; \"Incubating businesses EBITDA continues growth momentum led by Airports\"; \"Large Infra assets comprising Navi Mumbai Airport, Copper Plant and Ganga Expressway to unlock EBITDA from Q4 FY26\"\n* [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p22:c58] — IRM: \"Impacted due to low export and levy of tariff\"; Mining Service: \"Impacted due to low volume and prices\"; Airports: \"Increased in line with revenue\"",
+      "refused": false,
+      "pages": [
+        2,
+        22,
+        14,
+        3,
+        23,
+        25,
+        16,
+        25,
+        6,
+        18
+      ],
+      "intent": "factual",
+      "q": "What drivers are mentioned for EBITDA changes in H1-26?"
+    },
+    {
+      "recall_at_k": true,
+      "precision": 0.2,
+      "refusal_ok": true,
+      "faithful": true,
+      "pass": true,
+      "answer": "## Answer\n\nThe consolidated EBITDA for H1-26 is **₹7,688 crore**.\n\nThis is shown in the \"Results at glance\" table on page 2, which lists consolidated EBITDA as ₹8,654 crore for H1-25 and ₹7,688 crore for H1-26 [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p2:c0]. The same figure is corroborated in the Consolidated Financial Highlights H1-26 section on page 22 [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p22:c58].\n\n## Supporting Evidence\n\n* [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p2:c0] — Results at glance table: EBITDA H1-25 = 8,654, H1-26 = 7,688 (₹ crore)\n* [AEL_Earnings_Presentation_Q2-FY26-16935aea06ca:p22:c58] — Consolidated Financial Highlights H1-26: EBITDA H1-26 = 7,688 (₹ crore)",
+      "refused": false,
+      "pages": [
+        22,
+        23,
+        2,
+        25,
+        25,
+        26,
+        3,
+        25,
+        6,
+        16
+      ],
+      "intent": "factual",
+      "q": "What is the consolidated EBITDA for H1-26?"
+    },
+    {
+      "recall_at_k": true,
+      "precision": 0.2,
+      "refusal_ok": false,
+      "faithful": false,
+      "pass": false,
+      "answer": "Not found in the document",
+      "refused": true,
+      "pages": [
+        16,
+        16,
+        17,
+        18,
+        22,
+        25,
+        3,
+        2,
+        20,
+        20
+      ],
+      "intent": "factual",
+      "q": "How did airport passenger volume change from H1-25 to H1-26?"
+    },
+    {
+      "recall_at_k": true,
+      "precision": null,
+      "refusal_ok": true,
+      "faithful": true,
+      "pass": true,
+      "answer": "Not found in the document",
+      "refused": true,
+      "pages": [
+        40,
+        40,
+        11,
+        8,
+        8,
+        15,
+        15,
+        15,
+        15,
+        6
+      ],
+      "intent": "factual",
+      "q": "What is the CEO's email address?"
+    },
+    {
+      "recall_at_k": true,
+      "precision": null,
+      "refusal_ok": true,
+      "faithful": true,
+      "pass": true,
+      "answer": "Not found in the document",
+      "refused": true,
+      "pages": [
+        21,
+        25,
+        25,
+        25,
+        25,
+        31,
+        40,
+        26,
+        2,
+        13
+      ],
+      "intent": "factual",
+      "q": "What is the CFO's salary for FY26?"
+    },
+    {
+      "recall_at_k": true,
+      "precision": null,
+      "refusal_ok": true,
+      "faithful": true,
+      "pass": true,
+      "answer": "Not found in the document",
+      "refused": true,
+      "pages": [
+        8,
+        8,
+        15,
+        6,
+        11,
+        28,
+        38,
+        7,
+        28,
+        6
+      ],
+      "intent": "factual",
+      "q": "What is the share price target?"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "experiment": "audit_risk",
+  "split": "all",
+  "timestamp": "2026-10-27T17:58:33+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": null,
+  "chunker_version": "opendataloader-pdf-json-v7-brsr-units",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "nvidia",
+    "embed": "nvidia/nemotron-3-embed-1b",
+    "embed_revision": "",
+    "rerank_backend": "none",
+    "rerank": "",
+    "rerank_revision": "",
+    "rerank_status": "disabled"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "weights": {
+      "vagueness": 0.3,
+      "contradicted": 0.35,
+      "unverifiable": 0.15,
+      "cross_year": 0.2
+    },
+    "verdict_run": "id+span+nli"
+  },
+  "metrics": {
+    "sensitivity": {},
+    "companies": [
+      {
+        "company_id": "INE823G01014",
+        "n_claims": 17,
+        "mean_vagueness": 0.41020588235294114,
+        "share_contradicted": 0.0,
+        "share_unverifiable": 0.5294117647058824,
+        "cross_year_flags": 0,
+        "risk": 0.2024735294117647,
+        "components": {
+          "vagueness": 0.41020588235294114,
+          "contradicted": 0.0,
+          "unverifiable": 0.5294117647058824,
+          "cross_year": 0.0
+        }
+      }
+    ]
+  },
+  "n": 1
+}

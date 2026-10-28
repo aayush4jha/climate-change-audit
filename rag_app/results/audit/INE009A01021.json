@@ -1,0 +1,570 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Infosys Ltd.",
+  "isin": "INE009A01021",
+  "nse_symbol": "INFY",
+  "sector": "Information Technology"
+ },
+ "risk": {
+  "company_id": "INE009A01021",
+  "n_claims": 8,
+  "mean_vagueness": 0.22790000000000002,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.625,
+  "cross_year_flags": 0,
+  "risk": 0.16212,
+  "components": {
+   "vagueness": 0.22790000000000002,
+   "contradicted": 0.0,
+   "unverifiable": 0.625,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "In 2020, we became carbon neutral, 30 years ahead of the timeline set by the Paris Agreement.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-b7c5db1303fa:c44:ec8191fb24",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-b7c5db1303fa",
+    "page": 8,
+    "vagueness_score": 0.4922,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.88,
+   "rationale": [
+    "The report states Infosys has been carbon neutral since fiscal 2020 across Scope 1, 2 and 3 emissions.",
+    "This matches the claim that the company became carbon neutral in 2020.",
+    "The reported scope covers Scope 1, 2 and 3 emissions, consistent with a carbon neutrality claim."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p33:c179",
+     "text": "Infosys has been carbon neutral since fiscal 2020 across Scope 1, 2 and 3 emissions."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p33:c179",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit Fiscal 2024\n\nImportant Metrics:\n- 2: 2 includes India and overseas locations.\n- 8: 8.\n- 2020, 1,, 2, 3: Infosys has been carbon neutral since fiscal 2020 across Scope 1, 2 and 3 emissions.\n- 70 kWh: Energy efficiency is achieved through super-efficient new buildings, industry-leading Energy Performance Index (EPI) <70 kWh/m2-yr, real-time monitoring and optimization of building operations through smart building systems, and retrofits in existing buildings.\n- 36 MW: Infosys has implemented several retrofit projects (across air conditioning, lighting, and UPS systems) in the past and achieved a connected electrical load reduction of 36 MW across campuses in India.\n- 2024,, 1.1, 80.84: In fiscal 2024, we have undertaken a retrofit project to replace direct FCU units with chilled water units of air conditioning, which saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e.\n\nClimate Quantities:\n- 70 kWh [=0.252 GJ]\n- 1.1 lakh kWh [=396 GJ]\n- 80.84 tCO2e\n- Scopes: 1, 2, 3\n\nSource Text:\n2 includes India and overseas locations.\n\n8. Does the entity have any project related to reducing greenhouse gas emission? If yes, provide details.\nInfosys has been carbon neutral since fiscal 2020 across Scope 1, 2 and 3 emissions. Our approach to carbon neutrality is based on reducing and avoiding emissions through energy efficiency and renewable energy. Energy efficiency is achieved through super-efficient new buildings, industry-leading Energy Performance Index (EPI) <70 kWh/m2-yr, real-time monitoring and optimization of building operations through smart building systems, and retrofits in existing buildings. Infosys has implemented several retrofit projects (across air conditioning, lighting, and UPS systems) in the past and achieved a connected electrical load reduction of 36 MW across campuses in India. In fiscal 2024, we have undertaken a retrofit project to replace direct FCU units with chilled water units of air conditioning, which saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e.",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 33",
+     "date": "2023-24",
+     "score": 0.6168561577796936,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit Fiscal 2024",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "From renewable sources\n\nTotal electricity consumption (A) 4,85,753 Total fuel consumption (B) 0 Energy consumption through other sources (C) 0 Total energy consumption (A + B + C) 4,85,753",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 485753.0,
+    "unit": "GJ",
+    "claim_id": "BRSR_2023-24-b7c5db1303fa:c161:051968fb72",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-b7c5db1303fa",
+    "page": 30,
+    "vagueness_score": 0.0969,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "Page 30 of the BRSR report lists renewable-source figures as consumption (A) 4,85,753, fuel consumption (B) 0, energy consumption through other sources (C) 0, and total energy consumption (A + B + C) 4,85,753.",
+    "These reported values match the claim's renewable electricity consumption of 485,753 GJ exactly.",
+    "The same page separately reports non-renewable electricity consumption (D) of 3,12,952, confirming the 4,85,753 figure is the renewable portion."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p30:c162",
+     "text": "consumption (A) 4,85,753 Total fuel consumption (B) 0 Energy consumption through other sources (C) 0 Total energy consumption (A + B + C) 4,85,753"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p30:c162",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment\n\nImportant Metrics:\n- 4,85,753, 0, 0, 4,85,753, 3,12,952, 40,743, 0, 3,53,695, 1, 8,39,448, 0.000000546, 2, 0.00001224, 2.46: consumption (A) 4,85,753 Total fuel consumption (B) 0 Energy consumption through other sources (C) 0 Total energy consumption (A + B + C) 4,85,753 From non-renewable sources Total electricity consumption (D) 3,12,952 Total fuel consumption (E) 40,743 Energy consumption through other sources (F) 0 Total energy consumed from non- renewable sources (D + E + F) 3,53,695 Total energy consumed (A + B + C + D + E + F)(1) 8,39,448 Energy intensity per rupee of turnover (Total energy consumed / revenue from operations) 0.000000546 Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed / Revenue from operations adjusted for PPP)(2) 0.00001224 Energy intensity in terms of physical output (GJ / capita / annum) 2.46 Energy intensity (optional) – the relevant metric may be selected by the entity Nil Note: Indicate if any independent assessment / evaluation / assurance has been carried out by an external agency?\n\nSource Text:\nconsumption (A) 4,85,753 Total fuel consumption (B) 0 Energy consumption through other sources (C) 0 Total energy consumption (A + B + C) 4,85,753\nFrom non-renewable sources Total electricity consumption (D) 3,12,952 Total fuel consumption (E) 40,743 Energy consumption through other sources (F) 0 Total energy consumed from non- renewable sources (D + E + F) 3,53,695 Total energy consumed (A + B + C + D + E + F)(1) 8,39,448 Energy intensity per rupee of turnover (Total energy consumed / revenue from operations) 0.000000546 Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total energy consumed / Revenue from operations adjusted for PPP)(2)\n\n0.00001224 Energy intensity in terms of physical output (GJ / capita / annum) 2.46 Energy intensity (optional) – the relevant metric may be selected by the entity Nil\n\nNote: Indicate if any independent assessment / evaluation / assurance has been carried out by an external agency? (Y / N) If yes, name of the external agency Yes, Deloitte Haskins & Sells LLP",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 30",
+     "date": "2023-24",
+     "score": 0.9965772032737732,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Our approach to carbon neutrality is based on reducing and avoiding emissions through energy efficiency and renewable energy.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-b7c5db1303fa:c179:d503bfab11",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-b7c5db1303fa",
+    "page": 33,
+    "vagueness_score": 0.7023,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.72,
+   "rationale": [
+    "The claim states the company's carbon neutrality approach is based on reducing and avoiding emissions through energy efficiency and renewable energy, with no number, scope, or date provided.",
+    "Page 33 reports a project replacing direct FCU units with chilled water units that saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e.",
+    "Page 33 also reports installing 60.2 MWp of solar PV capacity to achieve the goal of transitioning to clean energy.",
+    "Page 8 states the company became carbon neutral in 2020 but gives no method or basis for achieving carbon neutrality, and no evidence rules out offsets or other approaches."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p33:c180",
+     "text": "project to replace direct FCU units with chilled water units of air conditioning, which saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p33:c180",
+     "text": "To achieve our goal of transitioning to clean energy, we have installed 60.2 MWp of solar PV capacity."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p8:c44",
+     "text": "In 2020, we became carbon neutral, 30 years ahead of the timeline set by the Paris Agreement."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p8:c44",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 8\n\nSection: BRSR Section B — Management and Process Disclosures > Section B: Management and process disclosures\n\nImportant Metrics:\n- 2030, 1, 1, 2030, In 2020,, 30: Refer to the Whistleblower Policy, Infosys Code of Conduct and Ethics Refer to the Supplier Code of Conduct Refer to Infosys Code of Conduct and Ethics, HSE Policy Refer to our CSR Policy and ESG vision 2030 Refer to our Supplier Code of Conduct, Human rights statement(1) Refer to our HSE Policy(1) Refer to our ESG vision 2030 Refer to our CSR Policy, Responsible Supply Chain and Supplier Diversity Policy, Supplier Code of Conduct In 2020, we became carbon neutral, 30 years ahead of the timeline set by the Paris Agreement.\n- 2020,, 2030: In October 2020, we launched our ESG vision and ambitions for 2030.\n\nSource Text:\ncommitments, goals and targets set by the entity with defined timelines, if any.\nRefer to the Whistleblower Policy, Infosys Code of Conduct and Ethics\n\nRefer to the Supplier Code of Conduct\n\nRefer to Infosys Code of Conduct and Ethics, HSE Policy\n\nRefer to our CSR Policy and ESG vision 2030\n\nRefer to our Supplier Code of Conduct, Human rights statement(1)\n\nRefer to our HSE Policy(1)\n\nRefer to our ESG vision 2030\n\nRefer to our CSR Policy, Responsible Supply Chain and Supplier Diversity Policy, Supplier Code of Conduct\n\nIn 2020, we became carbon neutral, 30 years ahead of the timeline set by the Paris Agreement. In October 2020, we launched our ESG vision and ambitions for 2030.",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 8",
+     "date": "2023-24",
+     "score": 0.30803197622299194,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Section B: Management and process disclosures",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p33:c180",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit Fiscal 2024\n\nImportant Metrics:\n- 1.1, 80.84: project to replace direct FCU units with chilled water units of air conditioning, which saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e.\n- 60.2 MW: To achieve our goal of transitioning to clean energy, we have installed 60.2 MWp of solar PV capacity.\n\nClimate Quantities:\n- 1.1 lakh kWh [=396 GJ]\n- 80.84 tCO2e\n\nSource Text:\nproject to replace direct FCU units with chilled water units of air conditioning, which saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e.\nTo achieve our goal of transitioning to clean energy, we have installed 60.2 MWp of solar PV capacity.",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 33",
+     "date": "2023-24",
+     "score": 0.17025579512119293,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit Fiscal 2024",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "In fiscal 2024, we have undertaken a retrofit project to replace direct FCU units with chilled water units of air conditioning, which saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 80.84,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2023-24-b7c5db1303fa:c179:2298d10ffe",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-b7c5db1303fa",
+    "page": 33,
+    "vagueness_score": 0.018,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "A project replaced direct FCU units with chilled water units of air conditioning, which saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e. [report:BRSR_2023-24-b7c5db1303fa:p33:c180] Quote: \"project to replace direct FCU units with chilled water units of air conditioning, which saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e.\""
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p33:c180",
+     "text": "project to replace direct FCU units with chilled water units of air conditioning, which saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p33:c180",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit Fiscal 2024\n\nImportant Metrics:\n- 1.1, 80.84: project to replace direct FCU units with chilled water units of air conditioning, which saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e.\n- 60.2 MW: To achieve our goal of transitioning to clean energy, we have installed 60.2 MWp of solar PV capacity.\n\nClimate Quantities:\n- 1.1 lakh kWh [=396 GJ]\n- 80.84 tCO2e\n\nSource Text:\nproject to replace direct FCU units with chilled water units of air conditioning, which saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e.\nTo achieve our goal of transitioning to clean energy, we have installed 60.2 MWp of solar PV capacity.",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 33",
+     "date": "2023-24",
+     "score": 0.999714195728302,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit Fiscal 2024",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Infosys has been carbon neutral since fiscal 2020 across Scope 1, 2 and 3 emissions.",
+    "claim_type": "net_zero",
+    "scope": [
+     "1",
+     "2",
+     "3"
+    ],
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-b7c5db1303fa:c179:c0abd2dada",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-b7c5db1303fa",
+    "page": 33,
+    "vagueness_score": 0.4124,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.85,
+   "rationale": [
+    "Page 8 states \"In 2020, we became carbon neutral, 30 years ahead of the timeline set by the Paris Agreement.\" but does not state that carbon neutrality covers Scope 1, Scope 2, and Scope 3 emissions.",
+    "Page 33 reports only Scope 1 and Scope 2 emission intensity, with footnotes limiting Scope 1 to owned offices in India, US and China and leased offices in India, and Scope 2 to India and overseas locations, and contains no Scope 3 carbon neutrality data.",
+    "The SBTi registry lists Infosys's FY2020 base-year reduction targets for Scope 1, 2, and 3 rather than confirming a carbon-neutral status across those scopes."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p8:c44",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 8\n\nSection: BRSR Section B — Management and Process Disclosures > Section B: Management and process disclosures\n\nImportant Metrics:\n- 2030, 1, 1, 2030, In 2020,, 30: Refer to the Whistleblower Policy, Infosys Code of Conduct and Ethics Refer to the Supplier Code of Conduct Refer to Infosys Code of Conduct and Ethics, HSE Policy Refer to our CSR Policy and ESG vision 2030 Refer to our Supplier Code of Conduct, Human rights statement(1) Refer to our HSE Policy(1) Refer to our ESG vision 2030 Refer to our CSR Policy, Responsible Supply Chain and Supplier Diversity Policy, Supplier Code of Conduct In 2020, we became carbon neutral, 30 years ahead of the timeline set by the Paris Agreement.\n- 2020,, 2030: In October 2020, we launched our ESG vision and ambitions for 2030.\n\nSource Text:\ncommitments, goals and targets set by the entity with defined timelines, if any.\nRefer to the Whistleblower Policy, Infosys Code of Conduct and Ethics\n\nRefer to the Supplier Code of Conduct\n\nRefer to Infosys Code of Conduct and Ethics, HSE Policy\n\nRefer to our CSR Policy and ESG vision 2030\n\nRefer to our Supplier Code of Conduct, Human rights statement(1)\n\nRefer to our HSE Policy(1)\n\nRefer to our ESG vision 2030\n\nRefer to our CSR Policy, Responsible Supply Chain and Supplier Diversity Policy, Supplier Code of Conduct\n\nIn 2020, we became carbon neutral, 30 years ahead of the timeline set by the Paris Agreement. In October 2020, we launched our ESG vision and ambitions for 2030.",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 8",
+     "date": "2023-24",
+     "score": 0.8566895127296448,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Section B: Management and process disclosures",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p33:c183",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit Fiscal 2024\n\nSurrounding Context: 189 InfosysIntegratedAnnualReport2023-24 Parameter Unit Fiscal 2024 Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue from operations adjusted for PPP) tCO2 e / PPP 0.00000092 Total Scope 1 and Scope 2 emission intensity in terms of physical output tCO2 e / capita / annum 0.19 Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity Nil Nil Note: Indicate if any independent assessment / evaluation / assurance has been carried out by an external agency? Yes, Deloitte Haskins & Sells LLP 1. (1) Scope 1 emissions cover all owned offices (India, US and China) and leased offices in India; Leased space in overseas locations will not be considered as it is falls in de-minimus for diesel / natural gas consumption. 2. (2) Scope 2 includes India and overseas locations.\n\nOriginal Table:\n| t P il cy? erse e d car gs, i n ex ucti 1.1 tric Uni e / PP annum N l agen e in ov rovid ach to uildin ofits i ad red saved n me tCO2 ita / xterna d spac es, p ppro ew b retr al lo hich t: ted (i | Column 2 | by n i.e. | Column 4 |\n| --- | --- | --- | --- |\n| / cap an e ease n? If y Our a ent n s, and ectric ng, w rma nera | | ositio | |\n| O2 e out by ndia; L issio ons. effici stem ed el tioni ng fo te ge | | omp | |\n| tC rried es in I s em missi per- g sy nect ondi city. llowi l was | | by c | |\n| en ca offic e ga d 3 e gh su uildin a con f air c capa he fo Tota | | ak-up | |\n| has be eased hous 2 an hrou art b ved nits o ar PV , in t | | (Bre | |\n| rance ) and l green ope 1, eved t gh sm achie ater u of sol entity | | if any. | |\n| ion / assu and China ducing cross Sc y is achi ns throu past and hilled w .2 MWp t by the | | specify, | |\n| luat , US o re 20 a ienc atio the th c d 60 en | | G) ase | |",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 33",
+     "date": "2023-24",
+     "score": 0.6988663077354431,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit Fiscal 2024",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE009A01021",
+     "source_type": "registry",
+     "company_id": "INE009A01021",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists Infosys Limited; near-term status: Validated Targets; near-term classification Well-below 2°C, target year FY2035; target language: Infosys Limited commits to reduce absolute scope 1 and 2 GHG emissions 12.5% by FY2025 and 37.5% by FY2035 from a FY2020 base year. Infosys Limited also commits to reduce absolute scope 3 GHG emissions 12.5% by FY2025 and 37.5% by FY2035 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2021-05-13"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Energy efficiency is achieved through super-efficient new buildings, industry-leading Energy Performance Index (EPI) <70 kWh/m2-yr, real-time monitoring and optimization of building operations through smart building systems, and retrofits in existing buildings.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 70.0,
+    "unit": "kWh/m2-yr",
+    "claim_id": "BRSR_2023-24-b7c5db1303fa:c179:77011c0504",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-b7c5db1303fa",
+    "page": 33,
+    "vagueness_score": 0.0635,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.7,
+   "rationale": [
+    "The report states that innovative technologies used in new buildings have resulted in an Energy Performance Index (EPI) of lower than 70 kWh/m2/year, which matches the claim's EPI figure for new buildings.",
+    "The report also reports the highest green building rating across 29.6 million square feet of owned and leased premises.",
+    "However, the provided evidence contains no mention of real-time monitoring, smart building systems, or retrofits in existing buildings, which the claim lists as additional ways energy efficiency is achieved.",
+    "Because those specific elements are neither backed nor contradicted by the evidence, the claim as a whole cannot be confirmed."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p38:c206",
+     "text": "innovative technologies used in our new buildings have resulted in Energy performance index (EPI) of lower than 70 kWh/m2/year."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p38:c206",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.\n\nImportant Metrics:\n- 70 kWh: innovative technologies used in our new buildings have resulted in Energy performance index (EPI) of lower than 70 kWh/m2/year.\n- 22301, 2019: Infosys has a Business Continuity Management System (BCMS) called Phoenix, certified by ISO 22301:2019 Security and Resilience – Business Continuity Management Standard.\n\nGraph or Trend Interpretation From Text:\n- innovative technologies used in our new buildings have resulted in Energy performance index (EPI) of lower than 70 kWh/m2/year.\n\nClimate Quantities:\n- 70 kWh [=0.252 GJ]\n\nSource Text:\ninnovative technologies used in our new buildings have resulted in Energy performance index (EPI) of lower than 70 kWh/m2/year.\nInfosys has a Business Continuity Management System (BCMS) called Phoenix, certified by ISO 22301:2019 Security and Resilience – Business Continuity Management Standard. This program is designed to ensure seamless continuity of business and the utmost safety of employees and organization assets while continuously meeting client expectations. The BCMS program provides a robust framework for planning, establishing, implementing, operating, monitoring, reviewing, maintaining, and continually improving business continuity measures across Infosys and its subsidiaries as per the global BCMS strategy. Infosys has a business continuity and disaster recovery plan called the Phoenix plan at the corporate level, and comprehensive business continuity plans are created at three operational levels covering business functions, locations, and accounts.",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 38",
+     "date": "2023-24",
+     "score": 0.973848819732666,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p38:c209",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.\n\nSurrounding Context: InfosysIntegratedAnnualReport2023-24 194 S.No. Initiative Undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1. 2 Green buildings We continue to expand our green building portfolio with the highest level of green certification. We have achieved highest green building rating for 29.6 million square feet which includes owned and leased premises. 2.\n\nClimate Quantities:\n- 0 kWh [=0 GJ]\n\nOriginal Table:\n| siness Responsib green ion owned the initiative ieved highest ng for 29.6 mill which includes remises. | ility and Sustainability Report s used in ulted in (EPI) of r. ent eting d ter s strophes ve technologie dings have res rmance index 0 kWh/m2/yea ity Managem tinuously me aintaining, an uity and disas ering busines s, such as cata | ents usly afety by the d risk assessm een continuo or employee s ve been taken | Column 4 |\n| --- | --- | --- | --- |",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 38",
+     "date": "2023-24",
+     "score": 0.18488942086696625,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "To achieve our goal of transitioning to clean energy, we have installed 60.2 MWp of solar PV capacity.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 60.2,
+    "unit": "MWp",
+    "claim_id": "BRSR_2023-24-b7c5db1303fa:c180:aaa5a8a149",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-b7c5db1303fa",
+    "page": 33,
+    "vagueness_score": 0.0184,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "Page 33 of the FY2023-24 BRSR report lists 60.2 MWp of installed solar PV capacity in connection with transitioning to clean energy [report:BRSR_2023-24-b7c5db1303fa:p33:c181].",
+    "The report's source text states \"achieve our goal of transitioning to clean energy, we have installed 60.2 MWp of solar PV capacity.\" [report:BRSR_2023-24-b7c5db1303fa:p33:c181]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p33:c181",
+     "text": "achieve our goal of transitioning to clean energy, we have installed 60.2 MWp of solar PV capacity."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p33:c181",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit Fiscal 2024\n\nImportant Metrics:\n- 60.2 MW: achieve our goal of transitioning to clean energy, we have installed 60.2 MWp of solar PV capacity.\n- 9: 9.\n- 2024, 132.80, 470.41, 124.84, 38,340.11, 139.23, 0.12: Provide details related to waste management by the entity, in the following format: Parameter Fiscal 2024 Total waste generated (in metric tonnes) Plastic waste (A) 132.80 E-waste (B) 470.41 Biomedical waste (C) 124.84 Construction and demolition waste (D) 38,340.11* Battery waste (E) 139.23 Radioactive waste (F) 0.12 Other hazardous waste.\n- 98.68, 1: (G) 98.68 (1) Other non-hazardous waste generated (H).\n- 10,277.39, 2, 3, 49,583.58: by materials relevant to the sector) 10,277.39 (2) Total (A + B + C + D + E + F + G + H)(3) 49,583.58\n\nSource Text:\nachieve our goal of transitioning to clean energy, we have installed 60.2 MWp of solar PV capacity.\n9. Provide details related to waste management by the entity, in the following format: Parameter Fiscal 2024\n\nTotal waste generated (in metric tonnes) Plastic waste (A) 132.80 E-waste (B) 470.41 Biomedical waste (C) 124.84 Construction and demolition waste (D) 38,340.11* Battery waste (E) 139.23 Radioactive waste (F) 0.12 Other hazardous waste. Please specify, if any. (G) 98.68 (1) Other non-hazardous waste generated (H). Please specify, if any. (Break-up by composition i.e. by materials relevant to the sector) 10,277.39 (2) Total (A + B + C + D + E + F + G + H)(3) 49,583.58",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 33",
+     "date": "2023-24",
+     "score": 0.9512808918952942,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit Fiscal 2024",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "project to replace direct FCU units with chilled water units of air conditioning, which saved 1.1 lakh kWh and reduced emissions by 80.84 tCO2e.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1.1,
+    "unit": "lakh kWh",
+    "claim_id": "BRSR_2023-24-b7c5db1303fa:c180:fae1a84181",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-b7c5db1303fa",
+    "page": 33,
+    "vagueness_score": 0.0195,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim points to page 33, but the provided evidence only contains report pages 5, 11, 32, 35, and 38, with no page 33 content.",
+    "The page 32 evidence reports aggregate Scope 1 and Scope 2 emissions but includes no project-level figure of 1.1 lakh kWh saved or 80.84 tCO2e reduced.",
+    "No provided evidence snippet describes a project to replace direct FCU units with chilled water units."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p38:c209",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.\n\nSurrounding Context: InfosysIntegratedAnnualReport2023-24 194 S.No. Initiative Undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1. 2 Green buildings We continue to expand our green building portfolio with the highest level of green certification. We have achieved highest green building rating for 29.6 million square feet which includes owned and leased premises. 2.\n\nClimate Quantities:\n- 0 kWh [=0 GJ]\n\nOriginal Table:\n| siness Responsib green ion owned the initiative ieved highest ng for 29.6 mill which includes remises. | ility and Sustainability Report s used in ulted in (EPI) of r. ent eting d ter s strophes ve technologie dings have res rmance index 0 kWh/m2/yea ity Managem tinuously me aintaining, an uity and disas ering busines s, such as cata | ents usly afety by the d risk assessm een continuo or employee s ve been taken | Column 4 |\n| --- | --- | --- | --- |",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 38",
+     "date": "2023-24",
+     "score": 0.017266346141695976,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p32:c173",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 32\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report\n\nImportant Metrics:\n- 1, 2, 2024, 1: Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following format : Parameter Unit Fiscal 2024 1.\n- 1, N2, 1, 7,150, 2, N2, 2, 1, 2, 1, 2, 55,881, 0.000000041: Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available)(1) Metric tonnes of CO2 equivalent 7,150 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available)(2) Total Scope 1 and Scope 2 emissions per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue from operations) Metric tonnes of CO2 equivalent Metric tonnes of CO2 equivalent per Rupee 55,881 0.000000041\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nProvide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity, in the following format : Parameter Unit Fiscal 2024\n1. Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available)(1) Metric tonnes of CO2 equivalent 7,150 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available)(2)\n\nTotal Scope 1 and Scope 2 emissions per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue from operations)\n\nMetric tonnes of CO2 equivalent\n\nMetric tonnes of CO2 equivalent per Rupee\n\n55,881\n\n0.000000041",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 32",
+     "date": "2023-24",
+     "score": 0.012560151517391205,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility and Sustainability Report",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p38:c206",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.\n\nImportant Metrics:\n- 70 kWh: innovative technologies used in our new buildings have resulted in Energy performance index (EPI) of lower than 70 kWh/m2/year.\n- 22301, 2019: Infosys has a Business Continuity Management System (BCMS) called Phoenix, certified by ISO 22301:2019 Security and Resilience – Business Continuity Management Standard.\n\nGraph or Trend Interpretation From Text:\n- innovative technologies used in our new buildings have resulted in Energy performance index (EPI) of lower than 70 kWh/m2/year.\n\nClimate Quantities:\n- 70 kWh [=0.252 GJ]\n\nSource Text:\ninnovative technologies used in our new buildings have resulted in Energy performance index (EPI) of lower than 70 kWh/m2/year.\nInfosys has a Business Continuity Management System (BCMS) called Phoenix, certified by ISO 22301:2019 Security and Resilience – Business Continuity Management Standard. This program is designed to ensure seamless continuity of business and the utmost safety of employees and organization assets while continuously meeting client expectations. The BCMS program provides a robust framework for planning, establishing, implementing, operating, monitoring, reviewing, maintaining, and continually improving business continuity measures across Infosys and its subsidiaries as per the global BCMS strategy. Infosys has a business continuity and disaster recovery plan called the Phoenix plan at the corporate level, and comprehensive business continuity plans are created at three operational levels covering business functions, locations, and accounts.",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 38",
+     "date": "2023-24",
+     "score": 0.008238357491791248,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p11:c60",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 11\n\nSection: BRSR Section C — Principle 1: Ethics, Transparency and Accountability > Section C: Principle-wise performance disclosure\n\nImportant Metrics:\n- 1, 5, 1, 5, 1: Key Managerial Personnel (KMP)(1) 5 Infosys Code of Conduct and Ethics, climate change, environmental sustainability, social sustainability, data privacy and cybersecurity Employees other than BoD and KMPs(1) 5 Infosys Code of Conduct and Ethics, climate change, environmental sustainability, social sustainability, data privacy and cybersecurity Workers NA NA (1) Apart from year-long awareness campaigns through email on responsible business and related topics, all our employees have access to an exclusive learning channel on Lex, our internal learning platform and Infosys Springboard, our flagship digital learning platform.\n- 2: 2.\n\nSource Text:\nperformance and best practices. Refer to the Training of Board members section in the Corporate governance report in the Integrated Annual Report.\nKey Managerial Personnel (KMP)(1) 5 Infosys Code of Conduct and Ethics, climate change, environmental sustainability, social sustainability, data privacy and cybersecurity Employees other than BoD and KMPs(1) 5 Infosys Code of Conduct and Ethics, climate change, environmental sustainability, social sustainability, data privacy and cybersecurity Workers NA NA (1) Apart from year-long awareness campaigns through email on responsible business and related topics, all our employees have access to an exclusive learning channel on Lex, our internal learning platform and Infosys Springboard, our flagship digital learning platform.\n2. 2.",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 11",
+     "date": "2023-24",
+     "score": 0.00413220189511776,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 1: Ethics, Transparency and Accountability > Section C: Principle-wise performance disclosure",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p5:c29",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 5\n\nSection: BRSR Section A — General Disclosures > VII. Transparency and disclosures compliances\n\nImportant Metrics:\n- 1: Material issue identified* Indicate whether risk or opportunity (R / O) Rationale for identifying the risk / opportunity In case of risk, approach to adapt or mitigate Financial implications of the risk (Indicate positive or negative implications) 1 Environment : Climate change Risk – Climate change risks are increasingly manifesting in our business as strategic, physical and transitional (market and compliance) risks, which if not managed adequately, can affect our operations, reputation and profitability.\n- 2023, 24: – Refer to the Infosys ESG data book 2023-24 for details on risk mitigations.\n\nSource Text:\nrationale for identifying the same, approach to adapt or mitigate the risk along with its financial implications, as per the following format\nS. No.\n\nMaterial issue identified*\n\nIndicate whether risk or opportunity (R / O)\n\nRationale for identifying the risk / opportunity\n\nIn case of risk, approach to adapt or mitigate Financial implications of the risk (Indicate positive or negative implications)\n\n1 Environment : Climate change\n\nRisk – Climate change risks are increasingly manifesting in our business as strategic, physical and transitional (market and compliance) risks, which if not managed adequately, can affect our operations, reputation and profitability.\n\n– Refer to the Infosys ESG data book 2023-24 for details on risk mitigations.\n\nNegative : Increased operating costs in meeting the environmental standards",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 5",
+     "date": "2023-24",
+     "score": 0.0027458053082227707,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > VII. Transparency and disclosures compliances",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-b7c5db1303fa:p35:c190",
+     "source_type": "report",
+     "company_id": "INE009A01021",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-b7c5db1303fa\n\nPage: 35\n\nSection: BRSR Section C — Principle 6: Environment > Infosys Integrated Annual Report 2023-24 191\n\nImportant Metrics:\n- 1: 1.\n- 11: 11.\n- 2: If the entity has operations / offices in / around ecologically sensitive areas (such as national parks, wildlife sanctuaries, biosphere reserves, wetlands, biodiversity hotspots, forests, coastal regulation zones) where environmental approvals are required, please specify details in the following format: Not applicable 2.\n- 12: 12.\n- 1533, 14.09, 2006, 3: 1533(E) 14.09.2006 Yes Yes https://parivesh.nic.in/ newupgrade/#/trackYourProposal 3.\n- 13: 13.\n\nSource Text:\nfor use in the production of cement in a few places and delivered to Treatment, Storage, Disposal Facility (TSDF) landfills for safe disposal.\n1. 11. If the entity has operations / offices in / around ecologically sensitive areas (such as national parks, wildlife sanctuaries, biosphere reserves, wetlands, biodiversity hotspots, forests, coastal regulation zones) where environmental approvals are required, please specify details in the following format: Not applicable\n2. 12. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year: Name and brief details of project EIA Notification No. Date Whether conducted by independent external agency (Yes / No) Results communicated in public domain (Yes / No) Relevant web-link Amendment in EC of IT Park at MIDC, Rajiv Gandhi, Infotech Park-II, Hinjewadi, Pune, Maharashtra by M/s Infosys Ltd. S.O. 1533(E) 14.09.2006 Yes Yes https://parivesh.nic.in/ newupgrade/#/trackYourProposal\n3. 13.",
+     "url_or_citation": "BRSR_2023-24-b7c5db1303fa page 35",
+     "date": "2023-24",
+     "score": 0.0025960267521440983,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Infosys Integrated Annual Report 2023-24 191",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

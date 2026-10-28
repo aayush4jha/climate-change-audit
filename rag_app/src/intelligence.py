@@ -689,7 +689,7 @@ class DocumentIntelligenceRAG:
         def repl(match: re.Match) -> str:
             """Map one matched citation onto a real retrieved chunk, or drop it."""
             key = (int(match.group("page")), int(match.group("chunk")))
-            return by_page_chunk.get(key, match.group(0))
+            return by_page_chunk.get(key, "")
 
         return _LOOSE_CITATION_RE.sub(repl, answer)
 

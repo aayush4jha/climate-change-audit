@@ -1,14 +1,15 @@
-"""Embeddings — dispatches to NVIDIA NIM or Google Gemini based on EMBED_BACKEND.
+"""Embeddings — dispatches to NVIDIA NIM, Google Gemini or a local
+sentence-transformers model based on EMBED_BACKEND.
 
 Public API:
   - embed_documents(texts) -> (N, D) float32, L2-normalized
   - embed_query(text)      -> (1, D) float32, L2-normalized
-  - active_backend()       -> "nvidia" | "gemini"
+  - active_backend()       -> "nvidia" | "gemini" | "local"
   - active_model()         -> model id (string)
   - active_dim()           -> embedding dimension (int) — known after first call
 
 Why L2-normalize here:
-  retriever.py indexes with faiss.IndexFlatIP, which scores by inner product.
+  retriever.py scores by exact inner product over the stored vectors.
   For unit vectors inner product IS cosine similarity, so normalizing at this
   boundary is what makes Hit.dense_score a bounded [-1, 1] number. The refusal
   floor compares against a fixed threshold and only works because of that.
@@ -18,6 +19,12 @@ Why documents and queries are embedded differently:
   queries as "query" / RETRIEVAL_QUERY. The E5 family is trained asymmetrically;
   encoding both sides identically still "works" but quietly costs recall, which
   makes it an expensive mistake to debug later.
+
+Local backend:
+  EMBED_BACKEND=local runs LOCAL_EMBED_MODEL (default BAAI/bge-m3) in-process,
+  pinned with LOCAL_EMBED_REVISION. bge-m3 needs no query/passage prefix; E5
+  models do ("query: " / "passage: "), and the prefixes are applied
+  automatically when the model id contains "e5".
 
 Rate handling:
   Batch sizes track each provider's limit (NIM 32, Gemini 50). _pace() enforces
@@ -49,7 +56,10 @@ def active_backend() -> str:
 
 def active_model() -> str:
     """Model id for the active backend, overridable per-provider via env."""
-    if active_backend() == "nvidia":
+    backend = active_backend()
+    if backend == "local":
+        return os.getenv("LOCAL_EMBED_MODEL", "BAAI/bge-m3")
+    if backend == "nvidia":
         return os.getenv("NVIDIA_EMBED_MODEL", "nvidia/nv-embedqa-e5-v5")
     return os.getenv("GEMINI_EMBED_MODEL", "gemini-embedding-001")
 
@@ -230,6 +240,43 @@ def _gemini_embed(texts: Sequence[str], task_type: str) -> np.ndarray:
     return _normalize(arr)
 
 
+_local_models: dict = {}
+_LOCAL_BATCH = 16
+
+
+def _local_model():
+    """Load the sentence-transformers model once per (model, revision)."""
+    key = (active_model(), os.getenv("LOCAL_EMBED_REVISION") or None)
+    model = _local_models.get(key)
+    if model is None:
+        from sentence_transformers import SentenceTransformer
+        model = SentenceTransformer(key[0], revision=key[1], device=os.getenv("LOCAL_EMBED_DEVICE") or None)
+        # bge-m3 defaults to 8192 tokens; on Apple MPS a batch at that length
+        # requests a ~22 GiB attention buffer and fails. Chunks are ~250
+        # tokens and enriched tables rarely exceed 1024.
+        model.max_seq_length = int(os.getenv("LOCAL_EMBED_MAX_LENGTH", "1024"))
+        _local_models[key] = model
+    return model
+
+
+def _local_embed(texts: Sequence[str], input_type: str) -> np.ndarray:
+    """input_type: 'passage' for documents, 'query' for queries."""
+    global _known_dim
+    model = _local_model()
+    prefix = ""
+    if "e5" in active_model().lower():
+        prefix = "query: " if input_type == "query" else "passage: "
+    _obs.embed_api_calls_total.labels("local", input_type).inc()
+    arr = model.encode(
+        [prefix + t for t in texts],
+        batch_size=_LOCAL_BATCH,
+        show_progress_bar=len(texts) > _LOCAL_BATCH,
+        convert_to_numpy=True,
+    ).astype(np.float32)
+    _known_dim = arr.shape[1] if arr.size else _known_dim
+    return _normalize(arr)
+
+
 def embed_documents(texts: Sequence[str]) -> np.ndarray:
     """Embed passages for indexing. Returns (N, D) L2-normalized float32.
 
@@ -243,6 +290,8 @@ def embed_documents(texts: Sequence[str]) -> np.ndarray:
         return _nvidia_embed(texts, "passage")
     if backend == "gemini":
         return _gemini_embed(texts, "RETRIEVAL_DOCUMENT")
+    if backend == "local":
+        return _local_embed(texts, "passage")
     raise ValueError(f"Unknown EMBED_BACKEND: {backend}")
 
 
@@ -275,6 +324,8 @@ def embed_query(text: str) -> np.ndarray:
         vec = _nvidia_embed([text], "query")
     elif backend == "gemini":
         vec = _gemini_embed([text], "RETRIEVAL_QUERY")
+    elif backend == "local":
+        vec = _local_embed([text], "query")
     else:
         raise ValueError(f"Unknown EMBED_BACKEND: {backend}")
 

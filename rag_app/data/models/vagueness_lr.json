@@ -1,0 +1,49 @@
+{
+  "model_id": "lr-vagueness_silver_v2-f12-seed13",
+  "coef": {
+    "specificity_p": -1.7798322243758873,
+    "commitment_p": -0.5547141274534099,
+    "hedge_hits": -0.02725246614432344,
+    "missing_scope": 0.26934751640961024,
+    "missing_baseline": 0.12860150985594435,
+    "missing_target": 1.1178578509262154,
+    "missing_value": 1.4445386047398414,
+    "missing_frac": 0.7400863704829037,
+    "is_quantified": -1.4443353525721505,
+    "is_conditional": 0.0,
+    "concrete_action": -0.7726259582840295,
+    "named_lever": -1.124673206089032
+  },
+  "intercept": -1.424084336206619,
+  "threshold": 0.3804,
+  "features": [
+    "specificity_p",
+    "commitment_p",
+    "hedge_hits",
+    "missing_scope",
+    "missing_baseline",
+    "missing_target",
+    "missing_value",
+    "missing_frac",
+    "is_quantified",
+    "is_conditional",
+    "concrete_action",
+    "named_lever"
+  ],
+  "provenance": {
+    "sheet": "data/annotation/silver/vagueness_silver_v2.csv",
+    "dev_companies": [
+      "INE009A01021",
+      "INE019A01038",
+      "INE089A01031",
+      "INE090A01021",
+      "INE154A01025",
+      "INE280A01028",
+      "INE397D01024",
+      "INE646L01027",
+      "INE917I01010"
+    ],
+    "n_dev": 151,
+    "C": 1.0
+  }
+}

@@ -17,12 +17,13 @@ number, the metric it measures and the period it belongs to. The system prompt i
 llm.py refers to these by name and instructs the model to use them verbatim, so
 the two files are co-designed and need to change together.
 
-Known gap:
-  Chunks are enriched with facts drawn from their own text, but never told where
-  they sit in the document. A table fragment is embedded with no indication that
-  it came from the H1 FY26 consolidated statement. Prepending a short section or
-  page context string before embedding (the summaries in summarizer.py already
-  compute one) is the highest-leverage retrieval improvement still available here.
+Climate quantities:
+  climate.extract_climate_facts() adds a "Climate Quantities" block listing
+  every emissions / energy / water figure with its canonical unit
+  ("4.2 TJ [=4,200 GJ]"), plus any scopes, baseline year and target year. The
+  raw figure always stays alongside the converted one.
+
+Section context for embeddings is added in retriever.index_text(), not here.
 """
 from __future__ import annotations
 
@@ -30,6 +31,7 @@ import re
 from typing import Iterable, List
 
 from .chunker import Chunk
+from .climate import extract_climate_facts
 from .ingest import Page
 
 
@@ -273,15 +275,19 @@ def enrich_chunks(chunks: List[Chunk], pages: List[Page]) -> List[Chunk]:
                 sections.append("Structured Table Relationships:\n" + "\n".join(f"- {r}" for r in relationships))
             if metrics:
                 sections.append("Key Values:\n" + "\n".join(f"- {m}" for m in metrics))
+            climate_facts = extract_climate_facts(chunk.text)
+            if climate_facts:
+                sections.append("Climate Quantities:\n" + "\n".join(f"- {f}" for f in climate_facts))
             sections.append("Original Table:\n" + chunk.text)
             chunk.text = "\n\n".join(sections)
             continue
 
         metrics = extract_text_metrics(chunk.text)
         graph_notes = extract_graph_interpretations(chunk.text)
+        climate_facts = extract_climate_facts(chunk.text)
         chunk.metrics = metrics
         chunk.relationships = graph_notes
-        if metrics or graph_notes or chunk.section:
+        if metrics or graph_notes or climate_facts or chunk.section:
             prefix = [
                 f"Content Type: {content_type}",
                 f"Document: {chunk.doc_id or 'unknown'}",
@@ -293,6 +299,8 @@ def enrich_chunks(chunks: List[Chunk], pages: List[Page]) -> List[Chunk]:
                 prefix.append("Important Metrics:\n" + "\n".join(f"- {m}" for m in metrics))
             if graph_notes:
                 prefix.append("Graph or Trend Interpretation From Text:\n" + "\n".join(f"- {g}" for g in graph_notes))
+            if climate_facts:
+                prefix.append("Climate Quantities:\n" + "\n".join(f"- {f}" for f in climate_facts))
             prefix.append("Source Text:\n" + chunk.text)
             chunk.text = "\n\n".join(prefix)
 

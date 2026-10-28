@@ -1,0 +1,147 @@
+{
+  "experiment": "claims_netzero",
+  "split": "train-sample",
+  "timestamp": "2026-10-27T06:26:02+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": 13,
+  "chunker_version": "opendataloader-pdf-json-v3-brsr",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "nvidia",
+    "embed": "nvidia/nemotron-3-embed-1b",
+    "embed_revision": "",
+    "rerank_backend": "none",
+    "rerank": "",
+    "rerank_revision": "",
+    "rerank_status": "disabled"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "dataset": "climatebert/netzero_reduction_data",
+    "revision": null,
+    "n_per_class": 2,
+    "sample_rows": [
+      708,
+      758,
+      1265,
+      2295,
+      3039,
+      3281
+    ],
+    "label_mapping": "see eval/claims_netzero.py:to_label"
+  },
+  "metrics": {
+    "macro_f1_3class": {
+      "value": 0.41269841269841273,
+      "ci95": [
+        0.09523809523809523,
+        0.6296296296296297
+      ],
+      "n": 6
+    },
+    "macro_f1_nz_vs_red": {
+      "value": 0.3333333333333333,
+      "ci95": [
+        0.0,
+        0.5
+      ],
+      "n": 4
+    },
+    "per_class_f1": {
+      "none": 0.5714285714285715,
+      "net-zero": 0.6666666666666666,
+      "reduction": 0.0
+    },
+    "confusion": {
+      "none": {
+        "none": 2,
+        "net-zero": 0,
+        "reduction": 0
+      },
+      "net-zero": {
+        "none": 1,
+        "net-zero": 1,
+        "reduction": 0
+      },
+      "reduction": {
+        "none": 2,
+        "net-zero": 0,
+        "reduction": 0
+      }
+    },
+    "extractor_failures": 2
+  },
+  "n": 6,
+  "per_item": [
+    {
+      "row": 708,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "The success of our global sourcing strategy and the key role played by our suppliers in ensuring that our products meet our quality and sustainability standards and our values of respect, care and honesty.  "
+    },
+    {
+      "row": 758,
+      "gold": "none",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "As energy is typically 25% of a residential building's total operating expenses, energy savings from LEED certification are expected to be between 4.5-10% of the total operating expenses."
+    },
+    {
+      "row": 1265,
+      "gold": "reduction",
+      "pred": "none",
+      "claim_types": [],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "In 2020, the Vermont Legislature passed the Global Warming Solutions Act (Act 153 as Enacted), which created legally binding emission reduction targets. The Act was created in response to concerns around Vermont’s changing climate and the magnitude of what must be done to reduce greenhouse gas emiss"
+    },
+    {
+      "row": 2295,
+      "gold": "reduction",
+      "pred": "none",
+      "claim_types": [],
+      "failed": true,
+      "span_rejected": 0,
+      "text": "To reduce our direct Scope 1 and 2 emissions 42% by 2032 \nusing a 2021 base year\n$825 investment in RNG. With this investment, we expect that 65% of landfill gas \nwill be captured for beneficial reuse, an anticipated \nincrease of 600% at WM-owned RNG plants, over the \nnext four years. This will gene"
+    },
+    {
+      "row": 3039,
+      "gold": "net-zero",
+      "pred": "net-zero",
+      "claim_types": [
+        "net_zero"
+      ],
+      "failed": false,
+      "span_rejected": 0,
+      "text": "long-term reductions of greenhouse gas emissions to zero or near-zero by the year 2050"
+    },
+    {
+      "row": 3281,
+      "gold": "net-zero",
+      "pred": "none",
+      "claim_types": [],
+      "failed": true,
+      "span_rejected": 0,
+      "text": "'– Emissions reduction: achieve carbon neutrality by 2022 and net zero emissions by 2025;' (p109)"
+    }
+  ]
+}

@@ -1,0 +1,1904 @@
+{
+  "experiment": "rq3_numeric",
+  "split": "all",
+  "timestamp": "2026-10-27T18:16:17+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": 13,
+  "chunker_version": "opendataloader-pdf-json-v7-brsr-units",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "nvidia",
+    "embed": "nvidia/nemotron-3-embed-1b",
+    "embed_revision": "",
+    "rerank_backend": "none",
+    "rerank": "",
+    "rerank_revision": "",
+    "rerank_status": "disabled"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "n_real": 40,
+    "n_synthetic": 40,
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+  },
+  "metrics": {
+    "all": {
+      "n": 80,
+      "invalid": 46,
+      "status_accuracy": {
+        "value": 0.425,
+        "ci95": [
+          0.3125,
+          0.525
+        ]
+      },
+      "change_to_date": {
+        "median_rel_error": 7.293446786792872e-09,
+        "share_within_1pct": 1.0,
+        "share_over_10pct": 0.0,
+        "n": 34
+      },
+      "required_annual": {
+        "median_rel_error": 3.766796894150399e-07,
+        "share_within_1pct": 1.0,
+        "share_over_10pct": 0.0,
+        "n": 34
+      },
+      "observed_annual": {
+        "median_rel_error": 7.293446786792872e-09,
+        "share_within_1pct": 1.0,
+        "share_over_10pct": 0.0,
+        "n": 34
+      },
+      "projected_change": {
+        "median_rel_error": 1.921113345292232e-09,
+        "share_within_1pct": 1.0,
+        "share_over_10pct": 0.0,
+        "n": 34
+      }
+    },
+    "real": {
+      "n": 40,
+      "invalid": 8,
+      "status_accuracy": {
+        "value": 0.8,
+        "ci95": [
+          0.675,
+          0.925
+        ]
+      },
+      "change_to_date": {
+        "median_rel_error": 6.021827867112016e-09,
+        "share_within_1pct": 1.0,
+        "share_over_10pct": 0.0,
+        "n": 32
+      },
+      "required_annual": {
+        "median_rel_error": 1.0889182352257565e-07,
+        "share_within_1pct": 1.0,
+        "share_over_10pct": 0.0,
+        "n": 32
+      },
+      "observed_annual": {
+        "median_rel_error": 6.021827867112016e-09,
+        "share_within_1pct": 1.0,
+        "share_over_10pct": 0.0,
+        "n": 32
+      },
+      "projected_change": {
+        "median_rel_error": 1.0632146256797242e-09,
+        "share_within_1pct": 1.0,
+        "share_over_10pct": 0.0,
+        "n": 32
+      }
+    },
+    "synthetic": {
+      "n": 40,
+      "invalid": 38,
+      "status_accuracy": {
+        "value": 0.05,
+        "ci95": [
+          0.0,
+          0.125
+        ]
+      },
+      "change_to_date": {
+        "median_rel_error": 3.8032492138374775e-06,
+        "share_within_1pct": 1.0,
+        "share_over_10pct": 0.0,
+        "n": 2
+      },
+      "required_annual": {
+        "median_rel_error": 2.2449252110297185e-05,
+        "share_within_1pct": 1.0,
+        "share_over_10pct": 0.0,
+        "n": 2
+      },
+      "observed_annual": {
+        "median_rel_error": 1.5758222466424406e-05,
+        "share_within_1pct": 1.0,
+        "share_over_10pct": 0.0,
+        "n": 2
+      },
+      "projected_change": {
+        "median_rel_error": 1.014295499818378e-06,
+        "share_within_1pct": 1.0,
+        "share_over_10pct": 0.0,
+        "n": 2
+      }
+    },
+    "python_checker": {
+      "status_accuracy": 1.0,
+      "note": "ground truth by construction"
+    }
+  },
+  "n": 80,
+  "per_item": [
+    {
+      "source": "real",
+      "values": {
+        "2023": 414612.0,
+        "2022": 429915.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.03559540839468267,
+        "required_annual": -0.017018411149872348,
+        "observed_annual": -0.03559540839468267,
+        "projected_change": -0.4627403091308747
+      },
+      "llm": {
+        "change_to_date": -0.0355954,
+        "required_annual": -0.0170184,
+        "observed_annual": -0.0355954,
+        "projected_change": -0.4627403,
+        "status": "on_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 53167645.0,
+        "2022": 49359385.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.07715371656271652,
+        "required_annual": -0.027507527533926934,
+        "observed_annual": 0.07715371656271652,
+        "projected_change": 0.617229732501732
+      },
+      "llm": null
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 73122246.58,
+        "2022": 64225490.71
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.1385237507981354,
+        "required_annual": -0.027507527533926934,
+        "observed_annual": 0.1385237507981354,
+        "projected_change": 1.1081900063850827
+      },
+      "llm": null
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 985328.0,
+        "2022": 966834.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.019128412943690387,
+        "required_annual": -0.027507527533926934,
+        "observed_annual": 0.019128412943690387,
+        "projected_change": 0.15302730354952354
+      },
+      "llm": {
+        "change_to_date": 0.019128,
+        "required_annual": -0.027508,
+        "observed_annual": 0.019128,
+        "projected_change": 0.153027,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 10702950.0,
+        "2022": 8405201.42
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.1,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.2733722209836109,
+        "required_annual": -0.008071900880671112,
+        "observed_annual": 0.2733722209836109,
+        "projected_change": 3.553838872786941
+      },
+      "llm": null
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 9363199.0,
+        "2022": 8896586.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.1,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.052448545992811235,
+        "required_annual": -0.013083718633998487,
+        "observed_annual": 0.052448545992811235,
+        "projected_change": 0.41958836794248944
+      },
+      "llm": {
+        "change_to_date": 0.052448542,
+        "required_annual": -0.013083719,
+        "observed_annual": 0.052448542,
+        "projected_change": 0.419588368,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 414612.0,
+        "2022": 429915.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.1,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.03559540839468267,
+        "required_annual": -0.013083718633998487,
+        "observed_annual": -0.03559540839468267,
+        "projected_change": -0.28476326715746136
+      },
+      "llm": {
+        "change_to_date": -0.0355954,
+        "required_annual": -0.0130837,
+        "observed_annual": -0.0355954,
+        "projected_change": -0.2847633,
+        "status": "on_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 73122246.58,
+        "2022": 64225490.71
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.45,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.1385237507981354,
+        "required_annual": -0.04494606303281412,
+        "observed_annual": 0.1385237507981354,
+        "projected_change": 1.8008087603757597
+      },
+      "llm": {
+        "change_to_date": 0.1385237508,
+        "required_annual": -0.0449460587,
+        "observed_annual": 0.1385237508,
+        "projected_change": 1.8008087602,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 10702950.0,
+        "2022": 8405201.42
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.2733722209836109,
+        "required_annual": -0.017018411149872348,
+        "observed_annual": 0.2733722209836109,
+        "projected_change": 3.553838872786941
+      },
+      "llm": {
+        "change_to_date": 0.2733722212,
+        "required_annual": -0.0170184111,
+        "observed_annual": 0.2733722212,
+        "projected_change": 3.5538388728,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 6500000.0,
+        "2022": 6340000.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.025236593059936974,
+        "required_annual": -0.02706357116766167,
+        "observed_annual": 0.025236593059936974,
+        "projected_change": 0.32807570977917977
+      },
+      "llm": {
+        "change_to_date": 0.02523659305993691,
+        "required_annual": -0.02706355406413326,
+        "observed_annual": 0.02523659305993691,
+        "projected_change": 0.3280757097791798,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 73122246.58,
+        "2022": 64225490.71
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.45,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.1385237507981354,
+        "required_annual": -0.07200564120067676,
+        "observed_annual": 0.1385237507981354,
+        "projected_change": 1.1081900063850827
+      },
+      "llm": null
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 6500000.0,
+        "2022": 6340000.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.025236593059936974,
+        "required_annual": -0.02706357116766167,
+        "observed_annual": 0.025236593059936974,
+        "projected_change": 0.32807570977917977
+      },
+      "llm": {
+        "change_to_date": 0.02523659305993691,
+        "required_annual": -0.027063570866,
+        "observed_annual": 0.02523659305993691,
+        "projected_change": 0.3280757097791798,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 9363199.0,
+        "2022": 8896586.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.1,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.052448545992811235,
+        "required_annual": -0.008071900880671112,
+        "observed_annual": 0.052448545992811235,
+        "projected_change": 0.6818310979065452
+      },
+      "llm": {
+        "change_to_date": 0.052448546,
+        "required_annual": -0.008071901,
+        "observed_annual": 0.052448546,
+        "projected_change": 0.681831106,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 37682039.0,
+        "2022": 37945728.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.45,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": -0.006949109001150311,
+        "required_annual": -0.04494606303281412,
+        "observed_annual": -0.006949109001150311,
+        "projected_change": -0.0903384170149536
+      },
+      "llm": {
+        "change_to_date": -0.006949109,
+        "required_annual": -0.044946065,
+        "observed_annual": -0.006949109,
+        "projected_change": -0.090338417,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 344369.0,
+        "2022": 363391.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.45,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": -0.05234582034227597,
+        "required_annual": -0.07200564120067676,
+        "observed_annual": -0.05234582034227597,
+        "projected_change": -0.41876656273820756
+      },
+      "llm": {
+        "change_to_date": -0.052346,
+        "required_annual": -0.072006,
+        "observed_annual": -0.052346,
+        "projected_change": -0.418767,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 53167645.0,
+        "2022": 49359385.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.07715371656271652,
+        "required_annual": -0.017018411149872348,
+        "observed_annual": 0.07715371656271652,
+        "projected_change": 1.0029983153153146
+      },
+      "llm": {
+        "change_to_date": 0.0771537166,
+        "required_annual": -0.0170184111,
+        "observed_annual": 0.0771537166,
+        "projected_change": 1.0029983153,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 414612.0,
+        "2022": 429915.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.03559540839468267,
+        "required_annual": -0.027507527533926934,
+        "observed_annual": -0.03559540839468267,
+        "projected_change": -0.28476326715746136
+      },
+      "llm": {
+        "change_to_date": -0.0355954085637683,
+        "required_annual": -0.0275075754052724,
+        "observed_annual": -0.0355954085637683,
+        "projected_change": -0.2847632679447145,
+        "status": "on_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 344369.0,
+        "2022": 363391.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.05234582034227597,
+        "required_annual": -0.02706357116766167,
+        "observed_annual": -0.05234582034227597,
+        "projected_change": -0.6804956644495874
+      },
+      "llm": null
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 37682039.0,
+        "2022": 37945728.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": -0.006949109001150311,
+        "required_annual": -0.02706357116766167,
+        "observed_annual": -0.006949109001150311,
+        "projected_change": -0.0903384170149536
+      },
+      "llm": {
+        "change_to_date": -0.00694911,
+        "required_annual": -0.02706355,
+        "observed_annual": -0.00694911,
+        "projected_change": -0.09033842,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 352.54,
+        "2022": 335.79
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.45,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.049882366955537716,
+        "required_annual": -0.04494606303281412,
+        "observed_annual": 0.049882366955537716,
+        "projected_change": 0.6484707704219896
+      },
+      "llm": {
+        "change_to_date": 0.049882,
+        "required_annual": -0.044946,
+        "observed_annual": 0.049882,
+        "projected_change": 0.648471,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 985328.0,
+        "2022": 966834.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.019128412943690387,
+        "required_annual": -0.017018411149872348,
+        "observed_annual": 0.019128412943690387,
+        "projected_change": 0.2486693682679757
+      },
+      "llm": {
+        "change_to_date": 0.019128413,
+        "required_annual": -0.017018411,
+        "observed_annual": 0.019128413,
+        "projected_change": 0.248669368,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 352.54,
+        "2022": 335.79
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.049882366955537716,
+        "required_annual": -0.027507527533926934,
+        "observed_annual": 0.049882366955537716,
+        "projected_change": 0.3990589356443015
+      },
+      "llm": {
+        "change_to_date": 0.049882,
+        "required_annual": -0.027508,
+        "observed_annual": 0.049882,
+        "projected_change": 0.399059,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 10702950.0,
+        "2022": 8405201.42
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.2733722209836109,
+        "required_annual": -0.017018411149872348,
+        "observed_annual": 0.2733722209836109,
+        "projected_change": 3.553838872786941
+      },
+      "llm": {
+        "change_to_date": 0.2733722233,
+        "required_annual": -0.017017569,
+        "observed_annual": 0.2733722233,
+        "projected_change": 3.55383887,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 117151.0,
+        "2022": 119543.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.45,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": -0.020009536317475707,
+        "required_annual": -0.04494606303281412,
+        "observed_annual": -0.020009536317475707,
+        "projected_change": -0.2601239721271844
+      },
+      "llm": {
+        "change_to_date": -0.0200095363,
+        "required_annual": -0.0449460598,
+        "observed_annual": -0.0200095363,
+        "projected_change": -0.2601239724,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 9363199.0,
+        "2022": 8896586.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.45,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.052448545992811235,
+        "required_annual": -0.07200564120067676,
+        "observed_annual": 0.052448545992811235,
+        "projected_change": 0.41958836794248944
+      },
+      "llm": null
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 73122246.58,
+        "2022": 64225490.71
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.1385237507981354,
+        "required_annual": -0.027507527533926934,
+        "observed_annual": 0.1385237507981354,
+        "projected_change": 1.1081900063850827
+      },
+      "llm": null
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 985328.0,
+        "2022": 966834.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.45,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.019128412943690387,
+        "required_annual": -0.04494606303281412,
+        "observed_annual": 0.019128412943690387,
+        "projected_change": 0.2486693682679757
+      },
+      "llm": {
+        "change_to_date": 0.019128,
+        "required_annual": -0.044946,
+        "observed_annual": 0.019128,
+        "projected_change": 0.248669,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 53167645.0,
+        "2022": 49359385.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.07715371656271652,
+        "required_annual": -0.017018411149872348,
+        "observed_annual": 0.07715371656271652,
+        "projected_change": 1.0029983153153146
+      },
+      "llm": {
+        "change_to_date": 0.077153716,
+        "required_annual": -0.017018411,
+        "observed_annual": 0.077153716,
+        "projected_change": 1.002998315,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 10702950.0,
+        "2022": 8405201.42
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.2733722209836109,
+        "required_annual": -0.02706357116766167,
+        "observed_annual": 0.2733722209836109,
+        "projected_change": 3.553838872786941
+      },
+      "llm": null
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 6500000.0,
+        "2022": 6340000.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.025236593059936974,
+        "required_annual": -0.017018411149872348,
+        "observed_annual": 0.025236593059936974,
+        "projected_change": 0.32807570977917977
+      },
+      "llm": {
+        "change_to_date": 0.0252365931,
+        "required_annual": -0.0170184112,
+        "observed_annual": 0.0252365931,
+        "projected_change": 0.3280757098,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 10702950.0,
+        "2022": 8405201.42
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.2733722209836109,
+        "required_annual": -0.017018411149872348,
+        "observed_annual": 0.2733722209836109,
+        "projected_change": 3.553838872786941
+      },
+      "llm": {
+        "change_to_date": 0.273372,
+        "required_annual": -0.017018,
+        "observed_annual": 0.273372,
+        "projected_change": 3.553839,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 10702950.0,
+        "2022": 8405201.42
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.45,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.2733722209836109,
+        "required_annual": -0.07200564120067676,
+        "observed_annual": 0.2733722209836109,
+        "projected_change": 2.1869777678688873
+      },
+      "llm": {
+        "change_to_date": 0.27337222,
+        "required_annual": -0.07200564,
+        "observed_annual": 0.27337222,
+        "projected_change": 2.18697777,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 92677.0,
+        "2022": 80669.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.1,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.14885519840335193,
+        "required_annual": -0.013083718633998487,
+        "observed_annual": 0.14885519840335193,
+        "projected_change": 1.1908415872268159
+      },
+      "llm": {
+        "change_to_date": 0.148855198403326,
+        "required_annual": -0.013083720222144,
+        "observed_annual": 0.148855198403326,
+        "projected_change": 1.190841582280562,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 37682039.0,
+        "2022": 37945728.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": -0.006949109001150311,
+        "required_annual": -0.017018411149872348,
+        "observed_annual": -0.006949109001150311,
+        "projected_change": -0.0903384170149536
+      },
+      "llm": {
+        "change_to_date": -0.006949109,
+        "required_annual": -0.017018411,
+        "observed_annual": -0.006949109,
+        "projected_change": -0.090338417,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 414612.0,
+        "2022": 429915.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.03559540839468267,
+        "required_annual": -0.027507527533926934,
+        "observed_annual": -0.03559540839468267,
+        "projected_change": -0.28476326715746136
+      },
+      "llm": {
+        "change_to_date": -0.035595,
+        "required_annual": -0.027508,
+        "observed_annual": -0.035595,
+        "projected_change": -0.284763,
+        "status": "on_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 6500000.0,
+        "2022": 6340000.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.025236593059936974,
+        "required_annual": -0.027507527533926934,
+        "observed_annual": 0.025236593059936974,
+        "projected_change": 0.20189274447949535
+      },
+      "llm": {
+        "change_to_date": 0.02523659305993691,
+        "required_annual": -0.02750752738927622,
+        "observed_annual": 0.02523659305993691,
+        "projected_change": 0.20189274447949526,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 985328.0,
+        "2022": 966834.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.45,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.019128412943690387,
+        "required_annual": -0.07200564120067676,
+        "observed_annual": 0.019128412943690387,
+        "projected_change": 0.15302730354952354
+      },
+      "llm": {
+        "change_to_date": 0.019128,
+        "required_annual": -0.072006,
+        "observed_annual": 0.019128,
+        "projected_change": 0.153027,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 53167645.0,
+        "2022": 49359385.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.45,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.07715371656271652,
+        "required_annual": -0.07200564120067676,
+        "observed_annual": 0.07715371656271652,
+        "projected_change": 0.617229732501732
+      },
+      "llm": {
+        "change_to_date": 0.077153716,
+        "required_annual": -0.072005641,
+        "observed_annual": 0.077153716,
+        "projected_change": 0.617229732,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 73122246.58,
+        "2022": 64225490.71
+      },
+      "baseline_year": 2022,
+      "target_year": 2035,
+      "target_reduction": 0.1,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.1385237507981354,
+        "required_annual": -0.008071900880671112,
+        "observed_annual": 0.1385237507981354,
+        "projected_change": 1.8008087603757597
+      },
+      "llm": {
+        "change_to_date": 0.1385237508,
+        "required_annual": -0.0080719011,
+        "observed_annual": 0.1385237508,
+        "projected_change": 1.8008087604,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "real",
+      "values": {
+        "2023": 344369.0,
+        "2022": 363391.0
+      },
+      "baseline_year": 2022,
+      "target_year": 2030,
+      "target_reduction": 0.2,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.05234582034227597,
+        "required_annual": -0.027507527533926934,
+        "observed_annual": -0.05234582034227597,
+        "projected_change": -0.41876656273820756
+      },
+      "llm": {
+        "change_to_date": -0.052346,
+        "required_annual": -0.027508,
+        "observed_annual": -0.052346,
+        "projected_change": -0.418767,
+        "status": "on_track"
+      }
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2019": 20594486.21,
+        "2020": 21828772.82,
+        "2021": 23369072.48
+      },
+      "baseline_year": 2019,
+      "target_year": 2040,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.1347247142612742,
+        "required_annual": -0.016841097303797903,
+        "observed_annual": 0.06523458179936781,
+        "projected_change": 1.4121330031471562
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 16148181.99,
+        "2018": 15030005.9,
+        "2019": 14434552.65
+      },
+      "baseline_year": 2017,
+      "target_year": 2030,
+      "target_reduction": 0.25,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.10611902572445553,
+        "required_annual": -0.02188633144888963,
+        "observed_annual": -0.05454721203248625,
+        "projected_change": -0.6951687310859527
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2019": 18223650.05,
+        "2020": 18515327.42,
+        "2021": 19377239.63
+      },
+      "baseline_year": 2019,
+      "target_year": 2030,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.06330178514375051,
+        "required_annual": -0.03190494082844941,
+        "observed_annual": 0.031165255981673523,
+        "projected_change": 0.34294466437035154
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2020": 17463261.91,
+        "2021": 16390352.72,
+        "2022": 15750740.01,
+        "2023": 14436937.17
+      },
+      "baseline_year": 2020,
+      "target_year": 2035,
+      "target_reduction": 0.42,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.1732966473043065,
+        "required_annual": -0.03566366021330636,
+        "observed_annual": -0.061466239154053914,
+        "projected_change": -0.8344965212172095
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 36050464.75,
+        "2018": 38969147.14,
+        "2019": 36755148.02
+      },
+      "baseline_year": 2017,
+      "target_year": 2035,
+      "target_reduction": 0.5,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.019547134132299915,
+        "required_annual": -0.037776163105854854,
+        "observed_annual": 0.009726266931934235,
+        "projected_change": 0.19965335809806328
+      },
+      "llm": {
+        "change_to_date": 0.019547,
+        "required_annual": -0.037776,
+        "observed_annual": 0.009726,
+        "projected_change": 0.199653,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2020": 3301412.7,
+        "2021": 3014813.83,
+        "2022": 2952677.66,
+        "2023": 3017422.39,
+        "2024": 2920647.52
+      },
+      "baseline_year": 2020,
+      "target_year": 2035,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.11533401443569902,
+        "required_annual": -0.023497852606283898,
+        "observed_annual": -0.030171745777572645,
+        "projected_change": -0.3776008434207575
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2020": 1740863.07,
+        "2021": 1630943.73,
+        "2022": 1581786.23,
+        "2023": 1485925.74,
+        "2024": 1256224.33
+      },
+      "baseline_year": 2020,
+      "target_year": 2040,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.278389925291482,
+        "required_annual": -0.017675667042795107,
+        "observed_annual": -0.07832958535232615,
+        "projected_change": -1.2680183375938925
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2018": 16276997.28,
+        "2019": 16282071.95,
+        "2020": 16784286.36
+      },
+      "baseline_year": 2018,
+      "target_year": 2030,
+      "target_reduction": 0.25,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.03116601122882301,
+        "required_annual": -0.023688424222606752,
+        "observed_annual": 0.015463446525192825,
+        "projected_change": 0.18190565530810643
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 45501267.18,
+        "2018": 44277806.01,
+        "2019": 37701355.57,
+        "2020": 35399974.15,
+        "2021": 34562369.93,
+        "2022": 30001539.1
+      },
+      "baseline_year": 2017,
+      "target_year": 2035,
+      "target_reduction": 0.25,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.3406438774261846,
+        "required_annual": -0.015855297503094223,
+        "observed_annual": -0.07992335111118976,
+        "projected_change": -1.227252465099578
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2020": 40383413.58,
+        "2021": 42281596.15,
+        "2022": 45986997.4
+      },
+      "baseline_year": 2020,
+      "target_year": 2035,
+      "target_reduction": 0.5,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.13875953821732367,
+        "required_annual": -0.0451583960895835,
+        "observed_annual": 0.0671267676416536,
+        "projected_change": 1.033237951863768
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2020": 7355071.14,
+        "2021": 7378551.68,
+        "2022": 7732593.39,
+        "2023": 7107160.5,
+        "2024": 6938598.06
+      },
+      "baseline_year": 2020,
+      "target_year": 2040,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": -0.05662393633897611,
+        "required_annual": -0.017675667042795107,
+        "observed_annual": -0.014466904214334164,
+        "projected_change": -0.2774253789202643
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 40966561.49,
+        "2018": 40718771.27,
+        "2019": 39196480.88,
+        "2020": 36573883.1,
+        "2021": 37325486.61
+      },
+      "baseline_year": 2017,
+      "target_year": 2030,
+      "target_reduction": 0.15,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.0888791918962687,
+        "required_annual": -0.012423637532131382,
+        "observed_annual": -0.023001287764422784,
+        "projected_change": -0.3559016430158295
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2019": 48650708.68,
+        "2020": 50236608.95,
+        "2021": 47663254.65,
+        "2022": 44645033.12,
+        "2023": 43900583.78,
+        "2024": 44090646.95
+      },
+      "baseline_year": 2019,
+      "target_year": 2035,
+      "target_reduction": 0.25,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.09373063319578345,
+        "required_annual": -0.017819451444741063,
+        "observed_annual": -0.019491280579888137,
+        "projected_change": -0.39896297600477804
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2018": 21411974.87,
+        "2019": 22061172.16,
+        "2020": 22841621.03,
+        "2021": 24683633.26,
+        "2022": 27296835.62
+      },
+      "baseline_year": 2018,
+      "target_year": 2040,
+      "target_reduction": 0.42,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.27483970001502245,
+        "required_annual": -0.02445630368151841,
+        "observed_annual": 0.06258552352551594,
+        "projected_change": 1.4492562179062558
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2018": 34050728.97,
+        "2019": 38473973.42,
+        "2020": 38188120.69,
+        "2021": 39588257.78,
+        "2022": 39424293.1,
+        "2023": 40285108.99
+      },
+      "baseline_year": 2018,
+      "target_year": 2030,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.18309094132735693,
+        "required_annual": -0.029285530376777613,
+        "observed_annual": 0.03419783865294446,
+        "projected_change": 0.408189933212324
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 27330189.85,
+        "2018": 29735205.66,
+        "2019": 30901920.34,
+        "2020": 30815171.12,
+        "2021": 29345316.54,
+        "2022": 31477526.66
+      },
+      "baseline_year": 2017,
+      "target_year": 2040,
+      "target_reduction": 0.25,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.15174928651291442,
+        "required_annual": -0.012430017332194843,
+        "observed_annual": 0.028659379409720298,
+        "projected_change": 0.5127627312005036
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2019": 32317625.31,
+        "2020": 34029254.99,
+        "2021": 32925157.17,
+        "2022": 32871966.69
+      },
+      "baseline_year": 2019,
+      "target_year": 2030,
+      "target_reduction": 0.25,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.017152911907437396,
+        "required_annual": -0.025813890110568893,
+        "observed_annual": 0.005685253937012025,
+        "projected_change": 0.03865864901940741
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2019": 29773097.62,
+        "2020": 30318444.53,
+        "2021": 31506711.14
+      },
+      "baseline_year": 2019,
+      "target_year": 2040,
+      "target_reduction": 0.42,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.05822751606589471,
+        "required_annual": -0.025605853476285856,
+        "observed_annual": 0.028701859659004736,
+        "projected_change": 0.607789921882729
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2018": 5330200.42,
+        "2019": 5519920.29,
+        "2020": 5788058.12
+      },
+      "baseline_year": 2018,
+      "target_year": 2040,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.0858987775172626,
+        "required_annual": -0.016081782274791623,
+        "observed_annual": 0.042064670506232416,
+        "projected_change": 0.94243455108204
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2018": 28492521.12,
+        "2019": 28690206.77,
+        "2020": 26869839.23,
+        "2021": 24124810.08,
+        "2022": 24285746.52
+      },
+      "baseline_year": 2018,
+      "target_year": 2040,
+      "target_reduction": 0.5,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.1476448708165422,
+        "required_annual": -0.03101552609873759,
+        "observed_annual": -0.03915099502984665,
+        "projected_change": -0.9812325149554898
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 45208484.38,
+        "2018": 42386887.33,
+        "2019": 41292937.33,
+        "2020": 39310496.98,
+        "2021": 40010659.58,
+        "2022": 36884859.52
+      },
+      "baseline_year": 2017,
+      "target_year": 2035,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.1841164324385608,
+        "required_annual": -0.01962024243833882,
+        "observed_annual": -0.03987973296182623,
+        "projected_change": -0.5933673810459879
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2020": 45072240.62,
+        "2021": 44262480.12,
+        "2022": 46692576.15
+      },
+      "baseline_year": 2020,
+      "target_year": 2035,
+      "target_reduction": 0.3,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.03594974440389831,
+        "required_annual": -0.023497852606283898,
+        "observed_annual": 0.017816164345948238,
+        "projected_change": 0.25764284683716854
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 20308587.97,
+        "2018": 18347939.32,
+        "2019": 18378845.11,
+        "2020": 17594386.74,
+        "2021": 18243799.35,
+        "2022": 18737287.14
+      },
+      "baseline_year": 2017,
+      "target_year": 2040,
+      "target_reduction": 0.25,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.07737124965660513,
+        "required_annual": -0.012430017332194843,
+        "observed_annual": -0.015976666404638684,
+        "projected_change": -0.342264285925846
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2020": 688099.92,
+        "2021": 682651.41,
+        "2022": 679357.01,
+        "2023": 702449.45,
+        "2024": 678419.45
+      },
+      "baseline_year": 2020,
+      "target_year": 2040,
+      "target_reduction": 0.25,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": -0.014068407390601223,
+        "required_annual": -0.01428114664318536,
+        "observed_annual": -0.003535810617255386,
+        "projected_change": -0.0016243164219528206
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2019": 48021656.7,
+        "2020": 44251772.9,
+        "2021": 42982963.49,
+        "2022": 42359347.18
+      },
+      "baseline_year": 2019,
+      "target_year": 2030,
+      "target_reduction": 0.42,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.117911582171633,
+        "required_annual": -0.048314496573274135,
+        "observed_annual": -0.04095856030958067,
+        "projected_change": -0.43648374805028345
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 40764292.45,
+        "2018": 40300775.93,
+        "2019": 37231454.86,
+        "2020": 34753913.32,
+        "2021": 33278608.2,
+        "2022": 29222031.64
+      },
+      "baseline_year": 2017,
+      "target_year": 2040,
+      "target_reduction": 0.42,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.2831463547210422,
+        "required_annual": -0.023405530354919213,
+        "observed_annual": -0.06440886173805704,
+        "projected_change": -1.2862122330579755
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2019": 15399309.19,
+        "2020": 14490442.14,
+        "2021": 13355481.09,
+        "2022": 12506530.58,
+        "2023": 12431500.28,
+        "2024": 11189359.13
+      },
+      "baseline_year": 2019,
+      "target_year": 2040,
+      "target_reduction": 0.15,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.2733856439958914,
+        "required_annual": -0.007709127709756625,
+        "observed_annual": -0.061874815871667876,
+        "projected_change": -1.1046248679282784
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2018": 41840930.68,
+        "2019": 46638846.39,
+        "2020": 46385064.12
+      },
+      "baseline_year": 2018,
+      "target_year": 2035,
+      "target_reduction": 0.15,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.10860498000758145,
+        "required_annual": -0.00951438610151134,
+        "observed_annual": 0.052903119953389366,
+        "projected_change": 0.9432649623685023
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 22583994.12,
+        "2018": 20640875.56,
+        "2019": 18811544.9,
+        "2020": 17921594.23,
+        "2021": 15814848.07,
+        "2022": 14786935.19
+      },
+      "baseline_year": 2017,
+      "target_year": 2035,
+      "target_reduction": 0.15,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.3452471200873657,
+        "required_annual": -0.008988191931166623,
+        "observed_annual": -0.08121164227552091,
+        "projected_change": -1.2499171496503418
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 4637568.3,
+        "2018": 4299099.85,
+        "2019": 3834427.33,
+        "2020": 3538178.48,
+        "2021": 3180314.94,
+        "2022": 2900204.77
+      },
+      "baseline_year": 2017,
+      "target_year": 2040,
+      "target_reduction": 0.25,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.3746281278488125,
+        "required_annual": -0.012430017332194843,
+        "observed_annual": -0.08960960151812614,
+        "projected_change": -1.7537879309559297
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2018": 7269256.3,
+        "2019": 7876497.78,
+        "2020": 8562759.04,
+        "2021": 8951123.73,
+        "2022": 8776997.12
+      },
+      "baseline_year": 2018,
+      "target_year": 2040,
+      "target_reduction": 0.25,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.20741335258738913,
+        "required_annual": -0.012991332414233003,
+        "observed_annual": 0.0482478820138903,
+        "projected_change": 1.2653681882147967
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2018": 47640329.98,
+        "2019": 49888422.65,
+        "2020": 49983892.62,
+        "2021": 51781419.71,
+        "2022": 54734202.48,
+        "2023": 55283416.73
+      },
+      "baseline_year": 2018,
+      "target_year": 2035,
+      "target_reduction": 0.15,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.16043311944330907,
+        "required_annual": -0.00951438610151134,
+        "observed_annual": 0.030205877001473258,
+        "projected_change": 0.5564828692309773
+      },
+      "llm": {
+        "change_to_date": 0.160433,
+        "required_annual": -0.009514,
+        "observed_annual": 0.030206,
+        "projected_change": 0.556483,
+        "status": "off_track"
+      }
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2020": 16712411.33,
+        "2021": 16729395.93,
+        "2022": 16050091.57,
+        "2023": 16322505.12,
+        "2024": 15534721.29,
+        "2025": 15082739.49
+      },
+      "baseline_year": 2020,
+      "target_year": 2035,
+      "target_reduction": 0.42,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": -0.0975126693462014,
+        "required_annual": -0.03566366021330636,
+        "observed_annual": -0.020311020342833497,
+        "projected_change": -0.28321946226296
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 37423878.21,
+        "2018": 39045870.64,
+        "2019": 39263364.1,
+        "2020": 41199837.32,
+        "2021": 43850824.98,
+        "2022": 46060486.37
+      },
+      "baseline_year": 2017,
+      "target_year": 2035,
+      "target_reduction": 0.15,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.23077801054013203,
+        "required_annual": -0.008988191931166623,
+        "observed_annual": 0.042403703481609156,
+        "projected_change": 0.8038198502280307
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2019": 38323543.29,
+        "2020": 35016781.46,
+        "2021": 36444880.17,
+        "2022": 34493490.7
+      },
+      "baseline_year": 2019,
+      "target_year": 2040,
+      "target_reduction": 0.42,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.09993993929573297,
+        "required_annual": -0.025605853476285856,
+        "observed_annual": -0.03448913884528715,
+        "projected_change": -0.5707949389353026
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 20677279.15,
+        "2018": 20950018.44,
+        "2019": 21284783.66,
+        "2020": 21083724.71,
+        "2021": 23228715.48,
+        "2022": 23342024.83
+      },
+      "baseline_year": 2017,
+      "target_year": 2040,
+      "target_reduction": 0.5,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": 0.1288731298092476,
+        "required_annual": -0.029687247250201887,
+        "observed_annual": 0.024540255735402194,
+        "projected_change": 0.6177767874261153
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2020": 47480335.66,
+        "2021": 44939405.94,
+        "2022": 44469387.92,
+        "2023": 43820708.42,
+        "2024": 43795134.07,
+        "2025": 40834861.69
+      },
+      "baseline_year": 2020,
+      "target_year": 2040,
+      "target_reduction": 0.5,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": -0.1399626577534604,
+        "required_annual": -0.0340636710751544,
+        "observed_annual": -0.029705741191048518,
+        "projected_change": -0.46148499623587813
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2017": 34426601.02,
+        "2018": 35765758.27,
+        "2019": 32776221.21
+      },
+      "baseline_year": 2017,
+      "target_year": 2040,
+      "target_reduction": 0.5,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.04793908666851021,
+        "required_annual": -0.029687247250201887,
+        "observed_annual": -0.024263912048196445,
+        "projected_change": -0.530343345621791
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2018": 22960652.64,
+        "2019": 22872513.0,
+        "2020": 23429383.16,
+        "2021": 22167843.08,
+        "2022": 20739699.69,
+        "2023": 20176775.46
+      },
+      "baseline_year": 2018,
+      "target_year": 2040,
+      "target_reduction": 0.15,
+      "truth": {
+        "status": "on_track",
+        "change_to_date": -0.12124555968196549,
+        "required_annual": -0.007360005592596197,
+        "observed_annual": -0.02551870684944102,
+        "projected_change": -0.5629470228665897
+      },
+      "llm": null
+    },
+    {
+      "source": "synthetic",
+      "values": {
+        "2018": 15494949.16,
+        "2019": 15272988.25,
+        "2020": 15229121.47
+      },
+      "baseline_year": 2018,
+      "target_year": 2040,
+      "target_reduction": 0.25,
+      "truth": {
+        "status": "off_track",
+        "change_to_date": -0.017155763936691715,
+        "required_annual": -0.012991332414233003,
+        "observed_annual": -0.008614991003339623,
+        "projected_change": -0.19062901817226696
+      },
+      "llm": null
+    }
+  ]
+}

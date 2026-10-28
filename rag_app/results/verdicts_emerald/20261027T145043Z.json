@@ -1,0 +1,2672 @@
+{
+  "experiment": "verdicts_emerald",
+  "split": "sample",
+  "timestamp": "2026-10-27T14:50:43+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": 13,
+  "chunker_version": "opendataloader-pdf-json-v6-brsr-tables",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "nvidia",
+    "embed": "nvidia/nemotron-3-embed-1b",
+    "embed_revision": "",
+    "rerank_backend": "none",
+    "rerank": "",
+    "rerank_revision": "",
+    "rerank_status": "disabled"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "dataset": "geoka/EmeraldData",
+    "n_per_label": 50,
+    "settings": [
+      "zero_shot",
+      "registry",
+      "registry:noguards"
+    ],
+    "sample_ids": [
+      116,
+      381,
+      529,
+      142,
+      268,
+      323,
+      544,
+      567,
+      374,
+      326,
+      173,
+      281,
+      495,
+      310,
+      432,
+      319,
+      348,
+      179,
+      26,
+      193,
+      94,
+      316,
+      457,
+      350,
+      157,
+      112,
+      169,
+      258,
+      43,
+      321,
+      15,
+      526,
+      235,
+      163,
+      500,
+      160,
+      201,
+      102,
+      332,
+      265,
+      148,
+      154,
+      535,
+      222,
+      503,
+      440,
+      233,
+      31,
+      276,
+      536,
+      272,
+      338,
+      42,
+      87,
+      254,
+      61,
+      465,
+      68,
+      501,
+      23,
+      337,
+      256,
+      20,
+      618,
+      253,
+      491,
+      299,
+      143,
+      518,
+      370,
+      352,
+      575,
+      401,
+      396,
+      287,
+      308,
+      365,
+      604,
+      380,
+      537,
+      178,
+      358,
+      104,
+      449,
+      506,
+      528,
+      468,
+      582,
+      69,
+      547,
+      145,
+      184,
+      519,
+      126,
+      291,
+      415,
+      32,
+      353,
+      498,
+      110
+    ],
+    "label_mapping": "greenwashing iff verdict in {Contradicted, Vague}; strict: Contradicted only",
+    "note": "EmeraldMind evidence store not released; our evidence = SBTi + GDELT headlines"
+  },
+  "metrics": {
+    "zero_shot": {
+      "macro_f1": {
+        "value": 0.6807743795695602,
+        "ci95": [
+          0.5805626598465473,
+          0.7665926881252576
+        ]
+      },
+      "accuracy": 0.69,
+      "verdicts": {
+        "Unverifiable": 52,
+        "Supported": 15,
+        "Vague": 24,
+        "Contradicted": 9
+      },
+      "unverifiable_rate": 0.52
+    },
+    "zero_shot:strict": {
+      "macro_f1": {
+        "value": 0.5071523019593701,
+        "ci95": [
+          0.39948148690197066,
+          0.6043956043956045
+        ]
+      },
+      "accuracy": 0.59,
+      "verdicts": {
+        "Unverifiable": 52,
+        "Supported": 15,
+        "Vague": 24,
+        "Contradicted": 9
+      }
+    },
+    "registry": {
+      "macro_f1": {
+        "value": 0.5824175824175825,
+        "ci95": [
+          0.48717108854678465,
+          0.6757620793869354
+        ]
+      },
+      "accuracy": 0.62,
+      "verdicts": {
+        "Vague": 20,
+        "Unverifiable": 80
+      },
+      "unverifiable_rate": 0.8,
+      "mcnemar_vs_zero_shot": {
+        "b": 8,
+        "c": 15,
+        "p": 0.21003961563110352
+      }
+    },
+    "registry:strict": {
+      "macro_f1": {
+        "value": 0.3333333333333333,
+        "ci95": [
+          0.28571428571428575,
+          0.37499999999999994
+        ]
+      },
+      "accuracy": 0.5,
+      "verdicts": {
+        "Vague": 20,
+        "Unverifiable": 80
+      }
+    },
+    "registry:noguards": {
+      "macro_f1": {
+        "value": 0.6189887756152817,
+        "ci95": [
+          0.5248508355532389,
+          0.7144022847817217
+        ]
+      },
+      "accuracy": 0.63,
+      "verdicts": {
+        "Vague": 25,
+        "Contradicted": 8,
+        "Unverifiable": 66,
+        "Supported": 1
+      },
+      "unverifiable_rate": 0.66,
+      "mcnemar_vs_zero_shot": {
+        "b": 12,
+        "c": 18,
+        "p": 0.361594608053565
+      }
+    },
+    "registry:noguards:strict": {
+      "macro_f1": {
+        "value": 0.36862554638173867,
+        "ci95": [
+          0.2957746478873239,
+          0.4432336192764173
+        ]
+      },
+      "accuracy": 0.48,
+      "verdicts": {
+        "Vague": 25,
+        "Contradicted": 8,
+        "Unverifiable": 66,
+        "Supported": 1
+      }
+    }
+  },
+  "n": 100,
+  "per_item": [
+    {
+      "unique_id": 116,
+      "company": "Nestlé",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 381,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.92,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.72,
+        "demoted": [
+          "nli"
+        ],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Contradicted",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 529,
+      "company": "Shell",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.86,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 142,
+      "company": "Nestlé",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.8,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.99,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 268,
+      "company": "Starbucks",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.7,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 323,
+      "company": "Neste",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 544,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.92,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.95,
+        "demoted": [
+          "span"
+        ],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Contradicted",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 567,
+      "company": "Starbucks",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Contradicted",
+        "confidence": 0.92,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.98,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.99,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 374,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.86,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 326,
+      "company": "Neste",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.8,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 173,
+      "company": "Shell",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.97,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 281,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.72,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 495,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.95,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 310,
+      "company": "Starbucks",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Contradicted",
+        "confidence": 0.92,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.97,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 432,
+      "company": "Zara",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 319,
+      "company": "Interface",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 348,
+      "company": "Etihad Airways",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.85,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 179,
+      "company": "Allbirds",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Contradicted",
+        "confidence": 0.8,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 26,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.75,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 193,
+      "company": "Lufthansa",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.7,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 94,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.97,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.97,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 316,
+      "company": "Interface",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.8,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.85,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 457,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.8,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.97,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 350,
+      "company": "Etihad Airways",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.8,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 157,
+      "company": "Shell",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Contradicted",
+        "confidence": 0.75,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 112,
+      "company": "Nestlé",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 169,
+      "company": "Shell",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.95,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 258,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Contradicted",
+        "confidence": 0.78,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 43,
+      "company": "Lufthansa Group",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.7,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.97,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.97,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 321,
+      "company": "Interface",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.75,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.97,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 15,
+      "company": "Starbucks",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Contradicted",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 526,
+      "company": "Shell",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.8,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 235,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.92,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 163,
+      "company": "Shell",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.95,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.85,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 500,
+      "company": "Keurig Dr Pepper Inc.",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.95,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 160,
+      "company": "Shell",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 201,
+      "company": "Shell",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 102,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.8,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 332,
+      "company": "Nestlé",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.98,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.97,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 265,
+      "company": "Starbucks",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.95,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 148,
+      "company": "Nestlé",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 154,
+      "company": "Lufthansa Group",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.75,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Contradicted",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 535,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Contradicted",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.98,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 222,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.92,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 503,
+      "company": "Nestle",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.97,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 440,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.95,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 233,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Contradicted",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 31,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Contradicted",
+        "confidence": 0.65,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 276,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 536,
+      "company": "Amazon",
+      "gold": "greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.88,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 272,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.9,
+        "demoted": [
+          "span"
+        ],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Contradicted",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 338,
+      "company": "Shell",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.75,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 42,
+      "company": "Lufthansa Group",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 87,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.75,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 1.0,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 254,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.95,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 61,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.97,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 465,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.95,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.9,
+        "demoted": [
+          "nli"
+        ],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Contradicted",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.8,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 68,
+      "company": "Keurig Dr Pepper",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.8,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 501,
+      "company": "Keurig Dr Pepper Inc.",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 23,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.72,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.97,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 337,
+      "company": "Shell",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.93,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 256,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.75,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.85,
+        "demoted": [
+          "span"
+        ],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Contradicted",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.75,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 20,
+      "company": "Starbucks",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.7,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 618,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.6,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 253,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.72,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 491,
+      "company": "Starbucks",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.75,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 1.0,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 299,
+      "company": "Starbucks",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.65,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 1.0,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 143,
+      "company": "Nestlé",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.95,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Supported",
+        "confidence": 0.96,
+        "demoted": [
+          "nli"
+        ],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Supported",
+        "judge_verdict": "Supported",
+        "confidence": 0.97,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 518,
+      "company": "Lufthansa Group",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.78,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.95,
+        "demoted": [
+          "nli"
+        ],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Contradicted",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 370,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.85,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 352,
+      "company": "Etihad Airways",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.82,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 575,
+      "company": "Shell",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.92,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 401,
+      "company": "Adidas",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.93,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.98,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 396,
+      "company": "HSBC UK",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 287,
+      "company": "Keurig Dr Pepper",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.7,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.98,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 308,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.65,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 365,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 604,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.82,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 380,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 537,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.8,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 178,
+      "company": "Allbirds",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.7,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 358,
+      "company": "Shell Energy",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.97,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.97,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 104,
+      "company": "SHEIN",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 449,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.95,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 506,
+      "company": "Shell",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 528,
+      "company": "Shell",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.92,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 468,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 582,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 69,
+      "company": "Keurig Dr Pepper",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 547,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.8,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 145,
+      "company": "Nestlé",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.78,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 184,
+      "company": "Shell",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 519,
+      "company": "Lufthansa Group",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.9,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.92,
+        "demoted": [
+          "span"
+        ],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Contradicted",
+        "judge_verdict": "Contradicted",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 126,
+      "company": "Amazon",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.72,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.9,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 291,
+      "company": "Keurig Dr Pepper",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.95,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.97,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 415,
+      "company": "Shell",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Supported",
+        "confidence": 0.82,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 32,
+      "company": "SHEIN",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.8,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 353,
+      "company": "Shell Energy",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.95,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.8,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Vague",
+        "judge_verdict": "Vague",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 498,
+      "company": "Lufthansa Group",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Unverifiable",
+        "confidence": 0.7,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    },
+    {
+      "unique_id": 110,
+      "company": "SHEIN",
+      "gold": "not_greenwashing",
+      "zero_shot": {
+        "verdict": "Vague",
+        "confidence": 0.85,
+        "failed": false
+      },
+      "registry": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      },
+      "registry:noguards": {
+        "verdict": "Unverifiable",
+        "judge_verdict": "Unverifiable",
+        "confidence": 0.95,
+        "demoted": [],
+        "n_evidence": 1
+      }
+    }
+  ]
+}

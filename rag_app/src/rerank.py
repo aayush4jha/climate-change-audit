@@ -9,8 +9,10 @@ to a whole corpus. Recall from stage one, precision from stage two.
 STATUS (August 2026): NVIDIA retired the hosted reranking endpoint on
 ai.api.nvidia.com. It returns HTTP 410 Gone with an end-of-life date of
 2026-05-18, and no reranking model is exposed on integrate.api.nvidia.com
-either. RERANK_BACKEND therefore defaults to "none" and the pipeline runs on
-hybrid fusion alone.
+either. The local backend (October 2026) replaces it: BAAI/bge-reranker-v2-m3
+run in-process via sentence-transformers, so a provider can no longer retire
+the model out from under a reported result. RERANK_BACKEND still defaults to
+"none" because the local model costs a ~2GB download and CPU time per query.
 
 Why this module no longer swallows failures:
     The previous version caught every exception and returned the original
@@ -26,7 +28,12 @@ Why this module no longer swallows failures:
 
 Env:
     RERANK_BACKEND=none     (default) hybrid fusion only
+    RERANK_BACKEND=local    sentence-transformers CrossEncoder, in-process
     RERANK_BACKEND=nvidia   legacy hosted endpoint — currently EOL, see above
+    RERANK_MODEL            local model id (default BAAI/bge-reranker-v2-m3)
+    RERANK_MODEL_REVISION   optional HF commit hash, pinned for reproducibility
+    RERANK_DEVICE           cpu | mps | cuda (default: auto). Use cpu for large batch
+                            evaluations on Apple silicon (see _local_cross_encoder)
 """
 from __future__ import annotations
 
@@ -43,6 +50,8 @@ _NVIDIA_RERANK_URL = (
     "nvidia/llama-3_2-nv-rerankqa-1b-v2/reranking"
 )
 _RERANK_MODEL = "nvidia/llama-3.2-nv-rerankqa-1b-v2"
+_LOCAL_DEFAULT_MODEL = "BAAI/bge-reranker-v2-m3"
+_local_model = None
 
 # Circuit breaker: set once the backend proves permanently unusable, so we stop
 # paying a network timeout on every query for an endpoint that will never answer.
@@ -52,6 +61,16 @@ _unavailable_reason: str | None = None
 def active_backend() -> str:
     """Configured backend from RERANK_BACKEND. Defaults to 'none' (see module doc)."""
     return os.getenv("RERANK_BACKEND", "none").strip().lower()
+
+
+def active_model() -> str:
+    """Reranker model id for the active backend, recorded in eval results."""
+    backend = active_backend()
+    if backend == "local":
+        return os.getenv("RERANK_MODEL", _LOCAL_DEFAULT_MODEL)
+    if backend == "nvidia":
+        return _RERANK_MODEL
+    return ""
 
 
 def is_enabled() -> bool:
@@ -113,6 +132,41 @@ def _nvidia_rerank(query: str, passages: List[str], timeout: float = 20.0) -> Li
     return r.json().get("rankings", [])
 
 
+def _local_cross_encoder():
+    """Load the CrossEncoder once per process.
+
+    Raises RuntimeError when sentence-transformers is missing or the model
+    cannot be loaded — both permanent for this process, so the caller trips
+    the circuit breaker rather than retrying the load on every query.
+    """
+    global _local_model
+    if _local_model is None:
+        try:
+            from sentence_transformers import CrossEncoder
+        except ImportError as exc:
+            raise RuntimeError(f"sentence-transformers not installed: {exc}") from exc
+        try:
+            _local_model = CrossEncoder(
+                active_model(),
+                revision=os.getenv("RERANK_MODEL_REVISION") or None,
+                max_length=int(os.getenv("RERANK_MAX_LENGTH", "512")),
+                # On Apple GPUs (MPS) every new input length compiles and caches a
+                # new graph; scoring thousands of variable-length pairs grew one
+                # process to 13 GB and stalled it. RERANK_DEVICE=cpu avoids that.
+                device=os.getenv("RERANK_DEVICE") or None,
+            )
+        except Exception as exc:
+            raise RuntimeError(f"could not load {active_model()}: {exc}") from exc
+    return _local_model
+
+
+def _local_rerank(query: str, passages: List[str]) -> List[dict]:
+    """Score (query, passage) pairs in-process. Same shape as _nvidia_rerank()."""
+    model = _local_cross_encoder()
+    scores = model.predict([(query, p) for p in passages], show_progress_bar=False)
+    return [{"index": i, "logit": float(s)} for i, s in enumerate(scores)]
+
+
 def rerank(query: str, hits: list, top_k: int) -> list:
     """Re-score hits with a cross-encoder and return the best top_k.
 
@@ -140,9 +194,13 @@ def rerank(query: str, hits: list, top_k: int) -> list:
         return hits[:top_k]
 
     try:
-        ranks = _nvidia_rerank(query, [h.chunk.text for h in hits])
+        passages = [h.chunk.text for h in hits]
+        if active_backend() == "local":
+            ranks = _local_rerank(query, passages)
+        else:
+            ranks = _nvidia_rerank(query, passages)
     except RuntimeError as exc:
-        # Permanent: retired endpoint or missing credentials. Stop calling it.
+        # Permanent: retired endpoint, missing credentials or unloadable model.
         _trip(str(exc))
         rerank_total.labels("unavailable").inc()
         return hits[:top_k]

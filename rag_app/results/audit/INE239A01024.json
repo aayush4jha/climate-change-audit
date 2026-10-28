@@ -1,0 +1,406 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Nestle India Ltd.",
+  "isin": "INE239A01024",
+  "nse_symbol": "NESTLEIND",
+  "sector": "Fast Moving Consumer Goods"
+ },
+ "risk": {
+  "company_id": "INE239A01024",
+  "n_claims": 6,
+  "mean_vagueness": 0.5794,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.3333333333333333,
+  "cross_year_flags": 0,
+  "risk": 0.22382,
+  "components": {
+   "vagueness": 0.5794,
+   "contradicted": 0.0,
+   "unverifiable": 0.3333333333333333,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "Furthermore, access to Nestlé R&D network helps your Company to use new process technologies that lower emissions and provide guidance on how the product development can achieve lower-carbon recipes by substituting ingredients while maintain key product attributes.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-be9df8231a8a:c87:125c7702cc",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-be9df8231a8a",
+    "page": 16,
+    "vagueness_score": 0.788,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Access to Nestlé Group R&D helped the company with input substitution, sustainable sourcing, packaging, logistics, and more efficient operations. [c86]",
+    "R&D expertise helped manufacture high quality and safe products and improve yields. [c86]",
+    "The R&D organization helps develop technologies for more sustainable packaging to be recyclable or reusable by 2025. [c88]",
+    "No evidence states that R&D process technologies lower emissions or that ingredient substitution achieves lower-carbon recipes while maintaining key product attributes."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p16:c86",
+     "source_type": "report",
+     "company_id": "INE239A01024",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-be9df8231a8a\n\nPage: 16\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Principle 2\n\nSource Text:\nPercentage of total capex incurred during period under review.\nWhile your Company focuses on R&D testing and adaptation to local conditions, as a part of Nestlé Group and under the General License Agreements, it has access to and advantage of drawing from the extensive central R&D efforts and activities of the Nestlé Group. Nestlé Group spends substantial amounts and efforts in R&D and in gaining industrial experiences. It has therefore been possible for your Company to focus its efforts on testing and modification of products for local conditions. Improving and maintaining the quality of certain key raw materials continued to receive close attention. The ability to leverage the R&D expertise and knowledge of Nestlé Group, has helped your Company to innovate and renovate, manufacture high quality and safe products, improve yields, input substitution, sustainable sourcing, packaging and logistics to achieve more efficient operations.",
+     "url_or_citation": "BRSR_2023-24-be9df8231a8a page 16",
+     "date": "2023-24",
+     "score": 0.9637680053710938,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Principle 2",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p16:c88",
+     "source_type": "report",
+     "company_id": "INE239A01024",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-be9df8231a8a\n\nPage: 16\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Principle 2\n\nImportant Metrics:\n- 2025: In addition to the above, the R&D organization helps to discover and develop technologies for more sustainable packaging to meet global commitment for all Nestlé packaging to be recyclable or reusable by 2025.\n\nClimate Quantities:\n- Target year: 2025\n\nSource Text:\nthat are produced with careful consideration for natural resources and social impacts and for contributing towards environment sustainability.\nIn addition to the above, the R&D organization helps to discover and develop technologies for more sustainable packaging to meet global commitment for all Nestlé packaging to be recyclable or reusable by 2025. The Nestlé Institute of Packaging Science of Nestlé group works alongside Nestlé R&D network while helping all Nestlé group",
+     "url_or_citation": "BRSR_2023-24-be9df8231a8a page 16",
+     "date": "2023-24",
+     "score": 0.9298815131187439,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Principle 2",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Within your Company's manufacturing locations, there are continuous efforts to improve operational efficiencies, minimizing consumption of natural resources and reducing energy & CO2 emissions while maximizing production volumes.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-be9df8231a8a:c252:6846dd7455",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-be9df8231a8a",
+    "page": 38,
+    "vagueness_score": 0.9178,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim describes continuous efforts to improve operational efficiencies and reduce energy & CO2 emissions but provides no number, baseline year, target year, or specific date.",
+    "The report states that the company has implemented initiatives to reduce greenhouse gas emissions across its value chain and improve energy efficiency in its manufacturing processes.",
+    "Scope 2 emissions including IRECs were 1,571 metric tons of CO2 equivalent in 2022 and 0 for the 15 months ended 31st March 2024.",
+    "The claim references no comparable metric, scope, or timeframe against which these reported figures can be checked."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p8:c34",
+     "source_type": "report",
+     "company_id": "INE239A01024",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-be9df8231a8a\n\nPage: 8\n\nSection: BRSR Section B — Management and Process Disclosures > Our approach to net zero is designed to mitigate emissions across\n\nSurrounding Context: | 5. By 2025, as part of the global commitment, Nestlé aims to reduce the emissions by 20% by 2025 and by 50% by 2050. As a part of the global commitment Nestlé aims to source 50% of the ingredients from regenerative agriculture by 2030 will help to do so, as will investing in sustainable logistics, packaging, and manufacturing activities. | | --- | --- | | 6. | One of the key climate commitments made by the Company is to be net zero by 2050.\n\nStructured Table Relationships:\n- 6. Performance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. | Your Company is one of the key markets of Nestlé group is also committed to reduce the emissions and accelerating the sustainability journey. By 2025, as part of the global commitment, Nestlé aims to reduce the emissions by 20% by 2025 and by 50% by 2050. As a part of the global commitment Nestlé aims to source 50% of the ingredients from regenerative agriculture by 2030 will help to do so, as will investing in sustainable logistics, packaging, and manufacturing activities. Our approach to net zero is designed to mitigate emissions across our value chain and help address impacts on natural ecosystems, communities and food systems.: One of the key climate commitments made by the Company is to be net zero by 2050. To achieve this, your Company has implemented various initiatives to reduce its greenhouse gas emissions across its value chain. Your Company India has invested in renewable energy sources which has helped in reducing its reliance on fossil fuels, along with improving energy efficiency in its manufacturing processes, resulting in reduced emissions. In addition to reducing scope 1 and scope 2 emissions, your Company has also taken steps to promote sustainable agriculture and reduce emissions in its supply chain (scope 3). Your Company has collaborated with farmers and key suppliers to promote sustainable farming practices.\n\nKey Values:\n- Your Company is one of the key markets of Nestlé group is also committed to reduce the emissions and accelerating the sustainability journey. By 2025, as part of the global commitment, Nestlé aims to reduce the emissions by 20% by 2025 and by 50% by 2050. As a part of the global commitment Nestlé aim",
+     "url_or_citation": "BRSR_2023-24-be9df8231a8a page 8",
+     "date": "2023-24",
+     "score": 0.8823868036270142,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Our approach to net zero is designed to mitigate emissions across",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p38:c251",
+     "source_type": "report",
+     "company_id": "INE239A01024",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-be9df8231a8a\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > 6. Please provide details of air emissions (other than GHG emissions) by the entity.\n\nImportant Metrics:\n- 2022: Restated data for FY 2022 to align with reporting requirement The above numbers are excluding the International Renewable Energy Certificates (IRECs) purchased for grid electricity.\n- 2, 15, 31, 2024, 0, 2022, 1,571: Scope 2 emissions including IRECs: 15 Months FY ended 31st March 2024: Net: 0 Metric ton of CO2 Equivalent 2022: Net: 1,571 Metric ton of CO2 Equivalent Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n- 8: 8.\n\nClimate Quantities:\n- Scopes: 2\n\nSource Text:\nRestated data for FY 2022 to align with reporting requirement The above numbers are excluding the International Renewable Energy Certificates (IRECs) purchased for grid electricity. Scope 2 emissions including IRECs: 15 Months FY ended 31st March 2024: Net: 0 Metric ton of CO2 Equivalent 2022: Net: 1,571 Metric ton of CO2 Equivalent\n\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency.\n\nYes. GTBLLP carried out reasonable assurance as per ISAE3000(for BRSR Core). Your Company has internal tool to monitor the GHG emission based on consumption of various fuels and power.\n\n8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.",
+     "url_or_citation": "BRSR_2023-24-be9df8231a8a page 38",
+     "date": "2023-24",
+     "score": 0.5173707008361816,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 6. Please provide details of air emissions (other than GHG emissions) by the entity.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Your Company stresses upon measures for the conservation and optimal utilization of green-house gas emissions in all the areas of operations, including those for energy generation and effective usage of sources/ equipment used for generation.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-be9df8231a8a:c252:79d33be3f4",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-be9df8231a8a",
+    "page": 38,
+    "vagueness_score": 0.9368,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states that \"By 2025, as part of the global commitment, Nestlé aims to reduce the emissions by 20% by 2025 and by 50% by 2050\" and that \"One of the key climate commitments made by the Company is to be net zero by 2050.\" [report:BRSR_2023-24-be9df8231a8a:p8:c34]",
+    "The report lists specific measures including \"use of biomass for steam generation; investments in improving plant efficiencies for generation as well as usage; investments in the solar energy by entering into Solar Power Purchase Agreement (PPA);\" and \"investment in other renewable energy sources and heat recovery projects.\" [report:BRSR_2023-24-be9df8231a8a:p17:c92]",
+    "The claim provides no numeric value, unit, baseline year, target year, or bounded operational scope that these reported figures can be checked against."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p8:c34",
+     "source_type": "report",
+     "company_id": "INE239A01024",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-be9df8231a8a\n\nPage: 8\n\nSection: BRSR Section B — Management and Process Disclosures > Our approach to net zero is designed to mitigate emissions across\n\nSurrounding Context: | 5. By 2025, as part of the global commitment, Nestlé aims to reduce the emissions by 20% by 2025 and by 50% by 2050. As a part of the global commitment Nestlé aims to source 50% of the ingredients from regenerative agriculture by 2030 will help to do so, as will investing in sustainable logistics, packaging, and manufacturing activities. | | --- | --- | | 6. | One of the key climate commitments made by the Company is to be net zero by 2050.\n\nStructured Table Relationships:\n- 6. Performance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. | Your Company is one of the key markets of Nestlé group is also committed to reduce the emissions and accelerating the sustainability journey. By 2025, as part of the global commitment, Nestlé aims to reduce the emissions by 20% by 2025 and by 50% by 2050. As a part of the global commitment Nestlé aims to source 50% of the ingredients from regenerative agriculture by 2030 will help to do so, as will investing in sustainable logistics, packaging, and manufacturing activities. Our approach to net zero is designed to mitigate emissions across our value chain and help address impacts on natural ecosystems, communities and food systems.: One of the key climate commitments made by the Company is to be net zero by 2050. To achieve this, your Company has implemented various initiatives to reduce its greenhouse gas emissions across its value chain. Your Company India has invested in renewable energy sources which has helped in reducing its reliance on fossil fuels, along with improving energy efficiency in its manufacturing processes, resulting in reduced emissions. In addition to reducing scope 1 and scope 2 emissions, your Company has also taken steps to promote sustainable agriculture and reduce emissions in its supply chain (scope 3). Your Company has collaborated with farmers and key suppliers to promote sustainable farming practices.\n\nKey Values:\n- Your Company is one of the key markets of Nestlé group is also committed to reduce the emissions and accelerating the sustainability journey. By 2025, as part of the global commitment, Nestlé aims to reduce the emissions by 20% by 2025 and by 50% by 2050. As a part of the global commitment Nestlé aim",
+     "url_or_citation": "BRSR_2023-24-be9df8231a8a page 8",
+     "date": "2023-24",
+     "score": 0.8816955089569092,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Our approach to net zero is designed to mitigate emissions across",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p17:c92",
+     "source_type": "report",
+     "company_id": "INE239A01024",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-be9df8231a8a\n\nPage: 17\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. a. Does the entity have procedures in place for sustainable sourcing? Yes/No\n\nImportant Metrics:\n- 2: 2.\n\nGraph or Trend Interpretation From Text:\n- during the period under review was to increase the utilization of treated effluent after passing through high technology Reverse Osmosis (RO) plant.\n- Initiatives taken at different factory locations includes: use of biomass for steam generation; investments in improving plant efficiencies for generation as well as usage; investments in the solar energy by entering into Solar Power Purchase Agreement (PPA); investment in second stage Reverse Osmosis (RO) plant to increase recovery; and investment in other renewable energy sources and heat recovery projects.\n\nSource Text:\nduring the period under review was to increase the utilization of treated effluent after passing through high technology Reverse Osmosis (RO) plant.\nInitiatives taken at different factory locations includes: use of biomass for steam generation; investments in improving plant efficiencies for generation as well as usage; investments in the solar energy by entering into Solar Power Purchase Agreement (PPA); investment in second stage Reverse Osmosis (RO) plant to increase recovery; and investment in other renewable energy sources and heat recovery projects.\n\n2. a. Does the entity have procedures in place for sustainable sourcing? Yes/No",
+     "url_or_citation": "BRSR_2023-24-be9df8231a8a page 17",
+     "date": "2023-24",
+     "score": 0.6671290993690491,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. a. Does the entity have procedures in place for sustainable sourcing? Yes/No",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "During the period under review, your Company initiated a major shift in thermal energy production by moving towards biomass boilers for steam generation which reduces 107,000 tons CO2 & shall be fully realized in coming years.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 107000.0,
+    "unit": "tons CO2",
+    "claim_id": "BRSR_2023-24-be9df8231a8a:c253:d166558c61",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-be9df8231a8a",
+    "page": 39,
+    "vagueness_score": 0.0459,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.95,
+   "rationale": [
+    "The report describes installation of biomass boilers to reduce furnace oil use for steam generation, cutting GHG emissions by around 33%.",
+    "The reported outcome is an estimated GHG emission reduction of around 70,000 tCO2e in Financial Year 2024-25, which conflicts with the claim's 107,000 tons CO2 figure."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p42:c277",
+     "text": "Installation of biomass boilers initiated to reduce the usage for furnace oil to produce steam which reduces GHG emission by around 33%."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p42:c277",
+     "text": "Estimated reduction of the GHG emissions by around 70,000 tCO2e in the Financial Year 2024-25."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p42:c277",
+     "source_type": "report",
+     "company_id": "INE239A01024",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-be9df8231a8a\n\nPage: 42\n\nSection: BRSR Section C — Principle 6: Environment > Not Applicable\n\nSurrounding Context: 1. 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along with prevention and remediation activities. Not Applicable 2. 4.\n\nStructured Table Relationships:\n- 1 | Details of the initiative (Web-link, if any, may be provided along-with summary): Installation of biomass boilers initiated to reduce the usage for furnace oil to produce steam which reduces GHG emission by around 33%.\n- 1 | Outcome of the initiative: Estimated reduction of the GHG emissions by around 70,000 tCO2e in the Financial Year 2024-25.\n- 2 | Outcome of the initiative: Project savings of around total 48,000 M3 water in the Financial Year 2024-25.\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): Installation of biomass boilers initiated to reduce the usage for furnace oil to produce steam which reduces GHG emission by around 33%. (1)\n- Outcome of the initiative: Estimated reduction of the GHG emissions by around 70,000 tCO2e in the Financial Year 2024-25. (1)\n- Outcome of the initiative: Project savings of around total 48,000 M3 water in the Financial Year 2024-25. (2)\n\nClimate Quantities:\n- 33%\n- 70,000 tCO2e\n- 48,000 M3\n\nOriginal Table:\n| Sr. No | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along-with summary) | Outcome of the initiative |\n| --- | --- | --- | --- |\n| 1 | Biomass for boilers in Moga and Nanjangud replacing Coal and furnace oil. | Installation of biomass boilers initiated to reduce the usage for furnace oil to produce steam which reduces GHG emission by around 33%. | Estimated reduction of the GHG emissions by around 70,000 tCO2e in the Financial Year 2024-25. |\n| 2 | RO Polisher for ETP treated Water at Nanjangud. | A polishing step is added after the ETP treated Water to enable the reuse of this water as cooling tower and boiler makeup. | Project savings of around total 48,000 M3 water in the Financial Year 2024-25. |",
+     "url_or_citation": "BRSR_2023-24-be9df8231a8a page 42",
+     "date": "2023-24",
+     "score": 0.7966999411582947,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Not Applicable",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "converted 100% fleets from diesel to CNG",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 100.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-be9df8231a8a:c280:9e7487b6de",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-be9df8231a8a",
+    "page": 43,
+    "vagueness_score": 0.0276,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 43 of the BRSR report states \"100% fleets from diesel to CNG to deliver Delhi & Haryana customers and also introduced electric vehicles to strengthen sustainable logistics.\"",
+    "This reported figure directly matches the claim's 100% value and diesel-to-CNG conversion metric.",
+    "The evidence is a disclosed figure in the BRSR report, not merely the claim repeating its own wording."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p43:c281",
+     "source_type": "report",
+     "company_id": "INE239A01024",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-be9df8231a8a\n\nPage: 43\n\nSection: BRSR Section C — Principle 6: Environment > 7. Percentage of value chain partners (by value of business done with such partners) that were assessed for environmenta\n\nImportant Metrics:\n- 100%: 100% fleets from diesel to CNG to deliver Delhi & Haryana customers and also introduced electric vehicles to strengthen sustainable logistics.\n- 5.9%, in 2019, 10.2%, 15, 31, 2024,, 0%, in 2019, 6%, 15, 31, 2024, 90.3%, in 2019, 94%, 15, 31, 2024: Your Company increased usage of bigger size vehicles from 5.9% in 2019 to 10.2% during the 15 months FY ended 31st March 2024, increased usage of railways from 0% in 2019 to 6% during the 15 months FY ended 31st March 2024 and increased vehicle payload utilization from 90.3% in 2019 to 94% during the 15 months FY ended 31st March 2024.\n\nClimate Quantities:\n- 100%\n- 5.9%\n- 10.2%\n- 0%\n- 6%\n- 90.3%\n- 94%\n\nSource Text:\n100% fleets from diesel to CNG to deliver Delhi & Haryana customers and also introduced electric vehicles to strengthen sustainable logistics.\nYour Company increased usage of bigger size vehicles from 5.9% in 2019 to 10.2% during the 15 months FY ended 31st March 2024, increased usage of railways from 0% in 2019 to 6% during the 15 months FY ended 31st March 2024 and increased vehicle payload utilization from 90.3% in 2019 to 94% during the 15 months FY ended 31st March 2024.",
+     "url_or_citation": "BRSR_2023-24-be9df8231a8a page 43",
+     "date": "2023-24",
+     "score": 0.9907292723655701,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Percentage of value chain partners (by value of business done with such partners) that were assessed for environmenta",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "introduced electric vehicles to strengthen sustainable logistics",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-be9df8231a8a:c280:dec61e4261",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-be9df8231a8a",
+    "page": 43,
+    "vagueness_score": 0.7603,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 8 states the company invests in sustainable logistics, packaging, and manufacturing activities but does not mention electric vehicles. [report:BRSR_2023-24-be9df8231a8a:p8:c34]",
+    "Page 16 discusses lower-carbon recipes and ingredient substitution without referencing electric vehicles. [report:BRSR_2023-24-be9df8231a8a:p16:c87]",
+    "Page 42 describes initiatives for resource efficiency and minimizing environmental impact without mentioning electric vehicles. [report:BRSR_2023-24-be9df8231a8a:p42:c273]",
+    "Page 40 addresses environmental regulatory compliance and impact assessments with no mention of electric vehicles. [report:BRSR_2023-24-be9df8231a8a:p40:c260]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p8:c34",
+     "source_type": "report",
+     "company_id": "INE239A01024",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-be9df8231a8a\n\nPage: 8\n\nSection: BRSR Section B — Management and Process Disclosures > Our approach to net zero is designed to mitigate emissions across\n\nSurrounding Context: | 5. By 2025, as part of the global commitment, Nestlé aims to reduce the emissions by 20% by 2025 and by 50% by 2050. As a part of the global commitment Nestlé aims to source 50% of the ingredients from regenerative agriculture by 2030 will help to do so, as will investing in sustainable logistics, packaging, and manufacturing activities. | | --- | --- | | 6. | One of the key climate commitments made by the Company is to be net zero by 2050.\n\nStructured Table Relationships:\n- 6. Performance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. | Your Company is one of the key markets of Nestlé group is also committed to reduce the emissions and accelerating the sustainability journey. By 2025, as part of the global commitment, Nestlé aims to reduce the emissions by 20% by 2025 and by 50% by 2050. As a part of the global commitment Nestlé aims to source 50% of the ingredients from regenerative agriculture by 2030 will help to do so, as will investing in sustainable logistics, packaging, and manufacturing activities. Our approach to net zero is designed to mitigate emissions across our value chain and help address impacts on natural ecosystems, communities and food systems.: One of the key climate commitments made by the Company is to be net zero by 2050. To achieve this, your Company has implemented various initiatives to reduce its greenhouse gas emissions across its value chain. Your Company India has invested in renewable energy sources which has helped in reducing its reliance on fossil fuels, along with improving energy efficiency in its manufacturing processes, resulting in reduced emissions. In addition to reducing scope 1 and scope 2 emissions, your Company has also taken steps to promote sustainable agriculture and reduce emissions in its supply chain (scope 3). Your Company has collaborated with farmers and key suppliers to promote sustainable farming practices.\n\nKey Values:\n- Your Company is one of the key markets of Nestlé group is also committed to reduce the emissions and accelerating the sustainability journey. By 2025, as part of the global commitment, Nestlé aims to reduce the emissions by 20% by 2025 and by 50% by 2050. As a part of the global commitment Nestlé aim",
+     "url_or_citation": "BRSR_2023-24-be9df8231a8a page 8",
+     "date": "2023-24",
+     "score": 0.03605176508426666,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Our approach to net zero is designed to mitigate emissions across",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p16:c87",
+     "source_type": "report",
+     "company_id": "INE239A01024",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-be9df8231a8a\n\nPage: 16\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Principle 2\n\nGraph or Trend Interpretation From Text:\n- Furthermore, access to Nestlé R&D network helps your Company to use new process technologies that lower emissions and provide guidance on how the product development can achieve lower-carbon recipes by substituting ingredients while maintain key product attributes.\n\nSource Text:\nquality and safe products, improve yields, input substitution, sustainable sourcing, packaging and logistics to achieve more efficient operations.\nFurthermore, access to Nestlé R&D network helps your Company to use new process technologies that lower emissions and provide guidance on how the product development can achieve lower-carbon recipes by substituting ingredients while maintain key product attributes. Where possible, it also helps in upcycling agriculture by-products to reduce food waste and nutrient loss, while unlocking new revenue streams for the farmers. Consequently, the consumers perceive the products and services of your Company as high value for their money. This gives your Company the unique ability to develop products and solutions that are produced with careful consideration for natural resources and social impacts and for contributing towards environment sustainability.",
+     "url_or_citation": "BRSR_2023-24-be9df8231a8a page 16",
+     "date": "2023-24",
+     "score": 0.0061669982969760895,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Principle 2",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p42:c273",
+     "source_type": "report",
+     "company_id": "INE239A01024",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-be9df8231a8a\n\nPage: 42\n\nSection: BRSR Section C — Principle 6: Environment > Not Applicable\n\nImportant Metrics:\n- 1: 1.\n- 3: 3.\n- 11: With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along with prevention and remediation activities.\n- 2: Not Applicable 2.\n- 4: 4.\n- 5: 5.\n\nSource Text:\n1. 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along with prevention and remediation activities. Not Applicable\n2. 4. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource efficiency or reduce impact due to emissions/effluent discharge/waste generated, please provide details of the same as well as outcome of such initiatives. Your Company has undertaken a number of initiatives, and also deployed innovative technologies across its operations for improving resource efficiency and minimizing environmental impact.\n3. 5. Does the entity have a business continuity and disaster management plan?",
+     "url_or_citation": "BRSR_2023-24-be9df8231a8a page 42",
+     "date": "2023-24",
+     "score": 0.0004936750628985465,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Not Applicable",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-be9df8231a8a:p40:c260",
+     "source_type": "report",
+     "company_id": "INE239A01024",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-be9df8231a8a\n\nPage: 40\n\nSection: BRSR Section C — Principle 6: Environment > Bottom and fly ash from solid fuel boilers is used for brick manufacturing.\n\nImportant Metrics:\n- 2: 2.\n- 12: 12.\n- 3: 3.\n- 13: 13.\n\nSource Text:\nwith? (Y/N) If no, the reasons thereof and corrective action taken, if any. Not Applicable Name and brief details of project EIA Notification No.\nDate Whether conducted by independent external agency Results communicated in public domain Relevant Web link (Yes / No) (Yes / No) Not Applicable Your Company's existing operations/offices comply with applicable environmental regulations and operate as per Consent to Operate (CTO) conditions from the Central and State Pollution Control Boards.\n2. 12. Details of environmental impact assessments of projects undertaken by the entity based on applicable Laws, in the current financial year.\n3. 13. Is the entity compliant with the applicable environmental Law/regulations/guidelines in India; such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder (Y/N). If not, provide details of all such non-compliances.",
+     "url_or_citation": "BRSR_2023-24-be9df8231a8a page 40",
+     "date": "2023-24",
+     "score": 0.00018534375703893602,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Bottom and fly ash from solid fuel boilers is used for brick manufacturing.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

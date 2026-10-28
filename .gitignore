@@ -13,3 +13,12 @@ __pycache__/
 /.claude/settings*.json
 **/.claude/settings*.json
 .gcm/
+# climate-audit pipeline
+rag_app/storage/
+rag_app/data/raw/
+rag_app/data/news/
+rag_app/logs/
+# regenerable caches: OCR'd copies of report PDFs, extraction cache, atomic-write temp files
+rag_app/data/ocr/
+rag_app/results/metrics_remeasure/_odl_cache/
+*.tmp

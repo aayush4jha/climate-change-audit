@@ -570,5 +570,221 @@ async def api_feedback(req: FeedbackReq):
 # Static SPA — must be last so /api/* routes win.
 # ---------------------------------------------------------------------------
 
+# ---------------------------------------------------------------- climate audit (read-only)
+# Serves the stage-6 outputs written by scripts/run_audit.py to static/audit.html.
+# Outputs are risk flags for human review, and the UI says so on every page.
+
+_AUDIT_DIR = ROOT / "results" / "audit"
+_ISIN_RE = __import__("re").compile(r"^IN[A-Z0-9]{10}$")
+
+
+@app.get("/api/audit/companies")
+def audit_companies():
+    """Latest company ranking (results/audit_risk/*.json) with names and sectors."""
+    from src import companies
+    runs = sorted((ROOT / "results" / "audit_risk").glob("*.json"))
+    if not runs:
+        return {"companies": [], "sensitivity": {}, "generated": None}
+    run = json.loads(runs[-1].read_text(encoding="utf-8"))
+    rows = []
+    for c in run["metrics"].get("companies", []):
+        info = companies.lookup(isin=c["company_id"])
+        rows.append({**c, "name": info.name if info else c["company_id"],
+                     "nse_symbol": info.nse_symbol if info else "", "sector": info.sector if info else "",
+                     "has_report": (_AUDIT_DIR / f"{c['company_id']}.json").exists()})
+    return {"companies": rows, "sensitivity": run["metrics"].get("sensitivity", {}),
+            "generated": run.get("timestamp"), "weights": run.get("config", {}).get("weights", {}),
+            "git_dirty": run.get("git_dirty")}
+
+
+@app.get("/api/audit/companies/{isin}")
+def audit_company(isin: str):
+    """One company's audit report: claims -> evidence -> verdicts."""
+    if not _ISIN_RE.match(isin):
+        raise HTTPException(400, "invalid ISIN")
+    p = _AUDIT_DIR / f"{isin}.json"
+    if not p.exists():
+        raise HTTPException(404, "no audit report for this company")
+    return json.loads(p.read_text(encoding="utf-8"))
+
+
+# ---------------------------------------------------------------- research showcase (read-only)
+# static/research.html: the latest results file of each experiment plus live corpus progress.
+
+_RESULTS_DIR = ROOT / "results"
+_SHOWCASE_EXPERIMENTS = [
+    "retrieval_climretrieve", "verdicts_emerald", "rq3_numeric", "rq3_numeric_small", "rq4_guards_emerald",
+    "rq4_guards_brsr", "climate_fever", "claims_envclaims", "claims_netzero", "vagueness_specificity",
+    "vagueness_fit", "claims_handcheck", "verdicts_brsr", "annotation_agreement", "error_analysis", "audit_risk",
+]
+_VERDICT_RUN = "id+span+nli"
+
+
+def _corpus_progress(verdict_run: str = _VERDICT_RUN) -> dict:
+    from collections import Counter
+    docs = service.list_documents()
+    verdicts, companies_seen = Counter(), set()
+    n_claims = n_with_claims = n_verified = 0
+    for meta in docs:
+        d = service.STORAGE / meta.id
+        if meta.company_id:
+            companies_seen.add(meta.company_id)
+        claims = d / "claims.jsonl"
+        if claims.exists():
+            n = sum(1 for line in claims.read_text(encoding="utf-8").splitlines() if line.strip())
+            n_claims += n
+            n_with_claims += n > 0
+        v = d / f"verdicts_{verdict_run}.jsonl"
+        if v.exists():
+            n_verified += 1
+            for line in v.read_text(encoding="utf-8").splitlines():
+                if line.strip():
+                    verdicts[json.loads(line).get("final_verdict") or "–"] += 1
+    return {"documents": len(docs), "companies": len(companies_seen), "claims": n_claims,
+            "documents_with_claims": n_with_claims, "documents_verified": n_verified,
+            "verdicts": dict(verdicts), "verdict_run": verdict_run}
+
+
+@app.get("/api/research/summary")
+def research_summary():
+    """Metrics of the newest run of each experiment, and corpus-run progress."""
+    out = {}
+    for name in _SHOWCASE_EXPERIMENTS:
+        runs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted((_RESULTS_DIR / name).glob("*.json"))]
+        if not runs:
+            continue
+        # claim detection: the pipeline uses the validation-tuned threshold, so show that run, not the 0.5 baseline
+        tuned = [x for x in runs if (x.get("config") or {}).get("tuned_on")] if name == "claims_envclaims" else []
+        r = (tuned or runs)[-1]
+        cfg = {k: v for k, v in (r.get("config") or {}).items() if not isinstance(v, (list, dict)) or k == "weights"}
+        out[name] = {"timestamp": r.get("timestamp"), "split": r.get("split"), "n": r.get("n"),
+                     "llm": (r.get("models") or {}).get("llm"), "config": cfg, "metrics": r.get("metrics") or {}}
+        if name == "verdicts_brsr":       # every scored pipeline version, for the before/after view
+            out[name]["history"] = [{"timestamp": x.get("timestamp"), "guards": (x.get("config") or {}).get("guards"),
+                                     "gold": (x.get("config") or {}).get("gold"), "n": x.get("n"),
+                                     "vagueness_model": (x.get("config") or {}).get("vagueness_model"),
+                                     "macro_f1": x["metrics"]["verdict_macro_f1"], "accuracy": x["metrics"]["verdict_accuracy"],
+                                     "per_item": x.get("per_item")} for x in runs]
+    return {"experiments": out, "corpus": _corpus_progress(
+        (out.get("audit_risk") or {}).get("config", {}).get("verdict_run") or _VERDICT_RUN)}
+
+
+# ---------------------------------------------------------------- annotation tool (static/annotate.html)
+# Each annotator labels their own copy <batch>_<INITIALS>.csv of an exported batch (eval/annotation.py export),
+# in the guideline §9 sheet format, so `eval.annotation agree` / `score` read the files unchanged.
+# The pipeline verdict is never sent to the annotator.
+
+import csv as _csv
+import re as _re
+
+_ANN_DIR = ROOT / "data" / "annotation"
+_BATCH_RE = _re.compile(r"^[a-z0-9_]+_v\d+$")
+_INITIALS_RE = _re.compile(r"^[A-Z]{2,4}$")
+_ANN_EDITABLE = ["is_claim", "vague", "verdict", "evidence_ids", "quote", "confidence", "unsure", "notes"]
+
+
+def _ann_read(p: Path) -> tuple:
+    with open(p, newline="", encoding="utf-8") as fh:
+        rd = _csv.DictReader(fh)
+        return list(rd.fieldnames or []), list(rd)
+
+
+def _ann_write(p: Path, header: list, rows: list) -> None:
+    tmp = p.with_suffix(".csv.tmp")
+    with open(tmp, "w", newline="", encoding="utf-8") as fh:
+        w = _csv.DictWriter(fh, fieldnames=header)
+        w.writeheader()
+        w.writerows(rows)
+    os.replace(tmp, p)
+
+
+def _ann_paths(batch: str, annotator: str) -> tuple:
+    if not _BATCH_RE.match(batch):
+        raise HTTPException(400, "invalid batch name")
+    annotator = annotator.upper()
+    if not _INITIALS_RE.match(annotator):
+        raise HTTPException(400, "annotator must be 2-4 letters (your initials)")
+    base = _ANN_DIR / f"{batch}.csv"
+    if not base.exists():
+        raise HTTPException(404, "no such batch")
+    return base, _ANN_DIR / f"{batch}_{annotator}.csv", annotator
+
+
+@app.get("/api/annotate/batches")
+def annotate_batches():
+    """Exported batches in the claim-sheet format, with the annotators who have started each."""
+    out = []
+    for p in sorted(_ANN_DIR.glob("*.csv")):
+        if not _BATCH_RE.match(p.stem):
+            continue
+        header, rows = _ann_read(p)
+        if not {"claim_id", "verdict", "is_claim"} <= set(header):
+            continue
+        copies = []
+        for c in sorted(_ANN_DIR.glob(f"{p.stem}_*.csv")):
+            ini = c.stem[len(p.stem) + 1:]
+            if _INITIALS_RE.match(ini):
+                _, crow = _ann_read(c)
+                copies.append({"annotator": ini, "done": sum(1 for r in crow if r.get("is_claim", "").strip())})
+        out.append({"batch": p.stem, "items": len(rows), "annotators": copies})
+    return {"batches": out}
+
+
+@app.get("/api/annotate/guidelines")
+def annotate_guidelines():
+    p = _ANN_DIR / "guidelines.md"
+    return {"markdown": p.read_text(encoding="utf-8") if p.exists() else ""}
+
+
+@app.get("/api/annotate/{batch}")
+def annotate_batch(batch: str, annotator: str):
+    """The batch rows, overlaid with this annotator's saved labels."""
+    base, own, annotator = _ann_paths(batch, annotator)
+    _, rows = _ann_read(own if own.exists() else base)
+    return {"batch": batch, "annotator": annotator, "rows": rows}
+
+
+class AnnotationIn(BaseModel):
+    annotator: str
+    claim_id: str
+    labels: dict
+
+
+@app.post("/api/annotate/{batch}")
+def annotate_save(batch: str, body: AnnotationIn):
+    base, own, annotator = _ann_paths(batch, body.annotator)
+    header, rows = _ann_read(own if own.exists() else base)
+    row = next((r for r in rows if r.get("claim_id") == body.claim_id), None)
+    if row is None:
+        raise HTTPException(404, "claim not in batch")
+    for k, v in body.labels.items():
+        if k in _ANN_EDITABLE or (k.startswith("gold_") and k in header):
+            row[k] = str(v)[:4000]
+    row["annotator"] = annotator
+    _ann_write(own, header, rows)
+    return {"ok": True, "done": sum(1 for r in rows if r.get("is_claim", "").strip())}
+
+
+@app.get("/api/annotate/{batch}/agreement")
+def annotate_agreement(batch: str):
+    """Cohen's kappa between the first two annotator copies (same rule as eval.annotation agree)."""
+    from eval.annotation import _norm, _verdict, cohen_kappa
+    copies = [c for c in sorted(_ANN_DIR.glob(f"{batch}_*.csv")) if _INITIALS_RE.match(c.stem[len(batch) + 1:])]
+    if not _BATCH_RE.match(batch) or len(copies) < 2:
+        return {"available": False, "annotators": [c.stem[len(batch) + 1:] for c in copies]}
+    a = {r["claim_id"]: r for r in _ann_read(copies[0])[1]}
+    b = {r["claim_id"]: r for r in _ann_read(copies[1])[1]}
+    common = [c for c in a if c in b and _norm(a[c].get("is_claim")) and _norm(b[c].get("is_claim"))]
+    out = {"available": True, "annotators": [copies[0].stem[len(batch) + 1:], copies[1].stem[len(batch) + 1:]]}
+    ia, ib = [_norm(a[c]["is_claim"]) for c in common], [_norm(b[c]["is_claim"]) for c in common]
+    out["is_claim"] = {"kappa": cohen_kappa(ia, ib) if common else None, "n": len(common)}
+    both = [c for c in common if _norm(a[c]["is_claim"]) == "y" == _norm(b[c]["is_claim"])]
+    for label, get in (("vague", lambda r: _norm(r.get("vague"))), ("verdict", lambda r: _verdict(r.get("verdict")))):
+        items = [c for c in both if get(a[c]) and get(b[c])]
+        out[label] = {"kappa": cohen_kappa([get(a[c]) for c in items], [get(b[c]) for c in items]) if items else None,
+                      "n": len(items)}
+    return out
+
+
 if STATIC_DIR.exists():
     app.mount("/", StaticFiles(directory=STATIC_DIR, html=True), name="static")

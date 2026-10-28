@@ -1,0 +1,1267 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Oil & Natural Gas Corporation Ltd.",
+  "isin": "INE213A01029",
+  "nse_symbol": "ONGC",
+  "sector": "Oil Gas & Consumable Fuels"
+ },
+ "risk": {
+  "company_id": "INE213A01029",
+  "n_claims": 16,
+  "mean_vagueness": 0.1640875,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.625,
+  "cross_year_flags": 0,
+  "risk": 0.14297625,
+  "components": {
+   "vagueness": 0.1640875,
+   "contradicted": 0.0,
+   "unverifiable": 0.625,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "achieve net zero (Scope-1 and Scope-2) emissions by 2038",
+    "claim_type": "net_zero",
+    "scope": [
+     "1",
+     "2"
+    ],
+    "baseline_year": null,
+    "target_year": 2038,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-a9b571a4d6cf:c151:4e5c2ce02b",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-a9b571a4d6cf",
+    "page": 34,
+    "vagueness_score": 0.1904,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states ONGC has a strong commitment to becoming a Net Zero organization by 2038.",
+    "The report declares ONGC will become a \"Net Zero\" company by 2038.",
+    "These organizational net zero commitments encompass Scope 1 and Scope 2 emissions."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p13:c35",
+     "text": "With a strong commitment to becoming a Net Zero organization by 2038"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p42:c186",
+     "text": "Also ONGC has declared that it will become a \"Net Zero\" company by 2038."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p42:c186",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-a9b571a4d6cf\n\nPage: 42\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > PRINCIPLE 7: Businesses when engaging in influencing public and regulatory policy, should do so in a manner that is resp\n\nImportant Metrics:\n- 1: 1.\n- 5, 2040, 2040: 5) ONGC has a \"Energy Strategy 2040\" plan that entails the intension of its activities till 2040.\n- 2038: Also ONGC has declared that it will become a \"Net Zero\" company by 2038.\n- 7: PRINCIPLE 7: Businesses when engaging in influencing public and regulatory policy, should do so in a manner that is responsible and transparent ESSENTIAL INDICATORS\n\nClimate Quantities:\n- Target year: 2040\n\nSource Text:\n1. 5) ONGC has a \"Energy Strategy 2040\" plan that entails the intension of its activities till 2040. Also ONGC has declared that it will become a \"Net Zero\" company by 2038.\n\nPRINCIPLE 7: Businesses when engaging in influencing public and regulatory policy, should do so in a manner that is responsible and transparent ESSENTIAL INDICATORS",
+     "url_or_citation": "BRSR_2022-23-a9b571a4d6cf page 42",
+     "date": "2022-23",
+     "score": 0.6559703350067139,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > PRINCIPLE 7: Businesses when engaging in influencing public and regulatory policy, should do so in a manner that is resp",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p13:c35",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-a9b571a4d6cf\n\nPage: 13\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > Governance, Leadership, and Oversight\n\nSurrounding Context: | 6 Governance, Leadership, and Oversight | Performance of the entity against the specific commitments, goal, and targets along with reasons in case the same are not met. | The total installed capacity of renewable energy as on 31 March 2023 was about 189.53 MW (Solar: 36.53 MW and Wind: 153 MW). Also, suitable locations are being identified at various work centers, to install around 100 MW solar power plant in the near term. The company has signed a MoU for renewable energy projects of 5 GW in Rajasthan and is scouting for another project with the same capacity. | | --- | --- | --- | | 7 | Statement by Director responsible for the business responsibility report, highlighting ESGrelated challenges, targets, and achievements | ONGC, as a leading organization in the energy sector, recognizes the importance of environmental, social, and governance (ESG) aspects and is dedicated to the betterment of its stakeholders.\n\nStructured Table Relationships:\n- 7 | The total installed capacity of renewable energy as on 31 March 2023 was about 189.53 MW (Solar: 36.53 MW and Wind: 153 MW). Towards the above goal, the Company is continuously increasing its presence in Renewable Energy. Also, suitable locations are being identified at various work centers, to install around 100 MW solar power plant in the near term. Company is exploring the feasibility of offshore wind power to further its Net Zero aspirations. The company has signed a MoU for renewable energy projects of 5 GW in Rajasthan and is scouting for another project with the same capacity.: ONGC, as a leading organization in the energy sector, recognizes the importance of environmental, social, and governance (ESG) aspects and is dedicated to the betterment of its stakeholders. With a strong commitment to becoming a Net Zero organization by 2038, ONGC has already taken significant strides towards sustainability. However, the energy transition poses challenges, and the company is actively working on a roadmap to strengthen its commitment to a greener future. ONGC has set ambitious targets to drive its sustainability efforts, including achieving an installed renewable energy (RE) capacity of 10 gigawatts (GW) by 2030. Additionally, the Company aims to source 50% of its energy from renewable sources by 2030, demonstra",
+     "url_or_citation": "BRSR_2022-23-a9b571a4d6cf page 13",
+     "date": "2022-23",
+     "score": 0.4929294288158417,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > Governance, Leadership, and Oversight",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "augment Renewable Energy portfolio of 10 GW by 2030",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2030,
+    "value": 10.0,
+    "unit": "GW",
+    "claim_id": "BRSR_2022-23-a9b571a4d6cf:c151:393ec7a4ed",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-a9b571a4d6cf",
+    "page": 34,
+    "vagueness_score": 0.0074,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The report states that ONGC has set a target of achieving an installed renewable energy (RE) capacity of 10 gigawatts (GW) by 2030.",
+    "This matches the claim's 10 GW renewable energy portfolio target with a 2030 target year.",
+    "The evidence is a reported company target in the BRSR, not merely a repetition of the claim's own wording."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p13:c35",
+     "text": "ONGC has set ambitious targets to drive its sustainability efforts, including achieving an installed renewable energy (RE) capacity of 10 gigawatts (GW) by 2030."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p13:c35",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-a9b571a4d6cf\n\nPage: 13\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > Governance, Leadership, and Oversight\n\nSurrounding Context: | 6 Governance, Leadership, and Oversight | Performance of the entity against the specific commitments, goal, and targets along with reasons in case the same are not met. | The total installed capacity of renewable energy as on 31 March 2023 was about 189.53 MW (Solar: 36.53 MW and Wind: 153 MW). Also, suitable locations are being identified at various work centers, to install around 100 MW solar power plant in the near term. The company has signed a MoU for renewable energy projects of 5 GW in Rajasthan and is scouting for another project with the same capacity. | | --- | --- | --- | | 7 | Statement by Director responsible for the business responsibility report, highlighting ESGrelated challenges, targets, and achievements | ONGC, as a leading organization in the energy sector, recognizes the importance of environmental, social, and governance (ESG) aspects and is dedicated to the betterment of its stakeholders.\n\nStructured Table Relationships:\n- 7 | The total installed capacity of renewable energy as on 31 March 2023 was about 189.53 MW (Solar: 36.53 MW and Wind: 153 MW). Towards the above goal, the Company is continuously increasing its presence in Renewable Energy. Also, suitable locations are being identified at various work centers, to install around 100 MW solar power plant in the near term. Company is exploring the feasibility of offshore wind power to further its Net Zero aspirations. The company has signed a MoU for renewable energy projects of 5 GW in Rajasthan and is scouting for another project with the same capacity.: ONGC, as a leading organization in the energy sector, recognizes the importance of environmental, social, and governance (ESG) aspects and is dedicated to the betterment of its stakeholders. With a strong commitment to becoming a Net Zero organization by 2038, ONGC has already taken significant strides towards sustainability. However, the energy transition poses challenges, and the company is actively working on a roadmap to strengthen its commitment to a greener future. ONGC has set ambitious targets to drive its sustainability efforts, including achieving an installed renewable energy (RE) capacity of 10 gigawatts (GW) by 2030. Additionally, the Company aims to source 50% of its energy from renewable sources by 2030, demonstra",
+     "url_or_citation": "BRSR_2022-23-a9b571a4d6cf page 13",
+     "date": "2022-23",
+     "score": 0.10347471386194229,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > Governance, Leadership, and Oversight",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "1 Million tonnes per annum capacity of green ammonia production",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1.0,
+    "unit": "Million tonnes per annum",
+    "claim_id": "BRSR_2022-23-a9b571a4d6cf:c151:125a0dec5b",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-a9b571a4d6cf",
+    "page": 34,
+    "vagueness_score": 0.0445,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The BRSR page 34 table reports FY'23 Scope 1 emissions of 8,545,142 tCO2e and Scope 2 emissions of 351,444 tCO2e, with no production capacity metric.",
+    "Page 41 lists FY'23 initiatives including 5.22 MW of solar energy installed and 46.65 MMSCM of gas saved through flare gas recovery, but no green ammonia capacity.",
+    "The SBTi Target Dashboard does not list ISIN INE213A01029, and Climate TRACE provides only asset-level emissions estimates, not production capacity."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p34:c153",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-a9b571a4d6cf\n\nPage: 34\n\nSection: BRSR Section C — Principle 6: Environment > NOx mg/m3 Ambient Air Quality Monitoring as per NAAQ standard is\n\nSurrounding Context: 1. 4. No 2. 5. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format: Parameter Please specify unit FY'23 FY'22 NOx mg/m3 Ambient Air Quality Monitoring as per NAAQ standard is undertaken as stipulated in EC conditions of the project of concerned work center is submitted six monthly to the concerned Integrated regional Office, MoEFCC by Work-centers.\n\nStructured Table Relationships:\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / tCO2e | FY'23: 8,545,142\n- Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / tCO2e | FY'22: 8,920,000\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / tCO2e | FY'23: 351,444\n- Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / tCO2e | FY'22: 210,000\n- Total Scope 1 and Scope 2 emissions per Ton of production / tCO2e/ ton of O+OEG | FY'23: 0.21\n- Total Scope 1 and Scope 2 emissions per Ton of production / tCO2e/ ton of O+OEG | FY'22: 0.21\n\nKey Values:\n- FY'23: 8,545,142 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / tCO2e)\n- FY'22: 8,920,000 (Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / tCO2e)\n- FY'23: 351,444 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / tCO2e)\n- FY'22: 210,000 (Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) / tCO2e)\n- FY'23: 0.21 (Total Scope 1 and Scope 2 emissions per Ton of production / tCO2e/ ton of O+OEG)\n- FY'22: 0.21 (Total Scope 1 and Scope 2 emissions per Ton of production / tCO2e/ ton of O+OEG)\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| Parameter | Unit | FY'23 | FY'22 |\n| --- | --- | --- | --- |\n| Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | tCO2e | 8,545,142 | 8,920,000 |\n| Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) | tCO2e | 351,444 | 210,000 |\n| Total Scope 1 and Scope 2 emissions p",
+     "url_or_citation": "BRSR_2022-23-a9b571a4d6cf page 34",
+     "date": "2022-23",
+     "score": 0.01602853834629059,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > NOx mg/m3 Ambient Air Quality Monitoring as per NAAQ standard is",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p41:c182",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-a9b571a4d6cf\n\nPage: 41\n\nSection: BRSR Section C — Principle 6: Environment > 6. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource \n\nSurrounding Context: 6. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource efficiency, or reduce impact due to emissions / effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along-with summary) | Outcome of the initiative | | --- | --- | --- | | Water Recycling | ONGC operates Effluent Treatment Plants (ETPs) with designed capacity of handling more than 1,04,000 m3/ day of effluent from onshore production installations/plants. 44,05,786.65 m3 | | Waste management | Reduced waste generation from drilling fluid = 1,340.55 m3 Reduced Waste generation from Brine = 21.80 m3 | Reduction of chemical usages = approx. 1,362.35 m3 | | Energy Transition | Renewable Energy: The Total solar energy installed during FY'23 is 5.22 MW. | 4861 tCO2e emission will be reduced per year | | Emission Control | Flare Gas Recovery at Uran Plant: Total gas saved due to Flare Gas Recovery Unit was 46.65 MMSCM in FY'23.\n\nStructured Table Relationships:\n- Water Recycling | Details of the initiative (Web-link, if any, may be provided along-with summary): ONGC operates Effluent Treatment Plants (ETPs) with designed capacity of handling more than 1,04,000 m3/ day of effluent from onshore production installations/plants. With certain additional treatment, this water is further treated and reused for technical uses like injecting into the formation called 'Water Injection' for the purpose of maintaining reservoir pressure.\n- Water Recycling | Outcome of the initiative: Reduction of fresh water footprint = approx. 44,05,786.65 m3\n- Waste management | Details of the initiative (Web-link, if any, may be provided along-with summary): Reduced waste generation from drilling fluid = 1,340.55 m3 Reduced Waste generation from Brine = 21.80 m3\n- Waste management | Outcome of the initiative: Reduction of chemical usages = approx. 1,362.35 m3\n- Energy Transition | Details of the initiative (Web-link, if any, may be provided along-with summary): Renewable Energy: The Total solar energy installed during FY'23 is 5.22 MW.\n- En",
+     "url_or_citation": "BRSR_2022-23-a9b571a4d6cf page 41",
+     "date": "2022-23",
+     "score": 0.005386035889387131,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 6. If the entity has undertaken any specific initiatives or used innovative technology or solutions to improve resource ",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE213A01029",
+     "source_type": "registry",
+     "company_id": "INE213A01029",
+     "text": "The listed company (ISIN INE213A01029) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Company has implemented various programmes like Renewable Energy, Clean Development Mechanism (CDM), Global Methane Initiative (GMI), Gas Flare Reduction Projects, Paperless Office, Green Buildings, Renewable Energy, LED programme, Energy Efficient Equipment, Dynamic Gas Blending, Micro turbines etc. for reducing Green House Gas emission.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-a9b571a4d6cf:c151:c2594de1c1",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-a9b571a4d6cf",
+    "page": 34,
+    "vagueness_score": 0.591,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The page-34 response to \"Does the entity have any project related to reducing Green House Gas emission?\" is \"The Company carries out GHG accounting of its Scope 1 and Scope 2 emission every year.\" [report:BRSR_2022-23-a9b571a4d6cf:p34:c150]",
+    "None of the cited evidence lists or confirms the specific programmes named in the claim, including CDM, GMI, Gas Flare Reduction Projects, Paperless Office, Green Buildings, LED programme, Energy Efficient Equipment, Dynamic Gas Blending, or Micro turbines.",
+    "The claim's own wording listing these programmes is not evidence for itself."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p34:c150",
+     "text": "The Company carries out GHG accounting of its Scope 1 and Scope 2 emission every year."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p34:c150",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-a9b571a4d6cf\n\nPage: 34\n\nSection: BRSR Section C — Principle 6: Environment > NOx mg/m3 Ambient Air Quality Monitoring as per NAAQ standard is\n\nImportant Metrics:\n- 3: No 3.\n- 6: 6.\n- 1, 2, 23, 22, 1, N2, 8,545,142, 8,920,000, 2, N2, 351,444, 210,000, 1, 2, 0.21, 0.21: Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY'23 FY'22 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) tCO2e 8,545,142 8,920,000 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) tCO2e 351,444 210,000 Total Scope 1 and Scope 2 emissions per Ton of production tCO2e/ ton of O+OEG 0.21 0.21 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n- 4: (Y/N) If yes, name of the external agency: M/s Bureau Veritas 4.\n- 7: 7.\n- 1, 2: If yes, then provide detail: The Company carries out GHG accounting of its Scope 1 and Scope 2 emission every year.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nif any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. No\n3. 6.\nProvide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY'23 FY'22 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) tCO2e 8,545,142 8,920,000 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) tCO2e 351,444 210,000 Total Scope 1 and Scope 2 emissions per Ton of production tCO2e/ ton of O+OEG 0.21 0.21 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency: M/s Bureau Veritas\n4. 7. Does the entity have any project related to reducing Green House Gas emission? If yes, then provide detail: The Company carries out GHG accounting of its Scope 1 and Scope 2 emission every year.",
+     "url_or_citation": "BRSR_2022-23-a9b571a4d6cf page 34",
+     "date": "2022-23",
+     "score": 0.4896221458911896,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > NOx mg/m3 Ambient Air Quality Monitoring as per NAAQ standard is",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Also ONGC has declared that it will become a \"Net Zero\" company by 2038.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2038,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-a9b571a4d6cf:c186:f755616e8e",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-a9b571a4d6cf",
+    "page": 42,
+    "vagueness_score": 0.2417,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report's Director statement says ONGC has \"a strong commitment to becoming a Net Zero organization by 2038.\" [report:BRSR_2022-23-a9b571a4d6cf:p13:c35]",
+    "The report separately states ONGC aims \"to achieve net zero (Scope-1 and Scope-2) emissions by 2038.\" [report:BRSR_2022-23-a9b571a4d6cf:p34:c151]",
+    "The same net zero by 2038 commitment is repeated in the report's management disclosures. [report:BRSR_2022-23-a9b571a4d6cf:p12:c33]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p13:c35",
+     "text": "With a strong commitment to becoming a Net Zero organization by 2038, ONGC has already taken significant strides towards sustainability."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p34:c151",
+     "text": "Moreover, ONGC proposes to spend `1 trillion on green initiatives by 2030 to reduce carbon footprint as part of a broader effort to achieve net zero (Scope-1 and Scope-2) emissions by 2038."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p13:c35",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-a9b571a4d6cf\n\nPage: 13\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > Governance, Leadership, and Oversight\n\nSurrounding Context: | 6 Governance, Leadership, and Oversight | Performance of the entity against the specific commitments, goal, and targets along with reasons in case the same are not met. | The total installed capacity of renewable energy as on 31 March 2023 was about 189.53 MW (Solar: 36.53 MW and Wind: 153 MW). Also, suitable locations are being identified at various work centers, to install around 100 MW solar power plant in the near term. The company has signed a MoU for renewable energy projects of 5 GW in Rajasthan and is scouting for another project with the same capacity. | | --- | --- | --- | | 7 | Statement by Director responsible for the business responsibility report, highlighting ESGrelated challenges, targets, and achievements | ONGC, as a leading organization in the energy sector, recognizes the importance of environmental, social, and governance (ESG) aspects and is dedicated to the betterment of its stakeholders.\n\nStructured Table Relationships:\n- 7 | The total installed capacity of renewable energy as on 31 March 2023 was about 189.53 MW (Solar: 36.53 MW and Wind: 153 MW). Towards the above goal, the Company is continuously increasing its presence in Renewable Energy. Also, suitable locations are being identified at various work centers, to install around 100 MW solar power plant in the near term. Company is exploring the feasibility of offshore wind power to further its Net Zero aspirations. The company has signed a MoU for renewable energy projects of 5 GW in Rajasthan and is scouting for another project with the same capacity.: ONGC, as a leading organization in the energy sector, recognizes the importance of environmental, social, and governance (ESG) aspects and is dedicated to the betterment of its stakeholders. With a strong commitment to becoming a Net Zero organization by 2038, ONGC has already taken significant strides towards sustainability. However, the energy transition poses challenges, and the company is actively working on a roadmap to strengthen its commitment to a greener future. ONGC has set ambitious targets to drive its sustainability efforts, including achieving an installed renewable energy (RE) capacity of 10 gigawatts (GW) by 2030. Additionally, the Company aims to source 50% of its energy from renewable sources by 2030, demonstra",
+     "url_or_citation": "BRSR_2022-23-a9b571a4d6cf page 13",
+     "date": "2022-23",
+     "score": 0.9251486659049988,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > Governance, Leadership, and Oversight",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p34:c151",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-a9b571a4d6cf\n\nPage: 34\n\nSection: BRSR Section C — Principle 6: Environment > NOx mg/m3 Ambient Air Quality Monitoring as per NAAQ standard is\n\nImportant Metrics:\n- 1, 2: If yes, then provide detail: The Company carries out GHG accounting of its Scope 1 and Scope 2 emission every year.\n- 1, 2030, 1, 2, 2038: Moreover, ONGC proposes to spend `1 trillion on green initiatives by 2030 to reduce carbon footprint as part of a broader effort to achieve net zero (Scope-1 and Scope-2) emissions by 2038.\n- 10 GW, 2030, 1 Million: ONGC plans to augment Renewable Energy portfolio of 10 GW by 2030 and 1 Million tonnes per annum capacity of green ammonia production.\n- 4861, 5 MW: Example: 4861 tCO2e/year estimated emission reduction from a 5 MW solar plant installed in Hazira.\n\nClimate Quantities:\n- 4861 tCO2e\n- Scopes: 1, 2\n- Target year: 2030\n\nSource Text:\nGreen House Gas emission? If yes, then provide detail: The Company carries out GHG accounting of its Scope 1 and Scope 2 emission every year.\nHot spots are identified for taking up emission reduction activities. The Company has implemented various programmes like Renewable Energy, Clean Development Mechanism (CDM), Global Methane Initiative (GMI), Gas Flare Reduction Projects, Paperless Office, Green Buildings, Renewable Energy, LED programme, Energy Efficient Equipment, Dynamic Gas Blending, Micro turbines etc. for reducing Green House Gas emission. Moreover, ONGC proposes to spend `1 trillion on green initiatives by 2030 to reduce carbon footprint as part of a broader effort to achieve net zero (Scope-1 and Scope-2) emissions by 2038. ONGC plans to augment Renewable Energy portfolio of 10 GW by 2030 and 1 Million tonnes per annum capacity of green ammonia production. Example: 4861 tCO2e/year estimated emission reduction from a 5 MW solar plant installed in Hazira.",
+     "url_or_citation": "BRSR_2022-23-a9b571a4d6cf page 34",
+     "date": "2022-23",
+     "score": 0.9157952070236206,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > NOx mg/m3 Ambient Air Quality Monitoring as per NAAQ standard is",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-a9b571a4d6cf:p12:c33",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-a9b571a4d6cf\n\nPage: 12\n\nSection: BRSR Section C — Principle 7: Responsible Public Policy Advocacy > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES\n\nSurrounding Context: 1. P1 - Business should conduct and govern themselves with Ethics, Transparency and Accountability; 2. P2 - Businesses should provide goods and services that are safe and contribute to sustainability throughout their life cycle; 3. P3 - Businesses should promote the wellbeing of all employees; 4. P4 - Businesses should respect the interests of, and be responsive towards all stakeholders, especially those who are disadvantaged, vulnerable and marginalized; 5.\n\nStructured Table Relationships:\n- 4 | Column 2: Name of the national and international codes/certifications/ labels/ standards (e.g., Forest Stewardship Council, Fairtrade, Rainforest Alliance, Trustee) standards (e.g., SA 8000, OHSAS, ISO, BIS) adopted by your entity and mapped to each principle.\n- 4 | P1: ISO 50001:2011, ISO 9001, ISO 14001, ISO 27001, ISO 45001, ISO 50001:2018, ISO 37001:2016\n- 5 | P1: ONGC proposes to spend `1 trillion on green initiatives by 2030 to reduce carbon footprint as part of a broader effort to achieve net zero (Scope-1 and Scope-2) emissions by 2038, ONGC plans to augment Renewable Energy portfolio of 10 GW by 2030 and 1 Million tonnes per annum capacity of green ammonia production.\n\nKey Values:\n- Column 2: Name of the national and international codes/certifications/ labels/ standards (e.g., Forest Stewardship Council, Fairtrade, Rainforest Alliance, Trustee) standards (e.g., SA 8000, OHSAS, ISO, BIS) adopted by your entity and mapped to each principle. (4)\n- P1: ISO 50001:2011, ISO 9001, ISO 14001, ISO 27001, ISO 45001, ISO 50001:2018, ISO 37001:2016 (4)\n- P1: ONGC proposes to spend `1 trillion on green initiatives by 2030 to reduce carbon footprint as part of a broader effort to achieve net zero (Scope-1 and Scope-2) emissions by 2038, ONGC plans to augment Renewable Energy portfolio of 10 GW by 2030 and 1 Million tonnes per annum capacity of green ammonia production. (5)\n\nClimate Quantities:\n- Scopes: 1, 2\n- Target year: 2030\n\nOriginal Table:\n| Disclosure Questions Policy and Management Processes | Column 2 | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 | P9 |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 | a. Whether your entity's policy/ policies cover each principle and its core elements of the NGRBCs. (Yes/No) | Yes | Yes | Yes | Yes | ",
+     "url_or_citation": "BRSR_2022-23-a9b571a4d6cf page 12",
+     "date": "2022-23",
+     "score": 0.813677966594696,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 7: Responsible Public Policy Advocacy > SECTION B: MANAGEMENT AND PROCESS DISCLOSURES",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "ONGC has started undertaking methane leak detection surveys through Satellite/handheld Optical Gas imaging IR Camera for reducing fugitive methane emissions based on the recommendation of external stakeholders.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-aa3f540cced2:c127:a033880e04",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-aa3f540cced2",
+    "page": 26,
+    "vagueness_score": 0.8386,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 11 evidence describes ONGC's commitment to net-zero operations by 2038 and near-zero upstream methane emissions under the Oil and Gas Decarbonization Charter.",
+    "Page 36 states ONGC is compliant with applicable environmental laws in India.",
+    "Page 48 lists GRI disclosure topics including emissions but does not describe methane leak detection surveys.",
+    "None of the provided evidence mentions satellite or handheld Optical Gas imaging IR Camera surveys or external stakeholder recommendations for such surveys."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p11:c36",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 11\n\nSection: BRSR Section A — General Disclosures > S. Disclosure P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nSurrounding Context: | Disclosure Questions | P1 | P2 | P3 | P4 | P5 | P6 | P7 | P8 | P9 | | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | | 6 | Performance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. ONGC remains steadfast in its commitment to contribute towards achieving zero operational emissions (Scope-1 and Scope-2) by 2038. Further, ONGC is also signatory of Oil and Gas Decarbonization Charter (OGDC) at COP 28. By signing OGDC, ONGC has committed to initiate steps to achieve Net-Zero operations by 2038 at the latest and ending routine flaring by 2030, near-zero upstream methane emissions. | | | | | | | | | | Governance, leadership, and oversight | | | | | | | | | | | | 7 | Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure) | Director (Exploration) Statement: ONGC demonstrates a steadfast commitment to Environmental, Social, and Governance (ESG) principles.\n\nStructured Table Relationships:\n- | P1: ment Goals (UN-SDGs). The company has aligned efforts to various national targets / schemes in the areas of energy, community development and environment sustainability. ONGC remains steadfast in its commitment to contribute towards achieving zero operational emissions (Scope-1 and Scope-2) by 2038. ONGC is also a signatory of Zero Routine Flaring initiative of World Bank. Further, ONGC is also signatory of Oil and Gas\n- | P1: Decarbonization Charter (OGDC) at COP 28. By signing OGDC, ONGC has committed to initiate steps to achieve Net-Zero operations by 2038 at the latest and ending routine flaring by 2030, near-zero upstream methane emissions. The company's consistent efforts are disclosed at section C of the BRSR report and also in the Integrated annual Report.\n- | P1: ONGC is continuously enhancing its operations to align with its commitment to achieve Net Zero status by 2038. In the energy sector, ONGC positioned itself at the forefront of clean energy solutions in India by championing hydrogen production and utilization. The company is actively\n- | P1: working in the field of renewable energy and has set a target of generating 10 GW of renewable energ",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 11",
+     "date": "2023-24",
+     "score": 0.7063410878181458,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > S. Disclosure P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p36:c184",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > 12. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the cu\n\nImportant Metrics:\n- 13: 13.\n\nSource Text:\n13. Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India; such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder (Y/N). If not, provide details of all such non-compliances, in the following format: Yes, ONGC is compliant with the applicable environmental laws, regulations, and guidelines in India.",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 36",
+     "date": "2023-24",
+     "score": 0.3133201599121094,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 12. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the cu",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p48:c250",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 48\n\nSection: BRSR Section C — Principle 9: Consumer Responsibility > GRI 413 Local Communities 2016the following\n\nSurrounding Context: The reasonable assurance includes verification of the data and information on selected material BRSR Core topics reported at the following: ▶ Greenhouse gas (GHG) footprint ▶ Water footprint ▶ Energy footprint ▶ Embracing circularity - details related to waste management by the entity ▶ Enhancing Employee Wellbeing and Safety ▶ Enabling Gender Diversity in Business ▶ Enabling Inclusive Development ▶ Fairness in Engaging with Customers and Suppliers ▶ Openness of business The limited assurance carried out for the parameters that have been considered by ONGC for the sustainability reporting in the Integrated which includes the following disclosure of GRI standard 2021; | GRI Index-2021 | Disclosure | | --- | --- | | GRI 201 | Economic Performance 2016 | | GRI 202 | Market Presence 2016 | | GRI 203 | Indirect Economic Impacts | | GRI 204 | Procurement Practices 2016 | | GRI 205 | Anti-Corruption 2016 | | GRI 206 | Anti-Competitive Behaviour 2016 | | GRI 301 | Material 2016 | | GRI 302 | Energy 2016 | | GRI 303 | Water and Effluents 2018 | | GRI 304 | Biodiversity 2016 | | GRI 305 | Emissions 2016 | | GRI 306 | Waste 2020 | | GRI 308 | Supplier Environmental Assessment 2016 | | GRI 401\n\nStructured Table Relationships:\n- GRI 201 | Disclosure: Economic Performance 2016\n- GRI 202 | Disclosure: Market Presence 2016\n- GRI 204 | Disclosure: Procurement Practices 2016\n- GRI 205 | Disclosure: Anti-Corruption 2016\n- GRI 206 | Disclosure: Anti-Competitive Behaviour 2016\n- GRI 301 | Disclosure: Material 2016\n- GRI 302 | Disclosure: Energy 2016\n- GRI 303 | Disclosure: Water and Effluents 2018\n- GRI 304 | Disclosure: Biodiversity 2016\n- GRI 305 | Disclosure: Emissions 2016\n- GRI 306 | Disclosure: Waste 2020\n- GRI 308 | Disclosure: Supplier Environmental Assessment 2016\n- GRI 401 | Disclosure: Employment 2016\n- GRI 402 | Disclosure: Labor/Management Relations 2016\n- GRI 403 | Disclosure: Occupational Health and Safety 2018\n- GRI 404 | Disclosure: Training and Education 2016\n- GRI 405 | Disclosure: Diversity and Equal Opportunity 2016\n- GRI 406 | Disclosure: Non-Discrimination 2016\n- GRI 407 | Disclosure: Freedom of Association and Collective Bargaining 2016\n\nKey Values:\n- Disclosure: Economic Performance 2016 (GRI 201)\n- Disclosure: Market Presence 2016 (GRI 202)\n- Disclosure: P",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 48",
+     "date": "2023-24",
+     "score": 0.20568032562732697,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 9: Consumer Responsibility > GRI 413 Local Communities 2016the following",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Solar power installation at Cambay and EOA Kakinada Contributes 3MW to the overall solar energy production.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 3.0,
+    "unit": "MW",
+    "claim_id": "BRSR_2023-24-aa3f540cced2:c193:bb3a09833d",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-aa3f540cced2",
+    "page": 38,
+    "vagueness_score": 0.0895,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "A BRSR table row names the project \"Solar power installation at Cambay and EOA Kakinada\" and gives the parameter \"Contributes 3MW to the overall solar energy production.\" ([report:BRSR_2023-24-aa3f540cced2:p33:c169])",
+    "The same row reports renewable energy produced of 2.82 MU and emission saving of 7,268 tCO2e for that project. ([report:BRSR_2023-24-aa3f540cced2:p33:c173])",
+    "Page 38 repeats the outcome \"Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU.\" ([report:BRSR_2023-24-aa3f540cced2:p38:c197])"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c169",
+     "text": "Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU FY 2023-24"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p38:c197",
+     "text": "Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU. Emission saving of 7,268 tCO2e"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nSurrounding Context: Yes, Bureau Veritas 1. 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format Parameter Unit FY 2023-24 FY 2022-23 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 8,961,199 8,545,142 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 402,000 351,444 Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue) MTCO2 equivalent/ million ` 6.28 5.45 Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue adjusted for PPP) MTCO2 equivalent/ million ` 6.57 5.47 Total Scope 1 and Scope 2 emission intensity in terms of physical output MTCO2e/MTO+OEG 0.24 0.21 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Yes, Bureau Veritas 2. 8.\n\nStructured Table Relationships:\n- 1. | Emission Saved (% saved or units saved) *if available: 7,268 tCO2e\n- 1. | Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU\n- 1. | Baseline year: FY 2023-24\n- 2 | Name and brief description of the project: 5,049 LED lights installed during FY 2023-24 from EESL\n- 2 | Emission Saved (% saved or units saved) *if available: 197,701 tCO2e\n- 2 | Any other parameter (in case emission is not available): Energy saved : 76.7 MU\n- 2 | Baseline year: FY 2023-24\n- 3 | Emission Saved (% saved or units saved) *if available: 38,588 tCO2e\n- 3 | Any other parameter (in case emission is not available): Flare gas quantity saved is 17.54 MMSCM in FY 2023-24\n- 3 | Baseline year: FY 2022-23\n- 4 | Emission Saved (% saved or units saved) *if available: 151,030 tCO2e\n- 4 | Any other parameter (in case emission is not available): Gas saved is 68.65 MMSCM.\n- 4 | Baseline year: FY 2022-23\n\nKey Values:\n- Emission Saved (% saved or units saved) *if available: 7,268 tCO2e (1.)\n- Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU (1.)\n- Baseline year: FY 202",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.9837340116500854,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c169",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nImportant Metrics:\n- 2: Yes, Bureau Veritas 2.\n- 8: 8.\n- 1: S.no Name and brief description of the project Emission Saved (% saved or units saved) *if available Any other parameter (in case emission is not available) Baseline year 1.\n- 7,268, 3MW: Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production.\n- 2.82, 2023, 24, 2, 5,049, 2023, 24, 197,701, 76.7, 2023, 24, 3, 38,588, is 17.54, 2023, 24, 2022, 23, 4, 151,030, is 68.65: Renewable energy produced: 2.82 MU FY 2023-24 2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24 3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM.\n- 2022, 23, 3: FY 2022-23 3.\n- 9: 9.\n\nClimate Quantities:\n- 7,268 tCO2e\n- 197,701 tCO2e\n- 38,588 tCO2e\n- 151,030 tCO2e\n\nSource Text:\nIndicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n(Y/N) If yes, name of the external agency. Yes, Bureau Veritas\n2. 8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details. S.no Name and brief description of the project Emission Saved (% saved or units saved) *if available Any other parameter (in case emission is not available) Baseline year 1. Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU FY 2023-24 2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24 3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM. FY 2022-23\n3. 9.",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.9818788170814514,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p38:c197",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > CH4, N2O, HFCs, PFCs, SF6, NF3, if available)\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY 2023-24* FY 2022-23 Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 19,350,000 - Total Scope 3 emissions per rupee of turnover Metric tonnes of CO2e/` In million 12.97 - *The Scope-3 reported above is for 2 categories-Processing of Sold goods and Use of sold products. (Y/N) If yes, name of the external agency Yes, Bureau Veritas 2. 3.\n\nStructured Table Relationships:\n- 1 | Details of the initiative (Web-link, if any, may be provided along-with summary): 1. Chemical Free Tiny-Bubble Technology based ETP (300 KLD). 2. ONGC operates 42 Effluent Treatment Plants (ETPs)\n- 1 | Outcome of the initiative: 1. Treatment of the effluent water to meet the statutory norms without need of any chemical for treatment of the produced water 2. ETPs handling more than 104,000 m3/day of effluent from onshore and offshore installations and plants\n- 2 | Outcome of the initiative: Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU. Emission saving of 7,268 tCO2e\n- 3 | Details of the initiative (Web-link, if any, may be provided along-with summary): 5,049 LED lights installed during FY 2023-24 from EESL\n- 3 | Outcome of the initiative: Energy saved : 76.7 MU Emission saved: 197,701 tCO2e\n- | Outcome of the initiative: Gas saved is 68.65 MMSCM Emission saved: 151,030 tCO2e\n- | Outcome of the initiative: Flare gas quantity 17.54 in FY 2023-24 Emission saved : 38,588 tCO2e\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): 1. Chemical Free Tiny-Bubble Technology based ETP (300 KLD). 2. ONGC operates 42 Effluent Treatment Plants (ETPs) (1)\n- Outcome of the initiative: 1. Treatment of the effluent water to meet the statutory norms without need of any chemical for treatment of the produced water 2. ETPs handling more than 104,000 m3/day of effluent from onshore and offshore installations and plants (1)\n- Outcome of the initiative: Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU. Emission saving of 7,268 tCO2e (2)\n- Details of the initiative (Web-link, if any, may be provided a",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 38",
+     "date": "2023-24",
+     "score": 0.8791197538375854,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > CH4, N2O, HFCs, PFCs, SF6, NF3, if available)",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Renewable energy produced: 2.82 MU.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 2.82,
+    "unit": "MU",
+    "claim_id": "BRSR_2023-24-aa3f540cced2:c194:ee67fc6a43",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-aa3f540cced2",
+    "page": 38,
+    "vagueness_score": 0.1023,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The BRSR FY 2023-24 greenhouse gas project table states \"Renewable energy produced: 2.82 MU\" for the solar power installation at Cambay and EOA Kakinada.",
+    "That same table entry sets the baseline year as FY 2023-24, matching the claim's report period, and the value 2.82 with unit MU is consistent.",
+    "report:BRSR_2023-24-aa3f540cced2:p33:c173"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "text": "Renewable energy produced: 2.82 MU"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nSurrounding Context: Yes, Bureau Veritas 1. 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format Parameter Unit FY 2023-24 FY 2022-23 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 8,961,199 8,545,142 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 402,000 351,444 Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue) MTCO2 equivalent/ million ` 6.28 5.45 Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue adjusted for PPP) MTCO2 equivalent/ million ` 6.57 5.47 Total Scope 1 and Scope 2 emission intensity in terms of physical output MTCO2e/MTO+OEG 0.24 0.21 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Yes, Bureau Veritas 2. 8.\n\nStructured Table Relationships:\n- 1. | Emission Saved (% saved or units saved) *if available: 7,268 tCO2e\n- 1. | Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU\n- 1. | Baseline year: FY 2023-24\n- 2 | Name and brief description of the project: 5,049 LED lights installed during FY 2023-24 from EESL\n- 2 | Emission Saved (% saved or units saved) *if available: 197,701 tCO2e\n- 2 | Any other parameter (in case emission is not available): Energy saved : 76.7 MU\n- 2 | Baseline year: FY 2023-24\n- 3 | Emission Saved (% saved or units saved) *if available: 38,588 tCO2e\n- 3 | Any other parameter (in case emission is not available): Flare gas quantity saved is 17.54 MMSCM in FY 2023-24\n- 3 | Baseline year: FY 2022-23\n- 4 | Emission Saved (% saved or units saved) *if available: 151,030 tCO2e\n- 4 | Any other parameter (in case emission is not available): Gas saved is 68.65 MMSCM.\n- 4 | Baseline year: FY 2022-23\n\nKey Values:\n- Emission Saved (% saved or units saved) *if available: 7,268 tCO2e (1.)\n- Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU (1.)\n- Baseline year: FY 202",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.9839451909065247,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Emission saving of 7,268 tCO2e",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 7268.0,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2023-24-aa3f540cced2:c194:30370693cb",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-aa3f540cced2",
+    "page": 38,
+    "vagueness_score": 0.0572,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report's BRSR table lists project 1 as \"Solar power installation at Cambay and EOA Kakinada\" with \"Emission Saved (% saved or units saved) *if available: 7,268 tCO2e\" and baseline year \"FY 2023-24.\"",
+    "The same section states \"Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production.\"",
+    "The claimed 7,268 tCO2e emission saving matches a reported figure in the company's own externally assured data."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "text": "Emission Saved (% saved or units saved) *if available: 7,268 tCO2e"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "text": "Baseline year: FY 2023-24"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c169",
+     "text": "Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c169",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nImportant Metrics:\n- 2: Yes, Bureau Veritas 2.\n- 8: 8.\n- 1: S.no Name and brief description of the project Emission Saved (% saved or units saved) *if available Any other parameter (in case emission is not available) Baseline year 1.\n- 7,268, 3MW: Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production.\n- 2.82, 2023, 24, 2, 5,049, 2023, 24, 197,701, 76.7, 2023, 24, 3, 38,588, is 17.54, 2023, 24, 2022, 23, 4, 151,030, is 68.65: Renewable energy produced: 2.82 MU FY 2023-24 2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24 3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM.\n- 2022, 23, 3: FY 2022-23 3.\n- 9: 9.\n\nClimate Quantities:\n- 7,268 tCO2e\n- 197,701 tCO2e\n- 38,588 tCO2e\n- 151,030 tCO2e\n\nSource Text:\nIndicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n(Y/N) If yes, name of the external agency. Yes, Bureau Veritas\n2. 8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details. S.no Name and brief description of the project Emission Saved (% saved or units saved) *if available Any other parameter (in case emission is not available) Baseline year 1. Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU FY 2023-24 2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24 3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM. FY 2022-23\n3. 9.",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.9794528484344482,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nSurrounding Context: Yes, Bureau Veritas 1. 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format Parameter Unit FY 2023-24 FY 2022-23 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 8,961,199 8,545,142 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 402,000 351,444 Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue) MTCO2 equivalent/ million ` 6.28 5.45 Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue adjusted for PPP) MTCO2 equivalent/ million ` 6.57 5.47 Total Scope 1 and Scope 2 emission intensity in terms of physical output MTCO2e/MTO+OEG 0.24 0.21 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Yes, Bureau Veritas 2. 8.\n\nStructured Table Relationships:\n- 1. | Emission Saved (% saved or units saved) *if available: 7,268 tCO2e\n- 1. | Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU\n- 1. | Baseline year: FY 2023-24\n- 2 | Name and brief description of the project: 5,049 LED lights installed during FY 2023-24 from EESL\n- 2 | Emission Saved (% saved or units saved) *if available: 197,701 tCO2e\n- 2 | Any other parameter (in case emission is not available): Energy saved : 76.7 MU\n- 2 | Baseline year: FY 2023-24\n- 3 | Emission Saved (% saved or units saved) *if available: 38,588 tCO2e\n- 3 | Any other parameter (in case emission is not available): Flare gas quantity saved is 17.54 MMSCM in FY 2023-24\n- 3 | Baseline year: FY 2022-23\n- 4 | Emission Saved (% saved or units saved) *if available: 151,030 tCO2e\n- 4 | Any other parameter (in case emission is not available): Gas saved is 68.65 MMSCM.\n- 4 | Baseline year: FY 2022-23\n\nKey Values:\n- Emission Saved (% saved or units saved) *if available: 7,268 tCO2e (1.)\n- Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU (1.)\n- Baseline year: FY 202",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.9748805165290833,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "5,049 LED lights installed during FY 2023-24 from EESL",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 5049.0,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-aa3f540cced2:c194:cb66aca567",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-aa3f540cced2",
+    "page": 38,
+    "vagueness_score": 0.035,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.97,
+   "rationale": [
+    "The provided report evidence covers BRSR pages 22, 27, 30, 36, and 39 plus SBTi and Climate TRACE registry records, none of which mention LED lights or EESL (report:BRSR_2023-24-aa3f540cced2:p22:c105, report:BRSR_2023-24-aa3f540cced2:p27:c134, report:BRSR_2023-24-aa3f540cced2:p30:c153, report:BRSR_2023-24-aa3f540cced2:p36:c185, report:BRSR_2023-24-aa3f540cced2:p36:c186, report:BRSR_2023-24-aa3f540cced2:p39:c201, registry:sbti:INE213A01029, registry:climatetrace:INE213A01029:2022, registry:climatetrace:INE213A01029:2023, registry:climatetrace:INE213A01029:2024).",
+    "Page 30 reports electricity and fuel consumption in GJ for FY 2023-24 and FY 2022-23, with no lighting installation figures.",
+    "Page 36 reports environmental impact assessments and regulatory penalties, with no LED installation data.",
+    "The registry records contain emissions and target data, not LED light counts."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p30:c153",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > FY 2023-24 FY 2022-23\n\nSurrounding Context: 1. 3. Is the premise/office of the entity accessible to differently abled visitors, as per the requirements of the Rights of Persons with Disabilities Act, 2016? 2. 4.\n\nStructured Table Relationships:\n- Total electricity consumption (A)-GJ | FY 2023-24: 317,306\n- Total electricity consumption (A)-GJ | FY 2022-23: 350,733\n- Total energy consumed from renewable sources (A+B+C)-GJ | FY 2023-24: 317,306\n- Total energy consumed from renewable sources (A+B+C)-GJ | FY 2022-23: 350,733\n- Total electricity consumption (D)-GJ | FY 2023-24: 2,019,005\n- Total electricity consumption (D)-GJ | FY 2022-23: 1,076,013\n- Total fuel consumption (E)-GJ | FY 2023-24: 124,805,703\n- Total fuel consumption (E)-GJ | FY 2022-23: 132,541,670\n\nKey Values:\n- FY 2023-24: 317,306 (Total electricity consumption (A)-GJ)\n- FY 2022-23: 350,733 (Total electricity consumption (A)-GJ)\n- FY 2023-24: 317,306 (Total energy consumed from renewable sources (A+B+C)-GJ)\n- FY 2022-23: 350,733 (Total energy consumed from renewable sources (A+B+C)-GJ)\n- FY 2023-24: 2,019,005 (Total electricity consumption (D)-GJ)\n- FY 2022-23: 1,076,013 (Total electricity consumption (D)-GJ)\n- FY 2023-24: 124,805,703 (Total fuel consumption (E)-GJ)\n- FY 2022-23: 132,541,670 (Total fuel consumption (E)-GJ)\n\nOriginal Table:\n| Parameter From renewable sources | FY 2023-24 | FY 2022-23 |\n| --- | --- | --- |\n| Total electricity consumption (A)-GJ | 317,306 | 350,733 |\n| Total fuel consumption (B)-GJ | Nil | Nil |\n| Energy consumption through other sources (C)-GJ | Nil | Nil |\n| Total energy consumed from renewable sources (A+B+C)-GJ | 317,306 | 350,733 |\n| From non-renewable sources | | |\n| Total electricity consumption (D)-GJ | 2,019,005 | 1,076,013 |\n| Total fuel consumption (E)-GJ | 124,805,703 | 132,541,670 |\n| Energy consumption through other sources (F)-GJ | Nil | Nil |",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 30",
+     "date": "2023-24",
+     "score": 0.24841296672821045,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > FY 2023-24 FY 2022-23",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p27:c134",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 27\n\nSection: BRSR Section C — Principle 5: Human Rights > FY 2023-24 FY 2022-23\n\nImportant Metrics:\n- 472, 100%, 448, 448, 100%, 466, 466, 100%, 6, 6, 100%, 6, 6, 100%, 2: Nil Nil 472 100% Male 448 Nil Nil 448 100% 466 Nil Nil 466 100% Female 6 Nil Nil 6 100% 6 Nil Nil 6 100% 2.\n- 3: 3.\n- 1: Details of remuneration/salary/wages 1.\n- 24, 31.03, 2024, 5, 7,949,178, 1, 8,578,349, 1, 7,459,846, 22,477, 3,063,699, 1,930, 3,025,587, 1,122, 2,606,207, 89, 2,296,948, 2: Median remuneration / wages during FY2023-24: Male Female Number as on 31.03.2024 Median remuneration/ salary/ wages of respective category Number Median remuneration/ salary/ wages of respective category Board of Directors (BoD)* 5 7,949,178 1 8,578,349 Key Managerial Personnel 1 7,459,846 Nil Nil Employees other than BoD and KMP 22,477 3,063,699 1,930 3,025,587 Workers 1,122 2,606,207 89 2,296,948 *All Boards of Directors are KMPs 2.\n\nClimate Quantities:\n- 100%\n\nSource Text:\nNil Nil 472 100% Male 448 Nil Nil 448 100% 466 Nil Nil 466 100% Female 6 Nil Nil 6 100% 6 Nil Nil 6 100%\n2. 3. Details of remuneration/salary/wages\n1. a. Median remuneration / wages during FY2023-24: Male Female Number as on 31.03.2024 Median remuneration/ salary/ wages of respective category Number Median remuneration/ salary/ wages of respective category Board of Directors (BoD)* 5 7,949,178 1 8,578,349 Key Managerial Personnel 1 7,459,846 Nil Nil Employees other than BoD and KMP 22,477 3,063,699 1,930 3,025,587 Workers 1,122 2,606,207 89 2,296,948 *All Boards of Directors are KMPs\n2. b. Gross wages paid to females as % of total wages paid by the entity, in the following format:",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 27",
+     "date": "2023-24",
+     "score": 0.15539823472499847,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 5: Human Rights > FY 2023-24 FY 2022-23",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p22:c105",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 22\n\nSection: BRSR Section C — Principle 3: Employee Well-being > 11. Details of safety related incidents, in the following format:\n\nSurrounding Context: 1. The hazards associated with each operational activity are captured in Installation specific risk register in accordance with guidelines of ISO 17776: 2000.The. 2. (Y/N) Yes  No  3. (Yes/ No) Yes  No  11.\n\nStructured Table Relationships:\n- Lost Time Injury Frequency Rate (LTIFR) (per one millionperson hours worked) / Employees | FY 2023-24: 0.34\n- Lost Time Injury Frequency Rate (LTIFR) (per one millionperson hours worked) / Employees | FY 2022-23: 0.29\n- Workers | FY 2023-24: 0.15\n- Workers | FY 2022-23: 0.30\n- Total recordable work-related injuries / Employees | FY 2023-24: 0.21\n- Total recordable work-related injuries / Employees | FY 2022-23: 0.60\n- Workers | FY 2023-24: 0.39\n- Workers | FY 2022-23: 0.58\n- No. of fatalities / Employees | FY 2023-24: 0\n- No. of fatalities / Employees | FY 2022-23: 4\n- Workers | FY 2023-24: 0\n- Workers | FY 2022-23: 2\n- Near Misses / Employees | FY 2023-24: 12593\n- Near Misses / Employees | FY 2022-23: 14439\n- High consequence work-related injury or ill-health (excluding fatalities) / Employees | FY 2023-24: 2\n- High consequence work-related injury or ill-health (excluding fatalities) / Employees | FY 2022-23: 0\n- Workers | FY 2022-23: 0\n\nKey Values:\n- FY 2023-24: 0.34 (Lost Time Injury Frequency Rate (LTIFR) (per one millionperson hours worked) / Employees)\n- FY 2022-23: 0.29 (Lost Time Injury Frequency Rate (LTIFR) (per one millionperson hours worked) / Employees)\n- FY 2023-24: 0.15 (Workers)\n- FY 2022-23: 0.30 (Workers)\n- FY 2023-24: 0.21 (Total recordable work-related injuries / Employees)\n- FY 2022-23: 0.60 (Total recordable work-related injuries / Employees)\n- FY 2023-24: 0.39 (Workers)\n- FY 2022-23: 0.58 (Workers)\n- FY 2023-24: 0 (No. of fatalities / Employees)\n- FY 2022-23: 4 (No. of fatalities / Employees)\n- FY 2023-24: 0 (Workers)\n- FY 2022-23: 2 (Workers)\n- FY 2023-24: 12593 (Near Misses / Employees)\n- FY 2022-23: 14439 (Near Misses / Employees)\n- FY 2023-24: 2 (High consequence work-related injury or ill-health (excluding fatalities) / Employees)\n- FY 2022-23: 0 (High consequence work-related injury or ill-health (excluding fatalities) / Employees)\n- FY 2022-23: 0 (Workers)\n\nOriginal Table:\n| Safety Incident/Number | Category | FY 2023-24 | FY 2022-23 |\n| --- | --- | --- | --- |\n| Lost Time",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 22",
+     "date": "2023-24",
+     "score": 0.0666392520070076,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 3: Employee Well-being > 11. Details of safety related incidents, in the following format:",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p36:c186",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > 12. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the cu\n\nSurrounding Context: 12. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year: | Name and brief details of project | EIA Notification No. | Date | Whether conducted by independent external agency (Yes / No) | Results communicated in public domain (Yes / No) | Relevant Web link | | --- | --- | --- | --- | --- | --- | | Onshore Development & Production from 5 wells (viz. BMDH, GODA, GODB, GODD and RO#15A) falling in forest area of 3 PML blocks in South Tripura, Sephaijala and West Tripura districts | EIA Notification, 2006 | 2006 | Yes | Yes | https://parivesh.nic. in/newupgrade/#/ trackYourProposal/proposal-deta ils?proposalId=IA%2FTR%2FIN D2%2F437553%2F2023&propos al=6978413 | | Onshore Development and Production of oil and gas from 28 wells and establishment of kasomarigaon EPS and GGS at SUAB drill site in forest area in 6 PML Blocks, Golaghat district, Assam | EIA Notification, 2006 | 2006 | Yes | Yes | https://environmentclearance.\n\nStructured Table Relationships:\n- Onshore Development & | Date: 2006\n- Production from 5 wells (viz. | EIA Notification No.: 2006\n- RO#15A) falling in forest area of | Relevant Web link: ils?proposalId=IA%2FTR%2FIN\n- 3 PML blocks in South Tripura, | Relevant Web link: D2%2F437553%2F2023&propos\n- Sephaijala and West Tripura districts | Relevant Web link: al=6978413\n- Onshore Development and | Date: 2006\n- Production of oil and gas from | EIA Notification No.: 2006\n- 28 wells and establishment of | Relevant Web link: aspx?autoid=44484&proposal_\n- SUAB drill site in forest area in | Relevant Web link: IND2/423980/2023&typep=EC\n\nKey Values:\n- Date: 2006 (Onshore Development &)\n- EIA Notification No.: 2006 (Production from 5 wells (viz.)\n- Relevant Web link: ils?proposalId=IA%2FTR%2FIN (RO#15A) falling in forest area of)\n- Relevant Web link: D2%2F437553%2F2023&propos (3 PML blocks in South Tripura,)\n- Relevant Web link: al=6978413 (Sephaijala and West Tripura districts)\n- Date: 2006 (Onshore Development and)\n- EIA Notification No.: 2006 (Production of oil and gas from)\n- Relevant Web link: aspx?autoid=44484&proposal_ (28 wells and establishment of)\n- Relevant Web link: IND2/423980/2023&typep=EC (SUAB drill s",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 36",
+     "date": "2023-24",
+     "score": 0.021770048886537552,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 12. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the cu",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p36:c185",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > 12. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the cu\n\nSurrounding Context: 12. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year: | Name and brief details of project | EIA Notification No. | Date | Whether conducted by independent external agency (Yes / No) | Results communicated in public domain (Yes / No) | Relevant Web link | | --- | --- | --- | --- | --- | --- | | Onshore Development & Production from 5 wells (viz. BMDH, GODA, GODB, GODD and RO#15A) falling in forest area of 3 PML blocks in South Tripura, Sephaijala and West Tripura districts | EIA Notification, 2006 | 2006 | Yes | Yes | https://parivesh.nic. in/newupgrade/#/ trackYourProposal/proposal-deta ils?proposalId=IA%2FTR%2FIN D2%2F437553%2F2023&propos al=6978413 | | Onshore Development and Production of oil and gas from 28 wells and establishment of kasomarigaon EPS and GGS at SUAB drill site in forest area in 6 PML Blocks, Golaghat district, Assam | EIA Notification, 2006 | 2006 | Yes | Yes | https://environmentclearance.\n\nStructured Table Relationships:\n- 1 | Specify the law/regulation/ guidelines which were not complied with: Environment (Protection) Act 1986 and Hazardous and Other Waste (Management and Transboundary Movement) Rules 2016\n- 1 | Any fines/penalties/action taken by regulatory agencies such as pollution control boards or by courts: Penalty of ` 5,000,000 was deposited on 09/06/2023\n- 2 | Any fines/penalties/action taken by regulatory agencies such as pollution control boards or by courts: Partial payment of Environment Compensation Fee of ` 200,000/has been remitted to the Pollution Control Board, Assam on 09/02/2024\n- 3 | Any fines/penalties/action taken by regulatory agencies such as pollution control boards or by courts: Performance Bank Guarante of ` 2,500,000/- was forfeited for Operation and Maintenance of Pollution Control Equipment on 06.02.2024\n\nKey Values:\n- Specify the law/regulation/ guidelines which were not complied with: Environment (Protection) Act 1986 and Hazardous and Other Waste (Management and Transboundary Movement) Rules 2016 (1)\n- Any fines/penalties/action taken by regulatory agencies such as pollution control boards or by courts: Penalty of ` 5,000,000 was deposited on 09/06/2023 ",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 36",
+     "date": "2023-24",
+     "score": 0.02168288826942444,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 12. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the cu",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p39:c201",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 39\n\nSection: BRSR Section C — Principle 6: Environment > b. List the top 10 trade and industry chambers/ associations (determined based on the total members of such body) the en\n\nImportant Metrics:\n- 1: There is three tier system of handling the emergencies depending on the severity of events- 1.\n- 2: • Site specific ERP (Emergency Response Plan) 2.\n- 3: • Offsite & Onsite DMP (Disaster Management Plan) for onshore and RCP (Regional Contingency Plan) for offshore 3.\n- 1: • CDMP (Corporate Disaster Management plan) 1.\n- 6: 6.\n- 2: 2.\n- 7: 7.\n- 1: Nil 1.\n- 7: PRINCIPLE 7: Businesses, when engaging in influencing public and regulatory policy, should do so in a manner that is responsible and transparent Essential Indicators\n\nSource Text:\nand mitigation measures to handle emergency situations. There is three tier system of handling the emergencies depending on the severity of events-\n1. • Site specific ERP (Emergency Response Plan)\n2. • Offsite & Onsite DMP (Disaster Management Plan) for onshore and RCP (Regional Contingency Plan) for offshore\n3. • CDMP (Corporate Disaster Management plan)\n\n1. 6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigation or adaptation measures have been taken by the entity in this regard. ONGC does not carry out any environmental assessment for its value chain however is planning to engage in the same in near future.\n2. 7. Percentage of value chain partners (by value of business done with such partners) that were assessed for environmental impacts. Nil\n\n1. PRINCIPLE 7: Businesses, when engaging in influencing public and regulatory policy, should do so in a manner that is responsible and transparent\n\nEssential Indicators",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 39",
+     "date": "2023-24",
+     "score": 0.013342405669391155,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > b. List the top 10 trade and industry chambers/ associations (determined based on the total members of such body) the en",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE213A01029",
+     "source_type": "registry",
+     "company_id": "INE213A01029",
+     "text": "The listed company (ISIN INE213A01029) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE213A01029:2022",
+     "source_type": "registry",
+     "company_id": "INE213A01029",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 10,214,493 tCO2e to 6 Indian assets owned by the company in calendar year 2022 (largest: Mangalore Refinery 4,343,735 t; HPCL Mumbai Refinery 2,132,640 t; HPCL Visakh Refinery 1,864,664 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 10214492.55300571,
+      "n_assets": 6,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE213A01029:2023",
+     "source_type": "registry",
+     "company_id": "INE213A01029",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 11,430,343 tCO2e to 6 Indian assets owned by the company in calendar year 2023 (largest: Mangalore Refinery 4,451,088 t; HPCL Visakh Refinery 2,940,493 t; HPCL Mumbai Refinery 2,185,347 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2023,
+      "total_t": 11430343.18603719,
+      "n_assets": 6,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE213A01029:2024",
+     "source_type": "registry",
+     "company_id": "INE213A01029",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 12,796,048 tCO2e to 6 Indian assets owned by the company in calendar year 2024 (largest: Mangalore Refinery 5,151,261 t; HPCL Visakh Refinery 3,578,494 t; HPCL Mumbai Refinery 2,096,205 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2024,
+      "total_t": 12796047.723090641,
+      "n_assets": 6,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Energy saved : 76.7 MU",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 76.7,
+    "unit": "MU",
+    "claim_id": "BRSR_2023-24-aa3f540cced2:c194:0f27b8c106",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-aa3f540cced2",
+    "page": 38,
+    "vagueness_score": 0.0526,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 38 of the BRSR report states renewable energy produced is 2.82 MU.",
+    "Page 38 reports solar power installation at Cambay and EOA Kakinada contributing 3MW to the overall solar energy production.",
+    "Page 31 reports total energy consumed of 127,142,014 GJ in FY 2023-24 and 133,968,416 GJ in FY 2022-23.",
+    "Page 33 reports gas saved of 17.54 MMSCM in FY 2023-24 and 68.65 MMSCM in FY 2022-23."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p38:c193",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > CH4, N2O, HFCs, PFCs, SF6, NF3, if available)\n\nImportant Metrics:\n- 1, 1: No Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1 Water Recycling 1.\n- 300: Chemical Free Tiny-Bubble Technology based ETP (300 KLD).\n- 2: 2.\n- 42, 1: ONGC operates 42 Effluent Treatment Plants (ETPs) 1.\n- 2: Treatment of the effluent water to meet the statutory norms without need of any chemical for treatment of the produced water 2.\n- 104,000, 2, 3MW: ETPs handling more than 104,000 m3/day of effluent from onshore and offshore installations and plants 2 Waste management Solar power installation at Cambay and EOA Kakinada Contributes 3MW to the overall solar energy production.\n- 2.82: Renewable energy produced: 2.82 MU.\n\nClimate Quantities:\n- 104,000 m3\n\nSource Text:\n/ effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: Sl.\nNo Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1 Water Recycling 1. Chemical Free Tiny-Bubble Technology based ETP (300 KLD). 2. ONGC operates 42 Effluent Treatment Plants (ETPs) 1. Treatment of the effluent water to meet the statutory norms without need of any chemical for treatment of the produced water 2. ETPs handling more than 104,000 m3/day of effluent from onshore and offshore installations and plants 2 Waste management Solar power installation at Cambay and EOA Kakinada Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU.",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 38",
+     "date": "2023-24",
+     "score": 0.023401204496622086,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > CH4, N2O, HFCs, PFCs, SF6, NF3, if available)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p31:c155",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > Parameter FY 2023-24 FY 2022-23\n\nSurrounding Context: | Parameter | FY 2023-24 | FY 2022-23 | | --- | --- | --- | | Total energy consumed from non-renewable sources (D+E+F)-GJ | 126,824,708 | 133,617,683 | | Total energy consumed (A+B+C+D+E+F)-GJ | 127,142,014 | 133,968,416 | | Energy intensity per rupee of turnover (GJ/` million) | 85.22 | 82.12 | | Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) | 82.78 | 78.62 | | Energy intensity in terms of physical output (GJ/MT O+OEG) | 3.22 | 3.33 | Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency Yes, Bureau Veritas 1. 2. 2. 3.\n\nStructured Table Relationships:\n- Total energy consumed from non-renewable sources (D+E+F)-GJ | FY 2023-24: 126,824,708\n- Total energy consumed from non-renewable sources (D+E+F)-GJ | FY 2022-23: 133,617,683\n- Total energy consumed (A+B+C+D+E+F)-GJ | FY 2023-24: 127,142,014\n- Total energy consumed (A+B+C+D+E+F)-GJ | FY 2022-23: 133,968,416\n- Energy intensity per rupee of turnover (GJ/` million) | FY 2023-24: 85.22\n- Energy intensity per rupee of turnover (GJ/` million) | FY 2022-23: 82.12\n- Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) | FY 2023-24: 82.78\n- Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) | FY 2022-23: 78.62\n- Energy intensity in terms of physical output (GJ/MT O+OEG) | FY 2023-24: 3.22\n- Energy intensity in terms of physical output (GJ/MT O+OEG) | FY 2022-23: 3.33\n\nKey Values:\n- FY 2023-24: 126,824,708 (Total energy consumed from non-renewable sources (D+E+F)-GJ)\n- FY 2022-23: 133,617,683 (Total energy consumed from non-renewable sources (D+E+F)-GJ)\n- FY 2023-24: 127,142,014 (Total energy consumed (A+B+C+D+E+F)-GJ)\n- FY 2022-23: 133,968,416 (Total energy consumed (A+B+C+D+E+F)-GJ)\n- FY 2023-24: 85.22 (Energy intensity per rupee of turnover (GJ/` million))\n- FY 2022-23: 82.12 (Energy intensity per rupee of turnover (GJ/` million))\n- FY 2023-24: 82.78 (Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP))\n- FY 2022-23: 78.62 (Energy intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP))\n- FY 2023-24: 3.22 (Energy intensity in terms of physical output (GJ/MT O+OEG))\n- FY 2022-23: 3.33 (Energy intensity i",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 31",
+     "date": "2023-24",
+     "score": 0.005495444871485233,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter FY 2023-24 FY 2022-23",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c170",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nImportant Metrics:\n- is 17.54, 2023, 24, 2022, 23, 4, 151,030, is 68.65: quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM.\n- 2022, 23, 3: FY 2022-23 3.\n- 9: 9.\n\nClimate Quantities:\n- 151,030 tCO2e\n\nSource Text:\nquantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM. FY 2022-23\n3. 9.\nProvide details related to waste management by the entity, in the following format:",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.004203461110591888,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Emission saved: 197,701 tCO2e",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 197701.0,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2023-24-aa3f540cced2:c194:653943fb14",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-aa3f540cced2",
+    "page": 38,
+    "vagueness_score": 0.0625,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The FY2023-24 BRSR report lists project 2 as \"5,049 LED lights installed during FY 2023-24 from EESL\" with an emission saved value of 197,701 tCO2e.",
+    "The same table row gives the baseline year as FY 2023-24 and energy saved as 76.7 MU.",
+    "The figure 197,701 tCO2e appears in the report's climate quantities for this greenhouse-gas reduction disclosure."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "text": "2 | Emission Saved (% saved or units saved) *if available: 197,701 tCO2e"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c169",
+     "text": "2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c169",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nImportant Metrics:\n- 2: Yes, Bureau Veritas 2.\n- 8: 8.\n- 1: S.no Name and brief description of the project Emission Saved (% saved or units saved) *if available Any other parameter (in case emission is not available) Baseline year 1.\n- 7,268, 3MW: Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production.\n- 2.82, 2023, 24, 2, 5,049, 2023, 24, 197,701, 76.7, 2023, 24, 3, 38,588, is 17.54, 2023, 24, 2022, 23, 4, 151,030, is 68.65: Renewable energy produced: 2.82 MU FY 2023-24 2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24 3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM.\n- 2022, 23, 3: FY 2022-23 3.\n- 9: 9.\n\nClimate Quantities:\n- 7,268 tCO2e\n- 197,701 tCO2e\n- 38,588 tCO2e\n- 151,030 tCO2e\n\nSource Text:\nIndicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n(Y/N) If yes, name of the external agency. Yes, Bureau Veritas\n2. 8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details. S.no Name and brief description of the project Emission Saved (% saved or units saved) *if available Any other parameter (in case emission is not available) Baseline year 1. Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU FY 2023-24 2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24 3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM. FY 2022-23\n3. 9.",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.9865140318870544,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nSurrounding Context: Yes, Bureau Veritas 1. 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format Parameter Unit FY 2023-24 FY 2022-23 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 8,961,199 8,545,142 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 402,000 351,444 Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue) MTCO2 equivalent/ million ` 6.28 5.45 Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue adjusted for PPP) MTCO2 equivalent/ million ` 6.57 5.47 Total Scope 1 and Scope 2 emission intensity in terms of physical output MTCO2e/MTO+OEG 0.24 0.21 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Yes, Bureau Veritas 2. 8.\n\nStructured Table Relationships:\n- 1. | Emission Saved (% saved or units saved) *if available: 7,268 tCO2e\n- 1. | Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU\n- 1. | Baseline year: FY 2023-24\n- 2 | Name and brief description of the project: 5,049 LED lights installed during FY 2023-24 from EESL\n- 2 | Emission Saved (% saved or units saved) *if available: 197,701 tCO2e\n- 2 | Any other parameter (in case emission is not available): Energy saved : 76.7 MU\n- 2 | Baseline year: FY 2023-24\n- 3 | Emission Saved (% saved or units saved) *if available: 38,588 tCO2e\n- 3 | Any other parameter (in case emission is not available): Flare gas quantity saved is 17.54 MMSCM in FY 2023-24\n- 3 | Baseline year: FY 2022-23\n- 4 | Emission Saved (% saved or units saved) *if available: 151,030 tCO2e\n- 4 | Any other parameter (in case emission is not available): Gas saved is 68.65 MMSCM.\n- 4 | Baseline year: FY 2022-23\n\nKey Values:\n- Emission Saved (% saved or units saved) *if available: 7,268 tCO2e (1.)\n- Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU (1.)\n- Baseline year: FY 202",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.4099021553993225,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Process Optimization at Uran Plant Gas saved is 68.65 MMSCM",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 68.65,
+    "unit": "MMSCM",
+    "claim_id": "BRSR_2023-24-aa3f540cced2:c194:b5c14ad966",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-aa3f540cced2",
+    "page": 38,
+    "vagueness_score": 0.0914,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report states \"Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM.\" [report:BRSR_2023-24-aa3f540cced2:p33:c170]",
+    "The page 38 table lists an initiative outcome \"Gas saved is 68.65 MMSCM Emission saved: 151,030 tCO2e.\" [report:BRSR_2023-24-aa3f540cced2:p38:c197]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c170",
+     "text": "Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p38:c197",
+     "text": "Gas saved is 68.65 MMSCM Emission saved: 151,030 tCO2e"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c170",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nImportant Metrics:\n- is 17.54, 2023, 24, 2022, 23, 4, 151,030, is 68.65: quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM.\n- 2022, 23, 3: FY 2022-23 3.\n- 9: 9.\n\nClimate Quantities:\n- 151,030 tCO2e\n\nSource Text:\nquantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM. FY 2022-23\n3. 9.\nProvide details related to waste management by the entity, in the following format:",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.996868908405304,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p38:c197",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > CH4, N2O, HFCs, PFCs, SF6, NF3, if available)\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY 2023-24* FY 2022-23 Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 19,350,000 - Total Scope 3 emissions per rupee of turnover Metric tonnes of CO2e/` In million 12.97 - *The Scope-3 reported above is for 2 categories-Processing of Sold goods and Use of sold products. (Y/N) If yes, name of the external agency Yes, Bureau Veritas 2. 3.\n\nStructured Table Relationships:\n- 1 | Details of the initiative (Web-link, if any, may be provided along-with summary): 1. Chemical Free Tiny-Bubble Technology based ETP (300 KLD). 2. ONGC operates 42 Effluent Treatment Plants (ETPs)\n- 1 | Outcome of the initiative: 1. Treatment of the effluent water to meet the statutory norms without need of any chemical for treatment of the produced water 2. ETPs handling more than 104,000 m3/day of effluent from onshore and offshore installations and plants\n- 2 | Outcome of the initiative: Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU. Emission saving of 7,268 tCO2e\n- 3 | Details of the initiative (Web-link, if any, may be provided along-with summary): 5,049 LED lights installed during FY 2023-24 from EESL\n- 3 | Outcome of the initiative: Energy saved : 76.7 MU Emission saved: 197,701 tCO2e\n- | Outcome of the initiative: Gas saved is 68.65 MMSCM Emission saved: 151,030 tCO2e\n- | Outcome of the initiative: Flare gas quantity 17.54 in FY 2023-24 Emission saved : 38,588 tCO2e\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): 1. Chemical Free Tiny-Bubble Technology based ETP (300 KLD). 2. ONGC operates 42 Effluent Treatment Plants (ETPs) (1)\n- Outcome of the initiative: 1. Treatment of the effluent water to meet the statutory norms without need of any chemical for treatment of the produced water 2. ETPs handling more than 104,000 m3/day of effluent from onshore and offshore installations and plants (1)\n- Outcome of the initiative: Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU. Emission saving of 7,268 tCO2e (2)\n- Details of the initiative (Web-link, if any, may be provided a",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 38",
+     "date": "2023-24",
+     "score": 0.09740333259105682,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > CH4, N2O, HFCs, PFCs, SF6, NF3, if available)",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Emission saved: 151,030 tCO2e",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 151030.0,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2023-24-aa3f540cced2:c194:bd66c69db7",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-aa3f540cced2",
+    "page": 38,
+    "vagueness_score": 0.0589,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The BRSR Principle 6 table lists project 4, \"Process Optimization at Uran Plant,\" with emission saved of 151,030 tCO2e and baseline year FY 2022-23.",
+    "The structured table records \"Emission Saved: 151,030 tCO2e\" for project 4 with baseline year FY 2022-23.",
+    "The claimed value 151,030 tCO2e matches the reported figure exactly."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c169",
+     "text": "4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM. FY 2022-23"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "text": "4 | Emission Saved (% saved or units saved) *if available: 151,030 tCO2e"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "text": "4 | Baseline year: FY 2022-23"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c169",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nImportant Metrics:\n- 2: Yes, Bureau Veritas 2.\n- 8: 8.\n- 1: S.no Name and brief description of the project Emission Saved (% saved or units saved) *if available Any other parameter (in case emission is not available) Baseline year 1.\n- 7,268, 3MW: Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production.\n- 2.82, 2023, 24, 2, 5,049, 2023, 24, 197,701, 76.7, 2023, 24, 3, 38,588, is 17.54, 2023, 24, 2022, 23, 4, 151,030, is 68.65: Renewable energy produced: 2.82 MU FY 2023-24 2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24 3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM.\n- 2022, 23, 3: FY 2022-23 3.\n- 9: 9.\n\nClimate Quantities:\n- 7,268 tCO2e\n- 197,701 tCO2e\n- 38,588 tCO2e\n- 151,030 tCO2e\n\nSource Text:\nIndicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n(Y/N) If yes, name of the external agency. Yes, Bureau Veritas\n2. 8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details. S.no Name and brief description of the project Emission Saved (% saved or units saved) *if available Any other parameter (in case emission is not available) Baseline year 1. Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU FY 2023-24 2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24 3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM. FY 2022-23\n3. 9.",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.9879629015922546,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nSurrounding Context: Yes, Bureau Veritas 1. 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format Parameter Unit FY 2023-24 FY 2022-23 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 8,961,199 8,545,142 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 402,000 351,444 Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue) MTCO2 equivalent/ million ` 6.28 5.45 Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue adjusted for PPP) MTCO2 equivalent/ million ` 6.57 5.47 Total Scope 1 and Scope 2 emission intensity in terms of physical output MTCO2e/MTO+OEG 0.24 0.21 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Yes, Bureau Veritas 2. 8.\n\nStructured Table Relationships:\n- 1. | Emission Saved (% saved or units saved) *if available: 7,268 tCO2e\n- 1. | Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU\n- 1. | Baseline year: FY 2023-24\n- 2 | Name and brief description of the project: 5,049 LED lights installed during FY 2023-24 from EESL\n- 2 | Emission Saved (% saved or units saved) *if available: 197,701 tCO2e\n- 2 | Any other parameter (in case emission is not available): Energy saved : 76.7 MU\n- 2 | Baseline year: FY 2023-24\n- 3 | Emission Saved (% saved or units saved) *if available: 38,588 tCO2e\n- 3 | Any other parameter (in case emission is not available): Flare gas quantity saved is 17.54 MMSCM in FY 2023-24\n- 3 | Baseline year: FY 2022-23\n- 4 | Emission Saved (% saved or units saved) *if available: 151,030 tCO2e\n- 4 | Any other parameter (in case emission is not available): Gas saved is 68.65 MMSCM.\n- 4 | Baseline year: FY 2022-23\n\nKey Values:\n- Emission Saved (% saved or units saved) *if available: 7,268 tCO2e (1.)\n- Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU (1.)\n- Baseline year: FY 202",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.3945629596710205,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Flare Gas recovery system installation at Uran plant Flare gas quantity 17.54 in FY 2023-24",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 17.54,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-aa3f540cced2:c194:430ab54ff4",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-aa3f540cced2",
+    "page": 38,
+    "vagueness_score": 0.0863,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The BRSR project table lists \"Flare Gas Recovery at Uran Plant\" with emission saved of 38,588 tCO2e. [report:BRSR_2023-24-aa3f540cced2:p33:c169]",
+    "The same entry states \"Flare gas quantity saved is 17.54 MMSCM in FY 2023-24\". [report:BRSR_2023-24-aa3f540cced2:p33:c169]",
+    "The structured table row for this project records \"Flare gas quantity saved is 17.54 MMSCM in FY 2023-24\" with baseline year FY 2022-23. [report:BRSR_2023-24-aa3f540cced2:p33:c173]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c169",
+     "text": "Flare gas quantity saved is 17.54 MMSCM in FY 2023-24"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "text": "Flare gas quantity saved is 17.54 MMSCM in FY 2023-24"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c169",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nImportant Metrics:\n- 2: Yes, Bureau Veritas 2.\n- 8: 8.\n- 1: S.no Name and brief description of the project Emission Saved (% saved or units saved) *if available Any other parameter (in case emission is not available) Baseline year 1.\n- 7,268, 3MW: Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production.\n- 2.82, 2023, 24, 2, 5,049, 2023, 24, 197,701, 76.7, 2023, 24, 3, 38,588, is 17.54, 2023, 24, 2022, 23, 4, 151,030, is 68.65: Renewable energy produced: 2.82 MU FY 2023-24 2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24 3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM.\n- 2022, 23, 3: FY 2022-23 3.\n- 9: 9.\n\nClimate Quantities:\n- 7,268 tCO2e\n- 197,701 tCO2e\n- 38,588 tCO2e\n- 151,030 tCO2e\n\nSource Text:\nIndicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n(Y/N) If yes, name of the external agency. Yes, Bureau Veritas\n2. 8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details. S.no Name and brief description of the project Emission Saved (% saved or units saved) *if available Any other parameter (in case emission is not available) Baseline year 1. Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU FY 2023-24 2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24 3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM. FY 2022-23\n3. 9.",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.9908644556999207,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nSurrounding Context: Yes, Bureau Veritas 1. 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format Parameter Unit FY 2023-24 FY 2022-23 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 8,961,199 8,545,142 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 402,000 351,444 Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue) MTCO2 equivalent/ million ` 6.28 5.45 Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue adjusted for PPP) MTCO2 equivalent/ million ` 6.57 5.47 Total Scope 1 and Scope 2 emission intensity in terms of physical output MTCO2e/MTO+OEG 0.24 0.21 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Yes, Bureau Veritas 2. 8.\n\nStructured Table Relationships:\n- 1. | Emission Saved (% saved or units saved) *if available: 7,268 tCO2e\n- 1. | Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU\n- 1. | Baseline year: FY 2023-24\n- 2 | Name and brief description of the project: 5,049 LED lights installed during FY 2023-24 from EESL\n- 2 | Emission Saved (% saved or units saved) *if available: 197,701 tCO2e\n- 2 | Any other parameter (in case emission is not available): Energy saved : 76.7 MU\n- 2 | Baseline year: FY 2023-24\n- 3 | Emission Saved (% saved or units saved) *if available: 38,588 tCO2e\n- 3 | Any other parameter (in case emission is not available): Flare gas quantity saved is 17.54 MMSCM in FY 2023-24\n- 3 | Baseline year: FY 2022-23\n- 4 | Emission Saved (% saved or units saved) *if available: 151,030 tCO2e\n- 4 | Any other parameter (in case emission is not available): Gas saved is 68.65 MMSCM.\n- 4 | Baseline year: FY 2022-23\n\nKey Values:\n- Emission Saved (% saved or units saved) *if available: 7,268 tCO2e (1.)\n- Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU (1.)\n- Baseline year: FY 202",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.4765586853027344,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Emission saved : 38,588 tCO2e",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 38588.0,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2023-24-aa3f540cced2:c194:8fd56cb72b",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-aa3f540cced2",
+    "page": 38,
+    "vagueness_score": 0.0761,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The BRSR FY 2023-24 greenhouse-gas project table lists project 3, \"Flare Gas Recovery at Uran Plant,\" with emission saved of 38,588 tCO2e. [report:BRSR_2023-24-aa3f540cced2:p33:c173] The same row states flare gas quantity saved is 17.54 MMSCM in FY 2023-24 with baseline year FY 2022-23. [report:BRSR_2023-24-aa3f540cced2:p33:c173] The report's climate quantities list includes 38,588 tCO2e, matching the claim's value and unit exactly. [report:BRSR_2023-24-aa3f540cced2:p33:c169] Quote: \"3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24\""
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c169",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nImportant Metrics:\n- 2: Yes, Bureau Veritas 2.\n- 8: 8.\n- 1: S.no Name and brief description of the project Emission Saved (% saved or units saved) *if available Any other parameter (in case emission is not available) Baseline year 1.\n- 7,268, 3MW: Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production.\n- 2.82, 2023, 24, 2, 5,049, 2023, 24, 197,701, 76.7, 2023, 24, 3, 38,588, is 17.54, 2023, 24, 2022, 23, 4, 151,030, is 68.65: Renewable energy produced: 2.82 MU FY 2023-24 2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24 3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM.\n- 2022, 23, 3: FY 2022-23 3.\n- 9: 9.\n\nClimate Quantities:\n- 7,268 tCO2e\n- 197,701 tCO2e\n- 38,588 tCO2e\n- 151,030 tCO2e\n\nSource Text:\nIndicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n(Y/N) If yes, name of the external agency. Yes, Bureau Veritas\n2. 8. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details. S.no Name and brief description of the project Emission Saved (% saved or units saved) *if available Any other parameter (in case emission is not available) Baseline year 1. Solar power installation at Cambay and EOA Kakinada 7,268 tCO2e Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU FY 2023-24 2 5,049 LED lights installed during FY 2023-24 from EESL 197,701 tCO2e Energy saved : 76.7 MU FY 2023-24 3 Flare Gas Recovery at Uran Plant 38,588 tCO2e Flare gas quantity saved is 17.54 MMSCM in FY 2023-24 FY 2022-23 4 Process Optimization at Uran Plant 151,030 tCO2e Gas saved is 68.65 MMSCM. FY 2022-23\n3. 9.",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.9846083521842957,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-aa3f540cced2:p33:c173",
+     "source_type": "report",
+     "company_id": "INE213A01029",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-aa3f540cced2\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas\n\nSurrounding Context: Yes, Bureau Veritas 1. 7. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format Parameter Unit FY 2023-24 FY 2022-23 Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 8,961,199 8,545,142 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) MTCO2 equivalent 402,000 351,444 Total Scope 1 and Scope 2 emission intensity per rupee of turnover (Total Scope 1 and Scope 2 GHG emissions / Revenue) MTCO2 equivalent/ million ` 6.28 5.45 Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total Scope 1 and Scope 2 GHG emissions / Revenue adjusted for PPP) MTCO2 equivalent/ million ` 6.57 5.47 Total Scope 1 and Scope 2 emission intensity in terms of physical output MTCO2e/MTO+OEG 0.24 0.21 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Yes, Bureau Veritas 2. 8.\n\nStructured Table Relationships:\n- 1. | Emission Saved (% saved or units saved) *if available: 7,268 tCO2e\n- 1. | Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU\n- 1. | Baseline year: FY 2023-24\n- 2 | Name and brief description of the project: 5,049 LED lights installed during FY 2023-24 from EESL\n- 2 | Emission Saved (% saved or units saved) *if available: 197,701 tCO2e\n- 2 | Any other parameter (in case emission is not available): Energy saved : 76.7 MU\n- 2 | Baseline year: FY 2023-24\n- 3 | Emission Saved (% saved or units saved) *if available: 38,588 tCO2e\n- 3 | Any other parameter (in case emission is not available): Flare gas quantity saved is 17.54 MMSCM in FY 2023-24\n- 3 | Baseline year: FY 2022-23\n- 4 | Emission Saved (% saved or units saved) *if available: 151,030 tCO2e\n- 4 | Any other parameter (in case emission is not available): Gas saved is 68.65 MMSCM.\n- 4 | Baseline year: FY 2022-23\n\nKey Values:\n- Emission Saved (% saved or units saved) *if available: 7,268 tCO2e (1.)\n- Any other parameter (in case emission is not available): Contributes 3MW to the overall solar energy production. Renewable energy produced: 2.82 MU (1.)\n- Baseline year: FY 202",
+     "url_or_citation": "BRSR_2023-24-aa3f540cced2 page 33",
+     "date": "2023-24",
+     "score": 0.4128526747226715,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Yes, Bureau Veritas",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,5 @@
-"""LLM — dispatches to NVIDIA NIM or Google Gemini based on LLM_BACKEND.
+"""LLM — dispatches to NVIDIA NIM, Google Gemini, or a local OpenAI-compatible
+server (Ollama / vLLM) based on LLM_BACKEND.
 
 Public API:
   - decompose_and_rewrite(history, question) -> List[str]   standalone queries
@@ -23,6 +24,15 @@ What ADVANCED_SYSTEM is doing:
   say X, however...") is how a grounded model leaks ungrounded content. Refusal
   has to be a binary decision or it isn't a guarantee.
 
+Local backends:
+  ollama and vllm both expose an OpenAI-compatible /v1 endpoint, so they share
+  the NIM code path with a different base_url and model. They are the primary
+  backends for reported results: a locally pinned model cannot be retired or
+  silently updated by a provider mid-project.
+
+    LLM_BACKEND=ollama   OLLAMA_BASE_URL (http://localhost:11434/v1), OLLAMA_CHAT_MODEL (qwen3:8b)
+    LLM_BACKEND=vllm     VLLM_BASE_URL (http://localhost:8000/v1),   VLLM_CHAT_MODEL (Qwen/Qwen3-8B)
+
 Usage accounting:
   Both backends return {"text", "usage"} so callers can emit token metrics. The
   SDKs disagree on field names (prompt_tokens vs prompt_token_count), hence the
@@ -36,6 +46,7 @@ import time
 from typing import List
 
 from . import observability as _obs
+from .tracing import wrap_client
 
 NOT_FOUND = "Not found in the document"
 NOT_FOUND_DOCUMENTS = "Not found in the document"
@@ -135,9 +146,20 @@ def active_backend() -> str:
     return os.getenv("LLM_BACKEND", "nvidia").strip().lower()
 
 
+_OPENAI_COMPAT_BACKENDS = {
+    # backend: (base_url env, default base_url, model env, default model)
+    "ollama": ("OLLAMA_BASE_URL", "http://localhost:11434/v1", "OLLAMA_CHAT_MODEL", "qwen3:8b"),
+    "vllm": ("VLLM_BASE_URL", "http://localhost:8000/v1", "VLLM_CHAT_MODEL", "Qwen/Qwen3-8B"),
+}
+
+
 def active_model() -> str:
     """Chat model id for the active backend."""
-    if active_backend() == "nvidia":
+    backend = active_backend()
+    if backend in _OPENAI_COMPAT_BACKENDS:
+        _, _, model_env, default_model = _OPENAI_COMPAT_BACKENDS[backend]
+        return os.getenv(model_env, default_model)
+    if backend == "nvidia":
         # Default moved off llama-3.3-70b in Aug 2026: that model is heavily
         # congested on the NIM free tier (measured 32-46s or outright timeout,
         # reproduced across two API keys), while 3.1-70b answers the same
@@ -164,16 +186,31 @@ def _nvidia_client():
     if not api_key:
         raise RuntimeError("NVIDIA_API_KEY not set. Get one at https://build.nvidia.com")
     base_url = os.getenv("NVIDIA_BASE_URL", "https://integrate.api.nvidia.com/v1")
-    return OpenAI(api_key=api_key, base_url=base_url)
+    return wrap_client(OpenAI(api_key=api_key, base_url=base_url))
+
+
+def _local_client():
+    """OpenAI-compatible client for a local Ollama / vLLM server.
+
+    Local servers ignore the API key, but the SDK requires a non-empty one.
+    """
+    from openai import OpenAI
+    url_env, default_url, _, _ = _OPENAI_COMPAT_BACKENDS[active_backend()]
+    return wrap_client(OpenAI(api_key=os.getenv("LOCAL_LLM_API_KEY", "local"),
+                              base_url=os.getenv(url_env, default_url)))
 
 
 def _nvidia_generate(system: str, user: str, *, temperature: float = 0.0) -> dict:
-    """One completion via NIM, with retries. Returns {"text", "usage"}.
+    """One completion via NIM, with retries. Returns {"text", "usage"}."""
+    return _openai_compat_generate(_nvidia_client(), system, user, temperature=temperature)
+
+
+def _openai_compat_generate(client, system: str, user: str, *, temperature: float = 0.0) -> dict:
+    """One chat completion against any OpenAI-compatible endpoint, with retries.
 
     Retries indiscriminately, including on non-retryable errors such as a bad
     key — wasteful but harmless, and it keeps transient 5xx from surfacing.
     """
-    client = _nvidia_client()
     model = active_model()
     last: Exception | None = None
     for attempt in range(5):
@@ -200,7 +237,7 @@ def _nvidia_generate(system: str, user: str, *, temperature: float = 0.0) -> dic
             if _maybe_wait_429(str(e)):
                 continue
             time.sleep(min(2 ** attempt, 10))
-    raise RuntimeError(f"NVIDIA generate failed: {last}")
+    raise RuntimeError(f"{active_backend()} generate failed: {last}")
 
 
 def _gemini_client():
@@ -262,6 +299,8 @@ def _generate(system: str, user: str, *, temperature: float = 0.0) -> dict:
             return _nvidia_generate(system, user, temperature=temperature)
         if backend == "gemini":
             return _gemini_generate(system, user, temperature=temperature)
+        if backend in _OPENAI_COMPAT_BACKENDS:
+            return _openai_compat_generate(_local_client(), system, user, temperature=temperature)
         raise ValueError(f"Unknown LLM_BACKEND: {backend}")
     finally:
         elapsed = time.perf_counter() - started
@@ -270,6 +309,71 @@ def _generate(system: str, user: str, *, temperature: float = 0.0) -> dict:
             _obs.log.warning("slow LLM response",
                              extra={"llm_backend": backend, "model": active_model(),
                                     "seconds": round(elapsed, 1)})
+
+
+def generate_json(system: str, user: str, schema: dict, *, name: str = "output") -> str:
+    """One completion constrained to a JSON schema (hallucination control 1).
+
+    OpenAI-compatible backends (Ollama >= 0.5, vLLM, NIM) get
+    response_format=json_schema, which constrains decoding itself. Gemini gets
+    JSON mode with the schema. Returns the raw text; callers validate it with
+    Pydantic and decide whether to re-ask.
+
+    Reasoning models (e.g. Nemotron) spend most of their completion budget on a
+    hidden reasoning trace — measured at 1,676 of 1,864 tokens for a one-line
+    extraction — and return empty content when max_tokens cuts them off. Hence
+    the large LLM_JSON_MAX_TOKENS default and the explicit "length" check.
+    Transient failures (429, 5xx, timeouts) are retried like _generate().
+    """
+    backend = active_backend()
+    max_tokens = int(os.getenv("LLM_JSON_MAX_TOKENS", "8192"))
+    started = time.perf_counter()
+    last: Exception | None = None
+    try:
+        for attempt in range(4):
+            try:
+                if backend == "gemini":
+                    from google.genai import types
+                    resp = _gemini_client().models.generate_content(
+                        model=active_model(),
+                        contents=user,
+                        config=types.GenerateContentConfig(
+                            system_instruction=system, temperature=0.0, max_output_tokens=max_tokens,
+                            response_mime_type="application/json", response_json_schema=schema,
+                        ),
+                    )
+                    return (resp.text or "").strip()
+                if backend == "nvidia":
+                    client = _nvidia_client()
+                elif backend in _OPENAI_COMPAT_BACKENDS:
+                    client = _local_client()
+                else:
+                    raise ValueError(f"Unknown LLM_BACKEND: {backend}")
+                resp = client.chat.completions.create(
+                    model=active_model(),
+                    messages=[{"role": "system", "content": system}, {"role": "user", "content": user}],
+                    temperature=0.0,
+                    max_tokens=max_tokens,
+                    response_format={"type": "json_schema",
+                                     "json_schema": {"name": name, "schema": schema, "strict": True}},
+                )
+                choice = resp.choices[0]
+                text = (choice.message.content or "").strip()
+                if choice.finish_reason == "length":
+                    raise RuntimeError(f"output truncated at max_tokens={max_tokens}; raise LLM_JSON_MAX_TOKENS")
+                return text
+            except ValueError:
+                raise
+            except Exception as e:
+                last = e
+                if "truncated" in str(e):
+                    raise
+                if _maybe_wait_429(str(e)):
+                    continue
+                time.sleep(min(2 ** attempt, 10))
+        raise RuntimeError(f"{backend} generate_json failed: {last}")
+    finally:
+        _obs.llm_duration_seconds.labels(backend).observe(time.perf_counter() - started)
 
 
 def _generate_text(system: str, user: str, *, temperature: float = 0.0) -> str:

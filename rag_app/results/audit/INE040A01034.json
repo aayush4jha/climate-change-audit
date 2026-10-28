@@ -1,0 +1,605 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "HDFC Bank Ltd.",
+  "isin": "INE040A01034",
+  "nse_symbol": "HDFCBANK",
+  "sector": "Financial Services"
+ },
+ "risk": {
+  "company_id": "INE040A01034",
+  "n_claims": 10,
+  "mean_vagueness": 0.2766,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.6,
+  "cross_year_flags": 0,
+  "risk": 0.17298,
+  "components": {
+   "vagueness": 0.2766,
+   "contradicted": 0.0,
+   "unverifiable": 0.6,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "(ii) The Bank aspires to be carbon neutral by FY32.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2031,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-9bec20c016a6:c60:8b06cb6865",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-9bec20c016a6",
+    "page": 11,
+    "vagueness_score": 0.3416,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The BRSR evidence from pages 8, 9, 17, and 36 covers renewable energy procurement, avoided emissions, IGBC certifications, and a CDP 'B' score, and none of it states a carbon-neutrality target year. [p36:c207, p9:c43, p8:c40]",
+    "The SBTi Target Dashboard snapshot does not list ISIN INE040A01034 under its own name or ISIN. [registry:sbti]"
+   ],
+   "quotes": [],
+   "cited_evidence": [],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "id_whitelist",
+     "action": "dropped_ids",
+     "ids": [
+      "p36:c207",
+      "p9:c43",
+      "p8:c40",
+      "registry:sbti"
+     ]
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "In FY 23-24, recycled paper constituted 7.07% of our total paper procurement which reduces the upstream emissions associated with paper procurement.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 7.07,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-9bec20c016a6:c99:4ece64d11e",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-9bec20c016a6",
+    "page": 18,
+    "vagueness_score": 0.0686,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.97,
+   "rationale": [
+    "The FY 2023-24 BRSR waste table reports sector-specific paper waste generated of 3,441.49 metric tonnes but gives no total paper procurement figure.",
+    "The table's recovered/recycled figure of 140.41 metric tonnes for FY 2023-24 is not broken out as recycled paper specifically.",
+    "Page 38 states paper waste mainly comprises paper procured for the Bank's own use and is assumed to be disposed through other disposal operations, with no recycled share reported."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p37:c211",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 37\n\nSection: BRSR Section C — Principle 6: Environment > FY 2023-24 FY 2022-23\n\nSurrounding Context: 1. 9. Provide details related to waste management by the entity Parameter FY 2023-24 FY 2022-23 Total Waste generated (in metric tonnes) Plastic waste (A) 252.61 7.01 E-waste (B) 110.58 87.00 Bio-medical waste (C) - Construction and demolition waste (D) - Battery waste (E) 20.51 16.67 Radioactive waste (F) - Other Hazardous waste (G) (Includes DG Oil waste) 89.85 4.56 Other Non-hazardous waste generated (H) (Includes metal, textile and empty cabinet and other dry waste) 288.48 14.24 Sector specific - Paper waste (I) 3,441.49 163.25 Total (A + B + C + D + E + F + G + H + I) 4,203.52 292.73 Waste intensity per rupee of turnover 0.01 0.002 (Total waste generated /Revenue from operations) (MT/ ` in crore) Waste intensity per rupee of turnover adjusted for Purchasing Power Parity (PPP) (Total waste generated/ Revenue from operations adjusted for PPP) 0.03 0.002 (MT per adjusted USD in million) Waste intensity in terms of physical output (Total waste generated per Employee) 0.02 0.002 For each category of waste generated, total waste recovered through recycling, re-using or other recovery operations (in metric tonnes) FY 2023-24 FY 2022-23 Category of waste 1. (i) Recycled 140.41 7.01 2.\n\nStructured Table Relationships:\n- | FY 2023-24: 252.61\n- E-waste (B) | FY 2023-24: 110.58\n- E-waste (B) | FY 2022-23: 87.00\n- Battery waste (E) | FY 2023-24: 20.51\n- Battery waste (E) | FY 2022-23: 16.67\n- Other Hazardous waste (G) (Includes DG Oil waste) | FY 2023-24: 89.85\n- Other Hazardous waste (G) (Includes DG Oil waste) | FY 2022-23: 4.56\n- Other Non-hazardous waste generated (H) (Includes metal, textile and empty cabinet and other dry waste) | FY 2023-24: 288.48\n- Other Non-hazardous waste generated (H) (Includes metal, textile and empty cabinet and other dry waste) | FY 2022-23: 14.24\n- Sector specific - Paper waste (I) | FY 2023-24: 3,441.49\n- Sector specific - Paper waste (I) | FY 2022-23: 163.25\n- Total (A + B + C + D + E + F + G + H + I) | FY 2023-24: 4,203.52\n- Total (A + B + C + D + E + F + G + H + I) | FY 2022-23: 292.73\n- Waste intensity per rupee of turnover (Total waste generated /Revenue from operations) (MT/ ` in crore) | FY 2023-24: 0.01\n- Waste intensity per rupee of turnover (Total waste generated /Revenue from operations) (MT/ ` in crore) | FY 2022-23: 0.002\n- Waste intensity per rupee of tur",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 37",
+     "date": "2023-24",
+     "score": 0.6960731744766235,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > FY 2023-24 FY 2022-23",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p38:c213",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 38\n\nSection: BRSR Section C — Principle 6: Environment > Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency? (Y/N) If y\n\nImportant Metrics:\n- 1: 1.\n- 23, 24: • From FY 23-24 onwards, battery waste is being reported separately.\n- 2: 2.\n- 3: 3.\n- 23, 24: • Generation of plastic waste, hazardous waste, some quantities of paper & e-waste and non-hazardous waste are extrapolated based on actual data collected at select locations and the quantity of waste generated is assumed to be disposed through other disposal operations for FY 23-24.\n\nSource Text:\n1. • From FY 23-24 onwards, battery waste is being reported separately. Battery waste is centrally managed and recycled through vendors.\n2. • Paper waste majorly constitutes paper procured for the Bank's own use and is shown as sector-specific paper waste. The quantity of waste generated is assumed to be disposed through other disposal operations.\n3. • Generation of plastic waste, hazardous waste, some quantities of paper & e-waste and non-hazardous waste are extrapolated based on actual data collected at select locations and the quantity of waste generated is assumed to be disposed through other disposal operations for FY 23-24.",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 38",
+     "date": "2023-24",
+     "score": 0.5917428135871887,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Note: Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency? (Y/N) If y",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The Bank is cognisant of its impact on the environment and is actively engaged in reducing its energy consumption and emissions across its operations.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-9bec20c016a6:c205:4a43b2680b",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-9bec20c016a6",
+    "page": 36,
+    "vagueness_score": 0.8025,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.75,
+   "rationale": [
+    "Page 40 states the Bank is cognisant of the impact that its value chain may have on the environment, which addresses the value chain rather than the Bank's own operations. [report:BRSR_2023-24-9bec20c016a6:p40:c229]",
+    "Page 17 states the Bank makes capex towards physical infrastructure including energy efficiency and that digitalisation enables a reduction in paper consumption, but it reports no energy consumption or emissions figures. [report:BRSR_2023-24-9bec20c016a6:p17:c91]",
+    "The evidence contains no energy consumption or emissions data for the Bank's own operations, and the SBTi registry lists no target for INE040A01034. [registry:sbti:INE040A01034]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p40:c229",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 40\n\nSection: BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai\n\nImportant Metrics:\n- 6: 6.\n- 3: Regulatory frameworks on value chain and disclosures on Scope 3 emissions are still evolving in India.\n\nClimate Quantities:\n- Scopes: 3\n\nSource Text:\nThe Bank's business continuity programme is meticulously designed to align with regulatory guidelines and it undergoes periodic reviews and audits.\n6. Disclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigation or adaptation measures have been taken by the entity in this regard.\n\nThe Bank is cognisant of the impact that its value chain may have on the environment. The Bank's ESG Risk Management Policy incorporates Environmental and Social due diligence for specified wholesale loan exposures. Beyond verifying the borrowers' compliance with statutory laws and regulations, the Bank also assesses the corporate borrowers in terms of their current position with regards to ESG & climate change, their transition plans and their initiatives on mitigation of risks related to ESG and climate change. Regulatory frameworks on value chain and disclosures on Scope 3 emissions are still evolving in India.",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 40",
+     "date": "2023-24",
+     "score": 0.972366988658905,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p17:c91",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 17\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. a. Does the entity have procedures in place for sustainable sourcing? (Yes / No)\n\nImportant Metrics:\n- 6, 7%: The Bank on an annual basis spends ~6 to 7% of its overall expenses on technology-related areas.\n- 2: 2.\n\nClimate Quantities:\n- 7%\n\nSource Text:\nNote: The Bank makes capex towards its physical infrastructure, including energy efficiency. The Bank also has capex towards its digitalisation initiatives which results in faster and greater efficiencies for customers. From an environmental perspective, this enables reduction in consumption of paper. The Bank on an annual basis spends ~6 to 7% of its overall expenses on technology-related areas. However, given the nature of the business of the Bank, it does not per seundertake R&D in technologies in the environmental space.\n\n2. a. Does the entity have procedures in place for sustainable sourcing? (Yes / No)",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 17",
+     "date": "2023-24",
+     "score": 0.9234045743942261,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. a. Does the entity have procedures in place for sustainable sourcing? (Yes / No)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE040A01034",
+     "source_type": "registry",
+     "company_id": "INE040A01034",
+     "text": "The listed company (ISIN INE040A01034) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "With the procurement of over 2,639.18 MWh during FY 23-24",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 2639.18,
+    "unit": "MWh",
+    "claim_id": "BRSR_2023-24-9bec20c016a6:c207:5c65d28b34",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-9bec20c016a6",
+    "page": 36,
+    "vagueness_score": 0.0371,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The report states that around 2,639.18 MWh of electricity was procured under the green tariff arrangement with the DISCOMs during FY 23-24.",
+    "This matches the claim's value of 2,639.18 MWh, unit of MWh, and fiscal year FY 23-24 for renewable electricity procurement."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p40:c230",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 40\n\nSection: BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai\n\nSurrounding Context: 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide details of significant direct & indirect impact of the entity on biodiversity in such areas along-with prevention and remediation activities. 4. No Initiative undertaken Details of the initiative Outcome of the initiative 1. 1.\n\nStructured Table Relationships:\n- 1. | Details of the initiative: 25 Solar rooftop installations commissioned so far with a total installed capacity of around 720 kWp.\n- 1. | Outcome of the initiative: 631.04 MWh of electricity consumed from the solar rooftop plants, leading to an emission reduction of 451.83 tCO2e.\n- 2. | Details of the initiative: Procured Green energy at premium tariff from utility provider in order to reduce emissions of the 12 offices\n- 2. | Outcome of the initiative: Procured around 2,639.18 MWh worth of electricity under the green tariff arrangement with the DISCOMS during FY 23-24, as a result of which, about 1,889.66 tCO2e emissions were avoided during the year.\n- 3. | Details of the initiative: Automated energy management solutions that help monitor energy consumption and control usage have been implemented across 568 branches\n- 3. | Outcome of the initiative: Automating energy management has resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) during the reporting period.\n- 4. | Details of the initiative: Static Power Factor (PF) solutions implemented across 86 locations through the installation of Active Harmonic Filter (AHF) to address the correction of power factor and bring in efficiencies at the branch locations\n- 4. | Outcome of the initiative: The project was implemented at 86 locations and electricity savings amounted to close to 0.16 million units (kWh) in FY 23-24.\n\nKey Values:\n- Details of the initiative: 25 Solar rooftop installations commissioned so far with a total installed capacity of around 720 kWp. (1.)\n- Outcome of the initiative: 631.04 MWh of electricity consumed from the solar rooftop plants, leading to an emission reduction of 451.83 tCO2e. (1.)\n- Details of the initiative: Procured Green energy at premium tariff from utility provider in order to reduce emissions of the 12 off",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 40",
+     "date": "2023-24",
+     "score": 0.9896880984306335,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "about 1,889.66 metric tonnes of carbon emissions were avoided during the year",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1889.66,
+    "unit": "metric tonnes",
+    "claim_id": "BRSR_2023-24-9bec20c016a6:c207:5d21cad02c",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-9bec20c016a6",
+    "page": 36,
+    "vagueness_score": 0.065,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The company procured around 2,639.18 MWh of electricity under a green tariff arrangement with DISCOMS during FY 23-24. [report:BRSR_2023-24-9bec20c016a6:p40:c226]",
+    "That arrangement resulted in about 1,889.66 tCO2e emissions being avoided during the year. [report:BRSR_2023-24-9bec20c016a6:p40:c227]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p40:c226",
+     "text": "Procured around 2,639.18 MWh worth of electricity under the green tariff arrangement with the DISCOMS during FY 23-24, as a result of which, about 1,889.66 tCO2e emissions were avoided during the year."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p40:c227",
+     "text": "green tariff arrangement with the DISCOMS during FY 23-24, as a result of which, about 1,889.66 tCO2e emissions were avoided during the year."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p40:c227",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 40\n\nSection: BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai\n\nImportant Metrics:\n- 23, 24,, 1,889.66: green tariff arrangement with the DISCOMS during FY 23-24, as a result of which, about 1,889.66 tCO2e emissions were avoided during the year.\n- 3: 3.\n- 568, 16%, 4.19 million: Automated Energy Management Solutions Automated energy management solutions that help monitor energy consumption and control usage have been implemented across 568 branches Automating energy management has resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) during the reporting period.\n- 4: 4.\n- 86: Active Harmonic Filter (AHF) Static Power Factor (PF) solutions implemented across 86 locations through the installation of Active Harmonic Filter (AHF) to address the correction of power factor and bring in efficiencies at the branch locations\n\nClimate Quantities:\n- 1,889.66 tCO2e\n- 16%\n\nSource Text:\ngreen tariff arrangement with the DISCOMS during FY 23-24, as a result of which, about 1,889.66 tCO2e emissions were avoided during the year.\n3. 3.\nAutomated Energy Management Solutions Automated energy management solutions that help monitor energy consumption and control usage have been implemented across 568 branches Automating energy management has resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) during the reporting period.\n4. 4. Active Harmonic Filter (AHF) Static Power Factor (PF) solutions implemented across 86 locations through the installation of Active Harmonic Filter (AHF) to address the correction of power factor and bring in efficiencies at the branch locations",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 40",
+     "date": "2023-24",
+     "score": 0.9960067868232727,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p40:c226",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 40\n\nSection: BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai\n\nImportant Metrics:\n- 1: No Initiative undertaken Details of the initiative Outcome of the initiative 1.\n- 1: 1.\n- 25, 720: On-site Solar Installation 25 Solar rooftop installations commissioned so far with a total installed capacity of around 720 kWp.\n- 631.04 MW, 451.83: 631.04 MWh of electricity consumed from the solar rooftop plants, leading to an emission reduction of 451.83 tCO2e.\n- 2: 2.\n- 12, 2,639.18 MW, 23, 24,, 1,889.66: Green Tariff procurement Procured Green energy at premium tariff from utility provider in order to reduce emissions of the 12 offices Procured around 2,639.18 MWh worth of electricity under the green tariff arrangement with the DISCOMS during FY 23-24, as a result of which, about 1,889.66 tCO2e emissions were avoided during the year.\n- 3: 3.\n\nClimate Quantities:\n- 631.04 MWh [=2,272 GJ]\n- 451.83 tCO2e\n- 2,639.18 MWh [=9,501 GJ]\n- 1,889.66 tCO2e\n\nSource Text:\nNo Initiative undertaken Details of the initiative Outcome of the initiative\n1. 1. On-site Solar Installation 25 Solar rooftop installations commissioned so far with a total installed capacity of around 720 kWp. 631.04 MWh of electricity consumed from the solar rooftop plants, leading to an emission reduction of 451.83 tCO2e.\n2. 2. Green Tariff procurement Procured Green energy at premium tariff from utility provider in order to reduce emissions of the 12 offices Procured around 2,639.18 MWh worth of electricity under the green tariff arrangement with the DISCOMS during FY 23-24, as a result of which, about 1,889.66 tCO2e emissions were avoided during the year.\n3. 3.",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 40",
+     "date": "2023-24",
+     "score": 0.9940703511238098,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "To adopt a more holistic approach to emission reduction, the Bank has been evaluating all new projects for feasibility of green certification by the Indian Green Building Council (IGBC).",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-9bec20c016a6:c207:bcba610463",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-9bec20c016a6",
+    "page": 36,
+    "vagueness_score": 0.6106,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "As of March 31, 2024, the Bank had 2,026 branches/offices in different cities certified under the Green Interiors Rating System of the Indian Green Building Council (IGBC). [report:BRSR_2023-24-9bec20c016a6:p17:c92]",
+    "The Bank reports using GreenPro certified materials such as plywood, laminates, flooring tiles, ceiling tiles, paints, adhesives and finishes in its green certified premises. [report:BRSR_2023-24-9bec20c016a6:p17:c93]",
+    "The provided evidence covers pages 9, 11, 17 and 38, not page 36, and contains no statement that the Bank evaluates all new projects for feasibility of IGBC green certification."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p17:c92",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 17\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. a. Does the entity have procedures in place for sustainable sourcing? (Yes / No)\n\nImportant Metrics:\n- 2: 2.\n- 31,, 2024,, 2,026: As of March 31, 2024, the Bank had 2,026 branches/offices in different cities, certified under the Green Interiors Rating System of Indian Green Building Council (IGBC).\n\nSource Text:\nper seundertake R&D in technologies in the environmental space.\n\n2. a. Does the entity have procedures in place for sustainable sourcing? (Yes / No)\nWherever feasible, the Bank tries to incorporate sustainable sourcing in its operations. For procurement of quipment, the Bank ensures that energy efficiency standards are considered during the purchase of electronic equipment such as computers, laptops, lighting devices, ACs amongst others.\n\nAs of March 31, 2024, the Bank had 2,026 branches/offices in different cities, certified under the Green Interiors Rating System of Indian Green Building Council (IGBC). These green office ratings entailed Platinum, Gold and Silver ratings from IGBC.",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 17",
+     "date": "2023-24",
+     "score": 0.9417648911476135,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. a. Does the entity have procedures in place for sustainable sourcing? (Yes / No)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p17:c93",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 17\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. a. Does the entity have procedures in place for sustainable sourcing? (Yes / No)\n\nSource Text:\nInteriors Rating System of Indian Green Building Council (IGBC). These green office ratings entailed Platinum, Gold and Silver ratings from IGBC.\nIGBC's comprehensive rating modules encompassing eco design approach, interior materials, water conservation, indoor environment, energy efficiency and innovation in interior design have been incorporated at the Bank's green certified premises. The Bank has been using GreenPro certified materials such as plywood, laminates, flooring tiles, ceiling tiles, paints, adhesives and finishes in these premises.\n\nThe Bank has also adopted #MissionZeroPaper to reduce paper usage in the day-to-day operations. Wherever feasible, the Bank replaces the use of virgin paper with recycled paper.\n\nb. If yes, what % of goods were sourced sustainably?\n\nThe percentage of sustainable sourcing has not been aggregated.",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 17",
+     "date": "2023-24",
+     "score": 0.8842504620552063,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 2. a. Does the entity have procedures in place for sustainable sourcing? (Yes / No)",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Wherever feasible, the Bank has also been trying to integrate renewable energy sources into the overall power consumption.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-9bec20c016a6:c207:836e6925d9",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-9bec20c016a6",
+    "page": 36,
+    "vagueness_score": 0.7005,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states that electricity consumption from renewable energy sources is generated through in-house solar rooftops installed at 25 locations and purchased green energy for 12 locations.",
+    "These concrete installations show the Bank integrating renewable energy sources into its overall power consumption where feasible."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p32:c185",
+     "text": "Electricity consumption from renewable energy sources is (i) generated through in-house solar rooftops installed at 25 locations and (ii) purchased green energy for 12 locations."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p32:c185",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 32\n\nSection: BRSR Section C — Principle 6: Environment > Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency? If yes, name of \n\nImportant Metrics:\n- 25, 12: Electricity consumption from renewable energy sources is (i) generated through in-house solar rooftops installed at 25 locations and (ii) purchased green energy for 12 locations.\n- 4: 4.\n- 13, 14: • Energy intensity has been computed based on Total Revenue, which includes Interest Earned under Schedule 13 and Other Income, excluding profit/(loss) on sale of buildings & other assets (net) earned under Schedule 14 of the Audited Standalone Financial Statements of the Bank.\n- 5: 5.\n- 22.88: • For the purpose of calculation of intensity, adjusted purchasing power parity (PPP), conversion factor @22.88 `/USD as per OECD has been considered.\n\nSource Text:\nis considered for (i) branches, offices and ATMs from financial records through spent based approach and (ii) Data centers on actual consumption.\nElectricity consumption from renewable energy sources is (i) generated through in-house solar rooftops installed at 25 locations and (ii) purchased green energy for 12 locations.\n4. • Energy intensity has been computed based on Total Revenue, which includes Interest Earned under Schedule 13 and Other Income, excluding profit/(loss) on sale of buildings & other assets (net) earned under Schedule 14 of the Audited Standalone Financial Statements of the Bank.\n5. • For the purpose of calculation of intensity, adjusted purchasing power parity (PPP), conversion factor @22.88 `/USD as per OECD has been considered.",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 32",
+     "date": "2023-24",
+     "score": 0.8081355094909668,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Indicate if any independent assessment/evaluation/assurance has been carried out by an external agency? If yes, name of ",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "green tariff arrangement with the DISCOMS during FY 23-24, as a result of which, about 1,889.66 tCO2e emissions were avoided during the year.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1889.66,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2023-24-9bec20c016a6:c227:55b9035da3",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-9bec20c016a6",
+    "page": 40,
+    "vagueness_score": 0.0649,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.98,
+   "rationale": [
+    "The Bank procures green power at a premium tariff through DISCOMs at 12 locations in Maharashtra.",
+    "With the procurement of over 2,639.18 MWh during FY 23-24, about 1,889.66 metric tonnes of carbon emissions were avoided during the year."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p36:c207",
+     "text": "The Bank also procures green power at a premium tariff through DISCOMs at 12 locations in Maharashtra. With the procurement of over 2,639.18 MWh during FY 23-24, about 1,889.66 metric tonnes of carbon emissions were avoided during the year."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p36:c207",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > Note:\n\nImportant Metrics:\n- 86, 0.16 million, 23, 24: The project was implemented at 86 locations and electricity savings amounted to close to 0.16 million units (kWh) in FY 23-24.\n- 25, 720: The Bank has 25 rooftop solar plants with a cumulative capacity of about 720 kWp across the country.\n- 12: The Bank also procures green power at a premium tariff through DISCOMs at 12 locations in Maharashtra.\n- 2,639.18 MW, 23, 24,, 1,889.66: With the procurement of over 2,639.18 MWh during FY 23-24, about 1,889.66 metric tonnes of carbon emissions were avoided during the year.\n- 31,, 2024,, 2,026: As of March 31, 2024, 2,026 branches and offices received green certifications from IGBC.\n\nClimate Quantities:\n- 2,639.18 MWh [=9,501 GJ]\n\nSource Text:\nthe branch locations. The project was implemented at 86 locations and electricity savings amounted to close to 0.16 million units (kWh) in FY 23-24.\nWherever feasible, the Bank has also been trying to integrate renewable energy sources into the overall power consumption. The Bank has 25 rooftop solar plants with a cumulative capacity of about 720 kWp across the country. The Bank also procures green power at a premium tariff through DISCOMs at 12 locations in Maharashtra. With the procurement of over 2,639.18 MWh during FY 23-24, about 1,889.66 metric tonnes of carbon emissions were avoided during the year. To adopt a more holistic approach to emission reduction, the Bank has been evaluating all new projects for feasibility of green certification by the Indian Green Building Council (IGBC). As of March 31, 2024, 2,026 branches and offices received green certifications from IGBC.",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 36",
+     "date": "2023-24",
+     "score": 0.9977869987487793,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Note:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Automating energy management has resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) during the reporting period.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 16.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-9bec20c016a6:c227:004b51fa89",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-9bec20c016a6",
+    "page": 40,
+    "vagueness_score": 0.0569,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Supported",
+   "judge_verdict": "Supported",
+   "confidence": 0.98,
+   "rationale": [
+    "Automated energy management solutions are deployed at some branches to monitor energy consumption and control usage.",
+    "This initiative is active at 568 branches and resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) in FY 23-24."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p36:c205",
+     "text": "Automated energy management solutions are deployed at some of the branches, which helps monitor energy consumption and control usage. This initiative is now active at 568 branches and has resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) in FY 23-24."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p36:c206",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > Note:\n\nImportant Metrics:\n- 568, 16%, 4.19 million, 23, 24: initiative is now active at 568 branches and has resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) in FY 23-24.\n- 23, 24: Implementation of static Power Factor (PF) solutions through the installation of Active Harmonic Filter (AHF) was another project rolled out in FY 23-24 that aims to address the correction of power factor and bring in efficiencies at the branch locations.\n- 86, 0.16 million, 23, 24: The project was implemented at 86 locations and electricity savings amounted to close to 0.16 million units (kWh) in FY 23-24.\n\nClimate Quantities:\n- 16%\n\nSource Text:\ninitiative is now active at 568 branches and has resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) in FY 23-24.\nImplementation of static Power Factor (PF) solutions through the installation of Active Harmonic Filter (AHF) was another project rolled out in FY 23-24 that aims to address the correction of power factor and bring in efficiencies at the branch locations. The project was implemented at 86 locations and electricity savings amounted to close to 0.16 million units (kWh) in FY 23-24.",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 36",
+     "date": "2023-24",
+     "score": 0.9983439445495605,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Note:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p36:c205",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 36\n\nSection: BRSR Section C — Principle 6: Environment > Note:\n\nImportant Metrics:\n- 22.88: • For the purpose of calculation of intensity adjusted Purchasing power parity (PPP), conversion factor @22.88 `/USD as per OECD has been considered.\n- 23, 24: Yes, an independent assurance has been carried out by Price Waterhouse LLP for the FY 23-24 indicators in the table above.\n- 8: 8.\n- 568, 16%, 4.19 million, 23, 24: This initiative is now active at 568 branches and has resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) in FY 23-24.\n\nClimate Quantities:\n- 16%\n\nSource Text:\n• For the purpose of calculation of intensity adjusted Purchasing power parity (PPP), conversion factor @22.88 `/USD as per OECD has been considered.\nIndicate if any independent assessment / evaluation / assurance has been carried out by an external agency? If yes, name of the external agency.\n\nYes, an independent assurance has been carried out by Price Waterhouse LLP for the FY 23-24 indicators in the table above.\n\n8. Does the entity have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nYes. The Bank is cognisant of its impact on the environment and is actively engaged in reducing its energy consumption and emissions across its operations. Automated energy management solutions are deployed at some of the branches, which helps monitor energy consumption and control usage. This initiative is now active at 568 branches and has resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) in FY 23-24.",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 36",
+     "date": "2023-24",
+     "score": 0.9975764155387878,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Note:",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "The project was implemented at 86 locations and electricity savings amounted to close to 0.16 million units (kWh) in FY 23-24.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 0.16,
+    "unit": "million kWh",
+    "claim_id": "BRSR_2023-24-9bec20c016a6:c228:e5763f00ca",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-9bec20c016a6",
+    "page": 40,
+    "vagueness_score": 0.0183,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states that Active Harmonic Filter (AHF) Static Power Factor (PF) solutions were implemented across 86 locations. [report:BRSR_2023-24-9bec20c016a6:p40:c227]",
+    "The report's electricity-savings figure is about 4.19 million units (kWh) from automated energy management at 568 branches in FY 23-24, not 0.16 million units. [report:BRSR_2023-24-9bec20c016a6:p40:c227]",
+    "No evidence reports electricity savings of 0.16 million kWh for the 86-location project, so the claimed savings figure cannot be confirmed or directly refuted for that project."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p40:c227",
+     "text": "Active Harmonic Filter (AHF) Static Power Factor (PF) solutions implemented across 86 locations through the installation of Active Harmonic Filter (AHF) to address the correction of power factor and bring in efficiencies at the branch locations"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p40:c227",
+     "text": "Automating energy management has resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) during the reporting period."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-9bec20c016a6:p40:c227",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-9bec20c016a6\n\nPage: 40\n\nSection: BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai\n\nImportant Metrics:\n- 23, 24,, 1,889.66: green tariff arrangement with the DISCOMS during FY 23-24, as a result of which, about 1,889.66 tCO2e emissions were avoided during the year.\n- 3: 3.\n- 568, 16%, 4.19 million: Automated Energy Management Solutions Automated energy management solutions that help monitor energy consumption and control usage have been implemented across 568 branches Automating energy management has resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) during the reporting period.\n- 4: 4.\n- 86: Active Harmonic Filter (AHF) Static Power Factor (PF) solutions implemented across 86 locations through the installation of Active Harmonic Filter (AHF) to address the correction of power factor and bring in efficiencies at the branch locations\n\nClimate Quantities:\n- 1,889.66 tCO2e\n- 16%\n\nSource Text:\ngreen tariff arrangement with the DISCOMS during FY 23-24, as a result of which, about 1,889.66 tCO2e emissions were avoided during the year.\n3. 3.\nAutomated Energy Management Solutions Automated energy management solutions that help monitor energy consumption and control usage have been implemented across 568 branches Automating energy management has resulted in savings of 16% on electricity, amounting to about 4.19 million units (kWh) during the reporting period.\n4. 4. Active Harmonic Filter (AHF) Static Power Factor (PF) solutions implemented across 86 locations through the installation of Active Harmonic Filter (AHF) to address the correction of power factor and bring in efficiencies at the branch locations",
+     "url_or_citation": "BRSR_2023-24-9bec20c016a6 page 40",
+     "date": "2023-24",
+     "score": 0.9520593285560608,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 3. With respect to the ecologically sensitive areas reported at Question 11 of Essential Indicators above, provide detai",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

@@ -1,0 +1,942 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Axis Bank Ltd.",
+  "isin": "INE238A01034",
+  "nse_symbol": "AXISBANK",
+  "sector": "Financial Services"
+ },
+ "risk": {
+  "company_id": "INE238A01034",
+  "n_claims": 15,
+  "mean_vagueness": 0.27093333333333336,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.6666666666666666,
+  "cross_year_flags": 0,
+  "risk": 0.18128,
+  "components": {
+   "vagueness": 0.27093333333333336,
+   "contradicted": 0.0,
+   "unverifiable": 0.6666666666666666,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "We are committed to investing in digital solutions and multi-pronged energy-conserving initiatives to further our commitment to achieving greater environmental efficiency in our operations.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-7022720f3954:c151:035466960d",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-7022720f3954",
+    "page": 25,
+    "vagueness_score": 0.7405,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The report text on page 25 pairs the commitment wording with specific solar initiatives: ~2 MW saving ~2590 tCO2e in fiscal 2023 and ~1 MW solar PPA from fiscal 2020 for the Bengaluru data centre.",
+    "Page 26 states digitization of internal processes replaced paper and the Bank works to enhance energy efficiency.",
+    "Page 11 states digitization of products and services reduced paper requirements.",
+    "The claim itself contains no numeric value, scope, baseline year, target year, metric, or unit to check against these reported figures."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c152",
+     "text": "energy-conserving initiatives to further our commitment to achieving greater environmental efficiency in our operations. Key initiatives include:"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c152",
+     "text": "Implementation of Solar energy projects across select Axis Bank branches and offices, aggregating ~ 2 MW which helped save ~2590 tCO2e of carbon emissions in fiscal 2023."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p26:c160",
+     "text": "the digitization of its internal processes has aided its efforts, such as by replacing the need for paper."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c152",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7022720f3954\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n\nImportant Metrics:\n- 1: Key initiatives include: 1.\n- 2 MW, 2590, 2023: • Implementation of Solar energy projects across select Axis Bank branches and offices, aggregating ~ 2 MW which helped save ~2590 tCO2e of carbon emissions in fiscal 2023.\n- 2: 2.\n- 1 MW, 3.50, 2020: • Axis Bank has started procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\n\nClimate Quantities:\n- 2590 tCO2e\n\nSource Text:\nenergy-conserving initiatives to further our commitment to achieving greater environmental efficiency in our operations. Key initiatives include:\n1. • Implementation of Solar energy projects across select Axis Bank branches and offices, aggregating ~ 2 MW which helped save ~2590 tCO2e of carbon emissions in fiscal 2023.\n2. • Axis Bank has started procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.",
+     "url_or_citation": "BRSR_2022-23-7022720f3954 page 25",
+     "date": "2022-23",
+     "score": 0.9800189137458801,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p26:c160",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7022720f3954\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 9. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your\n\nSource Text:\nby your company to reduce usage of hazardous and toxic chemicals in your products and processes and the practices adopted to manage such wastes.\nGiven the nature of the Bank's business activities, which is providing banking products and services to serve its customers and stakeholders, it largely consumes resources for running its banking operations. This includes purchased electricity and the use of diesel gen sets at its branches, and use of paper in its banking forms, statements, and other such documents that the Bank uses to conduct its banking activities. The Bank has in place its Policy on Environmental Management that provides a strategic guidance to its activities aimed at enhancing resource use efficiency and waste reduction while improving productivity and efficiency. Through varied initiatives, the Bank works towards reducing its resource consumption, as well as focus on enhancing energy efficiency. In addition, the digitization of its internal processes has aided its efforts, such as by replacing the need for paper.",
+     "url_or_citation": "BRSR_2022-23-7022720f3954 page 26",
+     "date": "2022-23",
+     "score": 0.46272826194763184,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by your",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p11:c60",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7022720f3954\n\nPage: 11\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Statutory Reports\n\nImportant Metrics:\n- 2: 2.\n\nSource Text:\n2. a. Does the entity have procedures in place for sustainable sourcing? (Yes/No) b. If yes, what percentage of inputs were sourced sustainably?\nAs an institution providing financial services, the Bank's operations are not material resource intensive. Thus, sustainable sourcing of raw materials may not be a significant material issue for the banking sector in general. However, as a responsible corporate citizen, the Bank has been focusing on maximising its resource consumption efficiency, reducing waste generation while focusing on improving its process efficiency and productivity. Even as digitization of products and services has been reducing the requirement of paper, it remains a significant resource consumed during the Bank's normal course of business, and it has focused on reducing its paper consumption further by scaling up recycling, procuring paper from more sustainable sources, and rationalizing printing requirements",
+     "url_or_citation": "BRSR_2022-23-7022720f3954 page 11",
+     "date": "2022-23",
+     "score": 0.04333095997571945,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Statutory Reports",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "energy-conserving initiatives to further our commitment to achieving greater environmental efficiency in our operations.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-7022720f3954:c152:40a683c009",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-7022720f3954",
+    "page": 25,
+    "vagueness_score": 0.7311,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim is a general statement about energy-conserving initiatives and greater environmental efficiency with no number, scope, or date.",
+    "The report records specific energy initiatives, including ~2 MW of solar projects saving ~2590 tCO2e in fiscal 2023.",
+    "It also records CEMS in 600 branches saving 40.02 lac units of electricity and ~3,250 tCO2e.",
+    "The general claim is not tied to any of these specific figures."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p28:c176",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7022720f3954\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 4. Please provide details of total Scope 3 emissions & its intensity, in the following format:\n\nImportant Metrics:\n- 1, 2023: Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome the initiative Initiative undertaken 1 Adoption of centralised Energy Management System (CEMS) initiative The details of this initiative shall be published in the Bank's sustainability report for fiscal 2023.\n- 2023,, in 600, 40.02, 3,250: In fiscal 2023, the implementation of CEMS in 600 branches helped save 40.02 lac units of electricity, which resulted in saving ~3,250 tCO2e of carbon emissions.\n- 7: 7.\n- in 100: Give details in 100 words/ web link.\n\nClimate Quantities:\n- 3,250 tCO2e\n\nSource Text:\ndischarge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format:\n\nSr. No.\nDetails of the initiative (Web-link, if any, may be provided along-with summary)\n\nOutcome the initiative\n\nInitiative undertaken\n\n1 Adoption of centralised Energy Management System (CEMS) initiative\n\nThe details of this initiative shall be published in the Bank's sustainability report for fiscal 2023.\n\nIn fiscal 2023, the implementation of CEMS in 600 branches helped save 40.02 lac units of electricity, which resulted in saving ~3,250 tCO2e of carbon emissions.\n\n7. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+     "url_or_citation": "BRSR_2022-23-7022720f3954 page 28",
+     "date": "2022-23",
+     "score": 0.15948018431663513,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 4. Please provide details of total Scope 3 emissions & its intensity, in the following format:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c158",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-7022720f3954\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n\nSurrounding Context: 7. Key initiatives include: 1. • Implementation of Solar energy projects across select Axis Bank branches and offices, aggregating ~ 2 MW which helped save ~2590 tCO2e of carbon emissions in fiscal 2023. 2. • Axis Bank has started procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\n\nOriginal Table:\n| Category of waste (i) Incineration (ii) Landfilling | N.A. N.A. | N.A. N.A. |\n| --- | --- | --- |\n| (iii) Other disposal operations | N.A. | N.A. |\n| Total | N.A. | N.A. |",
+     "url_or_citation": "BRSR_2022-23-7022720f3954 page 25",
+     "date": "2022-23",
+     "score": 0.11853203922510147,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Implementation of Solar energy projects across select Axis Bank branches and offices, aggregating ~ 2 MW",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 2.0,
+    "unit": "MW",
+    "claim_id": "BRSR_2022-23-7022720f3954:c152:3543b7cd07",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-7022720f3954",
+    "page": 25,
+    "vagueness_score": 0.0201,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.8,
+   "rationale": [
+    "Page 25 lists a solar power project of ~1 MW (3.50 Lakhs units p.a.) under a PPA from fiscal 2020 for the Bank's Data Centre in Bengaluru: \"solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\"",
+    "The page 25 evidence contains no solar energy figure of ~2 MW across select branches and offices, so the claim is neither confirmed nor directly refuted by the available evidence."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c153",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7022720f3954\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n\nImportant Metrics:\n- 1 MW, 3.50, 2020: solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\n- 35.40, 2023,, 2870: The Bank has consumed 35.40 lac units of electricity for its Data Centre, alone in fiscal 2023, which helped save ~2870 tCO2e of carbon emissions.\n- 3: 3.\n- 2023,, in 600, 40.02, 3250: • In fiscal 2023, the implementation of CEMS in 600 branches helped save 40.02 lac units of electricity, which resulted in saving ~3250 tCO2e of carbon emissions.\n- 4: 4.\n- 908, 31.91, 2520: • Existing conventional light fittings replaced with LED bulbs in ~908 branches PAN India which saved around 31.91 lacs units of electricity and saved around 2520 tCO2e of carbon emissions.\n- 5: 5.\n- 6: 6.\n\nClimate Quantities:\n- 2870 tCO2e\n- 3250 tCO2e\n- 2520 tCO2e\n\nSource Text:\nsolar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\nThe Bank has consumed 35.40 lac units of electricity for its Data Centre, alone in fiscal 2023, which helped save ~2870 tCO2e of carbon emissions.\n3. • In fiscal 2023, the implementation of CEMS in 600 branches helped save 40.02 lac units of electricity, which resulted in saving ~3250 tCO2e of carbon emissions.\n4. • Existing conventional light fittings replaced with LED bulbs in ~908 branches PAN India which saved around 31.91 lacs units of electricity and saved around 2520 tCO2e of carbon emissions.\n5. • Maintenance of unity power factor through APFC panels in auto mode for optimum use of power at Axis House Mumbai and Axis House Noida.\n6. • Installation of motion sensors for workstations and common area lighting at Axis House, Mumbai and Regional Office Bengaluru. The Bank shall introduce sensors in additional locations.",
+     "url_or_citation": "BRSR_2022-23-7022720f3954 page 25",
+     "date": "2022-23",
+     "score": 0.3452540934085846,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "which helped save ~2590 tCO2e of carbon emissions in fiscal 2023",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 2590.0,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2022-23-7022720f3954:c152:f6b033e5c0",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-7022720f3954",
+    "page": 25,
+    "vagueness_score": 0.029,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.92,
+   "rationale": [
+    "Page 25 reports the Data Centre used 35.40 lac units in fiscal 2023 \"which helped save ~2870 tCO2e of carbon emissions.\"",
+    "Page 25 reports CEMS in 600 branches saved 40.02 lac units \"which resulted in saving ~3250 tCO2e of carbon emissions.\"",
+    "Page 25 reports LED replacement in ~908 branches saved 31.91 lac units \"and saved around 2520 tCO2e of carbon emissions.\"",
+    "The claimed figure 2590 tCO2e does not appear in the evidence; the reported fiscal 2023 savings quantities are 2870, 3250, and 2520 tCO2e."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c153",
+     "text": "which helped save ~2870 tCO2e of carbon emissions."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c153",
+     "text": "which resulted in saving ~3250 tCO2e of carbon emissions."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c153",
+     "text": "and saved around 2520 tCO2e of carbon emissions."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c153",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7022720f3954\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n\nImportant Metrics:\n- 1 MW, 3.50, 2020: solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\n- 35.40, 2023,, 2870: The Bank has consumed 35.40 lac units of electricity for its Data Centre, alone in fiscal 2023, which helped save ~2870 tCO2e of carbon emissions.\n- 3: 3.\n- 2023,, in 600, 40.02, 3250: • In fiscal 2023, the implementation of CEMS in 600 branches helped save 40.02 lac units of electricity, which resulted in saving ~3250 tCO2e of carbon emissions.\n- 4: 4.\n- 908, 31.91, 2520: • Existing conventional light fittings replaced with LED bulbs in ~908 branches PAN India which saved around 31.91 lacs units of electricity and saved around 2520 tCO2e of carbon emissions.\n- 5: 5.\n- 6: 6.\n\nClimate Quantities:\n- 2870 tCO2e\n- 3250 tCO2e\n- 2520 tCO2e\n\nSource Text:\nsolar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\nThe Bank has consumed 35.40 lac units of electricity for its Data Centre, alone in fiscal 2023, which helped save ~2870 tCO2e of carbon emissions.\n3. • In fiscal 2023, the implementation of CEMS in 600 branches helped save 40.02 lac units of electricity, which resulted in saving ~3250 tCO2e of carbon emissions.\n4. • Existing conventional light fittings replaced with LED bulbs in ~908 branches PAN India which saved around 31.91 lacs units of electricity and saved around 2520 tCO2e of carbon emissions.\n5. • Maintenance of unity power factor through APFC panels in auto mode for optimum use of power at Axis House Mumbai and Axis House Noida.\n6. • Installation of motion sensors for workstations and common area lighting at Axis House, Mumbai and Regional Office Bengaluru. The Bank shall introduce sensors in additional locations.",
+     "url_or_citation": "BRSR_2022-23-7022720f3954 page 25",
+     "date": "2022-23",
+     "score": 0.9869163036346436,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Axis Bank has started procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1.0,
+    "unit": "MW",
+    "claim_id": "BRSR_2022-23-7022720f3954:c152:f900357d46",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-7022720f3954",
+    "page": 25,
+    "vagueness_score": 0.0196,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The report states Axis Bank procured solar power of ~1 MW (3.50 Lakhs units p.a.) under a Power Purchase Agreement (PPA) Model from fiscal 2020 for its Data Centre in Bengaluru.",
+    "This matches the claim's 1 MW value, PPA model, fiscal 2020 start, and Bengaluru Data Centre scope exactly."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c153",
+     "text": "solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c153",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7022720f3954\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n\nImportant Metrics:\n- 1 MW, 3.50, 2020: solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\n- 35.40, 2023,, 2870: The Bank has consumed 35.40 lac units of electricity for its Data Centre, alone in fiscal 2023, which helped save ~2870 tCO2e of carbon emissions.\n- 3: 3.\n- 2023,, in 600, 40.02, 3250: • In fiscal 2023, the implementation of CEMS in 600 branches helped save 40.02 lac units of electricity, which resulted in saving ~3250 tCO2e of carbon emissions.\n- 4: 4.\n- 908, 31.91, 2520: • Existing conventional light fittings replaced with LED bulbs in ~908 branches PAN India which saved around 31.91 lacs units of electricity and saved around 2520 tCO2e of carbon emissions.\n- 5: 5.\n- 6: 6.\n\nClimate Quantities:\n- 2870 tCO2e\n- 3250 tCO2e\n- 2520 tCO2e\n\nSource Text:\nsolar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\nThe Bank has consumed 35.40 lac units of electricity for its Data Centre, alone in fiscal 2023, which helped save ~2870 tCO2e of carbon emissions.\n3. • In fiscal 2023, the implementation of CEMS in 600 branches helped save 40.02 lac units of electricity, which resulted in saving ~3250 tCO2e of carbon emissions.\n4. • Existing conventional light fittings replaced with LED bulbs in ~908 branches PAN India which saved around 31.91 lacs units of electricity and saved around 2520 tCO2e of carbon emissions.\n5. • Maintenance of unity power factor through APFC panels in auto mode for optimum use of power at Axis House Mumbai and Axis House Noida.\n6. • Installation of motion sensors for workstations and common area lighting at Axis House, Mumbai and Regional Office Bengaluru. The Bank shall introduce sensors in additional locations.",
+     "url_or_citation": "BRSR_2022-23-7022720f3954 page 25",
+     "date": "2022-23",
+     "score": 0.9935625791549683,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Through varied initiatives, the Bank works towards reducing its resource consumption, as well as focus on enhancing energy efficiency.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-7022720f3954:c160:1b271d628d",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-7022720f3954",
+    "page": 26,
+    "vagueness_score": 0.7597,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.92,
+   "rationale": [
+    "Page 25 reports solar energy projects aggregating about 2 MW that saved about 2590 tCO2e in fiscal 2023, and solar power procurement of about 1 MW (3.50 lakh units per year) since fiscal 2020. [report:BRSR_2022-23-7022720f3954:p25:c152]",
+    "Page 11 states the bank focuses on maximising its resource consumption efficiency, reducing waste generation, and improving process efficiency and productivity. [report:BRSR_2022-23-7022720f3954:p11:c60]",
+    "Page 26 places \"enhancing energy efficiency\" in a discussion of digitization replacing paper and waste management. [report:BRSR_2022-23-7022720f3954:p26:c161]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p11:c60",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7022720f3954\n\nPage: 11\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Statutory Reports\n\nImportant Metrics:\n- 2: 2.\n\nSource Text:\n2. a. Does the entity have procedures in place for sustainable sourcing? (Yes/No) b. If yes, what percentage of inputs were sourced sustainably?\nAs an institution providing financial services, the Bank's operations are not material resource intensive. Thus, sustainable sourcing of raw materials may not be a significant material issue for the banking sector in general. However, as a responsible corporate citizen, the Bank has been focusing on maximising its resource consumption efficiency, reducing waste generation while focusing on improving its process efficiency and productivity. Even as digitization of products and services has been reducing the requirement of paper, it remains a significant resource consumed during the Bank's normal course of business, and it has focused on reducing its paper consumption further by scaling up recycling, procuring paper from more sustainable sources, and rationalizing printing requirements",
+     "url_or_citation": "BRSR_2022-23-7022720f3954 page 11",
+     "date": "2022-23",
+     "score": 0.9606838822364807,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Statutory Reports",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c152",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7022720f3954\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n\nImportant Metrics:\n- 1: Key initiatives include: 1.\n- 2 MW, 2590, 2023: • Implementation of Solar energy projects across select Axis Bank branches and offices, aggregating ~ 2 MW which helped save ~2590 tCO2e of carbon emissions in fiscal 2023.\n- 2: 2.\n- 1 MW, 3.50, 2020: • Axis Bank has started procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\n\nClimate Quantities:\n- 2590 tCO2e\n\nSource Text:\nenergy-conserving initiatives to further our commitment to achieving greater environmental efficiency in our operations. Key initiatives include:\n1. • Implementation of Solar energy projects across select Axis Bank branches and offices, aggregating ~ 2 MW which helped save ~2590 tCO2e of carbon emissions in fiscal 2023.\n2. • Axis Bank has started procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.",
+     "url_or_citation": "BRSR_2022-23-7022720f3954 page 25",
+     "date": "2022-23",
+     "score": 0.8210847973823547,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "id_whitelist",
+     "action": "dropped_ids",
+     "ids": [
+      "report:BRSR_2022-23-7022720f3954:p26:c161], "
+     ]
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "In fiscal 2023, the implementation of CEMS in 600 branches helped save 40.02 lac units of electricity, which resulted in saving ~3,250 tCO2e of carbon emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 40.02,
+    "unit": "lac units",
+    "claim_id": "BRSR_2022-23-7022720f3954:c176:ff2816a876",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-7022720f3954",
+    "page": 28,
+    "vagueness_score": 0.0192,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.98,
+   "rationale": [
+    "The report states that in fiscal 2023, CEMS implementation in 600 branches helped save 40.02 lac units of electricity.",
+    "The same report states this resulted in saving approximately 3250 tCO2e of carbon emissions.",
+    "The fiscal year, branch count, electricity saved, and emissions saved all match the claim exactly."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c153",
+     "text": "In fiscal 2023, the implementation of CEMS in 600 branches helped save 40.02 lac units of electricity, which resulted in saving ~3250 tCO2e of carbon emissions."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-7022720f3954:p25:c153",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-7022720f3954\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.\n\nImportant Metrics:\n- 1 MW, 3.50, 2020: solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\n- 35.40, 2023,, 2870: The Bank has consumed 35.40 lac units of electricity for its Data Centre, alone in fiscal 2023, which helped save ~2870 tCO2e of carbon emissions.\n- 3: 3.\n- 2023,, in 600, 40.02, 3250: • In fiscal 2023, the implementation of CEMS in 600 branches helped save 40.02 lac units of electricity, which resulted in saving ~3250 tCO2e of carbon emissions.\n- 4: 4.\n- 908, 31.91, 2520: • Existing conventional light fittings replaced with LED bulbs in ~908 branches PAN India which saved around 31.91 lacs units of electricity and saved around 2520 tCO2e of carbon emissions.\n- 5: 5.\n- 6: 6.\n\nClimate Quantities:\n- 2870 tCO2e\n- 3250 tCO2e\n- 2520 tCO2e\n\nSource Text:\nsolar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\nThe Bank has consumed 35.40 lac units of electricity for its Data Centre, alone in fiscal 2023, which helped save ~2870 tCO2e of carbon emissions.\n3. • In fiscal 2023, the implementation of CEMS in 600 branches helped save 40.02 lac units of electricity, which resulted in saving ~3250 tCO2e of carbon emissions.\n4. • Existing conventional light fittings replaced with LED bulbs in ~908 branches PAN India which saved around 31.91 lacs units of electricity and saved around 2520 tCO2e of carbon emissions.\n5. • Maintenance of unity power factor through APFC panels in auto mode for optimum use of power at Axis House Mumbai and Axis House Noida.\n6. • Installation of motion sensors for workstations and common area lighting at Axis House, Mumbai and Regional Office Bengaluru. The Bank shall introduce sensors in additional locations.",
+     "url_or_citation": "BRSR_2022-23-7022720f3954 page 25",
+     "date": "2022-23",
+     "score": 0.9988477230072021,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 7. Does the entity have any project related to reducing Green House Gas emission? If Yes, then provide details.",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "However, as a good corporate citizen, the Bank has taken initiatives that helps reduce its carbon footprint by investing in energy efficient technologies and promoting responsible behaviour among employees.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-45989e742b0f:c73:f34fd358f1",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-45989e742b0f",
+    "page": 14,
+    "vagueness_score": 0.7637,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.8,
+   "rationale": [
+    "A ~2 MW solar energy project at Solapur helped avoid ~2,286.16 tCO2e of carbon emissions in fiscal 2024. [report:BRSR_2023-24-45989e742b0f:p30:c184]",
+    "Procuring ~1 MW of solar power under a PPA from fiscal 2020 for the Bengaluru data centre, together with FY 2024 data centre electricity use of ~47.35 lac units, helped avoid ~3,390.26 tCO2e of carbon emissions. [report:BRSR_2023-24-45989e742b0f:p30:c184]",
+    "The bank's environmental policy is aimed at enhancing resource use efficiency and energy efficiency, and digitization of internal processes has reduced paper use. [report:BRSR_2023-24-45989e742b0f:p32:c193]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p30:c184",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report\n\nImportant Metrics:\n- 4: 4.\n- 8: 8.\n- 1: Key initiatives include: 1.\n- 2 MW, 2,286.16, 2024: • Implementation of Solar energy project at Solapur, aggregating ~ 2 MW which helped avoiding ~ 2,286.16 tCO2e of carbon emissions in fiscal 2024.\n- 2: 2.\n- 1 MW, 3.50, 2020: • Procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\n- 47.35, 2024,, 3,390.26: The Bank has consumed ~ 47.35 lac units of electricity for its Data Centre, alone in FY 2024, which helped in avoiding ~3,390.26 tCO2e of carbon emissions.\n\nClimate Quantities:\n- 2,286.16 tCO2e\n- 3,390.26 tCO2e\n\nSource Text:\nAssurance India Private Limited.\n4. 8. Does the entity have any project related to reducing Green House Gas emission? If yes, then provide details.\nThe Bank is committed to investing in digital solutions and multi-pronged energy-conserving initiatives to further the Bank's commitment to achieving greater environmental efficiency in its operations. Key initiatives include:\n\n1. • Implementation of Solar energy project at Solapur, aggregating ~ 2 MW which helped avoiding ~ 2,286.16 tCO2e of carbon emissions in fiscal 2024.\n2. • Procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru. The Bank has consumed ~ 47.35 lac units of electricity for its Data Centre, alone in FY 2024, which helped in avoiding ~3,390.26 tCO2e of carbon emissions.",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 30",
+     "date": "2023-24",
+     "score": 0.9850478172302246,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p32:c193",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 32\n\nSection: BRSR Section C — Principle 6: Environment > 10. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by you\n\nSource Text:\nat its branches, and use of paper in its banking forms, statements, and other such documents that the Bank uses to conduct its banking activities.\nThe Bank has in place its Policy on Environmental Management that provides a strategic guidance to its activities aimed at enhancing resource use efficiency and waste reduction while improving productivity and efficiency. Through varied initiatives, the Bank works towards reducing its resource consumption, as well as focus on enhancing energy efficiency. In addition, the digitization of its internal processes has aided its efforts, such as by replacing the need for paper.",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 32",
+     "date": "2023-24",
+     "score": 0.8965141773223877,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 10. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by you",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "The corporate office of the Bank and few other large offices in Mumbai source 100% renewable energy for its daily consumption.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 100.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-45989e742b0f:c78:858a593092",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-45989e742b0f",
+    "page": 15,
+    "vagueness_score": 0.0287,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "Three large offices in Mumbai — Axis House Worli, Andheri MIDC and Ruby Mills — are 100% on Green energy.",
+    "The Bank's corporate headquarters is at Axis House, Mumbai.",
+    "Green energy at 100% matches the claim's 100% renewable energy sourcing for the corporate office and other large Mumbai offices."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p31:c187",
+     "text": "Three of the large offices in Mumbai viz. Axis House Worli, Andheri MIDC and Ruby Mills are 100% on Green energy."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p15:c79",
+     "text": "at its corporate headquarters, at Axis House, Mumbai"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p31:c187",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nImportant Metrics:\n- 1: 1.\n- 2024,, in 600, 39.05, 2,796.26: • In FY 2024, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in avoiding ~2,796.26 tCO2e of carbon emissions.\n- 2: 2.\n- 100%: Axis House Worli, Andheri MIDC and Ruby Mills are 100% on Green energy.\n- 2,928.07: This has helped in avoiding ~2,928.07 tCO2e of carbon emissions.\n- 3: 3.\n- 227: • Axis House, Worli has an additional solar power capacity of 227 KW.\n- 85.71: This has helped in avoiding ~85.71 tCO2e of carbon emissions.\n- 4: 4.\n- 5: 5.\n\nClimate Quantities:\n- 2,796.26 tCO2e\n- 100%\n- 2,928.07 tCO2e\n- 85.71 tCO2e\n\nSource Text:\n1. • In FY 2024, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in avoiding ~2,796.26 tCO2e of carbon emissions.\n2. • Three of the large offices in Mumbai viz. Axis House Worli, Andheri MIDC and Ruby Mills are 100% on Green energy. This has helped in avoiding ~2,928.07 tCO2e of carbon emissions.\n3. • Axis House, Worli has an additional solar power capacity of 227 KW. This is used explicitly for the machinery in the building. This has helped in avoiding ~85.71 tCO2e of carbon emissions.\n4. • Maintenance of unity power factor through APFC panels in auto mode for optimum use of power at Axis House Mumbai and Axis House Noida.\n5. • Installation of motion sensors for workstations and common area lighting at Axis House, Mumbai and Regional Office Bengaluru. The Bank shall introduce sensors in additional locations.",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 31",
+     "date": "2023-24",
+     "score": 0.6634932160377502,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p15:c79",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 15\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 3. Describe the processes in place to safely reclaim your products for reusing, recycling and disposing at the end of li\n\nImportant Metrics:\n- 2024,, 210: In fiscal 2024, the Bank recycled ~210 metric tonnes of dry waste such as newspapers, shredded documents, dry paper cups and tissues.\n\nSource Text:\nfor reusing, recycling and disposing at the end of life, for (a) Plastics (including packaging) (b) E-waste (c) Hazardous waste and (d) other waste.\nThe Bank has a centralised and robust waste management system that helps segregate, collect, transport and recycle all the different categories of waste generated at its corporate headquarters, at Axis House, Mumbai, as well as several of its large offices. The Bank has undertaken several initiatives that helped reduction in waste generation, responsible waste disposal & recycling and reduce the load on landfills. In fiscal 2024, the Bank recycled ~210 metric tonnes of dry waste such as newspapers, shredded documents, dry paper cups and tissues. The Bank has deployed necessary systems and processes to effectively and sustainably manage paper waste and e-waste. In addition, the Bank's digitization efforts across its office and branch locations are also helping rationalise its paper requirements.",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 15",
+     "date": "2023-24",
+     "score": 0.42253953218460083,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > 3. Describe the processes in place to safely reclaim your products for reusing, recycling and disposing at the end of li",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "helped save 39.05 lac units of electricity",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 39.05,
+    "unit": "lac units",
+    "claim_id": "BRSR_2023-24-45989e742b0f:c187:db08dbf833",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-45989e742b0f",
+    "page": 31,
+    "vagueness_score": 0.0471,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 30 of the report describes a ~2 MW solar project at Solapur avoiding ~2,286.16 tCO2e in fiscal 2024 and procurement of ~1 MW solar power (3.50 Lakhs units p.a.) for the Bengaluru Data Centre from fiscal 2020.",
+    "The same page states the Data Centre consumed ~47.35 lac units of electricity in FY 2024, avoiding ~3,390.26 tCO2e.",
+    "The figure 39.05 lac units of electricity savings does not appear in any provided evidence, and page 31 of the report is not included."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p30:c184",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report\n\nImportant Metrics:\n- 4: 4.\n- 8: 8.\n- 1: Key initiatives include: 1.\n- 2 MW, 2,286.16, 2024: • Implementation of Solar energy project at Solapur, aggregating ~ 2 MW which helped avoiding ~ 2,286.16 tCO2e of carbon emissions in fiscal 2024.\n- 2: 2.\n- 1 MW, 3.50, 2020: • Procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\n- 47.35, 2024,, 3,390.26: The Bank has consumed ~ 47.35 lac units of electricity for its Data Centre, alone in FY 2024, which helped in avoiding ~3,390.26 tCO2e of carbon emissions.\n\nClimate Quantities:\n- 2,286.16 tCO2e\n- 3,390.26 tCO2e\n\nSource Text:\nAssurance India Private Limited.\n4. 8. Does the entity have any project related to reducing Green House Gas emission? If yes, then provide details.\nThe Bank is committed to investing in digital solutions and multi-pronged energy-conserving initiatives to further the Bank's commitment to achieving greater environmental efficiency in its operations. Key initiatives include:\n\n1. • Implementation of Solar energy project at Solapur, aggregating ~ 2 MW which helped avoiding ~ 2,286.16 tCO2e of carbon emissions in fiscal 2024.\n2. • Procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru. The Bank has consumed ~ 47.35 lac units of electricity for its Data Centre, alone in FY 2024, which helped in avoiding ~3,390.26 tCO2e of carbon emissions.",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 30",
+     "date": "2023-24",
+     "score": 0.3831101357936859,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "which resulted in avoiding ~2,796.26 tCO2e of carbon emissions",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 2796.26,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2023-24-45989e742b0f:c187:e563f121f6",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-45989e742b0f",
+    "page": 31,
+    "vagueness_score": 0.0495,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The BRSR table reports that CEMS implementation in 600 branches saved 39.05 lac units of electricity in FY 2023-24.",
+    "The same table states this resulted in saving ~2,796.26 tCO2e of carbon emissions.",
+    "The claimed figure of ~2,796.26 tCO2e matches the reported figure exactly."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p34:c210",
+     "text": "In FY 2023-24, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in saving ~2,796.26 tCO2e of carbon emissions."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p34:c210",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 34\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY-2024 FY-2023 Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 39,888.28 54,745.69 Total Scope 3 emissions per rupee of turnover g CO2e/ Rupee 0.030 0.054 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity Full Time Employee (FTE) 0.38 0.60 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? 2. 3.\n\nStructured Table Relationships:\n- 1. | Details of the initiative (Web-link, if any, may be provided along-with summary): The details of this initiative are published on page no. 168 of the Bank's Integrated Annual Report for FY 2023-24\n- 1. | Outcome of the initiative: In FY 2023-24, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in saving ~2,796.26 tCO2e of carbon emissions.\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): The details of this initiative are published on page no. 168 of the Bank's Integrated Annual Report for FY 2023-24 (1.)\n- Outcome of the initiative: In FY 2023-24, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in saving ~2,796.26 tCO2e of carbon emissions. (1.)\n\nClimate Quantities:\n- 2,796.26 tCO2e\n\nOriginal Table:\n| Sr. No | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along-with summary) | Outcome of the initiative |\n| --- | --- | --- | --- |\n| 1. | Adoption of Centralised Energy Management System (CEMS) initiative | The details of this initiative are published on page no. 168 of the Bank's Integrated Annual Report for FY 2023-24 | In FY 2023-24, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in saving ~2,796.26 tCO2e of carbon emissions. |",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 34",
+     "date": "2023-24",
+     "score": 0.9956480860710144,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "This has helped in avoiding ~2,928.07 tCO2e of carbon emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 2928.07,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2023-24-45989e742b0f:c187:1b34b87fa5",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-45989e742b0f",
+    "page": 31,
+    "vagueness_score": 0.0316,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim appears on page 31, but no evidence from page 31 was provided.",
+    "The provided evidence reports avoided emissions of ~2,286.16 tCO2e for a Solapur solar project and ~3,390.26 tCO2e for a Bengaluru Data Centre solar purchase.",
+    "The provided evidence also reports ~2,796.26 tCO2e saved from CEMS implementation in 600 branches.",
+    "None of the provided evidence mentions 2,928.07 tCO2e, so the claim cannot be supported or contradicted."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p30:c184",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report\n\nImportant Metrics:\n- 4: 4.\n- 8: 8.\n- 1: Key initiatives include: 1.\n- 2 MW, 2,286.16, 2024: • Implementation of Solar energy project at Solapur, aggregating ~ 2 MW which helped avoiding ~ 2,286.16 tCO2e of carbon emissions in fiscal 2024.\n- 2: 2.\n- 1 MW, 3.50, 2020: • Procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\n- 47.35, 2024,, 3,390.26: The Bank has consumed ~ 47.35 lac units of electricity for its Data Centre, alone in FY 2024, which helped in avoiding ~3,390.26 tCO2e of carbon emissions.\n\nClimate Quantities:\n- 2,286.16 tCO2e\n- 3,390.26 tCO2e\n\nSource Text:\nAssurance India Private Limited.\n4. 8. Does the entity have any project related to reducing Green House Gas emission? If yes, then provide details.\nThe Bank is committed to investing in digital solutions and multi-pronged energy-conserving initiatives to further the Bank's commitment to achieving greater environmental efficiency in its operations. Key initiatives include:\n\n1. • Implementation of Solar energy project at Solapur, aggregating ~ 2 MW which helped avoiding ~ 2,286.16 tCO2e of carbon emissions in fiscal 2024.\n2. • Procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru. The Bank has consumed ~ 47.35 lac units of electricity for its Data Centre, alone in FY 2024, which helped in avoiding ~3,390.26 tCO2e of carbon emissions.",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 30",
+     "date": "2023-24",
+     "score": 0.936980664730072,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p34:c210",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 34\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report\n\nSurrounding Context: 1. 2. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY-2024 FY-2023 Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 39,888.28 54,745.69 Total Scope 3 emissions per rupee of turnover g CO2e/ Rupee 0.030 0.054 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity Full Time Employee (FTE) 0.38 0.60 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? 2. 3.\n\nStructured Table Relationships:\n- 1. | Details of the initiative (Web-link, if any, may be provided along-with summary): The details of this initiative are published on page no. 168 of the Bank's Integrated Annual Report for FY 2023-24\n- 1. | Outcome of the initiative: In FY 2023-24, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in saving ~2,796.26 tCO2e of carbon emissions.\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): The details of this initiative are published on page no. 168 of the Bank's Integrated Annual Report for FY 2023-24 (1.)\n- Outcome of the initiative: In FY 2023-24, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in saving ~2,796.26 tCO2e of carbon emissions. (1.)\n\nClimate Quantities:\n- 2,796.26 tCO2e\n\nOriginal Table:\n| Sr. No | Initiative undertaken | Details of the initiative (Web-link, if any, may be provided along-with summary) | Outcome of the initiative |\n| --- | --- | --- | --- |\n| 1. | Adoption of Centralised Energy Management System (CEMS) initiative | The details of this initiative are published on page no. 168 of the Bank's Integrated Annual Report for FY 2023-24 | In FY 2023-24, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in saving ~2,796.26 tCO2e of carbon emissions. |",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 34",
+     "date": "2023-24",
+     "score": 0.8500428795814514,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p34:c206",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 34\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report\n\nImportant Metrics:\n- 1: No Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\n- 168, 2023, 24, 2023, 24,, in 600, 39.05, 2,796.26: 168 of the Bank's Integrated Annual Report for FY 2023-24 In FY 2023-24, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in saving ~2,796.26 tCO2e of carbon emissions.\n- 4: 4.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nClimate Quantities:\n- 2,796.26 tCO2e\n\nSource Text:\n/ effluent discharge / waste generated, please provide details of the same as well as outcome of such initiatives, as per the following format: Sr.\nNo Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1. Adoption of Centralised Energy Management System (CEMS) initiative The details of this initiative are published on page no. 168 of the Bank's Integrated Annual Report for FY 2023-24 In FY 2023-24, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in saving ~2,796.26 tCO2e of carbon emissions.\n4. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link.",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 34",
+     "date": "2023-24",
+     "score": 0.7135089635848999,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Axis House, Worli has an additional solar power capacity of 227 KW.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 227.0,
+    "unit": "KW",
+    "claim_id": "BRSR_2023-24-45989e742b0f:c187:f1312ed6c7",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-45989e742b0f",
+    "page": 31,
+    "vagueness_score": 0.0307,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 31 covers waste management and states Axis House Worli is 100% on Green energy, but it does not list a 227 KW solar capacity.",
+    "Page 30 describes a ~2 MW solar project at Solapur and ~1 MW solar power for a Bengaluru Data Centre, with no mention of Axis House Worli or 227 KW.",
+    "No provided evidence states that Axis House, Worli has an additional solar power capacity of 227 KW."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p31:c191",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nSurrounding Context: 1. • In FY 2024, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in avoiding ~2,796.26 tCO2e of carbon emissions. 2. Axis House Worli, Andheri MIDC and Ruby Mills are 100% on Green energy. This has helped in avoiding ~2,928.07 tCO2e of carbon emissions.\n\nStructured Table Relationships:\n- Bio-medical waste (C) Construction and demolition waste (D) - 3 offices | 28.79: 0.00 4.57\n- Battery waste (E) - 1 office Radioactive waste (F) | 28.79: 34.76 0.00\n- Other Hazardous waste. Please specify, if any. (G) Other Non-hazardous waste generated (H). Please specify, if any. (Break- | 28.79: 0.00 • \u0007Paper Waste – 234.69\n- Other Hazardous waste. Please specify, if any. (G) Other Non-hazardous waste generated (H). Please specify, if any. (Break- | 38.45: Paper Waste – 122.04\n- up by composition i.e. by materials relevant to the sector) | 28.79: (11 offices)\n- (Reported for selected offices) | 28.79: • \u0007Metal Waste – 9.73 (03 offices)\n- | 28.79: • \u0007Glass Waste – 0.54 (03\n- | 28.79: 157.08 (08 offices)\n- Total (A+B + C + D + E + F + G | 28.79: 475.15\n- Total (A+B + C + D + E + F + G | 38.45: 162.41\n- Waste intensity per rupee of turnover | 28.79: 0.0000003605\n- Waste intensity per rupee of turnover adjusted for Purchasing Power | 28.79: 0.00000000808\n\nKey Values:\n- 28.79: 0.00 4.57 (Bio-medical waste (C) Construction and demolition waste (D) - 3 offices)\n- 28.79: 34.76 0.00 (Battery waste (E) - 1 office Radioactive waste (F))\n- 28.79: 0.00 • \u0007Paper Waste – 234.69 (Other Hazardous waste. Please specify, if any. (G) Other Non-hazardous waste generated (H). Please specify, if any. (Break-)\n- 38.45: Paper Waste – 122.04 (Other Hazardous waste. Please specify, if any. (G) Other Non-hazardous waste generated (H). Please specify, if any. (Break-)\n- 28.79: (11 offices) (up by composition i.e. by materials relevant to the sector))\n- 28.79: • \u0007Metal Waste – 9.73 (03 offices) ((Reported for selected offices))\n- 28.79: • \u0007Glass Waste – 0.54 (03 ()\n- 28.79: 157.08 (08 offices) ()\n- 28.79: 475.15 (Total (A+B + C + D + E + F + G)\n- 38.45: 162.41 (Total (A+B + C + D + E + F + G)\n- 28.79: 0.0000003605 (Waste intensity per rupee of turnover)\n- 28.79: 0.00000000808 (Waste intensity per rupee of turnover adjuste",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 31",
+     "date": "2023-24",
+     "score": 0.14043939113616943,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p30:c184",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report\n\nImportant Metrics:\n- 4: 4.\n- 8: 8.\n- 1: Key initiatives include: 1.\n- 2 MW, 2,286.16, 2024: • Implementation of Solar energy project at Solapur, aggregating ~ 2 MW which helped avoiding ~ 2,286.16 tCO2e of carbon emissions in fiscal 2024.\n- 2: 2.\n- 1 MW, 3.50, 2020: • Procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\n- 47.35, 2024,, 3,390.26: The Bank has consumed ~ 47.35 lac units of electricity for its Data Centre, alone in FY 2024, which helped in avoiding ~3,390.26 tCO2e of carbon emissions.\n\nClimate Quantities:\n- 2,286.16 tCO2e\n- 3,390.26 tCO2e\n\nSource Text:\nAssurance India Private Limited.\n4. 8. Does the entity have any project related to reducing Green House Gas emission? If yes, then provide details.\nThe Bank is committed to investing in digital solutions and multi-pronged energy-conserving initiatives to further the Bank's commitment to achieving greater environmental efficiency in its operations. Key initiatives include:\n\n1. • Implementation of Solar energy project at Solapur, aggregating ~ 2 MW which helped avoiding ~ 2,286.16 tCO2e of carbon emissions in fiscal 2024.\n2. • Procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru. The Bank has consumed ~ 47.35 lac units of electricity for its Data Centre, alone in FY 2024, which helped in avoiding ~3,390.26 tCO2e of carbon emissions.",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 30",
+     "date": "2023-24",
+     "score": 0.017220038920640945,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "This has helped in avoiding ~85.71 tCO2e of carbon emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 85.71,
+    "unit": "tCO2e",
+    "claim_id": "BRSR_2023-24-45989e742b0f:c187:37cb7d0149",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-45989e742b0f",
+    "page": 31,
+    "vagueness_score": 0.0338,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 31 reports that CEMS in 600 branches avoided ~2,796.26 tCO2e of carbon emissions in FY 2024: \"In FY 2024, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in avoiding ~2,796.26 tCO2e of carbon emissions.\""
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p31:c191",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:\n\nSurrounding Context: 1. • In FY 2024, the implementation of CEMS in 600 branches helped save 39.05 lac units of electricity, which resulted in avoiding ~2,796.26 tCO2e of carbon emissions. 2. Axis House Worli, Andheri MIDC and Ruby Mills are 100% on Green energy. This has helped in avoiding ~2,928.07 tCO2e of carbon emissions.\n\nStructured Table Relationships:\n- Bio-medical waste (C) Construction and demolition waste (D) - 3 offices | 28.79: 0.00 4.57\n- Battery waste (E) - 1 office Radioactive waste (F) | 28.79: 34.76 0.00\n- Other Hazardous waste. Please specify, if any. (G) Other Non-hazardous waste generated (H). Please specify, if any. (Break- | 28.79: 0.00 • \u0007Paper Waste – 234.69\n- Other Hazardous waste. Please specify, if any. (G) Other Non-hazardous waste generated (H). Please specify, if any. (Break- | 38.45: Paper Waste – 122.04\n- up by composition i.e. by materials relevant to the sector) | 28.79: (11 offices)\n- (Reported for selected offices) | 28.79: • \u0007Metal Waste – 9.73 (03 offices)\n- | 28.79: • \u0007Glass Waste – 0.54 (03\n- | 28.79: 157.08 (08 offices)\n- Total (A+B + C + D + E + F + G | 28.79: 475.15\n- Total (A+B + C + D + E + F + G | 38.45: 162.41\n- Waste intensity per rupee of turnover | 28.79: 0.0000003605\n- Waste intensity per rupee of turnover adjusted for Purchasing Power | 28.79: 0.00000000808\n\nKey Values:\n- 28.79: 0.00 4.57 (Bio-medical waste (C) Construction and demolition waste (D) - 3 offices)\n- 28.79: 34.76 0.00 (Battery waste (E) - 1 office Radioactive waste (F))\n- 28.79: 0.00 • \u0007Paper Waste – 234.69 (Other Hazardous waste. Please specify, if any. (G) Other Non-hazardous waste generated (H). Please specify, if any. (Break-)\n- 38.45: Paper Waste – 122.04 (Other Hazardous waste. Please specify, if any. (G) Other Non-hazardous waste generated (H). Please specify, if any. (Break-)\n- 28.79: (11 offices) (up by composition i.e. by materials relevant to the sector))\n- 28.79: • \u0007Metal Waste – 9.73 (03 offices) ((Reported for selected offices))\n- 28.79: • \u0007Glass Waste – 0.54 (03 ()\n- 28.79: 157.08 (08 offices) ()\n- 28.79: 475.15 (Total (A+B + C + D + E + F + G)\n- 38.45: 162.41 (Total (A+B + C + D + E + F + G)\n- 28.79: 0.0000003605 (Waste intensity per rupee of turnover)\n- 28.79: 0.00000000808 (Waste intensity per rupee of turnover adjuste",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 31",
+     "date": "2023-24",
+     "score": 0.7722836136817932,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Through varied initiatives, the Bank works towards reducing its resource consumption, as well as focus on enhancing energy efficiency.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-45989e742b0f:c193:9a36ce7b85",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-45989e742b0f",
+    "page": 32,
+    "vagueness_score": 0.7597,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The Bank states it focuses on maximising its resource consumption efficiency and reducing waste generation while improving process efficiency and productivity.",
+    "The Bank implemented a solar energy project at Solapur aggregating ~2 MW that helped avoid ~2,286.16 tCO2e of carbon emissions in fiscal 2024.",
+    "The Bank procured ~1 MW of solar power under a PPA from fiscal 2020 for its Bengaluru Data Centre."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p14:c75",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 14\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Business Responsibility & Sustainability Report\n\nSource Text:\nyes, what percentage of inputs were sourced sustainably?\nAs an institution providing financial services, the Bank's operations are not material resource intensive. Thus, sustainable sourcing of raw materials may not be a significant material issue for the banking sector in general. However, as a responsible corporate citizen, the Bank has been focusing on maximising its resource consumption efficiency, reducing waste generation while focusing on improving its process efficiency and productivity. Even as digitization of products and services has been reducing the requirement of paper, it remains a significant resource consumed during the Bank's normal course of business, and it has focused on reducing its paper consumption further by scaling up recycling, procuring paper from more sustainable sources, and rationalizing",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 14",
+     "date": "2023-24",
+     "score": 0.9502038955688477,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > Business Responsibility & Sustainability Report",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-45989e742b0f:p30:c184",
+     "source_type": "report",
+     "company_id": "INE238A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-45989e742b0f\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report\n\nImportant Metrics:\n- 4: 4.\n- 8: 8.\n- 1: Key initiatives include: 1.\n- 2 MW, 2,286.16, 2024: • Implementation of Solar energy project at Solapur, aggregating ~ 2 MW which helped avoiding ~ 2,286.16 tCO2e of carbon emissions in fiscal 2024.\n- 2: 2.\n- 1 MW, 3.50, 2020: • Procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru.\n- 47.35, 2024,, 3,390.26: The Bank has consumed ~ 47.35 lac units of electricity for its Data Centre, alone in FY 2024, which helped in avoiding ~3,390.26 tCO2e of carbon emissions.\n\nClimate Quantities:\n- 2,286.16 tCO2e\n- 3,390.26 tCO2e\n\nSource Text:\nAssurance India Private Limited.\n4. 8. Does the entity have any project related to reducing Green House Gas emission? If yes, then provide details.\nThe Bank is committed to investing in digital solutions and multi-pronged energy-conserving initiatives to further the Bank's commitment to achieving greater environmental efficiency in its operations. Key initiatives include:\n\n1. • Implementation of Solar energy project at Solapur, aggregating ~ 2 MW which helped avoiding ~ 2,286.16 tCO2e of carbon emissions in fiscal 2024.\n2. • Procuring solar power of ~1 MW (3.50 Lakhs units p.a.) under Power Purchase Agreement (PPA) Model from fiscal 2020 for Bank's Data Centre in Bengaluru. The Bank has consumed ~ 47.35 lac units of electricity for its Data Centre, alone in FY 2024, which helped in avoiding ~3,390.26 tCO2e of carbon emissions.",
+     "url_or_citation": "BRSR_2023-24-45989e742b0f page 30",
+     "date": "2023-24",
+     "score": 0.9485881924629211,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility & Sustainability Report",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

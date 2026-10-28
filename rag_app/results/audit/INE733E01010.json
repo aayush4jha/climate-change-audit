@@ -1,0 +1,2081 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "NTPC Ltd.",
+  "isin": "INE733E01010",
+  "nse_symbol": "NTPC",
+  "sector": "Power"
+ },
+ "risk": {
+  "company_id": "INE733E01010",
+  "n_claims": 27,
+  "mean_vagueness": 0.3285111111111111,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.6296296296296297,
+  "cross_year_flags": 2,
+  "risk": 0.3263311111111111,
+  "components": {
+   "vagueness": 0.3285111111111111,
+   "contradicted": 0.0,
+   "unverifiable": 0.6296296296296297,
+   "cross_year": 0.6666666666666666
+  }
+ },
+ "cross_year_flags": [
+  {
+   "flag": "baseline_value_changed",
+   "metric": "scope1_emissions",
+   "fiscal_year": "2022-23",
+   "reported_in": [
+    "2022-23",
+    "2023-24"
+   ],
+   "before": 335720000.0,
+   "after": 335.72,
+   "relative_change": -0.999999
+  },
+  {
+   "flag": "baseline_value_changed",
+   "metric": "scope2_emissions",
+   "fiscal_year": "2022-23",
+   "reported_in": [
+    "2022-23",
+    "2023-24"
+   ],
+   "before": 70000.0,
+   "after": 0.07,
+   "relative_change": -0.999999
+  }
+ ],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "To de-risk its business from transition risk, NTPC is making substantial progress towards decarbonization of energy through increasing penetration of renewables in its portfolio.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-226a17afe714:c29:bb01b0c4e0",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 6,
+    "vagueness_score": 0.8421,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.88,
+   "rationale": [
+    "Page 6 of the BRSR names an Energy Transition Opportunity and a Climate Change Risk involving transition risk, but gives no figure for the share of renewables in NTPC's portfolio. [report:BRSR_2022-23-226a17afe714:p6:c28]",
+    "Page 7's fuel security entry describes long-term coal supply agreements and captive coal mines being ramped up, with no renewable capacity or share data. [report:BRSR_2022-23-226a17afe714:p7:c33]",
+    "Climate TRACE reports only absolute emissions for the company's Indian assets (332,944,827 tCO2e in 2022; 352,892,351 tCO2e in 2023; 368,427,594 tCO2e in 2024), not a renewable share. [registry:climatetrace:INE733E01010:2022; registry:climatetrace:INE733E01010:2023; registry:climatetrace:INE733E01010:2024]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p6:c28",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 6\n\nSection: BRSR Section A — General Disclosures > 24. Overview of the entity's material responsible business conduct issues\n\nImportant Metrics:\n- 1: case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) 1.\n- 1: 1 Energy Transition Opportunity Increased focus on energy transition associated with climate change has opened many avenues for energy sector players.\n- 2: Positive 2.\n- 2: 2 Digitalization Opportunity The dynamic business landscape is being driven through Digitalization.\n- 3: Positive 3.\n- 3: 3 Climate Change Risk Climate change is posing both physical and transition risks to all business entities including NTPC.\n\nGraph or Trend Interpretation From Text:\n- The risks associated with the increase in sea levels, water stress situations, increased heat waves, erratic rainfall and frequent natural disasters may impact the business.\n\nSource Text:\ncase of risk, approach to adapt or mitigate\n\nFinancial implications of the risk or opportunity (Indicate positive or negative implications)\n1. 1 Energy Transition Opportunity Increased focus on energy transition associated with climate change has opened many avenues for energy sector players. Influx of more variable renewable energy in the grid would require greater support of flexible operation of coal stations, energy storage and ancillary services. Positive\n2. 2 Digitalization Opportunity The dynamic business landscape is being driven through Digitalization. In this highly competitive era, digitalization is enabling faster decision making, reducing costs through automation and rendering long term competitive advantage. Positive\n3. 3 Climate Change Risk Climate change is posing both physical and transition risks to all business entities including NTPC. The risks associated with the increase in sea levels, water stress situations, increased heat waves, erratic rainfall and frequent natural disasters may impact the business.",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 6",
+     "date": "2022-23",
+     "score": 0.9156200885772705,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 24. Overview of the entity's material responsible business conduct issues",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p7:c33",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 7\n\nSection: BRSR Section A — General Disclosures > Overview Sustainability Disclosures Financial Results\n\nImportant Metrics:\n- 1: case of risk, approach to adapt or mitigate Financial implications of the risk or opportunity (Indicate positive or negative implications) 1.\n- 4: 4 Water Security Risk Water is an essential resource for the NTPC, and hence water scarcity can significantly impact the operations of NTPC.\n- 3: The proactive measures for water conservation include process improvements and technology adoption in all possible manners in line with our policy of Reduce, Reuse and Recycle (3Rs) for the water being consumed in its station and projects.\n- 2: Negative 2.\n- 5: 5 Fuel Security Risk It has become an area of concern owing to reduction in coal supplies and gradual increase in our fleet size.\n\nGraph or Trend Interpretation From Text:\n- 5 Fuel Security Risk It has become an area of concern owing to reduction in coal supplies and gradual increase in our fleet size.\n\nSource Text:\ncase of risk, approach to adapt or mitigate\n\nFinancial implications of the risk or opportunity (Indicate positive or negative implications)\n1. 4 Water Security Risk Water is an essential resource for the NTPC, and hence water scarcity can significantly impact the operations of NTPC. The proactive measures for water conservation include process improvements and technology adoption in all possible manners in line with our policy of Reduce, Reuse and Recycle (3Rs) for the water being consumed in its station and projects. Negative\n2. 5 Fuel Security Risk It has become an area of concern owing to reduction in coal supplies and gradual increase in our fleet size. NTPC is ensuring fuel security through long-term coal supply agreements. Production has started from captive mines i.e. Pakri-Barwadih, Dulanga, Talaipalli and Chatti-Bariatu. Production from these mines is being ramped up to enhance fuel security. Other Mines are in various stages of development.",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 7",
+     "date": "2022-23",
+     "score": 0.6936283707618713,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Overview Sustainability Disclosures Financial Results",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE733E01010:2022",
+     "source_type": "registry",
+     "company_id": "INE733E01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 332,944,827 tCO2e to 41 Indian assets owned by the company in calendar year 2022 (largest: Vindhyachal power station 36,541,000 t; Rihand power station 22,622,000 t; Talcher Kaniha Super Thermal Power Station 22,515,000 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 332944827.2079686,
+      "n_assets": 41,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE733E01010:2023",
+     "source_type": "registry",
+     "company_id": "INE733E01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 352,892,351 tCO2e to 41 Indian assets owned by the company in calendar year 2023 (largest: Vindhyachal power station 36,522,000 t; Rihand power station 22,926,000 t; Talcher Kaniha Super Thermal Power Station 22,109,000 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2023,
+      "total_t": 352892350.5071524,
+      "n_assets": 41,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE733E01010:2024",
+     "source_type": "registry",
+     "company_id": "INE733E01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 368,427,594 tCO2e to 41 Indian assets owned by the company in calendar year 2024 (largest: Vindhyachal power station 36,247,000 t; Ramagundam power station 23,765,000 t; Rihand power station 22,514,000 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2024,
+      "total_t": 368427594.025197,
+      "n_assets": 41,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We are committed to reduce our Net energy intensity by 12% by 2032",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2032,
+    "value": 12.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-226a17afe714:c44:cb9a147c72",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 9,
+    "vagueness_score": 0.0057,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 9 of the BRSR report mentions a \"5% reductio in Net energy intensity\" and contains no statement of a 12% reduction or a 2032 target year.",
+    "The computed figures from the report's energy tables are marked insufficient_data because the baseline or target year is not stated and no baseline value exists.",
+    "The SBTi Target Dashboard snapshot does not list the company under ISIN INE733E01010."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p9:c45",
+     "text": "5% reductio in Net energy intensity"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p9:c45",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 9\n\nSection: BRSR Section B — Management and Process Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 18 million, 2023, 3: baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023 3.\n- 6: 6.\n- 9, 22, 23, 5, 22, 23, 5, 22, 23, 5%, 29%, 38 million, 9 million, 4: 9 adverse cases in FY 22-23 5 fatality reporter in FY 22-23 5 fatality reporter in FY 22-23 5% reductio in Net energy intensity; 29%; reduction in specific water consumption and 38 million trees planted 9 million people reached so far Governance, leadership and oversight 4.\n- 7: 7.\n- 7, 2022, 23, 5: 7 of our Intergated Annual Report 2022-23 5.\n- 8: 8.\n\nGraph or Trend Interpretation From Text:\n- baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023 3.\n\nClimate Quantities:\n- 5%\n- 29%\n- Target year: 2023\n\nSource Text:\nbaseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023\n3. 6.\nPerformance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. 9 adverse cases in FY 22-23 5 fatality reporter in FY 22-23 5 fatality reporter in FY 22-23 5% reductio in Net energy intensity; 29%; reduction in specific water consumption and 38 million trees planted 9 million people reached so far Governance, leadership and oversight\n4. 7. Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure) The statement of CMD can be found at the page no. 7 of our Intergated Annual Report 2022-23\n5. 8. Details of the highest authority responsible for implementation and oversight of the Business Responsibility policy (ies).",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 9",
+     "date": "2022-23",
+     "score": 0.5026687383651733,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE733E01010",
+     "source_type": "registry",
+     "company_id": "INE733E01010",
+     "text": "The listed company (ISIN INE733E01010) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-226a17afe714:c44:cb9a147c72",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1_2_intensity",
+    "unit": "tCO2/₹ crore",
+    "target_reduction": 0.12,
+    "baseline_year": null,
+    "target_year": 2032,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 1000.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.5,
+    "values": {
+     "2021": 2000.0,
+     "2022": 1000.0
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2021-22",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-226a17afe714"
+     },
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2022-23",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-226a17afe714"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "5% reductio in Net energy intensity",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 5.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-226a17afe714:c45:920b3a1309",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 9,
+    "vagueness_score": 0.1155,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.7,
+   "rationale": [
+    "Page 9 states a commitment to reduce Net energy intensity by 12% by 2032 with a 2012 baseline, not a 5% reduction.",
+    "Page 24 reports energy intensity per rupee of turnover at 25.08 (FY2021-22) and 21.03 (FY2022-23), plus optional energy intensity at 10.08 and 10.01; neither series is labeled net energy intensity nor equals a 5% change.",
+    "No reported net energy intensity figure shows a 5% reduction, and no baseline or target year is stated for such a reduction, so the evidence neither confirms nor refutes it."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p9:c44",
+     "text": "We are committed to reduce our Net energy intensity by 12% by 2032, as well as reduce our specific water consumption by 34% by 2032."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p24:c133",
+     "text": "Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees) | FY 2022-23 (Current Financial Year): 21.03"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p24:c133",
+     "text": "Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees) | FY 2021-22 (Previous Financial Year): 25.08"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p24:c133",
+     "text": "Energy intensity (optional) – the relevant metric may be selected by the entity | FY 2022-23 (Current Financial Year): 10.01"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p24:c133",
+     "text": "Energy intensity (optional) – the relevant metric may be selected by the entity | FY 2021-22 (Previous Financial Year): 10.08"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p9:c44",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 9\n\nSection: BRSR Section B — Management and Process Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 18001, 2013, 2: 18001 SEBI LODR requirement Companies Act 2013 SDGs 2.\n- 5: 5.\n- 2032, 2032, 12%, 2032,, 34%, 2032: Zero cases of adverse business ethics At NTPC we are trying to reduce our fatality rate to zero by 2032 At NTPC we are trying to reduce our fatality rate to zero by 2032 We are committed to ensuring No human rights violation throughout our supply chain We are committed to reduce our Net energy intensity by 12% by 2032, as well as reduce our specific water consumption by 34% by 2032.\n- 47 million, 2032, 2012, 18 million, 2023, 3: We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023 3.\n- 6: 6.\n\nGraph or Trend Interpretation From Text:\n- We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023 3.\n\nClimate Quantities:\n- 12%\n- 34%\n- Baseline year: 2012\n- Target year: 2032\n\nSource Text:\n18001 SEBI LODR requirement Companies Act 2013 SDGs\n2. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any.\nZero cases of adverse business ethics At NTPC we are trying to reduce our fatality rate to zero by 2032 At NTPC we are trying to reduce our fatality rate to zero by 2032 We are committed to ensuring No human rights violation throughout our supply chain We are committed to reduce our Net energy intensity by 12% by 2032, as well as reduce our specific water consumption by 34% by 2032. We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023\n3. 6.",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 9",
+     "date": "2022-23",
+     "score": 0.2898169755935669,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p24:c133",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 24\n\nSection: BRSR Section C — Principle 6: Environment > Leadership Indicators\n\nSurrounding Context: 1. 10. Provide details of any corrective actions taken or underway to address significant risks / concerns arising from the assessments at Question 9 above. Leadership Indicators 1. 1.\n\nStructured Table Relationships:\n- Total electricity consumption (A) | FY 2022-23 (Current Financial Year): 352.11\n- Total electricity consumption (A) | FY 2021-22 (Previous Financial Year): 74.73\n- Total fuel consumption (B) | FY 2022-23 (Current Financial Year): 37,42,695.46\n- Total fuel consumption (B) | FY 2021-22 (Previous Financial Year): 33,85,762.61\n- Total energy consumption (A+B+C) | FY 2022-23 (Current Financial Year): 37,43,047.57\n- Total energy consumption (A+B+C) | FY 2021-22 (Previous Financial Year): 33,85,837.35\n- Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees) | FY 2022-23 (Current Financial Year): 21.03\n- Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees) | FY 2021-22 (Previous Financial Year): 25.08\n- Energy intensity (optional) – the relevant metric may be selected by the entity | FY 2022-23 (Current Financial Year): 10.01\n- Energy intensity (optional) – the relevant metric may be selected by the entity | FY 2021-22 (Previous Financial Year): 10.08\n\nKey Values:\n- FY 2022-23 (Current Financial Year): 352.11 (Total electricity consumption (A))\n- FY 2021-22 (Previous Financial Year): 74.73 (Total electricity consumption (A))\n- FY 2022-23 (Current Financial Year): 37,42,695.46 (Total fuel consumption (B))\n- FY 2021-22 (Previous Financial Year): 33,85,762.61 (Total fuel consumption (B))\n- FY 2022-23 (Current Financial Year): 37,43,047.57 (Total energy consumption (A+B+C))\n- FY 2021-22 (Previous Financial Year): 33,85,837.35 (Total energy consumption (A+B+C))\n- FY 2022-23 (Current Financial Year): 21.03 (Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees))\n- FY 2021-22 (Previous Financial Year): 25.08 (Energy intensity per rupee of turnover (Total energy consumption/turnover in rupees))\n- FY 2022-23 (Current Financial Year): 10.01 (Energy intensity (optional) – the relevant metric may be selected by the entity)\n- FY 2021-22 (Previous Financial Year): 10.08 (Energy intensity (optional) – the relevant metric may be selected by the entity)\n\nOriginal Table:\n| Parameter | FY 2022-23 (Current Financial",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 24",
+     "date": "2022-23",
+     "score": 0.063336580991745,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Leadership Indicators",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-226a17afe714:c45:920b3a1309",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1_2_intensity",
+    "unit": "tCO2/₹ crore",
+    "target_reduction": 0.05,
+    "baseline_year": null,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 1000.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.5,
+    "values": {
+     "2021": 2000.0,
+     "2022": 1000.0
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2021-22",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-226a17afe714"
+     },
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2022-23",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-226a17afe714"
+     }
+    ]
+   },
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "dropped_quotes",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "R&D 100% 100% Biofuels, Green Hydrogen, waste to energy",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 100.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-226a17afe714:c63:b7d0845f9c",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 12,
+    "vagueness_score": 0.0319,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The page 12 BRSR table reports R&D Capex of 100% for FY 2022-23 (Current Financial Year), as shown in \"FY 2022-23 (Current Financial Year) 100% 21%\"."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p12:c66",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 12\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Number Remarks Number Remarks\n\nSurrounding Context: 1. 6. Details of complaints with regard to conflict of interest: 2. 7. FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Number Remarks Number Remarks Number of complaints received in relation to issues of Conflict of Interest of the Directors 0 NA 0 NA Number of complaints received in relation to issues of Conflict of Interest of the KMP's 0 NA 0 NA Leadership Indicators 1.\n\nClimate Quantities:\n- 100%\n- 21%\n- 24%\n\nOriginal Table:\n| R&D Capex | FY 2022-23 (Current Financial Year) 100% 21% | FY 2021-22 (Previous Financial Year) 100% 24% | Details of Improvements in environmental and social impacts Biofuels, Green Hydrogen, waste to energy Green Energy, Air Pollution reduction, Afforestation |\n| --- | --- | --- | --- |",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 12",
+     "date": "2022-23",
+     "score": 0.9869645237922668,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Number Remarks Number Remarks",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Capex 21% 24% Green Energy, Air Pollution reduction, Afforestation",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 21.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-226a17afe714:c63:010aa3a18e",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 12,
+    "vagueness_score": 0.1192,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.93,
+   "rationale": [
+    "The page 12 table lists R&D Capex as 21% for FY 2022-23 and 24% for FY 2021-22 in the same row as the details \"Green Energy, Air Pollution reduction, Afforestation.\"",
+    "The claim's 21% value equals the FY 2022-23 figure and its 24% equals the prior-year figure for that same category."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p12:c66",
+     "text": "| R&D Capex | FY 2022-23 (Current Financial Year) 100% 21% | FY 2021-22 (Previous Financial Year) 100% 24% | Details of Improvements in environmental and social impacts Biofuels, Green Hydrogen, waste to energy Green Energy, Air Pollution reduction, Afforestation |"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p12:c66",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 12\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Number Remarks Number Remarks\n\nSurrounding Context: 1. 6. Details of complaints with regard to conflict of interest: 2. 7. FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Number Remarks Number Remarks Number of complaints received in relation to issues of Conflict of Interest of the Directors 0 NA 0 NA Number of complaints received in relation to issues of Conflict of Interest of the KMP's 0 NA 0 NA Leadership Indicators 1.\n\nClimate Quantities:\n- 100%\n- 21%\n- 24%\n\nOriginal Table:\n| R&D Capex | FY 2022-23 (Current Financial Year) 100% 21% | FY 2021-22 (Previous Financial Year) 100% 24% | Details of Improvements in environmental and social impacts Biofuels, Green Hydrogen, waste to energy Green Energy, Air Pollution reduction, Afforestation |\n| --- | --- | --- | --- |",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 12",
+     "date": "2022-23",
+     "score": 0.9943700432777405,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Number Remarks Number Remarks",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "We have adopted cleaner, more energy-efficient technologies to reduce GHG emissions per unit of electricity.",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-226a17afe714:c141:a43073cb9a",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 26,
+    "vagueness_score": 0.5457,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.85,
+   "rationale": [
+    "The claim references GHG emissions per unit of electricity but includes no number, baseline year, or target year.",
+    "Scope 1 and Scope 2 emission intensity was 843.64 gCO2/Kwh in FY 2021-22 and 840.75 gCO2/Kwh in FY 2022-23 [report:BRSR_2022-23-226a17afe714:p26:c144].",
+    "The report text mentions reducing emission intensity by 8% compared to conventional subcritical plants and exploring cleaner energy avenues [report:BRSR_2022-23-226a17afe714:p26:c142].",
+    "Without a specific number, baseline, or date, the claim is too unspecific to verify as a quantified intensity reduction."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p26:c142",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results\n\nImportant Metrics:\n- 8%: fuel per unit of power and reducing emission intensity by 8% compared to conventional subcritical plants.\n- 8%: It also increases efficiency by around 8%.\n- 38 million, 1 million: We are also working carbon sink development, and has planted 38 million trees so far, with the target of planting at least 1 million tree sapling annually.\n- 3: 3.\n- 8: 8.\n\nGraph or Trend Interpretation From Text:\n- In addition to this, we are also exploring cleaner energy avenues and are looking to increase the over RE percentage in our energy mix.\n\nClimate Quantities:\n- 8%\n\nSource Text:\nfuel per unit of power and reducing emission intensity by 8% compared to conventional subcritical plants. It also increases efficiency by around 8%.\nIn addition to this, we are also exploring cleaner energy avenues and are looking to increase the over RE percentage in our energy mix. We are also working carbon sink development, and has planted 38 million trees so far, with the target of planting at least 1 million tree sapling annually.\n3. 8. Provide details related to waste management by the entity, in the following format:",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 26",
+     "date": "2022-23",
+     "score": 0.6827659010887146,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p26:c144",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results\n\nSurrounding Context: Yes, assurance has been conducted by KPMG 1. 6. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Million Metric tonnes of CO2 equivalent 335.72 303.34 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Million Metric tonnes of CO2 equivalent 0.07 0.01 Total Scope 1 and Scope 2 emissions per rupee of turnover Million Metric tonnes of CO2 / (₹) Crore 0.001 0.002 Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity gCO2/Kwh 840.75 843.64 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Yes, assurance has been conducted by KPMG 2. 7.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| eter | Unit | FY 2022-23 (Cur­ rent Financial Year) | FY 2021-22 (Previous Financial Year) |\n| --- | --- | --- | --- |\n| Scope 1 emissions (Break-up of the GHG into H4, N2O, HFCs, PFCs, SF6, NF3, if available) Million Metric tonnes of CO2 equivalent 335.72 303.34 | | | |\n| Scope 2 emissions (Break-up of the GHG into H4, N2O, HFCs, PFCs, SF6, NF3, if available) Million Metric tonnes of CO2 equivalent 0.07 0.01 | | | |\n| Scope 1 and Scope 2 emissions per rupee of er Million Metric tonnes of CO2 / (₹) Crore 0.001 0.002 | | | |\n| Scope 1 and Scope 2 emission intensity (option­ he relevant metric may be selected by the entity gCO2/Kwh 840.75 843.64 | | | |",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 26",
+     "date": "2022-23",
+     "score": 0.2867509126663208,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-226a17afe714:c141:a43073cb9a",
+    "status": "insufficient_data",
+    "reason": "not a quantified percentage reduction target",
+    "series": "",
+    "unit": null,
+    "target_reduction": null,
+    "baseline_year": null,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": null,
+    "latest_value": null,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": null,
+    "values": {},
+    "sources": []
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Yes, we embrace our ethical duty to support the country's endeavors in reducing GHG emissions and mitigating climate change.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-226a17afe714:c141:30fb5c8447",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 26,
+    "vagueness_score": 0.8335,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim is a statement of ethical duty and provides no numeric value, scope, baseline year, or target year to verify.",
+    "The report's GHG table reports Total Scope 1 emissions of 335.72 Million Metric tonnes of CO2 equivalent in FY2022-23 versus 303.34 in FY2021-22 [report:BRSR_2022-23-226a17afe714:p26:c144].",
+    "The same table reports Total Scope 2 emissions of 0.07 Million Metric tonnes of CO2 equivalent in FY2022-23 versus 0.01 in FY2021-22 [report:BRSR_2022-23-226a17afe714:p26:c144]."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p26:c144",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results\n\nSurrounding Context: Yes, assurance has been conducted by KPMG 1. 6. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Million Metric tonnes of CO2 equivalent 335.72 303.34 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Million Metric tonnes of CO2 equivalent 0.07 0.01 Total Scope 1 and Scope 2 emissions per rupee of turnover Million Metric tonnes of CO2 / (₹) Crore 0.001 0.002 Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity gCO2/Kwh 840.75 843.64 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Yes, assurance has been conducted by KPMG 2. 7.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| eter | Unit | FY 2022-23 (Cur­ rent Financial Year) | FY 2021-22 (Previous Financial Year) |\n| --- | --- | --- | --- |\n| Scope 1 emissions (Break-up of the GHG into H4, N2O, HFCs, PFCs, SF6, NF3, if available) Million Metric tonnes of CO2 equivalent 335.72 303.34 | | | |\n| Scope 2 emissions (Break-up of the GHG into H4, N2O, HFCs, PFCs, SF6, NF3, if available) Million Metric tonnes of CO2 equivalent 0.07 0.01 | | | |\n| Scope 1 and Scope 2 emissions per rupee of er Million Metric tonnes of CO2 / (₹) Crore 0.001 0.002 | | | |\n| Scope 1 and Scope 2 emission intensity (option­ he relevant metric may be selected by the entity gCO2/Kwh 840.75 843.64 | | | |",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 26",
+     "date": "2022-23",
+     "score": 0.16238385438919067,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "saving ~2% fuel per unit of power",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 2.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-226a17afe714:c141:3b6ec059f4",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 26,
+    "vagueness_score": 0.0419,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 26 reports an 8% reduction in fuel per unit of power compared to conventional subcritical plants.",
+    "The same passage states efficiency increases by around 8%.",
+    "The reported 8% figure conflicts with the claim's ~2% figure for the same metric."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p26:c142",
+     "text": "8%: fuel per unit of power and reducing emission intensity by 8% compared to conventional subcritical plants."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p26:c142",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results\n\nImportant Metrics:\n- 8%: fuel per unit of power and reducing emission intensity by 8% compared to conventional subcritical plants.\n- 8%: It also increases efficiency by around 8%.\n- 38 million, 1 million: We are also working carbon sink development, and has planted 38 million trees so far, with the target of planting at least 1 million tree sapling annually.\n- 3: 3.\n- 8: 8.\n\nGraph or Trend Interpretation From Text:\n- In addition to this, we are also exploring cleaner energy avenues and are looking to increase the over RE percentage in our energy mix.\n\nClimate Quantities:\n- 8%\n\nSource Text:\nfuel per unit of power and reducing emission intensity by 8% compared to conventional subcritical plants. It also increases efficiency by around 8%.\nIn addition to this, we are also exploring cleaner energy avenues and are looking to increase the over RE percentage in our energy mix. We are also working carbon sink development, and has planted 38 million trees so far, with the target of planting at least 1 million tree sapling annually.\n3. 8. Provide details related to waste management by the entity, in the following format:",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 26",
+     "date": "2022-23",
+     "score": 0.6975534558296204,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "3 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "reducing emission intensity by 8% compared to conventional subcritical plants",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 8.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-226a17afe714:c141:d4259c8390",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 26,
+    "vagueness_score": 0.1125,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The report's Scope 1 and Scope 2 emission intensity was 840.75 gCO2/kWh in FY 2022-23 and 843.64 gCO2/kWh in FY 2021-22 [report:BRSR_2022-23-226a17afe714:p26:c144].",
+    "The evidence contains no reference to conventional subcritical plants or to an 8% reduction against such a baseline."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p26:c144",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results\n\nSurrounding Context: Yes, assurance has been conducted by KPMG 1. 6. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Million Metric tonnes of CO2 equivalent 335.72 303.34 Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Million Metric tonnes of CO2 equivalent 0.07 0.01 Total Scope 1 and Scope 2 emissions per rupee of turnover Million Metric tonnes of CO2 / (₹) Crore 0.001 0.002 Total Scope 1 and Scope 2 emission intensity (optional) – the relevant metric may be selected by the entity gCO2/Kwh 840.75 843.64 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Yes, assurance has been conducted by KPMG 2. 7.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| eter | Unit | FY 2022-23 (Cur­ rent Financial Year) | FY 2021-22 (Previous Financial Year) |\n| --- | --- | --- | --- |\n| Scope 1 emissions (Break-up of the GHG into H4, N2O, HFCs, PFCs, SF6, NF3, if available) Million Metric tonnes of CO2 equivalent 335.72 303.34 | | | |\n| Scope 2 emissions (Break-up of the GHG into H4, N2O, HFCs, PFCs, SF6, NF3, if available) Million Metric tonnes of CO2 equivalent 0.07 0.01 | | | |\n| Scope 1 and Scope 2 emissions per rupee of er Million Metric tonnes of CO2 / (₹) Crore 0.001 0.002 | | | |\n| Scope 1 and Scope 2 emission intensity (option­ he relevant metric may be selected by the entity gCO2/Kwh 840.75 843.64 | | | |",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 26",
+     "date": "2022-23",
+     "score": 0.03589564189314842,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-226a17afe714:c141:d4259c8390",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1_2_intensity",
+    "unit": "tCO2/₹ crore",
+    "target_reduction": 0.08,
+    "baseline_year": null,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": 2022,
+    "latest_value": 1000.0,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.5,
+    "values": {
+     "2021": 2000.0,
+     "2022": 1000.0
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2021-22",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-226a17afe714"
+     },
+     {
+      "metric": "scope1_2_intensity",
+      "fiscal_year": "2022-23",
+      "page": 26,
+      "doc_id": "BRSR_2022-23-226a17afe714"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "It also increases efficiency by around 8%.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 8.0,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-226a17afe714:c141:67940d303c",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 26,
+    "vagueness_score": 0.0948,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim cites page 26, but the provided evidence contains no text from page 26 of the report.",
+    "Page 34 reports Scope 3 emissions of 43,59,388.78 and 11,01,885.05 metric tonnes CO2e and related intensities, with no statement about an 8% efficiency increase.",
+    "Page 16 reports employee training and health-safety coverage percentages, with no efficiency metric.",
+    "Page 28 reports environmental compliance and EIA status, with no efficiency metric."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p34:c179",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 34\n\nSection: BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results\n\nImportant Metrics:\n- 0.58%: 0.58%.\n- 2022, 23, 2021, 22, 3, N2, 43,59,388.78, 11,01,885.05, 3, 24.49, 8.16, 3, 10.97, 3.06: FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Parameter Unit Total Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available) Metric tonnes of CO2 equivalent 43,59,388.78 11,01,885.05 Total Scope 3 emissions per rupee of turnover Metric tonnes of CO2 / (₹) Crore 24.49 8.16 Total Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity gCO2/kWh 10.97 3.06\n\nClimate Quantities:\n- 0.58%\n- Scopes: 3\n\nSource Text:\nof value chain partners (by value of business done with such partners) that were assessed for environmental impacts. 0.58%.\nFY 2022-23 (Current Financial Year)\n\nFY 2021-22 (Previous Financial Year)\n\nParameter Unit\n\nTotal Scope 3 emissions (Break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available)\n\nMetric tonnes of CO2 equivalent\n\n43,59,388.78 11,01,885.05\n\nTotal Scope 3 emissions per rupee of turnover\n\nMetric tonnes of CO2 / (₹) Crore\n\n24.49 8.16\n\nTotal Scope 3 emission intensity (optional) – the relevant metric may be selected by the entity\n\ngCO2/kWh 10.97 3.06",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 34",
+     "date": "2022-23",
+     "score": 0.007029679603874683,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p16:c85",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 16\n\nSection: BRSR Section C — Principle 3: Employee Well-being > Overview Sustainability Disclosures Financial Results\n\nImportant Metrics:\n- 46.18%, 12,074, 6,539, 54.15%, 12,177, 5,713, 46.92%, 923, 366, 39.6%, 894, 323, 36.13%, 7,255, 7,255, 100%, 7,700, 7,700, 100%, 1: 46.18% Male 12,074 6,539 54.15% 12,177 5,713 46.92% Female 923 366 39.6% 894 323 36.13% Total Permanent Workers 7,255 7,255 100% 7,700 7,700 100% 1.\n- 6,549, 6,549, 100%, 6,961, 6,961, 100%, 706, 706, 100%, 739, 739, 100%, 2022, 23, 2021, 22: Male 6,549 6,549 100% 6,961 6,961 100% Female 706 706 100% 739 739 100% Category FY 2022-23 Current Financial Year FY 2021-22 Previous Financial Year Total (A) On Health and safety measures On Skill upgradation Total (D) On Health and safety measures On Skill upgradation No.\n- 12,074, 4,648, 38.50%, 9,661, 80.01%, 12,177, 5,114, 42%, 9,146, 75%, 923, 318, 34.45%, 687, 74.43%, 894, 399, 45%, 673, 75%, 12,997, 4,966, 38.21%, 10,348, 79.62%, 13,071, 5,513, 42%, 9,819, 75%, 6,549, 1,471, 22.46%, 3,744, 57.17%, 6,961, 1,605, 23%, 4,044, 58%, 706, 137, 19.41%, 298, 42.21%, 739, 148, 20%, 280, 38%, 7,255, 1,608, 22.16%, 4,042, 55.71%, 7,700, 1,753, 23%, 4,324, 56%, 22, 23, 21, 22: (F) % (F / D) Employees Male 12,074 4,648 38.50% 9,661 80.01% 12,177 5,114 42% 9,146 75% Female 923 318 34.45% 687 74.43% 894 399 45% 673 75% Total 12,997 4,966 38.21% 10,348 79.62% 13,071 5,513 42% 9,819 75% Workers Male 6,549 1,471 22.46% 3,744 57.17% 6,961 1,605 23% 4,044 58% Female 706 137 19.41% 298 42.21% 739 148 20% 280 38% Total 7,255 1,608 22.16% 4,042 55.71% 7,700 1,753 23% 4,324 56% Category FY 22-23 Current Financial Year FY 21-22 Previous Financial Year Total (A) No.\n\nClimate Quantities:\n- 46.18%\n- 54.15%\n- 46.92%\n- 39.6%\n- 36.13%\n- 100%\n- 38.50%\n- 80.01%\n- 42%\n- 75%\n- 34.45%\n- 74.43%\n- 45%\n- 38.21%\n- 79.62%\n- 22.46%\n\nSource Text:\n46.18% Male 12,074 6,539 54.15% 12,177 5,713 46.92% Female 923 366 39.6% 894 323 36.13% Total Permanent Workers 7,255 7,255 100% 7,700 7,700 100%\n1. Male 6,549 6,549 100% 6,961 6,961 100% Female 706 706 100% 739 739 100% Category FY 2022-23 Current Financial Year FY 2021-22 Previous Financial Year Total (A) On Health and safety measures On Skill upgradation Total (D) On Health and safety measures On Skill upgradation No. (B) % (B/A) No. (C) % (C / A) No. (E) % (E / D) No. (F) % (F / D) Employees Male 12,074 4,648 38.50% 9,661 80.01% 12,177 5,114 42% 9,146 75% Female 923 318 34.45",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 16",
+     "date": "2022-23",
+     "score": 0.005784857086837292,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 3: Employee Well-being > Overview Sustainability Disclosures Financial Results",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p28:c151",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results\n\nImportant Metrics:\n- 1: 1.\n- 10: 10.\n- 2: If the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctuaries, biosphere reserves, wetlands, biodiversity hotspots, forests, coastal regulation zones etc.) where environmental approvals / clearances are required, please specify details in the following format: 2.\n- 11: 11.\n- 2022, 23: Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year: No EIA assessment was conducted during Financial Year 2022-23 as no new plant construction was undertaken.\n- 3: 3.\n- 12: 12.\n\nSource Text:\n1. 10. If the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctuaries, biosphere reserves, wetlands, biodiversity hotspots, forests, coastal regulation zones etc.) where environmental approvals / clearances are required, please specify details in the following format:\n2. 11. Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year: No EIA assessment was conducted during Financial Year 2022-23 as no new plant construction was undertaken.\n3. 12. Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India, such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder (Y/N).",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 28",
+     "date": "2022-23",
+     "score": 0.0015518064610660076,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "has planted 38 million trees so far",
+    "claim_type": "offset_based",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 38.0,
+    "unit": "million trees",
+    "claim_id": "BRSR_2022-23-226a17afe714:c142:efd02f2f6e",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 26,
+    "vagueness_score": 0.0288,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The FY2022-23 BRSR report lists \"38 million trees planted\" as one of the entity's achieved results.",
+    "This figure appears in the same performance summary that reports a 5% reduction in net energy intensity and a 29% reduction in specific water consumption.",
+    "A separate statement on page 9 describes a distinct future plan to plant 47 million tree saplings by 2032 from a 2012 baseline, which does not contradict the cumulative 38 million figure."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p9:c45",
+     "text": "38 million trees planted"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p9:c45",
+     "text": "5% reductio in Net energy intensity; 29%; reduction in specific water consumption and 38 million trees planted 9 million people reached so far"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p9:c45",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 9\n\nSection: BRSR Section B — Management and Process Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 18 million, 2023, 3: baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023 3.\n- 6: 6.\n- 9, 22, 23, 5, 22, 23, 5, 22, 23, 5%, 29%, 38 million, 9 million, 4: 9 adverse cases in FY 22-23 5 fatality reporter in FY 22-23 5 fatality reporter in FY 22-23 5% reductio in Net energy intensity; 29%; reduction in specific water consumption and 38 million trees planted 9 million people reached so far Governance, leadership and oversight 4.\n- 7: 7.\n- 7, 2022, 23, 5: 7 of our Intergated Annual Report 2022-23 5.\n- 8: 8.\n\nGraph or Trend Interpretation From Text:\n- baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023 3.\n\nClimate Quantities:\n- 5%\n- 29%\n- Target year: 2023\n\nSource Text:\nbaseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023\n3. 6.\nPerformance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. 9 adverse cases in FY 22-23 5 fatality reporter in FY 22-23 5 fatality reporter in FY 22-23 5% reductio in Net energy intensity; 29%; reduction in specific water consumption and 38 million trees planted 9 million people reached so far Governance, leadership and oversight\n4. 7. Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure) The statement of CMD can be found at the page no. 7 of our Intergated Annual Report 2022-23\n5. 8. Details of the highest authority responsible for implementation and oversight of the Business Responsibility policy (ies).",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 9",
+     "date": "2022-23",
+     "score": 0.9439448714256287,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "target of planting at least 1 million tree sapling annually",
+    "claim_type": "offset_based",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1.0,
+    "unit": "million tree saplings",
+    "claim_id": "BRSR_2022-23-226a17afe714:c142:cba7512440",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 26,
+    "vagueness_score": 0.0258,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "Page 26 Important Metrics list the entry \"1 million: of planting at least 1 million tree sapling annually.\"",
+    "This entry appears under BRSR Section C, Principle 6: Environment on page 26.",
+    "Page 9 corroborates an ongoing tree-planting commitment: \"We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline\" and reports \"38 million trees planted.\""
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p26:c143",
+     "text": "1 million: of planting at least 1 million tree sapling annually."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p9:c44",
+     "text": "We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p9:c45",
+     "text": "38 million trees planted"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p26:c143",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results\n\nImportant Metrics:\n- 1 million: of planting at least 1 million tree sapling annually.\n- 3: 3.\n- 8: 8.\n- 2022, 23, 2021, 22, 353.43, 264.26, 84.88, 139.83, 138.44, 23.8, 61,052.50, 2,665.74, 887.28, 440.95, 0, 0: Provide details related to waste management by the entity, in the following format: Parameter FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) Total Waste generated (in metric tonnes) Plastic waste (A) 353.43 264.26 E-waste (B) 84.88 139.83 Bio-medical waste (C) 138.44 23.8 Construction and demolition waste (D) 61,052.50 2,665.74 Battery waste (E) 887.28 440.95 Radioactive waste (F) 0 0 Other Hazardous waste.\n- 4,832.24, 3,137.14: (G) 4,832.24 3,137.14\n\nSource Text:\nof planting at least 1 million tree sapling annually.\n3. 8. Provide details related to waste management by the entity, in the following format:\nParameter\n\nFY 2022-23 (Current Financial Year)\n\nFY 2021-22 (Previous Financial Year)\n\nTotal Waste generated (in metric tonnes) Plastic waste (A) 353.43 264.26 E-waste (B) 84.88 139.83 Bio-medical waste (C) 138.44 23.8 Construction and demolition waste (D) 61,052.50 2,665.74 Battery waste (E) 887.28 440.95 Radioactive waste (F) 0 0 Other Hazardous waste. Please specify, if any (spent resin, used lube oil, containers of hazardous waste, insulation waste, FO sludge). (G)\n\n4,832.24 3,137.14",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 26",
+     "date": "2022-23",
+     "score": 0.9667285084724426,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Overview Sustainability Disclosures Financial Results",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p9:c44",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 9\n\nSection: BRSR Section B — Management and Process Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 18001, 2013, 2: 18001 SEBI LODR requirement Companies Act 2013 SDGs 2.\n- 5: 5.\n- 2032, 2032, 12%, 2032,, 34%, 2032: Zero cases of adverse business ethics At NTPC we are trying to reduce our fatality rate to zero by 2032 At NTPC we are trying to reduce our fatality rate to zero by 2032 We are committed to ensuring No human rights violation throughout our supply chain We are committed to reduce our Net energy intensity by 12% by 2032, as well as reduce our specific water consumption by 34% by 2032.\n- 47 million, 2032, 2012, 18 million, 2023, 3: We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023 3.\n- 6: 6.\n\nGraph or Trend Interpretation From Text:\n- We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023 3.\n\nClimate Quantities:\n- 12%\n- 34%\n- Baseline year: 2012\n- Target year: 2032\n\nSource Text:\n18001 SEBI LODR requirement Companies Act 2013 SDGs\n2. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any.\nZero cases of adverse business ethics At NTPC we are trying to reduce our fatality rate to zero by 2032 At NTPC we are trying to reduce our fatality rate to zero by 2032 We are committed to ensuring No human rights violation throughout our supply chain We are committed to reduce our Net energy intensity by 12% by 2032, as well as reduce our specific water consumption by 34% by 2032. We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023\n3. 6.",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 9",
+     "date": "2022-23",
+     "score": 0.6186896562576294,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p9:c45",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 9\n\nSection: BRSR Section B — Management and Process Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 18 million, 2023, 3: baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023 3.\n- 6: 6.\n- 9, 22, 23, 5, 22, 23, 5, 22, 23, 5%, 29%, 38 million, 9 million, 4: 9 adverse cases in FY 22-23 5 fatality reporter in FY 22-23 5 fatality reporter in FY 22-23 5% reductio in Net energy intensity; 29%; reduction in specific water consumption and 38 million trees planted 9 million people reached so far Governance, leadership and oversight 4.\n- 7: 7.\n- 7, 2022, 23, 5: 7 of our Intergated Annual Report 2022-23 5.\n- 8: 8.\n\nGraph or Trend Interpretation From Text:\n- baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023 3.\n\nClimate Quantities:\n- 5%\n- 29%\n- Target year: 2023\n\nSource Text:\nbaseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023\n3. 6.\nPerformance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. 9 adverse cases in FY 22-23 5 fatality reporter in FY 22-23 5 fatality reporter in FY 22-23 5% reductio in Net energy intensity; 29%; reduction in specific water consumption and 38 million trees planted 9 million people reached so far Governance, leadership and oversight\n4. 7. Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure) The statement of CMD can be found at the page no. 7 of our Intergated Annual Report 2022-23\n5. 8. Details of the highest authority responsible for implementation and oversight of the Business Responsibility policy (ies).",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 9",
+     "date": "2022-23",
+     "score": 0.045328348875045776,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "In addition to this, we are also exploring cleaner energy avenues and are looking to increase the over RE percentage in our energy mix.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": "%",
+    "claim_id": "BRSR_2022-23-226a17afe714:c142:34deedb027",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-226a17afe714",
+    "page": 26,
+    "vagueness_score": 0.7315,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "Total energy consumed from renewable sources was 497.29 TJ in FY 2021-22 and 246.70 TJ in FY 2022-23.",
+    "The report's stated numeric targets are a 12% net energy intensity reduction and a 34% specific water consumption reduction by 2032."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p9:c44",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 9\n\nSection: BRSR Section B — Management and Process Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 18001, 2013, 2: 18001 SEBI LODR requirement Companies Act 2013 SDGs 2.\n- 5: 5.\n- 2032, 2032, 12%, 2032,, 34%, 2032: Zero cases of adverse business ethics At NTPC we are trying to reduce our fatality rate to zero by 2032 At NTPC we are trying to reduce our fatality rate to zero by 2032 We are committed to ensuring No human rights violation throughout our supply chain We are committed to reduce our Net energy intensity by 12% by 2032, as well as reduce our specific water consumption by 34% by 2032.\n- 47 million, 2032, 2012, 18 million, 2023, 3: We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023 3.\n- 6: 6.\n\nGraph or Trend Interpretation From Text:\n- We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023 3.\n\nClimate Quantities:\n- 12%\n- 34%\n- Baseline year: 2012\n- Target year: 2032\n\nSource Text:\n18001 SEBI LODR requirement Companies Act 2013 SDGs\n2. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any.\nZero cases of adverse business ethics At NTPC we are trying to reduce our fatality rate to zero by 2032 At NTPC we are trying to reduce our fatality rate to zero by 2032 We are committed to ensuring No human rights violation throughout our supply chain We are committed to reduce our Net energy intensity by 12% by 2032, as well as reduce our specific water consumption by 34% by 2032. We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2023\n3. 6.",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 9",
+     "date": "2022-23",
+     "score": 0.011583246290683746,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-226a17afe714:p29:c162",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-226a17afe714\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > From non-renewable sources\n\nSurrounding Context: Total energy consumed from renewable sources (A+B+C) 246.70 TJ 497.29 TJ Total electricity consumption (D) (TJ) From non-renewable sources 74.73 352.11 Total fuel consumption (E) 37,42,448.77 TJ 33,85,265.32 TJ Energy consumption through other sources (F) - - Total energy consumed from non-renewable sources (D+E+F) 37,43,523.5 33,85,617.43 Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? 1. 2. Provide the following details related to water discharged: | Parameter Water discharge by | FY 2022-23 (Current Financial Year) FY 2021-22 (Previous Financial Year) destination and level of treatment (in kiloliters) | | --- | --- | 1. (i) To Surface water 0 0 - No treatment 4,409.98 MCM 4,287.25 MCM - With treatment – please specify level of treatment 2.\n\nStructured Table Relationships:\n- Total energy consumed from renewable sources (A+B+C) | FY 2022-23 (Current Financial Year): 246.70 TJ\n- Total energy consumed from renewable sources (A+B+C) | FY 2021-22 (Previous Financial Year): 497.29 TJ\n- Total electricity consumption (D) (TJ) | FY 2022-23 (Current Financial Year): 74.73\n- Total electricity consumption (D) (TJ) | FY 2021-22 (Previous Financial Year): 352.11\n- Total fuel consumption (E) | FY 2022-23 (Current Financial Year): 37,42,448.77 TJ\n- Total fuel consumption (E) | FY 2021-22 (Previous Financial Year): 33,85,265.32 TJ\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2022-23 (Current Financial Year): 37,43,523.5\n- Total energy consumed from non-renewable sources (D+E+F) | FY 2021-22 (Previous Financial Year): 33,85,617.43\n\nKey Values:\n- FY 2022-23 (Current Financial Year): 246.70 TJ (Total energy consumed from renewable sources (A+B+C))\n- FY 2021-22 (Previous Financial Year): 497.29 TJ (Total energy consumed from renewable sources (A+B+C))\n- FY 2022-23 (Current Financial Year): 74.73 (Total electricity consumption (D) (TJ))\n- FY 2021-22 (Previous Financial Year): 352.11 (Total electricity consumption (D) (TJ))\n- FY 2022-23 (Current Financial Year): 37,42,448.77 TJ (Total fuel consumption (E))\n- FY 2021-22 (Previous Financial Year): 33,85,265.32 TJ (Total fuel consumption (E))\n- FY 2022-23 (Current Financial Year): 37,43,523.5 (Total energy consumed from non-renewable sources (D+E+F))\n- FY 2021-22 (Previous Financial",
+     "url_or_citation": "BRSR_2022-23-226a17afe714 page 29",
+     "date": "2022-23",
+     "score": 0.009393269196152687,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > From non-renewable sources",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "To de-risk its business from transition risk, NTPC is making substantial progress towards decarbonization of energy through increasing penetration of renewables in its portfolio.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c36:97638fc979",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 8,
+    "vagueness_score": 0.8421,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The claim specifies no number, scope, baseline year, target year, metric, value, or unit, so it is too unspecific to check.",
+    "Page 8 of the BRSR states NTPC is diversifying its business portfolio in RE, Green Hydrogen, Power Trading, Consultancy and doing flexibilization of its coal fleet.",
+    "Page 30 reports total Scope 1 and Scope 2 emission intensity of 834.81 gCO2/Kwh in FY 2023-24 and 840.75 gCO2/Kwh in FY 2022-23.",
+    "Climate TRACE attributes 332,944,827 tCO2e to the company's assets in calendar year 2022 and 368,427,594 tCO2e in calendar year 2024."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p8:c34",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 8\n\nSection: BRSR Section A — General Disclosures > 26. Overview of the entity's material responsible business conduct issues\n\nImportant Metrics:\n- 26: 26.\n\nSource Text:\n26. Overview of the entity's material responsible business conduct issues\n\nPlease indicate material responsible business conduct and sustainability issues pertaining to environmental and social matters that present a risk or an opportunity to your business, rationale for identifying the same, approach to adapt or mitigate the risk along-with its financial implications, as per the following format.\n\nS. Material issue Indicate Rationale for identifying the risk / In case of risk, approach to adapt Financial No. identified whether opportunity or mitigate implications\n\nrisk or of the risk or opportunity opportunity\n\n(R/O) (Indicate\n\npositive or negative implications)\n\nNTPC is diversifying its business portfolio in RE, Green Hydrogen, Power Trading, Consultancy and doing flexibilization of its coal fleet.",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 8",
+     "date": "2023-24",
+     "score": 0.8337554931640625,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 26. Overview of the entity's material responsible business conduct issues",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c173",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23\n\nSurrounding Context: Parameter Unit FY 2023-24 FY 2022-23 (Current (Previous Financial Year) Financial Year) Total Scope 1 and Scope 2 emission intensity in gCO2/Kwh 834.81 840.75 terms of physical output Total Scope 1 and Scope 2 emission intensity (optional) - the relevant metric may be selected by the entity Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? 1. 8. NTPC is an early adopter of supercritical and ultra-supercritical boilers in India, saving ~2% fuel per unit of power and reducing emission intensity by 8% compared to conventional subcritical plants. It also increases efficiency by around 8%.\n\nStructured Table Relationships:\n- Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh | FY 2023-24 (Current Financial Year): 834.81\n- Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh | FY 2022-23 (Previous Financial Year): 840.75\n\nKey Values:\n- FY 2023-24 (Current Financial Year): 834.81 (Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh)\n- FY 2022-23 (Previous Financial Year): 840.75 (Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh)\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| Parameter | Unit | FY 2023-24 (Current Financial Year) | FY 2022-23 (Previous Financial Year) |\n| --- | --- | --- | --- |\n| Total Scope 1 and Scope 2 emission intensity in | gCO2/Kwh | 834.81 | 840.75 |\n| terms of physical output | | | |\n| Total Scope 1 and Scope 2 emission intensity | | | |\n| (optional) - the relevant metric may be | | | |\n| selected by the entity | | | |",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 30",
+     "date": "2023-24",
+     "score": 0.677304744720459,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE733E01010:2022",
+     "source_type": "registry",
+     "company_id": "INE733E01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 332,944,827 tCO2e to 41 Indian assets owned by the company in calendar year 2022 (largest: Vindhyachal power station 36,541,000 t; Rihand power station 22,622,000 t; Talcher Kaniha Super Thermal Power Station 22,515,000 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 332944827.2079686,
+      "n_assets": 41,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE733E01010:2024",
+     "source_type": "registry",
+     "company_id": "INE733E01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 368,427,594 tCO2e to 41 Indian assets owned by the company in calendar year 2024 (largest: Vindhyachal power station 36,247,000 t; Ramagundam power station 23,765,000 t; Rihand power station 22,514,000 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2024,
+      "total_t": 368427594.025197,
+      "n_assets": 41,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We are committed to reduce our energy intensity by 12% by 2032",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2032,
+    "value": 12.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c49:f9c2881101",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 11,
+    "vagueness_score": 0.0057,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 11's only dated 2032 commitment is to increase cumulative beneficiaries of community development projects to 18 million people, not an energy intensity target.",
+    "The report's emission intensity table reports Total Scope 1 and Scope 2 intensity of 834.81 gCO2/Kwh for FY 2023-24 and 840.75 for FY 2022-23.",
+    "The computed facts state insufficient data because the baseline or target year is not stated."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p11:c50",
+     "text": "We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c173",
+     "text": "Total Scope 1 and Scope 2 emission intensity in gCO2/Kwh 834.81 840.75 terms of physical output"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p11:c50",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 11\n\nSection: BRSR Section A — General Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 18 million, 2032, 1: ethics We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032 1.\n- 5: 5.\n- 2: 2.\n- 6: 6.\n- 3: Governance, leadership and oversight 3.\n- 7: 7.\n- 16, 2023, 24: Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure) The statement of CMD can be found at the page no 16 of our Integrated Annual Report 2023-24.\n- 4: 4.\n- 8: 8.\n- 9: 9 Does the entity have a specified Committee of the Board/ Director responsible for decision making on sustainability related issues?\n\nGraph or Trend Interpretation From Text:\n- ethics We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032 1.\n\nClimate Quantities:\n- Target year: 2032\n\nSource Text:\nethics\n\nWe are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032\n1. 5. Specific commitments, goals and targets set by the entity with defined timelines, if any.\n2. 6. Performance of the entity against the specific commitments, goals and targets along-with reasons in case the same are not met. Governance, leadership and oversight\n3. 7. Statement by director responsible for the business responsibility report, highlighting ESG related challenges, targets and achievements (listed entity has flexibility regarding the placement of this disclosure) The statement of CMD can be found at the page no 16 of our Integrated Annual Report 2023-24.\n4. 8. Details of the highest authority responsible for implementation and oversight of the Business Responsibility policy (ies).\n5. 9 Does the entity have a specified Committee of the Board/ Director responsible for decision making on sustainability related issues? (Yes / No). If yes, provide details.",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 11",
+     "date": "2023-24",
+     "score": 0.07173245400190353,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c173",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23\n\nSurrounding Context: Parameter Unit FY 2023-24 FY 2022-23 (Current (Previous Financial Year) Financial Year) Total Scope 1 and Scope 2 emission intensity in gCO2/Kwh 834.81 840.75 terms of physical output Total Scope 1 and Scope 2 emission intensity (optional) - the relevant metric may be selected by the entity Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? 1. 8. NTPC is an early adopter of supercritical and ultra-supercritical boilers in India, saving ~2% fuel per unit of power and reducing emission intensity by 8% compared to conventional subcritical plants. It also increases efficiency by around 8%.\n\nStructured Table Relationships:\n- Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh | FY 2023-24 (Current Financial Year): 834.81\n- Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh | FY 2022-23 (Previous Financial Year): 840.75\n\nKey Values:\n- FY 2023-24 (Current Financial Year): 834.81 (Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh)\n- FY 2022-23 (Previous Financial Year): 840.75 (Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh)\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| Parameter | Unit | FY 2023-24 (Current Financial Year) | FY 2022-23 (Previous Financial Year) |\n| --- | --- | --- | --- |\n| Total Scope 1 and Scope 2 emission intensity in | gCO2/Kwh | 834.81 | 840.75 |\n| terms of physical output | | | |\n| Total Scope 1 and Scope 2 emission intensity | | | |\n| (optional) - the relevant metric may be | | | |\n| selected by the entity | | | |",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 30",
+     "date": "2023-24",
+     "score": 0.042717963457107544,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c49:f9c2881101",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1_2_intensity_physical",
+    "unit": "gCO2/Kwh",
+    "target_reduction": 0.12,
+    "baseline_year": null,
+    "target_year": 2032,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 834.81,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.007065120428189187,
+    "values": {
+     "2022": 840.75,
+     "2023": 834.81
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2022-23",
+      "page": 30,
+      "doc_id": "BRSR_2023-24-1a7d02b524f8"
+     },
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2023-24",
+      "page": 30,
+      "doc_id": "BRSR_2023-24-1a7d02b524f8"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "5.20 % reduction in Net energy intensity",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": 2012,
+    "target_year": 2032,
+    "value": 5.2,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c49:35dae0566e",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 11,
+    "vagueness_score": 0.0111,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.97,
+   "rationale": [
+    "The reported intensity tables cover FY2023-24 and FY2022-23 only, with no FY2012-13 baseline value reported. [report:BRSR_2023-24-1a7d02b524f8:p27:c151] [report:BRSR_2023-24-1a7d02b524f8:p30:c173]",
+    "Energy intensity in terms of physical output was 10.01 MJ/kWh in FY2022-23 and 9.97 MJ/kWh in FY2023-24. [report:BRSR_2023-24-1a7d02b524f8:p27:c151]",
+    "Total Scope 1 and Scope 2 emission intensity was 840.75 gCO2/Kwh in FY2022-23 and 834.81 gCO2/Kwh in FY2023-24. [report:BRSR_2023-24-1a7d02b524f8:p30:c173]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p27:c151",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators\n\nImportant Metrics:\n- 3942141.11, 3743144.58, 2176, 2103, 7934.54, 7669, 9.97, 10.01: (A+B+C+D+E+F) 3942141.11 3743144.58 Energy Intensity Per Rupee of Turnover 2176 2103 (Total Energy Consumed / Revenue From Operations) (KJ/Rs.) Energy Intensity Per Rupee Of Turnover Adjusted For Purchasing 7934.54 7669 Power Parity (PPP)(Total Energy Consumed / Revenue From Operations Adjusted For PPP) (KJ/USD) Energy Intensity In Terms Of Physical Output (MJ/kWh) 9.97 10.01 Energy Intensity (Optional) - The Relevant Metric May Be Selected By The Entity Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n\nSource Text:\n(A+B+C+D+E+F) 3942141.11 3743144.58 Energy Intensity Per Rupee of Turnover 2176 2103 (Total Energy Consumed / Revenue From Operations) (KJ/Rs.)\nEnergy Intensity Per Rupee Of Turnover Adjusted For Purchasing 7934.54 7669 Power Parity (PPP)(Total Energy Consumed / Revenue From Operations Adjusted For PPP) (KJ/USD) Energy Intensity In Terms Of Physical Output (MJ/kWh) 9.97 10.01\n\nEnergy Intensity (Optional) - The Relevant Metric May Be Selected By The Entity\n\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes assurance has been carried out by M/S BUREAU VERITAS.",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 27",
+     "date": "2023-24",
+     "score": 0.02808048203587532,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c173",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23\n\nSurrounding Context: Parameter Unit FY 2023-24 FY 2022-23 (Current (Previous Financial Year) Financial Year) Total Scope 1 and Scope 2 emission intensity in gCO2/Kwh 834.81 840.75 terms of physical output Total Scope 1 and Scope 2 emission intensity (optional) - the relevant metric may be selected by the entity Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? 1. 8. NTPC is an early adopter of supercritical and ultra-supercritical boilers in India, saving ~2% fuel per unit of power and reducing emission intensity by 8% compared to conventional subcritical plants. It also increases efficiency by around 8%.\n\nStructured Table Relationships:\n- Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh | FY 2023-24 (Current Financial Year): 834.81\n- Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh | FY 2022-23 (Previous Financial Year): 840.75\n\nKey Values:\n- FY 2023-24 (Current Financial Year): 834.81 (Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh)\n- FY 2022-23 (Previous Financial Year): 840.75 (Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh)\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| Parameter | Unit | FY 2023-24 (Current Financial Year) | FY 2022-23 (Previous Financial Year) |\n| --- | --- | --- | --- |\n| Total Scope 1 and Scope 2 emission intensity in | gCO2/Kwh | 834.81 | 840.75 |\n| terms of physical output | | | |\n| Total Scope 1 and Scope 2 emission intensity | | | |\n| (optional) - the relevant metric may be | | | |\n| selected by the entity | | | |",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 30",
+     "date": "2023-24",
+     "score": 0.02317340485751629,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c49:35dae0566e",
+    "status": "insufficient_data",
+    "reason": "baseline FY2012-13 not reported (reported: FY2022-23, FY2023-24)",
+    "series": "scope1_2_intensity_physical",
+    "unit": "gCO2/Kwh",
+    "target_reduction": 0.052000000000000005,
+    "baseline_year": 2012,
+    "target_year": 2032,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 834.81,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.007065120428189187,
+    "values": {
+     "2022": 840.75,
+     "2023": 834.81
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2022-23",
+      "page": 30,
+      "doc_id": "BRSR_2023-24-1a7d02b524f8"
+     },
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2023-24",
+      "page": 30,
+      "doc_id": "BRSR_2023-24-1a7d02b524f8"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "These efforts, detailed under the \"Energy Conservation\" section, reflect our commitment to energy efficiency and sustainable operations.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c154:015d801089",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 28,
+    "vagueness_score": 0.7925,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.95,
+   "rationale": [
+    "The claim states only that efforts \"reflect our commitment to energy efficiency and sustainable operations\" and provides no number, scope, baseline year, or target year.",
+    "A claim with no metric, value, unit, or date is too unspecific to check against reported figures or registry data.",
+    "The available evidence includes energy consumption and intensity figures but contains no checkable assertion matching this generic commitment wording."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p27:c151",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators\n\nImportant Metrics:\n- 3942141.11, 3743144.58, 2176, 2103, 7934.54, 7669, 9.97, 10.01: (A+B+C+D+E+F) 3942141.11 3743144.58 Energy Intensity Per Rupee of Turnover 2176 2103 (Total Energy Consumed / Revenue From Operations) (KJ/Rs.) Energy Intensity Per Rupee Of Turnover Adjusted For Purchasing 7934.54 7669 Power Parity (PPP)(Total Energy Consumed / Revenue From Operations Adjusted For PPP) (KJ/USD) Energy Intensity In Terms Of Physical Output (MJ/kWh) 9.97 10.01 Energy Intensity (Optional) - The Relevant Metric May Be Selected By The Entity Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n\nSource Text:\n(A+B+C+D+E+F) 3942141.11 3743144.58 Energy Intensity Per Rupee of Turnover 2176 2103 (Total Energy Consumed / Revenue From Operations) (KJ/Rs.)\nEnergy Intensity Per Rupee Of Turnover Adjusted For Purchasing 7934.54 7669 Power Parity (PPP)(Total Energy Consumed / Revenue From Operations Adjusted For PPP) (KJ/USD) Energy Intensity In Terms Of Physical Output (MJ/kWh) 9.97 10.01\n\nEnergy Intensity (Optional) - The Relevant Metric May Be Selected By The Entity\n\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes assurance has been carried out by M/S BUREAU VERITAS.",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 27",
+     "date": "2023-24",
+     "score": 0.29377928376197815,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p27:c150",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators\n\nImportant Metrics:\n- 2023, 24, 2022, 23, 82.6, 97, 2317.92, 246.7, 2400.52, 343.7, 376.1, 352.11, 3939364.49, 3742448.77, 3939740.6, 3742800.9, 3942141.11, 3743144.58, 2176, 2103: Details of total energy consumption (in Joules or multiples) and energy intensity, in the following format: Parameter FY 2023-24 FY 2022-23 (Current (Previous Financial Financial Year) (TJ) Year) (TJ) From Renewable Sources Total Electricity Consumption (A) 82.6 97 Total Fuel Consumption (B) 2317.92 246.7 Energy Consumption Through Other Sources (C) - Total Energy Consumed From Renewable Sources (A+B+C) 2400.52 343.7 From Non-Renewable Sources Total Electricity Consumption (D) 376.1 352.11 Total Fuel Consumption (E) 3939364.49 3742448.77 Energy Consumption Through Other Sources (F) - Total Energy Consumed From Non Renewable Sources (D+E+F) 3939740.6 3742800.9 Total Energy Consumed (A+B+C+D+E+F) 3942141.11 3743144.58 Energy Intensity Per Rupee of Turnover 2176 2103 (Total Energy Consumed / Revenue From Operations) (KJ/Rs.)\n\nSource Text:\nDetails of total energy consumption (in Joules or multiples) and energy intensity, in the following format: Parameter FY 2023-24 FY 2022-23\n(Current (Previous Financial Financial Year) (TJ) Year) (TJ)\n\nFrom Renewable Sources Total Electricity Consumption (A) 82.6 97 Total Fuel Consumption (B) 2317.92 246.7 Energy Consumption Through Other Sources (C) - Total Energy Consumed From Renewable Sources (A+B+C) 2400.52 343.7 From Non-Renewable Sources Total Electricity Consumption (D) 376.1 352.11 Total Fuel Consumption (E) 3939364.49 3742448.77 Energy Consumption Through Other Sources (F) - Total Energy Consumed From Non Renewable Sources (D+E+F) 3939740.6 3742800.9 Total Energy Consumed (A+B+C+D+E+F) 3942141.11 3743144.58 Energy Intensity Per Rupee of Turnover 2176 2103 (Total Energy Consumed / Revenue From Operations) (KJ/Rs.)",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 27",
+     "date": "2023-24",
+     "score": 0.26152878999710083,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We have adopted cleaner, more energy-efficient technologies to reduce GHG emissions per unit of electricity.",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c168:ae235a38a7",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 30,
+    "vagueness_score": 0.5457,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "Total Scope 1 and Scope 2 emission intensity fell from 840.75 gCO2/kWh in FY 2022-23 to 834.81 gCO2/kWh in FY 2023-24, a direct reduction in GHG emissions per unit of electricity. [report:BRSR_2023-24-1a7d02b524f8:p30:c173] The report states the company adopted supercritical and ultra-supercritical boilers, reducing emission intensity by 8% compared to conventional subcritical plants. [report:BRSR_2023-24-1a7d02b524f8:p30:c173]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c173",
+     "text": "Total Scope 1 and Scope 2 emission intensity in gCO2/Kwh 834.81 840.75"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c173",
+     "text": "NTPC is an early adopter of supercritical and ultra-supercritical boilers in India, saving ~2% fuel per unit of power and reducing emission intensity by 8% compared to conventional subcritical plants."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c173",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23\n\nSurrounding Context: Parameter Unit FY 2023-24 FY 2022-23 (Current (Previous Financial Year) Financial Year) Total Scope 1 and Scope 2 emission intensity in gCO2/Kwh 834.81 840.75 terms of physical output Total Scope 1 and Scope 2 emission intensity (optional) - the relevant metric may be selected by the entity Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? 1. 8. NTPC is an early adopter of supercritical and ultra-supercritical boilers in India, saving ~2% fuel per unit of power and reducing emission intensity by 8% compared to conventional subcritical plants. It also increases efficiency by around 8%.\n\nStructured Table Relationships:\n- Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh | FY 2023-24 (Current Financial Year): 834.81\n- Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh | FY 2022-23 (Previous Financial Year): 840.75\n\nKey Values:\n- FY 2023-24 (Current Financial Year): 834.81 (Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh)\n- FY 2022-23 (Previous Financial Year): 840.75 (Total Scope 1 and Scope 2 emission intensity in / gCO2/Kwh)\n\nClimate Quantities:\n- Scopes: 1, 2\n\nOriginal Table:\n| Parameter | Unit | FY 2023-24 (Current Financial Year) | FY 2022-23 (Previous Financial Year) |\n| --- | --- | --- | --- |\n| Total Scope 1 and Scope 2 emission intensity in | gCO2/Kwh | 834.81 | 840.75 |\n| terms of physical output | | | |\n| Total Scope 1 and Scope 2 emission intensity | | | |\n| (optional) - the relevant metric may be | | | |\n| selected by the entity | | | |",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 30",
+     "date": "2023-24",
+     "score": 0.15689527988433838,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c168:ae235a38a7",
+    "status": "insufficient_data",
+    "reason": "not a quantified percentage reduction target",
+    "series": "",
+    "unit": null,
+    "target_reduction": null,
+    "baseline_year": null,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": null,
+    "latest_value": null,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": null,
+    "values": {},
+    "sources": []
+   },
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "In addition to this, we are also exploring cleaner energy avenues and are looking to increase the over RE percentage in our energy mix.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c168:f73f9c73fc",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 30,
+    "vagueness_score": 0.7315,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "NTPC's report states it is making substantial progress towards decarbonization of energy through increasing penetration of renewables in its portfolio. [report:BRSR_2023-24-1a7d02b524f8:p8:c36]",
+    "Total Energy Consumed From Renewable Sources rose from 343.7 TJ in FY2022-23 to 2400.52 TJ in FY2023-24, while total energy consumed rose from 3743144.58 TJ to 3942141.11 TJ. [report:BRSR_2023-24-1a7d02b524f8:p27:c153]",
+    "No specific RE percentage target, baseline year, or target year is stated in the report for the claimed increase."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p27:c153",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators\n\nSurrounding Context: 1. 4. Details on assessment of value chain partners: % of value chain partners (by value of business done with such partners) that were assessments Child Labour 100% Forced/Involuntary Labour 100% Sexual Harassment 100% Discrimination at workplace 100% Wages 100% Other-Please specify 100% * All the NTPC's vendor adheres to the Human rights policy which is covered under its GCC 2. 5. Provide details of any corrective actions taken or underway to address significant risks / concerns arising from the assessments at Question 4 above.\n\nStructured Table Relationships:\n- Total Electricity Consumption (A) | FY 2023-24 (Current Financial Year) (TJ): 82.6\n- Total Electricity Consumption (A) | FY 2022-23 (Previous Financial Year) (TJ): 97\n- Total Fuel Consumption (B) | FY 2023-24 (Current Financial Year) (TJ): 2317.92\n- Total Fuel Consumption (B) | FY 2022-23 (Previous Financial Year) (TJ): 246.7\n- Total Energy Consumed From Renewable Sources (A+B+C) | FY 2023-24 (Current Financial Year) (TJ): 2400.52\n- Total Energy Consumed From Renewable Sources (A+B+C) | FY 2022-23 (Previous Financial Year) (TJ): 343.7\n- Total Electricity Consumption (D) | FY 2023-24 (Current Financial Year) (TJ): 376.1\n- Total Electricity Consumption (D) | FY 2022-23 (Previous Financial Year) (TJ): 352.11\n- Total Fuel Consumption (E) | FY 2023-24 (Current Financial Year) (TJ): 3939364.49\n- Total Fuel Consumption (E) | FY 2022-23 (Previous Financial Year) (TJ): 3742448.77\n- Total Energy Consumed From Non Renewable Sources (D+E+F) | FY 2023-24 (Current Financial Year) (TJ): 3939740.6\n- Total Energy Consumed From Non Renewable Sources (D+E+F) | FY 2022-23 (Previous Financial Year) (TJ): 3742800.9\n- Total Energy Consumed (A+B+C+D+E+F) | FY 2023-24 (Current Financial Year) (TJ): 3942141.11\n- Total Energy Consumed (A+B+C+D+E+F) | FY 2022-23 (Previous Financial Year) (TJ): 3743144.58\n- Energy Intensity Per Rupee of Turnover (Total Energy Consumed / Revenue From Operations) (KJ/Rs.) | FY 2023-24 (Current Financial Year) (TJ): 2176\n- Energy Intensity Per Rupee of Turnover (Total Energy Consumed / Revenue From Operations) (KJ/Rs.) | FY 2022-23 (Previous Financial Year) (TJ): 2103\n- Energy Intensity Per Rupee Of Turnover Adjusted For Purchasing Power Pa",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 27",
+     "date": "2023-24",
+     "score": 0.017985746264457703,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p8:c36",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 8\n\nSection: BRSR Section A — General Disclosures > 26. Overview of the entity's material responsible business conduct issues\n\nGraph or Trend Interpretation From Text:\n- to withstand cyclones and floods while our cooling systems are designed to withstand the increase in temperatures brought forth by climate change.\n- The risks associated with the increase in sea levels, water stress situations, increased heat waves, erratic rainfall and frequent natural disasters may impact the business.\n\nSource Text:\nto withstand cyclones and floods while our cooling systems are designed to withstand the increase in temperatures brought forth by climate change.\nClimate change is posing both physical and transition risks to all business entities including NTPC. The risks associated with the increase in sea levels, water stress situations, increased heat waves, erratic rainfall and frequent natural disasters may impact the business.\n\nTo de-risk its business from transition risk, NTPC is making substantial progress towards decarbonization of energy through increasing penetration of renewables in its portfolio.\n\nRising climate change concerns and threats may bring future policy and regulatory risks in terms of carbon tax and cess.\n\nThe proactive measures for water conservation include process improvements and technology adoption in all possible manners. Some of the key measures being adopted at power generating stations are:\n\nWater is an essential resource for the NTPC, and hence water scarcity can significantly impact the operations of NTPC.",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 8",
+     "date": "2023-24",
+     "score": 0.01681373454630375,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 26. Overview of the entity's material responsible business conduct issues",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Yes, we embrace our ethical duty to support the country's endeavors in reducing GHG emissions and mitigating climate change.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c168:fe85e42c07",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 30,
+    "vagueness_score": 0.8335,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.97,
+   "rationale": [
+    "Total Scope 1 and Scope 2 emission intensity was 834.81 gCO2/kWh in FY 2023-24, down from 840.75 in FY 2022-23. [c167]",
+    "The report commits to reducing energy intensity by 12% by 2032 and planting 47 million tree saplings by 2032. [c49]",
+    "The claim is a general statement of ethical duty with no number, scope, baseline year, or target year to verify."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p11:c49",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 11\n\nSection: BRSR Section A — General Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 12%, 2032,, 3.81, 2.5, 2032: We are committed to reduce our energy intensity by 12% by 2032, as well as reduce our specific water consumption from 3.81 to 2.5 l/kWh by 2032.\n- 47 million, 2032, 2012, 5.20 %, 1 %, 39 million: We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline 5.20 % reduction in Net energy intensity/ 1 % reduction in specific water consumption and 39 million trees planted.\n- 18 million, 2032: We are comitted to ensuring No human rights violation througout our supply chain At NTPC we are committed to reduce our fatality rate to zero At NTPC we are committed to reduce our fatality rate to zero Zero cases of adverse business ethics We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032\n\nGraph or Trend Interpretation From Text:\n- We are comitted to ensuring No human rights violation througout our supply chain At NTPC we are committed to reduce our fatality rate to zero At NTPC we are committed to reduce our fatality rate to zero Zero cases of adverse business ethics We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032\n\nClimate Quantities:\n- 12%\n- 5.20 %\n- 1 %\n- Baseline year: 2012\n- Target year: 2032\n\nSource Text:\nWe are committed to reduce our energy intensity by 12% by 2032, as well as reduce our specific water consumption from 3.81 to 2.5 l/kWh by 2032. We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline 5.20 % reduction in Net energy intensity/ 1 % reduction in specific water consumption and 39 million trees planted.\n\nWe are comitted to ensuring No human rights violation througout our supply chain\n\nAt NTPC we are committed to reduce our fatality rate to zero\n\nAt NTPC we are committed to reduce our fatality rate to zero\n\nZero cases of adverse business ethics\n\nWe are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 11",
+     "date": "2023-24",
+     "score": 0.040772486478090286,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c167",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23\n\nImportant Metrics:\n- 2023, 24, 2022, 23, 1, 2, 834.81, 840.75, 1, 2: Parameter Unit FY 2023-24 FY 2022-23 (Current (Previous Financial Year) Financial Year) Total Scope 1 and Scope 2 emission intensity in gCO2/Kwh 834.81 840.75 terms of physical output Total Scope 1 and Scope 2 emission intensity (optional) - the relevant metric may be selected by the entity Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nParameter Unit FY 2023-24 FY 2022-23\n\n(Current (Previous Financial Year) Financial Year) Total Scope 1 and Scope 2 emission intensity in gCO2/Kwh 834.81 840.75 terms of physical output Total Scope 1 and Scope 2 emission intensity (optional) - the relevant metric may be selected by the entity\n\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency: Yes, assurance has been carried out by Bureau Veritas.",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 30",
+     "date": "2023-24",
+     "score": 0.020476151257753372,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "saving ~2% fuel per unit of power",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 2.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c168:25d6ae4128",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 30,
+    "vagueness_score": 0.0419,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.75,
+   "rationale": [
+    "Energy intensity in terms of physical output was 10.01 MJ/kWh in FY 2022-23 and 9.97 MJ/kWh in FY 2023-24. [report:BRSR_2023-24-1a7d02b524f8:p27:c151] \"Energy Intensity In Terms Of Physical Output (MJ/kWh) 9.97 10.01\"",
+    "A move from 10.01 to 9.97 MJ/kWh is only about a 0.4% reduction, not the claimed ~2% saving in fuel per unit of power."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p27:c151",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators\n\nImportant Metrics:\n- 3942141.11, 3743144.58, 2176, 2103, 7934.54, 7669, 9.97, 10.01: (A+B+C+D+E+F) 3942141.11 3743144.58 Energy Intensity Per Rupee of Turnover 2176 2103 (Total Energy Consumed / Revenue From Operations) (KJ/Rs.) Energy Intensity Per Rupee Of Turnover Adjusted For Purchasing 7934.54 7669 Power Parity (PPP)(Total Energy Consumed / Revenue From Operations Adjusted For PPP) (KJ/USD) Energy Intensity In Terms Of Physical Output (MJ/kWh) 9.97 10.01 Energy Intensity (Optional) - The Relevant Metric May Be Selected By The Entity Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n\nSource Text:\n(A+B+C+D+E+F) 3942141.11 3743144.58 Energy Intensity Per Rupee of Turnover 2176 2103 (Total Energy Consumed / Revenue From Operations) (KJ/Rs.)\nEnergy Intensity Per Rupee Of Turnover Adjusted For Purchasing 7934.54 7669 Power Parity (PPP)(Total Energy Consumed / Revenue From Operations Adjusted For PPP) (KJ/USD) Energy Intensity In Terms Of Physical Output (MJ/kWh) 9.97 10.01\n\nEnergy Intensity (Optional) - The Relevant Metric May Be Selected By The Entity\n\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes, name of the external agency. Yes assurance has been carried out by M/S BUREAU VERITAS.",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 27",
+     "date": "2023-24",
+     "score": 0.01132877916097641,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > PRINCIPLE 6: Businesses should respect and make efforts to protect and restore the environment Essential Indicators",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "reducing emission intensity by 8% compared to conventional subcritical plants",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 8.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c168:1d73260eaf",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 30,
+    "vagueness_score": 0.1125,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 30 of the report contains only the phrase \"by around 8%\" and does not connect it to emission intensity or conventional subcritical plants. [report:BRSR_2023-24-1a7d02b524f8:p30:c169]",
+    "The computed scope 1 and 2 intensity values are 840.75 gCO2/kWh in 2022 and 834.81 gCO2/kWh in 2023, with baseline or target year not stated. [COMPUTED FACTS]",
+    "No provided evidence mentions conventional subcritical plants or an emission-intensity comparison against them."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c169",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23\n\nImportant Metrics:\n- 8%: by around 8%.\n- 39 million, 1 million: We are also working carbon sink development, and has planted 39 million trees so far, with the target of planting at least 1 million tree saplings annually.\n- 2: 2.\n- 9: 9.\n\nGraph or Trend Interpretation From Text:\n- In addition to this, we are also exploring cleaner energy avenues and are looking to increase the over RE percentage in our energy mix.\n\nClimate Quantities:\n- 8%\n\nSource Text:\nby around 8%. In addition to this, we are also exploring cleaner energy avenues and are looking to increase the over RE percentage in our energy mix.\nWe are also working carbon sink development, and has planted 39 million trees so far, with the target of planting at least 1 million tree saplings annually.\n2. 9. Provide details related to waste management by the entity, in the following format:",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 30",
+     "date": "2023-24",
+     "score": 0.03424488380551338,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c168:1d73260eaf",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1_2_intensity_physical",
+    "unit": "gCO2/Kwh",
+    "target_reduction": 0.08,
+    "baseline_year": null,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": 2023,
+    "latest_value": 834.81,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": -0.007065120428189187,
+    "values": {
+     "2022": 840.75,
+     "2023": 834.81
+    },
+    "sources": [
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2022-23",
+      "page": 30,
+      "doc_id": "BRSR_2023-24-1a7d02b524f8"
+     },
+     {
+      "metric": "scope1_2_intensity_physical",
+      "fiscal_year": "2023-24",
+      "page": 30,
+      "doc_id": "BRSR_2023-24-1a7d02b524f8"
+     }
+    ]
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "It also increases efficiency by around 8%.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 8.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c168:6e1d36c99f",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 30,
+    "vagueness_score": 0.0948,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The claim refers to an unspecified “efficiency” increase of around 8% with no defined metric, baseline, or scope identifying what “it” is or what efficiency is measured.",
+    "The only matching evidence is a fragment on page 30 stating “by around 8%,” which does not define what the figure refers to.",
+    "Without a specific efficiency metric or baseline, the claim cannot be checked against any reported figure."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c169",
+     "text": "by around 8%."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c169",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23\n\nImportant Metrics:\n- 8%: by around 8%.\n- 39 million, 1 million: We are also working carbon sink development, and has planted 39 million trees so far, with the target of planting at least 1 million tree saplings annually.\n- 2: 2.\n- 9: 9.\n\nGraph or Trend Interpretation From Text:\n- In addition to this, we are also exploring cleaner energy avenues and are looking to increase the over RE percentage in our energy mix.\n\nClimate Quantities:\n- 8%\n\nSource Text:\nby around 8%. In addition to this, we are also exploring cleaner energy avenues and are looking to increase the over RE percentage in our energy mix.\nWe are also working carbon sink development, and has planted 39 million trees so far, with the target of planting at least 1 million tree saplings annually.\n2. 9. Provide details related to waste management by the entity, in the following format:",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 30",
+     "date": "2023-24",
+     "score": 0.7751068472862244,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "has planted 39 million trees so far",
+    "claim_type": "offset_based",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 39.0,
+    "unit": "million",
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c169:3992df27eb",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 30,
+    "vagueness_score": 0.0296,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.95,
+   "rationale": [
+    "The company's BRSR report states it is planning to plant 47 million tree saplings by 2032 from a 2012 baseline and that 39 million trees have been planted.",
+    "The report text reads: \"and 39 million trees planted.\"",
+    "This directly matches the claim that the company has planted 39 million trees so far."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p11:c49",
+     "text": "and 39 million trees planted."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p11:c49",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 11\n\nSection: BRSR Section A — General Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 12%, 2032,, 3.81, 2.5, 2032: We are committed to reduce our energy intensity by 12% by 2032, as well as reduce our specific water consumption from 3.81 to 2.5 l/kWh by 2032.\n- 47 million, 2032, 2012, 5.20 %, 1 %, 39 million: We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline 5.20 % reduction in Net energy intensity/ 1 % reduction in specific water consumption and 39 million trees planted.\n- 18 million, 2032: We are comitted to ensuring No human rights violation througout our supply chain At NTPC we are committed to reduce our fatality rate to zero At NTPC we are committed to reduce our fatality rate to zero Zero cases of adverse business ethics We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032\n\nGraph or Trend Interpretation From Text:\n- We are comitted to ensuring No human rights violation througout our supply chain At NTPC we are committed to reduce our fatality rate to zero At NTPC we are committed to reduce our fatality rate to zero Zero cases of adverse business ethics We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032\n\nClimate Quantities:\n- 12%\n- 5.20 %\n- 1 %\n- Baseline year: 2012\n- Target year: 2032\n\nSource Text:\nWe are committed to reduce our energy intensity by 12% by 2032, as well as reduce our specific water consumption from 3.81 to 2.5 l/kWh by 2032. We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline 5.20 % reduction in Net energy intensity/ 1 % reduction in specific water consumption and 39 million trees planted.\n\nWe are comitted to ensuring No human rights violation througout our supply chain\n\nAt NTPC we are committed to reduce our fatality rate to zero\n\nAt NTPC we are committed to reduce our fatality rate to zero\n\nZero cases of adverse business ethics\n\nWe are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 11",
+     "date": "2023-24",
+     "score": 0.8395887017250061,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "with the target of planting at least 1 million tree saplings annually",
+    "claim_type": "offset_based",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1.0,
+    "unit": "million",
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c169:d8e86af4e1",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 30,
+    "vagueness_score": 0.0225,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 30 contains only the phrase \"of planting at least 1 million tree saplings annually,\" which repeats the claim's own wording and gives no separate figure, scope, or date for the target. [report:BRSR_2023-24-1a7d02b524f8:p30:c170]",
+    "Page 11 reports a different tree commitment: \"We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline\" and \"39 million trees planted.\" [report:BRSR_2023-24-1a7d02b524f8:p11:c49]",
+    "No registry entry or reported figure in the evidence confirms an annual target of at least 1 million tree saplings. [registry:sbti:INE733E01010] [registry:climatetrace:INE733E01010:2022]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c170",
+     "text": "of planting at least 1 million tree saplings annually."
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p11:c49",
+     "text": "We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p11:c49",
+     "text": "39 million trees planted."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c170",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23\n\nImportant Metrics:\n- 1 million: of planting at least 1 million tree saplings annually.\n- 2: 2.\n- 9: 9.\n- 2023, 24, 2022, 23: Provide details related to waste management by the entity, in the following format: Parameter FY 2023-24 FY 2022-23 (Current (Previous Financial Year) Financial Year)\n\nSource Text:\nof planting at least 1 million tree saplings annually.\n2. 9. Provide details related to waste management by the entity, in the following format:\nParameter FY 2023-24 FY 2022-23\n\n(Current (Previous Financial Year) Financial Year)",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 30",
+     "date": "2023-24",
+     "score": 0.979473888874054,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p11:c49",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 11\n\nSection: BRSR Section A — General Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9\n\nImportant Metrics:\n- 12%, 2032,, 3.81, 2.5, 2032: We are committed to reduce our energy intensity by 12% by 2032, as well as reduce our specific water consumption from 3.81 to 2.5 l/kWh by 2032.\n- 47 million, 2032, 2012, 5.20 %, 1 %, 39 million: We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline 5.20 % reduction in Net energy intensity/ 1 % reduction in specific water consumption and 39 million trees planted.\n- 18 million, 2032: We are comitted to ensuring No human rights violation througout our supply chain At NTPC we are committed to reduce our fatality rate to zero At NTPC we are committed to reduce our fatality rate to zero Zero cases of adverse business ethics We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032\n\nGraph or Trend Interpretation From Text:\n- We are comitted to ensuring No human rights violation througout our supply chain At NTPC we are committed to reduce our fatality rate to zero At NTPC we are committed to reduce our fatality rate to zero Zero cases of adverse business ethics We are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032\n\nClimate Quantities:\n- 12%\n- 5.20 %\n- 1 %\n- Baseline year: 2012\n- Target year: 2032\n\nSource Text:\nWe are committed to reduce our energy intensity by 12% by 2032, as well as reduce our specific water consumption from 3.81 to 2.5 l/kWh by 2032. We are also planning to plant 47 million tree sapling by 2032 from 2012 baseline 5.20 % reduction in Net energy intensity/ 1 % reduction in specific water consumption and 39 million trees planted.\n\nWe are comitted to ensuring No human rights violation througout our supply chain\n\nAt NTPC we are committed to reduce our fatality rate to zero\n\nAt NTPC we are committed to reduce our fatality rate to zero\n\nZero cases of adverse business ethics\n\nWe are targeting to increase the Number of cumulative beneficiaries of our community development projects to 18 million people by 2032",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 11",
+     "date": "2023-24",
+     "score": 0.5392799973487854,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Disclosure Questions P1 P2 P3 P4 P5 P6 P7 P8 P9",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE733E01010",
+     "source_type": "registry",
+     "company_id": "INE733E01010",
+     "text": "The listed company (ISIN INE733E01010) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE733E01010:2022",
+     "source_type": "registry",
+     "company_id": "INE733E01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 332,944,827 tCO2e to 41 Indian assets owned by the company in calendar year 2022 (largest: Vindhyachal power station 36,541,000 t; Rihand power station 22,622,000 t; Talcher Kaniha Super Thermal Power Station 22,515,000 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 332944827.2079686,
+      "n_assets": 41,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Additionally, NTPC is actively investing in renewable energy projects and energy efficiency initiatives to reduce its overall carbon footprint.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c195:a8b848e531",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 34,
+    "vagueness_score": 0.5064,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "NTPC is diversifying its business portfolio in RE, Green Hydrogen, Power Trading, Consultancy and doing flexibilization of its coal fleet. [report:BRSR_2023-24-1a7d02b524f8:p8:c34]",
+    "NTPC is making substantial progress towards decarbonization of energy through increasing penetration of renewables in its portfolio. [report:BRSR_2023-24-1a7d02b524f8:p8:c36]",
+    "NTPC has adopted cleaner, more energy-efficient technologies to reduce GHG emissions per unit of electricity and is transitioning from sub-critical to supercritical and ultra-supercritical technology. [report:BRSR_2023-24-1a7d02b524f8:p30:c168]",
+    "NTPC is exploring cleaner energy avenues and looking to increase the over RE percentage in its energy mix. [report:BRSR_2023-24-1a7d02b524f8:p30:c168]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p8:c36",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 8\n\nSection: BRSR Section A — General Disclosures > 26. Overview of the entity's material responsible business conduct issues\n\nGraph or Trend Interpretation From Text:\n- to withstand cyclones and floods while our cooling systems are designed to withstand the increase in temperatures brought forth by climate change.\n- The risks associated with the increase in sea levels, water stress situations, increased heat waves, erratic rainfall and frequent natural disasters may impact the business.\n\nSource Text:\nto withstand cyclones and floods while our cooling systems are designed to withstand the increase in temperatures brought forth by climate change.\nClimate change is posing both physical and transition risks to all business entities including NTPC. The risks associated with the increase in sea levels, water stress situations, increased heat waves, erratic rainfall and frequent natural disasters may impact the business.\n\nTo de-risk its business from transition risk, NTPC is making substantial progress towards decarbonization of energy through increasing penetration of renewables in its portfolio.\n\nRising climate change concerns and threats may bring future policy and regulatory risks in terms of carbon tax and cess.\n\nThe proactive measures for water conservation include process improvements and technology adoption in all possible manners. Some of the key measures being adopted at power generating stations are:\n\nWater is an essential resource for the NTPC, and hence water scarcity can significantly impact the operations of NTPC.",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 8",
+     "date": "2023-24",
+     "score": 0.9120250940322876,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 26. Overview of the entity's material responsible business conduct issues",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p30:c168",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 30\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23\n\nImportant Metrics:\n- 1: 1.\n- 8: 8.\n- 2%, 8%: NTPC is an early adopter of supercritical and ultra-supercritical boilers in India, saving ~2% fuel per unit of power and reducing emission intensity by 8% compared to conventional subcritical plants.\n- 8%: It also increases efficiency by around 8%.\n\nGraph or Trend Interpretation From Text:\n- In addition to this, we are also exploring cleaner energy avenues and are looking to increase the over RE percentage in our energy mix.\n\nClimate Quantities:\n- 2%\n- 8%\n\nSource Text:\nhas been carried out by an external agency? (Y/N) If yes, name of the external agency: Yes, assurance has been carried out by Bureau Veritas.\n1. 8. Does the entity have any project related to reducing Green House Gas emission? If yes, then provide details. Yes, we embrace our ethical duty to support the country's endeavors in reducing GHG emissions and mitigating climate change. We have adopted cleaner, more energy-efficient technologies to reduce GHG emissions per unit of electricity. We're transitioning from sub-critical to supercritical and ultra-supercritical technology. NTPC is an early adopter of supercritical and ultra-supercritical boilers in India, saving ~2% fuel per unit of power and reducing emission intensity by 8% compared to conventional subcritical plants. It also increases efficiency by around 8%. In addition to this, we are also exploring cleaner energy avenues and are looking to increase the over RE percentage in our energy mix.",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 30",
+     "date": "2023-24",
+     "score": 0.8967153429985046,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2023-24 FY 2022-23",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p8:c34",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 8\n\nSection: BRSR Section A — General Disclosures > 26. Overview of the entity's material responsible business conduct issues\n\nImportant Metrics:\n- 26: 26.\n\nSource Text:\n26. Overview of the entity's material responsible business conduct issues\n\nPlease indicate material responsible business conduct and sustainability issues pertaining to environmental and social matters that present a risk or an opportunity to your business, rationale for identifying the same, approach to adapt or mitigate the risk along-with its financial implications, as per the following format.\n\nS. Material issue Indicate Rationale for identifying the risk / In case of risk, approach to adapt Financial No. identified whether opportunity or mitigate implications\n\nrisk or of the risk or opportunity opportunity\n\n(R/O) (Indicate\n\npositive or negative implications)\n\nNTPC is diversifying its business portfolio in RE, Green Hydrogen, Power Trading, Consultancy and doing flexibilization of its coal fleet.",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 8",
+     "date": "2023-24",
+     "score": 0.5867361426353455,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > 26. Overview of the entity's material responsible business conduct issues",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Through these efforts, NTPC is committed to minimizing its environmental impact and fostering sustainability across its value chain.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-1a7d02b524f8:c195:e64b330329",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1a7d02b524f8",
+    "page": 34,
+    "vagueness_score": 0.7711,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "NTPC reports implementing an environmental management system with emissions monitoring, cleaner technologies, waste recycling programs, and environmental standards for value chain partners [report:BRSR_2023-24-1a7d02b524f8:p34:c194].",
+    "NTPC states it recognizes potential significant adverse environmental impacts from its value chain, particularly emissions, waste management, and resource consumption [report:BRSR_2023-24-1a7d02b524f8:p34:c194].",
+    "Climate TRACE attributes 332,944,827 tCO2e to 41 Indian assets owned by the company in calendar year 2022 and 368,427,594 tCO2e in calendar year 2024 [registry:climatetrace:INE733E01010:2022; registry:climatetrace:INE733E01010:2024]."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1a7d02b524f8:p34:c194",
+     "source_type": "report",
+     "company_id": "INE733E01010",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1a7d02b524f8\n\nPage: 34\n\nSection: BRSR Section C — Principle 6: Environment > 2. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY 2023-24\n\nImportant Metrics:\n- 4: 4.\n\nSource Text:\nplan in place. Also, the NTPC Disaster Management Cell formulates policies and action plans, collaborating with regional offices and stations.\n4. 4.\nDisclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigation or adaptation measures have been taken by the entity in this regard. NTPC recognizes the potential for significant adverse environmental impacts arising from its value chain, particularly in areas such as emissions, waste management, and resource consumption. To mitigate these impacts, NTPC has implemented a comprehensive environmental management system that includes rigorous monitoring and reporting of emissions, adoption of cleaner technologies, and promotion of sustainable practices among its suppliers and contractors. Specific measures include the use of high-efficiency equipment to reduce emissions, waste recycling programs, and the enforcement of stringent environmental standards for all value chain partners.",
+     "url_or_citation": "BRSR_2023-24-1a7d02b524f8 page 34",
+     "date": "2023-24",
+     "score": 0.9915110468864441,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 2. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY 2023-24",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE733E01010:2022",
+     "source_type": "registry",
+     "company_id": "INE733E01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 332,944,827 tCO2e to 41 Indian assets owned by the company in calendar year 2022 (largest: Vindhyachal power station 36,541,000 t; Rihand power station 22,622,000 t; Talcher Kaniha Super Thermal Power Station 22,515,000 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2022,
+      "total_t": 332944827.2079686,
+      "n_assets": 41,
+      "subsidiaries": []
+     }
+    },
+    {
+     "evidence_id": "registry:climatetrace:INE733E01010:2024",
+     "source_type": "registry",
+     "company_id": "INE733E01010",
+     "text": "Climate TRACE (independent satellite/model-based estimate, snapshot 2026-10-27) attributes 368,427,594 tCO2e to 41 Indian assets owned by the company in calendar year 2024 (largest: Vindhyachal power station 36,247,000 t; Ramagundam power station 23,765,000 t; Rihand power station 22,514,000 t). Calendar year, not fiscal year; plants with several owners are counted in full.",
+     "url_or_citation": "Climate TRACE API v6, assets?countries=IND, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "climatetrace",
+      "year": 2024,
+      "total_t": 368427594.025197,
+      "n_assets": 41,
+      "subsidiaries": []
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}

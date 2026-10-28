@@ -1,0 +1,102 @@
+{
+  "experiment": "error_analysis",
+  "split": "all",
+  "timestamp": "2026-10-28T13:02:44+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": 0,
+  "chunker_version": "opendataloader-pdf-json-v7-brsr-units",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "nvidia",
+    "embed": "nvidia/nemotron-3-embed-1b",
+    "embed_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "rerank_backend": "none",
+    "rerank": "",
+    "rerank_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "rerank_status": "disabled"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "sheet": "data/annotation/silver/errors_silver_v1.csv",
+    "causes": {
+      "table_parsing": "a number or table the claim depends on was mis-parsed or missing from metric rows",
+      "retrieval_miss": "the deciding evidence exists in the report/registry but was not in the bundle",
+      "company_match": "evidence from the wrong entity (subsidiary, namesake) or missed due to a name mismatch",
+      "numeric_extraction": "claim fields (value, baseline, target year, scope) extracted wrongly",
+      "judge_over_trust": "the judge accepted company wording as proof of the claim",
+      "judge_reasoning": "the judge misread the evidence it had (other than over-trust)",
+      "nli_false_reject": "a correct verdict was demoted by the NLI / quote guard",
+      "vague_flag": "the stage-3 vague flag overrode an otherwise correct verdict, or missed a vague claim",
+      "annotation_ambiguity": "the guideline allows both labels",
+      "correct_pipeline": "on inspection the pipeline is right and the gold label is wrong",
+      "other": "explain in notes"
+    }
+  },
+  "metrics": {
+    "n": 36,
+    "primary_cause": {
+      "vague_flag": 24,
+      "judge_over_trust": 5,
+      "nli_false_reject": 3,
+      "judge_reasoning": 2,
+      "other": 1,
+      "correct_pipeline": 1
+    },
+    "any_cause": {
+      "vague_flag": 24,
+      "judge_over_trust": 11,
+      "nli_false_reject": 5,
+      "judge_reasoning": 5,
+      "annotation_ambiguity": 5,
+      "retrieval_miss": 4,
+      "other": 1,
+      "correct_pipeline": 1
+    },
+    "transitions": {
+      "Unverifiable -> Vague": 16,
+      "Supported -> Vague": 7,
+      "Unverifiable -> Supported": 5,
+      "Supported -> Unverifiable": 4,
+      "Vague -> Unverifiable": 3,
+      "Vague -> Supported": 1
+    },
+    "by_transition": {
+      "Unverifiable -> Vague": {
+        "vague_flag": 14,
+        "judge_reasoning": 2
+      },
+      "Unverifiable -> Supported": {
+        "judge_over_trust": 5
+      },
+      "Supported -> Vague": {
+        "vague_flag": 7
+      },
+      "Supported -> Unverifiable": {
+        "nli_false_reject": 3,
+        "other": 1
+      },
+      "Vague -> Supported": {
+        "vague_flag": 1
+      },
+      "Vague -> Unverifiable": {
+        "vague_flag": 2,
+        "correct_pipeline": 1
+      }
+    }
+  },
+  "n": 36
+}

@@ -1,0 +1,201 @@
+{
+  "experiment": "vagueness_fit",
+  "split": "dev+test",
+  "timestamp": "2026-10-28T13:25:27+00:00",
+  "git_commit": "28d3e82304d8020dadd17c18b1f7be77acacd787",
+  "git_dirty": true,
+  "seed": 13,
+  "chunker_version": "opendataloader-pdf-json-v7-brsr-units",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "nvidia",
+    "embed": "nvidia/nemotron-3-embed-1b",
+    "embed_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "rerank_backend": "none",
+    "rerank": "",
+    "rerank_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "rerank_status": "disabled"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "sheet": "data/annotation/silver/vagueness_silver_v2.csv",
+    "dev_share": 0.3,
+    "C": 1.0,
+    "dev_companies": [
+      "INE009A01021",
+      "INE019A01038",
+      "INE089A01031",
+      "INE090A01021",
+      "INE154A01025",
+      "INE280A01028",
+      "INE397D01024",
+      "INE646L01027",
+      "INE917I01010"
+    ],
+    "test_companies": [
+      "INE002A01018",
+      "INE018A01030",
+      "INE021A01026",
+      "INE030A01027",
+      "INE040A01034",
+      "INE044A01036",
+      "INE047A01021",
+      "INE062A01020",
+      "INE081A01020",
+      "INE213A01029",
+      "INE237A01036",
+      "INE238A01034",
+      "INE239A01024",
+      "INE467B01029",
+      "INE481G01011",
+      "INE522F01014",
+      "INE585B01010",
+      "INE669C01036",
+      "INE733E01010",
+      "INE742F01042",
+      "INE752E01010",
+      "INE823G01014"
+    ],
+    "features": [
+      "specificity_p",
+      "commitment_p",
+      "hedge_hits",
+      "missing_scope",
+      "missing_baseline",
+      "missing_target",
+      "missing_value",
+      "missing_frac",
+      "is_quantified",
+      "is_conditional"
+    ]
+  },
+  "metrics": {
+    "threshold": 0.4095,
+    "dev": {
+      "n": 151,
+      "ece": 0.06479420416721696
+    },
+    "test": {
+      "n": 492,
+      "precision": {
+        "value": 0.708,
+        "ci95": [
+          0.6527102673901674,
+          0.7630522088353414
+        ]
+      },
+      "recall": {
+        "value": 0.8634146341463415,
+        "ci95": [
+          0.817709488561628,
+          0.9104806848112379
+        ]
+      },
+      "f1": {
+        "value": 0.7780219780219779,
+        "ci95": [
+          0.7386737112984276,
+          0.8197617475514472
+        ]
+      },
+      "ece": 0.10410716308924299
+    },
+    "baselines": {
+      "heuristic_fallback": {
+        "precision": {
+          "value": 0.7619047619047619,
+          "ci95": [
+            0.6959459459459459,
+            0.8289473684210527
+          ]
+        },
+        "recall": {
+          "value": 0.5463414634146342,
+          "ci95": [
+            0.4825500236099634,
+            0.6125779420663527
+          ]
+        },
+        "f1": {
+          "value": 0.6363636363636364,
+          "ci95": [
+            0.5792564994059682,
+            0.6929633482714468
+          ]
+        }
+      },
+      "specificity_only": {
+        "precision": {
+          "value": 0.7615384615384615,
+          "ci95": [
+            0.6890618542498966,
+            0.8281583091085271
+          ]
+        },
+        "recall": {
+          "value": 0.48292682926829267,
+          "ci95": [
+            0.4185764280876044,
+            0.5520940353881278
+          ]
+        },
+        "f1": {
+          "value": 0.591044776119403,
+          "ci95": [
+            0.5307202956806104,
+            0.6529606891300209
+          ]
+        }
+      },
+      "always_vague": {
+        "precision": {
+          "value": 0.4166666666666667,
+          "ci95": [
+            0.37601626016260165,
+            0.45934959349593496
+          ]
+        },
+        "recall": {
+          "value": 1.0,
+          "ci95": [
+            1.0,
+            1.0
+          ]
+        },
+        "f1": {
+          "value": 0.5882352941176471,
+          "ci95": [
+            0.5465288035450517,
+            0.6295264623955431
+          ]
+        }
+      }
+    },
+    "coefficients": {
+      "specificity_p": -1.9143901795424094,
+      "commitment_p": -0.7163299815531358,
+      "hedge_hits": -0.0925404802113526,
+      "missing_scope": 0.12655507405013336,
+      "missing_baseline": 0.09175881249536152,
+      "missing_target": 0.855601378783845,
+      "missing_value": 1.396750070835309,
+      "missing_frac": 0.6176663340411633,
+      "is_quantified": -1.3912943728853617,
+      "is_conditional": 0.0
+    }
+  },
+  "n": 643
+}

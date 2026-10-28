@@ -1,0 +1,1001 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "Kotak Mahindra Bank Ltd.",
+  "isin": "INE237A01036",
+  "nse_symbol": "KOTAKBANK",
+  "sector": "Financial Services"
+ },
+ "risk": {
+  "company_id": "INE237A01036",
+  "n_claims": 14,
+  "mean_vagueness": 0.6075642857142858,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 0.21428571428571427,
+  "cross_year_flags": 0,
+  "risk": 0.21441214285714286,
+  "components": {
+   "vagueness": 0.6075642857142858,
+   "contradicted": 0.0,
+   "unverifiable": 0.21428571428571427,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "We strive to improve energy efficiency, use cleaner sources of energy, and reduce paper consumption to a minimum.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-eb636d323afa:c93:a5f96dfa65",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 12,
+    "vagueness_score": 0.741,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.85,
+   "rationale": [
+    "The claim is a general aspiration to \"strive to\" with no numeric metric, scope, baseline year, or target year to verify.",
+    "The report describes energy efficiency actions such as replacing CFL lighting with LED modules in FY 2022-23 and energy-saving devices at 100 offsite ATMs yielding 12% energy savings.",
+    "It also describes a pilot solar installation at three branches as clean energy generation.",
+    "The evidence contains no paper-consumption figure or target."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c227",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure\n\nImportant Metrics:\n- 1: Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\n- 100, 12%, 2: Energy saving device installation We have installed energy saving devices at 100 offsite ATMs 12% energy savings 2.\n- 2022, 23, 3,800, 3, 5: Energy efficient lighting We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually 3 Solar Installation - Pilot Solar panels commissioned at three branches Clean energy generation 5.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nClimate Quantities:\n- 12%\n- 3,800 tCO2\n\nSource Text:\nformat: Sr. No. Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\nEnergy saving device installation We have installed energy saving devices at 100 offsite ATMs 12% energy savings 2. Energy efficient lighting We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually 3 Solar Installation - Pilot Solar panels commissioned at three branches Clean energy generation\n5. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link. We have a Business Continuity Management (BCM) Policy that provides guidance for proactively identifying and mitigating risks that may cause disruption to business, to minimize the impact of disruption, and to ensure continuity of key products and services at acceptable levels. It is reviewed annually for its continual improvement.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 29",
+     "date": "2023-24",
+     "score": 0.14016488194465637,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c233",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure\n\nSurrounding Context: 1. 1. Water withdrawal, consumption and discharge in the following format: As we are a financial services company, this is not applicable to our activities Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Not Applicable 2. 2.\n\nStructured Table Relationships:\n- 1. 2. / Energy saving device installation Energy efficient lighting | Details of the initiative (Web-link, if any, may be provided along-with summary): We have installed energy saving devices at 100 offsite ATMs We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23\n- 1. 2. / Energy saving device installation Energy efficient lighting | Outcome of the initiative: 12% energy savings 3,800 tCO2 equivalent annually\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): We have installed energy saving devices at 100 offsite ATMs We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 (1. 2. / Energy saving device installation Energy efficient lighting)\n- Outcome of the initiative: 12% energy savings 3,800 tCO2 equivalent annually (1. 2. / Energy saving device installation Energy efficient lighting)\n\nClimate Quantities:\n- 12%\n- 3,800 tCO2\n\nOriginal Table:\n| Sr. No. | Initiative undertaken | Column 3 | Details of the initiative (Web-link, if any, may be provided along-with summary) | Outcome of the initiative |\n| --- | --- | --- | --- | --- |\n| 1. 2. | Energy saving device installation Energy efficient lighting | | We have installed energy saving devices at 100 offsite ATMs We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 | 12% energy savings 3,800 tCO2 equivalent annually |\n| 3 | Solar Installation - Pilot | | Solar panels commissioned at three branches | Clean energy generation |",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 29",
+     "date": "2023-24",
+     "score": 0.13965944945812225,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c207",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 1: 1.\n- 2: • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities 2.\n- 3: • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours 3.\n- 4: • Deployment of LED signages at our major corporate offices and branches 4.\n- 5: 5.\n- 6: 6.\n- 7: 7.\n- 8: • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills 8.\n\nSource Text:\n1. • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities\n2. • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours\n3. • Deployment of LED signages at our major corporate offices and branches\n4. • Energy-efficient lighting systems, specifically LEDs replaced traditional lighting fixtures across all facilities.\n5. • All electronics are serviced regularly and any faulty or damaged appliances are replaced immediately.\n6. • We seek to purchase energy-efficient electronic equipment to minimise our environmental impact.\n7. • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills\n8. • Installation of electric vehicle charging stations at key offices to encourage the adoption of electric",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.12958210706710815,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c208",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 8: increases in electricity bills 8.\n- 9: 9.\n- R134: • Adoption of CFC-free refrigerants like R134A in HVAC systems to reduce environmental footprint and comply with sustainable practices.\n- 10: 10.\n- R407: • Replacement of Precision Air Conditioners (PAC) with Hybrid Air Conditioners utilising R407C Refrigerant to further reduce our greenhouse gas emissions and enhance energy efficiency.\n- 11: 11.\n- 12: 12.\n- 13: 13.\n- 90: • Ceasefire fire extinguishers, preferably the MAP-90 model, which emits low carbon.\n\nSource Text:\nincreases in electricity bills\n8. • Installation of electric vehicle charging stations at key offices to encourage the adoption of electric\nvehicles and support eco-friendly commuting options.\n9. • Adoption of CFC-free refrigerants like R134A in HVAC systems to reduce environmental footprint and comply with sustainable practices.\n10. • Replacement of Precision Air Conditioners (PAC) with Hybrid Air Conditioners utilising R407C Refrigerant to further reduce our greenhouse gas emissions and enhance energy efficiency.\n11. • Low-emission tubular batteries for power backup instead of traditional generators.\n12. • Incorporation of low-VOC, low-emission materials in construction and maintenance activities across our premises to minimise environmental impact and ensure occupant health and safety.\n13. • Ceasefire fire extinguishers, preferably the MAP-90 model, which emits low carbon.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.034087784588336945,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We have twelve LEED certified office premises across six cities and 4,130 square meters of carbon neutral floors installed at our main offices.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 4130.0,
+    "unit": "square meters",
+    "claim_id": "BRSR_2023-24-eb636d323afa:c204:16abeb3947",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 26,
+    "vagueness_score": 0.0221,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.96,
+   "rationale": [
+    "The only LEED-related statement on page 26 says the company is \"in the process of getting more of our premises to get LEED certified,\" not that it has twelve certified premises across six cities. [report:BRSR_2023-24-eb636d323afa:p26:c205]",
+    "No evidence in the provided report excerpts states a carbon neutral floor area of 4,130 square meters.",
+    "No evidence in the provided report excerpts states that carbon neutral floors are installed at main offices."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p26:c205",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme\n\nImportant Metrics:\n- 1: There are other initiatives as well which help us reduce GHG emissions such as: 1.\n- 240, 2: • Maintenance of temperature control around 240C for air conditioned premises at large offices 2.\n- 3: • Pilot testing of an AI-driven module for monitoring energy consumption of air conditioners 3.\n- 4: 4.\n- 1: • Transition from physical servers to virtual servers that reduces both energy consumption and resource utilisation 1.\n- 5, 305, 1,, 305, 2,, 305, 4, 2: 5 GRI 305-1, GRI 305-2, GRI 305-4 2.\n- 6, 305, 5: 6 GRI 305-5\n\nSource Text:\nin the process of getting more of our premises to get LEED certified. There are other initiatives as well which help us reduce GHG emissions such as:\n1. • Maintenance of temperature control around 240C for air conditioned premises at large offices\n2. • Pilot testing of an AI-driven module for monitoring energy consumption of air conditioners\n3. • Implementation of pressure-independent Variable Air Volume (VAV) systems for optimised air distribution to facilitate temperature control as per user requirements and ensure energy savings during non-occupancy periods.\n4. • Transition from physical servers to virtual servers that reduces both energy consumption and resource utilisation\n\n1. 5 GRI 305-1, GRI 305-2, GRI 305-4\n2. 6 GRI 305-5",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 26",
+     "date": "2023-24",
+     "score": 0.4944949150085449,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Yes, we undertake initiatives to reduce our GHG emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-eb636d323afa:c204:af6b780e69",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 26,
+    "vagueness_score": 0.6064,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.97,
+   "rationale": [
+    "The report states \"There are other initiatives as well which help us reduce GHG emissions such as:\" and lists temperature control, AI-driven energy monitoring, VAV systems, and server virtualization.",
+    "The report also lists \"Replacement of Precision Air Conditioners (PAC) with Hybrid Air Conditioners utilising R407C Refrigerant to further reduce our greenhouse gas emissions and enhance energy efficiency.\"",
+    "The report describes energy efficient lighting replacement with an outcome of \"3,800 tCO2 equivalent annually\" and pilot solar panel installation."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p26:c205",
+     "text": "There are other initiatives as well which help us reduce GHG emissions such as:"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c208",
+     "text": "Replacement of Precision Air Conditioners (PAC) with Hybrid Air Conditioners utilising R407C Refrigerant to further reduce our greenhouse gas emissions and enhance energy efficiency."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p26:c205",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme\n\nImportant Metrics:\n- 1: There are other initiatives as well which help us reduce GHG emissions such as: 1.\n- 240, 2: • Maintenance of temperature control around 240C for air conditioned premises at large offices 2.\n- 3: • Pilot testing of an AI-driven module for monitoring energy consumption of air conditioners 3.\n- 4: 4.\n- 1: • Transition from physical servers to virtual servers that reduces both energy consumption and resource utilisation 1.\n- 5, 305, 1,, 305, 2,, 305, 4, 2: 5 GRI 305-1, GRI 305-2, GRI 305-4 2.\n- 6, 305, 5: 6 GRI 305-5\n\nSource Text:\nin the process of getting more of our premises to get LEED certified. There are other initiatives as well which help us reduce GHG emissions such as:\n1. • Maintenance of temperature control around 240C for air conditioned premises at large offices\n2. • Pilot testing of an AI-driven module for monitoring energy consumption of air conditioners\n3. • Implementation of pressure-independent Variable Air Volume (VAV) systems for optimised air distribution to facilitate temperature control as per user requirements and ensure energy savings during non-occupancy periods.\n4. • Transition from physical servers to virtual servers that reduces both energy consumption and resource utilisation\n\n1. 5 GRI 305-1, GRI 305-2, GRI 305-4\n2. 6 GRI 305-5",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 26",
+     "date": "2023-24",
+     "score": 0.9768466353416443,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c227",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure\n\nImportant Metrics:\n- 1: Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\n- 100, 12%, 2: Energy saving device installation We have installed energy saving devices at 100 offsite ATMs 12% energy savings 2.\n- 2022, 23, 3,800, 3, 5: Energy efficient lighting We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually 3 Solar Installation - Pilot Solar panels commissioned at three branches Clean energy generation 5.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nClimate Quantities:\n- 12%\n- 3,800 tCO2\n\nSource Text:\nformat: Sr. No. Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\nEnergy saving device installation We have installed energy saving devices at 100 offsite ATMs 12% energy savings 2. Energy efficient lighting We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually 3 Solar Installation - Pilot Solar panels commissioned at three branches Clean energy generation\n5. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link. We have a Business Continuity Management (BCM) Policy that provides guidance for proactively identifying and mitigating risks that may cause disruption to business, to minimize the impact of disruption, and to ensure continuity of key products and services at acceptable levels. It is reviewed annually for its continual improvement.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 29",
+     "date": "2023-24",
+     "score": 0.3219885528087616,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c208",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 8: increases in electricity bills 8.\n- 9: 9.\n- R134: • Adoption of CFC-free refrigerants like R134A in HVAC systems to reduce environmental footprint and comply with sustainable practices.\n- 10: 10.\n- R407: • Replacement of Precision Air Conditioners (PAC) with Hybrid Air Conditioners utilising R407C Refrigerant to further reduce our greenhouse gas emissions and enhance energy efficiency.\n- 11: 11.\n- 12: 12.\n- 13: 13.\n- 90: • Ceasefire fire extinguishers, preferably the MAP-90 model, which emits low carbon.\n\nSource Text:\nincreases in electricity bills\n8. • Installation of electric vehicle charging stations at key offices to encourage the adoption of electric\nvehicles and support eco-friendly commuting options.\n9. • Adoption of CFC-free refrigerants like R134A in HVAC systems to reduce environmental footprint and comply with sustainable practices.\n10. • Replacement of Precision Air Conditioners (PAC) with Hybrid Air Conditioners utilising R407C Refrigerant to further reduce our greenhouse gas emissions and enhance energy efficiency.\n11. • Low-emission tubular batteries for power backup instead of traditional generators.\n12. • Incorporation of low-VOC, low-emission materials in construction and maintenance activities across our premises to minimise environmental impact and ensure occupant health and safety.\n13. • Ceasefire fire extinguishers, preferably the MAP-90 model, which emits low carbon.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.04422185197472572,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "There are other initiatives as well which help us reduce GHG emissions such as:",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-eb636d323afa:c205:70012dbde5",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 26,
+    "vagueness_score": 0.6961,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 27 lists GHG-related measures including \"Replacement of Precision Air Conditioners (PAC) with Hybrid Air Conditioners utilising R407C Refrigerant to further reduce our greenhouse gas emissions and enhance energy efficiency.\" [c208]",
+    "Page 29 reports replacing all CFL lighting in branches and small offices with LED modules in FY 2022-23, with an outcome of \"3,800 tCO2 equivalent annually.\" [c227]",
+    "Page 26 covers Zero Liquid Discharge and air emissions other than GHG, and contains no GHG-reduction target or figure tied to the claim. [c198]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p26:c198",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme\n\nImportant Metrics:\n- 5: 5.\n- 6: 6.\n- 23, 24, 22, 23: Please provide details of air emissions (other than GHG emissions) by the entity, in the following format: Parameter Please specify unit FY 23-24 FY 22-23 NOx\n\nSource Text:\n5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and implementation.\n\nWe do not have a zero liquid discharge mechanism, but have taken initiatives to minimise water discharge. These initiatives include the installation of low-flow plumbing fixtures to reduce water consumption at select large offices. We also have Sewage Treatment Plants (STP) at three of our larger corporate offices, the output from which is used for flushing purpose and horticulture.\n\n6. Please provide details of air emissions (other than GHG emissions) by the entity, in the following format:\n\nParameter Please specify unit FY 23-24 FY 22-23 NOx",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 26",
+     "date": "2023-24",
+     "score": 0.7386432886123657,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c208",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 8: increases in electricity bills 8.\n- 9: 9.\n- R134: • Adoption of CFC-free refrigerants like R134A in HVAC systems to reduce environmental footprint and comply with sustainable practices.\n- 10: 10.\n- R407: • Replacement of Precision Air Conditioners (PAC) with Hybrid Air Conditioners utilising R407C Refrigerant to further reduce our greenhouse gas emissions and enhance energy efficiency.\n- 11: 11.\n- 12: 12.\n- 13: 13.\n- 90: • Ceasefire fire extinguishers, preferably the MAP-90 model, which emits low carbon.\n\nSource Text:\nincreases in electricity bills\n8. • Installation of electric vehicle charging stations at key offices to encourage the adoption of electric\nvehicles and support eco-friendly commuting options.\n9. • Adoption of CFC-free refrigerants like R134A in HVAC systems to reduce environmental footprint and comply with sustainable practices.\n10. • Replacement of Precision Air Conditioners (PAC) with Hybrid Air Conditioners utilising R407C Refrigerant to further reduce our greenhouse gas emissions and enhance energy efficiency.\n11. • Low-emission tubular batteries for power backup instead of traditional generators.\n12. • Incorporation of low-VOC, low-emission materials in construction and maintenance activities across our premises to minimise environmental impact and ensure occupant health and safety.\n13. • Ceasefire fire extinguishers, preferably the MAP-90 model, which emits low carbon.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.01635877788066864,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c227",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure\n\nImportant Metrics:\n- 1: Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\n- 100, 12%, 2: Energy saving device installation We have installed energy saving devices at 100 offsite ATMs 12% energy savings 2.\n- 2022, 23, 3,800, 3, 5: Energy efficient lighting We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually 3 Solar Installation - Pilot Solar panels commissioned at three branches Clean energy generation 5.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nClimate Quantities:\n- 12%\n- 3,800 tCO2\n\nSource Text:\nformat: Sr. No. Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\nEnergy saving device installation We have installed energy saving devices at 100 offsite ATMs 12% energy savings 2. Energy efficient lighting We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually 3 Solar Installation - Pilot Solar panels commissioned at three branches Clean energy generation\n5. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link. We have a Business Continuity Management (BCM) Policy that provides guidance for proactively identifying and mitigating risks that may cause disruption to business, to minimize the impact of disruption, and to ensure continuity of key products and services at acceptable levels. It is reviewed annually for its continual improvement.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 29",
+     "date": "2023-24",
+     "score": 0.013320929370820522,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "8. • Installation of electric vehicle charging stations at key offices to encourage the adoption of electric vehicles and support eco-friendly commuting options.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-eb636d323afa:c208:89cdaa9a47",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 27,
+    "vagueness_score": 0.7828,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 27 of the BRSR report includes the text \"Installation of electric vehicle charging stations at key offices to encourage the adoption of electric\" as item 8 in its list.",
+    "This text is the company's own statement and matches the claim's wording, so it does not independently verify that the installation occurred.",
+    "No other report page, the SBTi registry, or the news evidence confirms the number, locations, or timing of electric vehicle charging stations."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c207",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 1: 1.\n- 2: • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities 2.\n- 3: • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours 3.\n- 4: • Deployment of LED signages at our major corporate offices and branches 4.\n- 5: 5.\n- 6: 6.\n- 7: 7.\n- 8: • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills 8.\n\nSource Text:\n1. • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities\n2. • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours\n3. • Deployment of LED signages at our major corporate offices and branches\n4. • Energy-efficient lighting systems, specifically LEDs replaced traditional lighting fixtures across all facilities.\n5. • All electronics are serviced regularly and any faulty or damaged appliances are replaced immediately.\n6. • We seek to purchase energy-efficient electronic equipment to minimise our environmental impact.\n7. • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills\n8. • Installation of electric vehicle charging stations at key offices to encourage the adoption of electric",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.19729363918304443,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE237A01036",
+     "source_type": "registry",
+     "company_id": "INE237A01036",
+     "text": "The listed company (ISIN INE237A01036) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "9. • Adoption of CFC-free refrigerants like R134A in HVAC systems to reduce environmental footprint and comply with sustainable practices.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-eb636d323afa:c208:d5e5f5a991",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 27,
+    "vagueness_score": 0.7322,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "The page 27 evidence lists initiatives including sensor-based and timer-controlled lighting, LED signages, energy-efficient LED replacements, regular servicing of electronics, energy-efficient equipment purchasing, branch communications on electricity use, and EV charging stations.",
+    "The same page 27 evidence also lists Ceasefire MAP-90 fire extinguishers that emit low carbon.",
+    "Neither page 27 evidence excerpt mentions CFC-free refrigerants, R134A, or HVAC systems.",
+    "The page 26 evidence discusses air conditioner temperature control, AI-driven energy monitoring of air conditioners, and VAV systems, but contains no mention of CFC-free refrigerants."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p26:c205",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme\n\nImportant Metrics:\n- 1: There are other initiatives as well which help us reduce GHG emissions such as: 1.\n- 240, 2: • Maintenance of temperature control around 240C for air conditioned premises at large offices 2.\n- 3: • Pilot testing of an AI-driven module for monitoring energy consumption of air conditioners 3.\n- 4: 4.\n- 1: • Transition from physical servers to virtual servers that reduces both energy consumption and resource utilisation 1.\n- 5, 305, 1,, 305, 2,, 305, 4, 2: 5 GRI 305-1, GRI 305-2, GRI 305-4 2.\n- 6, 305, 5: 6 GRI 305-5\n\nSource Text:\nin the process of getting more of our premises to get LEED certified. There are other initiatives as well which help us reduce GHG emissions such as:\n1. • Maintenance of temperature control around 240C for air conditioned premises at large offices\n2. • Pilot testing of an AI-driven module for monitoring energy consumption of air conditioners\n3. • Implementation of pressure-independent Variable Air Volume (VAV) systems for optimised air distribution to facilitate temperature control as per user requirements and ensure energy savings during non-occupancy periods.\n4. • Transition from physical servers to virtual servers that reduces both energy consumption and resource utilisation\n\n1. 5 GRI 305-1, GRI 305-2, GRI 305-4\n2. 6 GRI 305-5",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 26",
+     "date": "2023-24",
+     "score": 0.10060685873031616,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c209",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 13: 13.\n- 90: • Ceasefire fire extinguishers, preferably the MAP-90 model, which emits low carbon.\n\nSource Text:\nenvironmental impact and ensure occupant health and safety.\n13. • Ceasefire fire extinguishers, preferably the MAP-90 model, which emits low carbon.\nFor further details on initiatives, please refer to 'Embracing Sustainability' of this Report.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.06717463582754135,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c207",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 1: 1.\n- 2: • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities 2.\n- 3: • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours 3.\n- 4: • Deployment of LED signages at our major corporate offices and branches 4.\n- 5: 5.\n- 6: 6.\n- 7: 7.\n- 8: • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills 8.\n\nSource Text:\n1. • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities\n2. • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours\n3. • Deployment of LED signages at our major corporate offices and branches\n4. • Energy-efficient lighting systems, specifically LEDs replaced traditional lighting fixtures across all facilities.\n5. • All electronics are serviced regularly and any faulty or damaged appliances are replaced immediately.\n6. • We seek to purchase energy-efficient electronic equipment to minimise our environmental impact.\n7. • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills\n8. • Installation of electric vehicle charging stations at key offices to encourage the adoption of electric",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.062475454062223434,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "10. • Replacement of Precision Air Conditioners (PAC) with Hybrid Air Conditioners utilising R407C Refrigerant to further reduce our greenhouse gas emissions and enhance energy efficiency.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-eb636d323afa:c208:348ea0354e",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 27,
+    "vagueness_score": 0.638,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The page 27 disclosure lists initiatives including sensor-based and timer-controlled lighting, occupancy and daylight sensors, LED signages, regular servicing of electronics, energy-efficient equipment purchasing, and EV charging stations. [report:BRSR_2023-24-eb636d323afa:p27:c207]",
+    "The page 26 GHG initiatives include temperature control around 24°C for air conditioned premises, AI-driven monitoring of air conditioner energy consumption, VAV systems, and transition from physical servers to virtual servers. [report:BRSR_2023-24-eb636d323afa:p26:c205]",
+    "No provided evidence mentions replacement of Precision Air Conditioners with Hybrid Air Conditioners utilising R407C refrigerant."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p26:c205",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme\n\nImportant Metrics:\n- 1: There are other initiatives as well which help us reduce GHG emissions such as: 1.\n- 240, 2: • Maintenance of temperature control around 240C for air conditioned premises at large offices 2.\n- 3: • Pilot testing of an AI-driven module for monitoring energy consumption of air conditioners 3.\n- 4: 4.\n- 1: • Transition from physical servers to virtual servers that reduces both energy consumption and resource utilisation 1.\n- 5, 305, 1,, 305, 2,, 305, 4, 2: 5 GRI 305-1, GRI 305-2, GRI 305-4 2.\n- 6, 305, 5: 6 GRI 305-5\n\nSource Text:\nin the process of getting more of our premises to get LEED certified. There are other initiatives as well which help us reduce GHG emissions such as:\n1. • Maintenance of temperature control around 240C for air conditioned premises at large offices\n2. • Pilot testing of an AI-driven module for monitoring energy consumption of air conditioners\n3. • Implementation of pressure-independent Variable Air Volume (VAV) systems for optimised air distribution to facilitate temperature control as per user requirements and ensure energy savings during non-occupancy periods.\n4. • Transition from physical servers to virtual servers that reduces both energy consumption and resource utilisation\n\n1. 5 GRI 305-1, GRI 305-2, GRI 305-4\n2. 6 GRI 305-5",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 26",
+     "date": "2023-24",
+     "score": 0.4978996813297272,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c207",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 1: 1.\n- 2: • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities 2.\n- 3: • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours 3.\n- 4: • Deployment of LED signages at our major corporate offices and branches 4.\n- 5: 5.\n- 6: 6.\n- 7: 7.\n- 8: • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills 8.\n\nSource Text:\n1. • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities\n2. • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours\n3. • Deployment of LED signages at our major corporate offices and branches\n4. • Energy-efficient lighting systems, specifically LEDs replaced traditional lighting fixtures across all facilities.\n5. • All electronics are serviced regularly and any faulty or damaged appliances are replaced immediately.\n6. • We seek to purchase energy-efficient electronic equipment to minimise our environmental impact.\n7. • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills\n8. • Installation of electric vehicle charging stations at key offices to encourage the adoption of electric",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.004029422532767057,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "11. • Low-emission tubular batteries for power backup instead of traditional generators.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-eb636d323afa:c208:25759a2628",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 27,
+    "vagueness_score": 0.8369,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The page 27 initiative list covers sensor-based and timer-controlled lighting, occupancy and daylight sensors, LED signages, LED replacement of traditional lighting, regular equipment servicing, energy-efficient equipment purchasing, branch electricity-use reminders, and EV charging stations. [report:BRSR_2023-24-eb636d323afa:p27:c207]",
+    "The page 29 initiative table covers energy-saving devices at 100 offsite ATMs (12% energy savings), CFL-to-LED replacement in branches and small offices (3,800 tCO2 equivalent annually), and a pilot solar installation at three branches. [report:BRSR_2023-24-eb636d323afa:p29:c227]",
+    "No cited evidence discloses low-emission tubular batteries for power backup instead of traditional generators."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c207",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 1: 1.\n- 2: • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities 2.\n- 3: • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours 3.\n- 4: • Deployment of LED signages at our major corporate offices and branches 4.\n- 5: 5.\n- 6: 6.\n- 7: 7.\n- 8: • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills 8.\n\nSource Text:\n1. • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities\n2. • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours\n3. • Deployment of LED signages at our major corporate offices and branches\n4. • Energy-efficient lighting systems, specifically LEDs replaced traditional lighting fixtures across all facilities.\n5. • All electronics are serviced regularly and any faulty or damaged appliances are replaced immediately.\n6. • We seek to purchase energy-efficient electronic equipment to minimise our environmental impact.\n7. • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills\n8. • Installation of electric vehicle charging stations at key offices to encourage the adoption of electric",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.006052399519830942,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c227",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure\n\nImportant Metrics:\n- 1: Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\n- 100, 12%, 2: Energy saving device installation We have installed energy saving devices at 100 offsite ATMs 12% energy savings 2.\n- 2022, 23, 3,800, 3, 5: Energy efficient lighting We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually 3 Solar Installation - Pilot Solar panels commissioned at three branches Clean energy generation 5.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nClimate Quantities:\n- 12%\n- 3,800 tCO2\n\nSource Text:\nformat: Sr. No. Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\nEnergy saving device installation We have installed energy saving devices at 100 offsite ATMs 12% energy savings 2. Energy efficient lighting We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually 3 Solar Installation - Pilot Solar panels commissioned at three branches Clean energy generation\n5. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link. We have a Business Continuity Management (BCM) Policy that provides guidance for proactively identifying and mitigating risks that may cause disruption to business, to minimize the impact of disruption, and to ensure continuity of key products and services at acceptable levels. It is reviewed annually for its continual improvement.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 29",
+     "date": "2023-24",
+     "score": 0.0039595006965100765,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "12. • Incorporation of low-VOC, low-emission materials in construction and maintenance activities across our premises to minimise environmental impact and ensure occupant health and safety.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-eb636d323afa:c208:1ef64564eb",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 27,
+    "vagueness_score": 0.9272,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 27's text only carries the claim's closing phrase \"environmental impact and ensure occupant health and safety\" followed by item 13 about low-carbon fire extinguishers, not low-VOC construction materials. [report:BRSR_2023-24-eb636d323afa:p27:c209]",
+    "No cited report text mentions low-VOC or low-emission materials used in construction or maintenance activities. [report:BRSR_2023-24-eb636d323afa:p26:c204] [report:BRSR_2023-24-eb636d323afa:p26:c205] [report:BRSR_2023-24-eb636d323afa:p27:c207] [report:BRSR_2023-24-eb636d323afa:p29:c227]",
+    "The described initiatives cover LEED-certified premises, LED lighting, sensors, and EV charging, none of which substantiate the low-VOC materials claim. [report:BRSR_2023-24-eb636d323afa:p26:c204] [report:BRSR_2023-24-eb636d323afa:p27:c207]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c209",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 13: 13.\n- 90: • Ceasefire fire extinguishers, preferably the MAP-90 model, which emits low carbon.\n\nSource Text:\nenvironmental impact and ensure occupant health and safety.\n13. • Ceasefire fire extinguishers, preferably the MAP-90 model, which emits low carbon.\nFor further details on initiatives, please refer to 'Embracing Sustainability' of this Report.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.40646597743034363,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p26:c205",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme\n\nImportant Metrics:\n- 1: There are other initiatives as well which help us reduce GHG emissions such as: 1.\n- 240, 2: • Maintenance of temperature control around 240C for air conditioned premises at large offices 2.\n- 3: • Pilot testing of an AI-driven module for monitoring energy consumption of air conditioners 3.\n- 4: 4.\n- 1: • Transition from physical servers to virtual servers that reduces both energy consumption and resource utilisation 1.\n- 5, 305, 1,, 305, 2,, 305, 4, 2: 5 GRI 305-1, GRI 305-2, GRI 305-4 2.\n- 6, 305, 5: 6 GRI 305-5\n\nSource Text:\nin the process of getting more of our premises to get LEED certified. There are other initiatives as well which help us reduce GHG emissions such as:\n1. • Maintenance of temperature control around 240C for air conditioned premises at large offices\n2. • Pilot testing of an AI-driven module for monitoring energy consumption of air conditioners\n3. • Implementation of pressure-independent Variable Air Volume (VAV) systems for optimised air distribution to facilitate temperature control as per user requirements and ensure energy savings during non-occupancy periods.\n4. • Transition from physical servers to virtual servers that reduces both energy consumption and resource utilisation\n\n1. 5 GRI 305-1, GRI 305-2, GRI 305-4\n2. 6 GRI 305-5",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 26",
+     "date": "2023-24",
+     "score": 0.2426106035709381,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c207",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 1: 1.\n- 2: • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities 2.\n- 3: • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours 3.\n- 4: • Deployment of LED signages at our major corporate offices and branches 4.\n- 5: 5.\n- 6: 6.\n- 7: 7.\n- 8: • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills 8.\n\nSource Text:\n1. • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities\n2. • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours\n3. • Deployment of LED signages at our major corporate offices and branches\n4. • Energy-efficient lighting systems, specifically LEDs replaced traditional lighting fixtures across all facilities.\n5. • All electronics are serviced regularly and any faulty or damaged appliances are replaced immediately.\n6. • We seek to purchase energy-efficient electronic equipment to minimise our environmental impact.\n7. • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills\n8. • Installation of electric vehicle charging stations at key offices to encourage the adoption of electric",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.1495545506477356,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p26:c204",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme\n\nImportant Metrics:\n- 2023, 24, 8: (Y/N) If yes, name of the external agency Yes, reasonable assurance undertaken by Price Waterhouse Chartered Accountants LLP for FY 2023-24 8.\n- 6: If yes, then provide details.6 Yes, we undertake initiatives to reduce our GHG emissions.\n- 4,130: We have twelve LEED certified office premises across six cities and 4,130 square meters of carbon neutral floors installed at our main offices.\n\nSource Text:\nagency? (Y/N) If yes, name of the external agency Yes, reasonable assurance undertaken by Price Waterhouse Chartered Accountants LLP for FY 2023-24\n8. Does the entity have any project related to reducing Green House Gas emission? If yes, then provide details.6\n\nYes, we undertake initiatives to reduce our GHG emissions. We have twelve LEED certified office premises across six cities and 4,130 square meters of carbon neutral floors installed at our main offices. Each of the LEED certified offices meet the requirements of the green building rating system certification established by the U.S. Green Building Council and have best-in-class resource efficient installations. These installations help monitor and control energy consumption. We are in the process of getting more of our premises to get LEED certified. There are other initiatives as well which help us reduce GHG emissions such as:",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 26",
+     "date": "2023-24",
+     "score": 0.13487958908081055,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c227",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure\n\nImportant Metrics:\n- 1: Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\n- 100, 12%, 2: Energy saving device installation We have installed energy saving devices at 100 offsite ATMs 12% energy savings 2.\n- 2022, 23, 3,800, 3, 5: Energy efficient lighting We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually 3 Solar Installation - Pilot Solar panels commissioned at three branches Clean energy generation 5.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nClimate Quantities:\n- 12%\n- 3,800 tCO2\n\nSource Text:\nformat: Sr. No. Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\nEnergy saving device installation We have installed energy saving devices at 100 offsite ATMs 12% energy savings 2. Energy efficient lighting We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually 3 Solar Installation - Pilot Solar panels commissioned at three branches Clean energy generation\n5. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link. We have a Business Continuity Management (BCM) Policy that provides guidance for proactively identifying and mitigating risks that may cause disruption to business, to minimize the impact of disruption, and to ensure continuity of key products and services at acceptable levels. It is reviewed annually for its continual improvement.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 29",
+     "date": "2023-24",
+     "score": 0.1118544265627861,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "13. • Ceasefire fire extinguishers, preferably the MAP-90 model, which emits low carbon.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-eb636d323afa:c208:47979d38ab",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 27,
+    "vagueness_score": 0.8994,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "Page 27 of the BRSR report lists initiatives such as sensor-based and timer-controlled lighting, LED signages, regular servicing of electronics, energy-efficient equipment purchasing, and EV charging stations, but does not mention Ceasefire fire extinguishers or the MAP-90 model [report:BRSR_2023-24-eb636d323afa:p27:c207].",
+    "The other provided report pages (17, 26, 29) discuss fire evacuation drills, emissions intensity, and energy-saving devices or solar, and none contain the terms Ceasefire or MAP-90 [report:BRSR_2023-24-eb636d323afa:p17:c135][report:BRSR_2023-24-eb636d323afa:p26:c202][report:BRSR_2023-24-eb636d323afa:p29:c227]."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p17:c135",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 17\n\nSection: BRSR Section C — Principle 3: Employee Well-being > 13. Number of Complaints on the following made by employees and workers:#\n\nImportant Metrics:\n- 8: In addition, we offer pre-emptive medical check-ups, in-house doctor consultations and ambulance facilities, and have slip proof floors and ergonomic seating facilities at major offices to ensure the safety and well-being of our employees.8 We also facilitate sessions on mental health, yoga and other health related aspects for ensuring the well-being of the employees.\n\nSource Text:\nperiodically. Trained fire wardens have been appointed across corporate offices to organise periodic fire evacuation drills and training sessions.\nIn addition, we offer pre-emptive medical check-ups, in-house doctor consultations and ambulance facilities, and have slip proof floors and ergonomic seating facilities at major offices to ensure the safety and well-being of our employees.8 We also facilitate sessions on mental health, yoga and other health related aspects for ensuring the well-being of the employees.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 17",
+     "date": "2023-24",
+     "score": 0.0058694579638540745,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 3: Employee Well-being > 13. Number of Complaints on the following made by employees and workers:#",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p26:c202",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 26\n\nSection: BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme\n\nImportant Metrics:\n- 34.00, 39.80, 1.21, 1.11, 1: 34.00 39.80 NA NA Metric tonnes of CO2 equivalent/ FTE 1.21 1.11 1.\n- 1: 1: Refer page no.\n- 66, 31,, 2024: 66 in 'Embracing Sustainability' section which describes the change in methodology and assumptions considered by the Bank in measuring and estimating the aforesaid disclosures for the financial year ended March 31, 2024.\n- 24: Due to the change in methodology the data for FY2023-24 is not comparable with previous year.\n- 2: 2.\n- 2, 37, 240, 1000: 2: Coverage of reporting has been enhanced to include 37 new corporate offices, 240+ new Bank branches and 1000+ off-site ATMs from last year.\n- 3: 3.\n- 3, 13, 14: 3: Intensity ratios have been computed based on Total Revenue which includes Interest Earned under Schedule 13 and Other Income, excluding profit/(loss) on sale of buildings & other assets (net) earned under Schedule 14 of the Audited Standalone Financial Statements of the Bank.\n\nSource Text:\ntonnes of CO2 equivalent/₹ Cr. 34.00 39.80\n\nNA NA\n\nMetric tonnes of CO2 equivalent/ FTE 1.21 1.11\n1. 1: Refer page no. 66 in 'Embracing Sustainability' section which describes the change in methodology and assumptions considered by the Bank in measuring and estimating the aforesaid disclosures for the financial year ended March 31, 2024. Due to the change in methodology the data for FY2023-24 is not comparable with previous year.\n2. 2: Coverage of reporting has been enhanced to include 37 new corporate offices, 240+ new Bank branches and 1000+ off-site ATMs from last year. This data also includes energy consumed at Bank premises shared with a few subsidiaries.\n3. 3: Intensity ratios have been computed based on Total Revenue which includes Interest Earned under Schedule 13 and Other Income, excluding profit/(loss) on sale of buildings & other assets (net) earned under Schedule 14 of the Audited Standalone Financial Statements of the Bank.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 26",
+     "date": "2023-24",
+     "score": 0.005798517260700464,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 5. Has the entity implemented a mechanism for Zero Liquid Discharge? If yes, provide details of its coverage and impleme",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c227",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure\n\nImportant Metrics:\n- 1: Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\n- 100, 12%, 2: Energy saving device installation We have installed energy saving devices at 100 offsite ATMs 12% energy savings 2.\n- 2022, 23, 3,800, 3, 5: Energy efficient lighting We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually 3 Solar Installation - Pilot Solar panels commissioned at three branches Clean energy generation 5.\n- 5: 5.\n- in 100: Give details in 100 words/ web link.\n\nClimate Quantities:\n- 12%\n- 3,800 tCO2\n\nSource Text:\nformat: Sr. No. Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\nEnergy saving device installation We have installed energy saving devices at 100 offsite ATMs 12% energy savings 2. Energy efficient lighting We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually 3 Solar Installation - Pilot Solar panels commissioned at three branches Clean energy generation\n5. 5. Does the entity have a business continuity and disaster management plan? Give details in 100 words/ web link. We have a Business Continuity Management (BCM) Policy that provides guidance for proactively identifying and mitigating risks that may cause disruption to business, to minimize the impact of disruption, and to ensure continuity of key products and services at acceptable levels. It is reviewed annually for its continual improvement.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 29",
+     "date": "2023-24",
+     "score": 0.004278998821973801,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c207",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 1: 1.\n- 2: • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities 2.\n- 3: • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours 3.\n- 4: • Deployment of LED signages at our major corporate offices and branches 4.\n- 5: 5.\n- 6: 6.\n- 7: 7.\n- 8: • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills 8.\n\nSource Text:\n1. • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities\n2. • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours\n3. • Deployment of LED signages at our major corporate offices and branches\n4. • Energy-efficient lighting systems, specifically LEDs replaced traditional lighting fixtures across all facilities.\n5. • All electronics are serviced regularly and any faulty or damaged appliances are replaced immediately.\n6. • We seek to purchase energy-efficient electronic equipment to minimise our environmental impact.\n7. • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills\n8. • Installation of electric vehicle charging stations at key offices to encourage the adoption of electric",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.0005960094858892262,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "We have installed energy saving devices at 100 offsite ATMs 12% energy savings",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 12.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-eb636d323afa:c227:57ab3dc9c2",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 29,
+    "vagueness_score": 0.0263,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The BRSR table on page 29 lists the initiative \"We have installed energy saving devices at 100 offsite ATMs\".",
+    "The same table row reports the outcome as \"12% energy savings 3,800 tCO2 equivalent annually\"."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c233",
+     "text": "We have installed energy saving devices at 100 offsite ATMs"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c233",
+     "text": "12% energy savings"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c233",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure\n\nSurrounding Context: 1. 1. Water withdrawal, consumption and discharge in the following format: As we are a financial services company, this is not applicable to our activities Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Not Applicable 2. 2.\n\nStructured Table Relationships:\n- 1. 2. / Energy saving device installation Energy efficient lighting | Details of the initiative (Web-link, if any, may be provided along-with summary): We have installed energy saving devices at 100 offsite ATMs We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23\n- 1. 2. / Energy saving device installation Energy efficient lighting | Outcome of the initiative: 12% energy savings 3,800 tCO2 equivalent annually\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): We have installed energy saving devices at 100 offsite ATMs We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 (1. 2. / Energy saving device installation Energy efficient lighting)\n- Outcome of the initiative: 12% energy savings 3,800 tCO2 equivalent annually (1. 2. / Energy saving device installation Energy efficient lighting)\n\nClimate Quantities:\n- 12%\n- 3,800 tCO2\n\nOriginal Table:\n| Sr. No. | Initiative undertaken | Column 3 | Details of the initiative (Web-link, if any, may be provided along-with summary) | Outcome of the initiative |\n| --- | --- | --- | --- | --- |\n| 1. 2. | Energy saving device installation Energy efficient lighting | | We have installed energy saving devices at 100 offsite ATMs We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 | 12% energy savings 3,800 tCO2 equivalent annually |\n| 3 | Solar Installation - Pilot | | Solar panels commissioned at three branches | Clean energy generation |",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 29",
+     "date": "2023-24",
+     "score": 0.9948941469192505,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 3,800 tCO2 equivalent annually",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 3800.0,
+    "unit": "tCO2 equivalent annually",
+    "claim_id": "BRSR_2023-24-eb636d323afa:c227:a01526aa16",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 29,
+    "vagueness_score": 0.0197,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.98,
+   "rationale": [
+    "The report's page 29 table states: We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23.",
+    "The same table lists the outcome as: 12% energy savings 3,800 tCO2 equivalent annually.",
+    "The claim's scope (Branches & small offices, CFL to LED Modules), year (FY 2022-23), and figure (3,800 tCO2 equivalent annually) match the reported figures exactly."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c233",
+     "text": "We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c233",
+     "text": "12% energy savings 3,800 tCO2 equivalent annually"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c233",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure\n\nSurrounding Context: 1. 1. Water withdrawal, consumption and discharge in the following format: As we are a financial services company, this is not applicable to our activities Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Not Applicable 2. 2.\n\nStructured Table Relationships:\n- 1. 2. / Energy saving device installation Energy efficient lighting | Details of the initiative (Web-link, if any, may be provided along-with summary): We have installed energy saving devices at 100 offsite ATMs We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23\n- 1. 2. / Energy saving device installation Energy efficient lighting | Outcome of the initiative: 12% energy savings 3,800 tCO2 equivalent annually\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): We have installed energy saving devices at 100 offsite ATMs We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 (1. 2. / Energy saving device installation Energy efficient lighting)\n- Outcome of the initiative: 12% energy savings 3,800 tCO2 equivalent annually (1. 2. / Energy saving device installation Energy efficient lighting)\n\nClimate Quantities:\n- 12%\n- 3,800 tCO2\n\nOriginal Table:\n| Sr. No. | Initiative undertaken | Column 3 | Details of the initiative (Web-link, if any, may be provided along-with summary) | Outcome of the initiative |\n| --- | --- | --- | --- | --- |\n| 1. 2. | Energy saving device installation Energy efficient lighting | | We have installed energy saving devices at 100 offsite ATMs We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 | 12% energy savings 3,800 tCO2 equivalent annually |\n| 3 | Solar Installation - Pilot | | Solar panels commissioned at three branches | Clean energy generation |",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 29",
+     "date": "2023-24",
+     "score": 0.9820407629013062,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Solar panels commissioned at three branches Clean energy generation",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-eb636d323afa:c227:794c26aee7",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 29,
+    "vagueness_score": 0.6953,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.99,
+   "rationale": [
+    "The report's page 29 table lists an initiative named \"Solar Installation - Pilot.\"",
+    "Its details column states \"Solar panels commissioned at three branches.\"",
+    "Its outcome column states \"Clean energy generation.\""
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c233",
+     "text": "Solar panels commissioned at three branches"
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c233",
+     "text": "Clean energy generation"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p29:c233",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure\n\nSurrounding Context: 1. 1. Water withdrawal, consumption and discharge in the following format: As we are a financial services company, this is not applicable to our activities Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? Not Applicable 2. 2.\n\nStructured Table Relationships:\n- 1. 2. / Energy saving device installation Energy efficient lighting | Details of the initiative (Web-link, if any, may be provided along-with summary): We have installed energy saving devices at 100 offsite ATMs We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23\n- 1. 2. / Energy saving device installation Energy efficient lighting | Outcome of the initiative: 12% energy savings 3,800 tCO2 equivalent annually\n\nKey Values:\n- Details of the initiative (Web-link, if any, may be provided along-with summary): We have installed energy saving devices at 100 offsite ATMs We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 (1. 2. / Energy saving device installation Energy efficient lighting)\n- Outcome of the initiative: 12% energy savings 3,800 tCO2 equivalent annually (1. 2. / Energy saving device installation Energy efficient lighting)\n\nClimate Quantities:\n- 12%\n- 3,800 tCO2\n\nOriginal Table:\n| Sr. No. | Initiative undertaken | Column 3 | Details of the initiative (Web-link, if any, may be provided along-with summary) | Outcome of the initiative |\n| --- | --- | --- | --- | --- |\n| 1. 2. | Energy saving device installation Energy efficient lighting | | We have installed energy saving devices at 100 offsite ATMs We have replaced all CFL Lighting in Branches & small offices with LED Modules in FY 2022-23 | 12% energy savings 3,800 tCO2 equivalent annually |\n| 3 | Solar Installation - Pilot | | Solar panels commissioned at three branches | Clean energy generation |",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 29",
+     "date": "2023-24",
+     "score": 0.00885337870568037,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Statutory Reports413 BRSR - Section C: Principle wise performance disclosure",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "to manage our environmental impact through resource efficiency measures, waste management and transitioning our operations to a low carbon economy.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-eb636d323afa:c276:2bb75c6e30",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-eb636d323afa",
+    "page": 35,
+    "vagueness_score": 0.8825,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.92,
+   "rationale": [
+    "The report lists resource efficiency measures such as sensor-based and timer-controlled lighting, LED signages, and procurement of energy-efficient electronic equipment across facilities. [report:BRSR_2023-24-eb636d323afa:p27:c207]",
+    "The report lists waste management practices such as responsible disposal of all IT and e-waste through authorised vendors and paper-use reduction saving more than 2.5 crore sheets. [report:BRSR_2023-24-eb636d323afa:p28:c218]",
+    "The claim states a general purpose with no numeric metric, scope, baseline year, or target year, so it is too unspecific to verify as Supported or Contradicted."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p28:c218",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 10. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by you\n\nImportant Metrics:\n- 4: 4.\n- 5: • Responsible disposal of e-waste: All the IT and e-waste generated is responsibly disposed through authorised vendors 5.\n- 2.5 Cr: More than 2.5 Crore sheets were saved due to this initiative.\n- 6: 6.\n- 7: 7.\n- 2023, 24,, 98%: • Digitalising of Loan processing: In FY 2023-24, 98% of our personal loan business was transitioned to digital formats.\n\nClimate Quantities:\n- 98%\n\nSource Text:\nto sensitise employees on food wastage, with posters placed at strategic locations to create maximum impact and regular e-mail communication.\nWaste generated each day in cafeterias is measured and displayed to sensitise employees.\n4. • Responsible disposal of e-waste: All the IT and e-waste generated is responsibly disposed through authorised vendors\n5. • Paper waste minimisation: Overall paper consumption across our operations has been reduced through implementation of default duplex printing on all printers and avoiding physical account statements and envelopes. More than 2.5 Crore sheets were saved due to this initiative.\n6. • Digitalising of the physical Most Important Terms & Conditions (MITC) of Financial Inclusion saving accounts.\n7. • Digitalising of Loan processing: In FY 2023-24, 98% of our personal loan business was transitioned to digital formats. This saves consumption of paper.",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 28",
+     "date": "2023-24",
+     "score": 0.49481916427612305,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 10. Briefly describe the waste management practices adopted in your establishments. Describe the strategy adopted by you",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-eb636d323afa:p27:c207",
+     "source_type": "report",
+     "company_id": "INE237A01036",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-eb636d323afa\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7\n\nImportant Metrics:\n- 1: 1.\n- 2: • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities 2.\n- 3: • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours 3.\n- 4: • Deployment of LED signages at our major corporate offices and branches 4.\n- 5: 5.\n- 6: 6.\n- 7: 7.\n- 8: • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills 8.\n\nSource Text:\n1. • Implementation of sensor-based lighting systems and timer-controlled lighting across facilities\n2. • Utilisation of non-emergency light fixtures with occupancy and daylight sensors to enable energy savings during non-occupancy hours\n3. • Deployment of LED signages at our major corporate offices and branches\n4. • Energy-efficient lighting systems, specifically LEDs replaced traditional lighting fixtures across all facilities.\n5. • All electronics are serviced regularly and any faulty or damaged appliances are replaced immediately.\n6. • We seek to purchase energy-efficient electronic equipment to minimise our environmental impact.\n7. • We regularly communicate with our branches to avoid unnecessary consumption and promptly address any significant increases in electricity bills\n8. • Installation of electric vehicle charging stations at key offices to encourage the adoption of electric",
+     "url_or_citation": "BRSR_2023-24-eb636d323afa page 27",
+     "date": "2023-24",
+     "score": 0.40810778737068176,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 9. Provide details related to waste management by the entity, in the following format:7",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  }
+ ]
+}
