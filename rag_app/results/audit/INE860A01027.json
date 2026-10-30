@@ -1,0 +1,239 @@
+{
+ "disclaimer": "This is an automated screening output: risk flags for human review, not a finding of greenwashing. Every flag cites the evidence it is based on; verify it before drawing conclusions.",
+ "company": {
+  "name": "HCL Technologies Ltd.",
+  "isin": "INE860A01027",
+  "nse_symbol": "HCLTECH",
+  "sector": "Information Technology"
+ },
+ "risk": {
+  "company_id": "INE860A01027",
+  "n_claims": 2,
+  "mean_vagueness": 0.1726,
+  "share_contradicted": 0.0,
+  "share_unverifiable": 1.0,
+  "cross_year_flags": 0,
+  "risk": 0.20178,
+  "components": {
+   "vagueness": 0.1726,
+   "contradicted": 0.0,
+   "unverifiable": 1.0,
+   "cross_year": 0.0
+  }
+ },
+ "cross_year_flags": [],
+ "claims": [
+  {
+   "claim": {
+    "verbatim_span": "Additionally, the Company has started an EV conveyance initiative for its employees in the Southern Region in India which is also aimed at reducing the overall GHG emissions of the Company.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-5e84c42c4be8:c120:b11d5edaf9",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-5e84c42c4be8",
+    "page": 22,
+    "vagueness_score": 0.1824,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.95,
+   "rationale": [
+    "The page 22 greenhouse gas table reports FY2022-23 Scope 1 emissions of 15,878 metric tonnes of CO2 equivalent and Scope 2 emissions of 157,865 metric tonnes of CO2 equivalent, with no mention of an EV conveyance initiative. [report:BRSR_2022-23-5e84c42c4be8:p22:c124]",
+    "Page 22 includes question 7, \"Does the entity have any project related to reducing Green House Gas emissions? If yes, then provide details,\" but the provided evidence gives no answer or project details. [report:BRSR_2022-23-5e84c42c4be8:p22:c118]",
+    "The remaining provided evidence (pages 23 and 25, page 9, and the SBTi and Net Zero Tracker records) contains no reference to an employee EV conveyance initiative in the Southern Region of India. [report:BRSR_2022-23-5e84c42c4be8:p23:c131, report:BRSR_2022-23-5e84c42c4be8:p25:c138, report:BRSR_2022-23-5e84c42c4be8:p9:c39, registry:sbti:INE860A01027, registry:nzt:INE860A01027]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-5e84c42c4be8:p22:c124",
+     "source_type": "report",
+     "company_id": "INE860A01027",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-5e84c42c4be8\n\nPage: 22\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2022-23 FY 2021-22\n\nSurrounding Context: 1. 6. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2022-23 FY 2021-22 Total Scope 1 emissions , CH 3 (Break-up of the GHG into CO,, N,O, HFCs, PFCs, SF,, if available) Metric tonnes of CO, equivalent 15,878 18,765 Total Scope 2 emissions , CH 3 (Break-up of the GHG into CO,, N,O, HFCs, PFCs, SF,, if available) Metric tonnes of CO, equivalent 157,865 143,642 Total Scope 1 and Scope 2 emissions per rupee of turnover MT CO2 Equivalent / Million 2 0.17 0.18 Note: 2. 7. 3.\n\nStructured Table Relationships:\n- Total / Scope / 1 emissions (Break-up / of the / , GHG into CO,, / Metric / tonnes of / CO, | column 19: 15,878\n- Total / Scope / 1 emissions (Break-up / of the / , GHG into CO,, / Metric / tonnes of / CO, | FY 2021-22: 18,765\n- Total / Scope / 2 emissions (Break-up / of the / , GHG into CO,, / Metric / tonnes of / CO, | column 19: 157,865\n- Total / Scope / 2 emissions (Break-up / of the / , GHG into CO,, / Metric / tonnes of / CO, | FY 2021-22: 143,642\n- Total / Scope / 1 and Scope 2 emissions / per rupee of / MT CO2 Equivalent / | column 19: 0.17\n- Total / Scope / 1 and Scope 2 emissions / per rupee of / MT CO2 Equivalent / | column 21: 0.18\n\nKey Values:\n- column 19: 15,878 (Total / Scope / 1 emissions (Break-up / of the / , GHG into CO,, / Metric / tonnes of / CO,)\n- FY 2021-22: 18,765 (Total / Scope / 1 emissions (Break-up / of the / , GHG into CO,, / Metric / tonnes of / CO,)\n- column 19: 157,865 (Total / Scope / 2 emissions (Break-up / of the / , GHG into CO,, / Metric / tonnes of / CO,)\n- FY 2021-22: 143,642 (Total / Scope / 2 emissions (Break-up / of the / , GHG into CO,, / Metric / tonnes of / CO,)\n- column 19: 0.17 (Total / Scope / 1 and Scope 2 emissions / per rupee of / MT CO2 Equivalent /)\n- column 21: 0.18 (Total / Scope / 1 and Scope 2 emissions / per rupee of / MT CO2 Equivalent /)\n\nClimate Quantities:\n- Scopes: 2\n\nOriginal Table:\n| | | Parameter | | | | | | | | | | | | Unit | | | FY 2022-23 | | FY 2021-22 | |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| Total | Scope | 1 emissions (Break-up | | of the | | , GHG into CO,, | | | | | Metric | | | tonnes of | CO, | | | 15,878 | 18,765 | |\n| CH | ",
+     "url_or_citation": "BRSR_2022-23-5e84c42c4be8 page 22",
+     "date": "2022-23",
+     "score": 0.2954119145870209,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2022-23 FY 2021-22",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-5e84c42c4be8:p25:c138",
+     "source_type": "report",
+     "company_id": "INE860A01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-5e84c42c4be8\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > Not Applicable.\n\nImportant Metrics:\n- 14064, 1, 2018: emissions and removals was conducted by BSI against ISO 14064-1:2018.\n- 1: 1.\n- 3: 3.\n- 2: Water withdrawal, consumption and discharge in areas of water stress (in kilolitres): For each facility / plant located in areas of water stress, provide the following information: (i) Name of the area: (ii) Nature of operations: (iii) Water withdrawal, consumption and discharge in the following format: 2.\n- 4: 4.\n- 3, 2022, 23, 2021, 22, 3, , 3, 277,267, 229,973, 3, r 0.27, 0.26, 3: Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY 2022-23 FY 2021-22 Total Scope 3 emissions , CH , 3 (Break-up of the GHG into CO,, N,O, HFCs, PFCs, SF,, if available) MT CO,ee 277,267 229,973 Total Scope 3 emissions per rupee of turnover MT CO2e / Million r 0.27 0.26 Note: 3.\n- 5: 5.\n- 10: With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details Not Applicable.\n\nClimate Quantities:\n- Scopes: 3\n\nSource Text:\nemissions and removals was conducted by BSI against ISO 14064-1:2018.\n\n1. 3. Water withdrawal, consumption and discharge in areas of water stress (in kilolitres): For each facility / plant located in areas of water stress, provide the following information: (i) Name of the area: (ii) Nature of operations: (iii) Water withdrawal, consumption and discharge in the following format:\n2. 4. Please provide details of total Scope 3 emissions & its intensity, in the following format: Parameter Unit FY 2022-23 FY 2021-22 Total Scope 3 emissions , CH , 3 (Break-up of the GHG into CO,, N,O, HFCs, PFCs, SF,, if available) MT CO,ee 277,267 229,973 Total Scope 3 emissions per rupee of turnover MT CO2e / Million r 0.27 0.26 Note:\n3. 5. With respect to the ecologically sensitive areas reported at Question 10 of Essential Indicators above, provide details\n\nNot Applicable.",
+     "url_or_citation": "BRSR_2022-23-5e84c42c4be8 page 25",
+     "date": "2022-23",
+     "score": 0.1739988923072815,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Not Applicable.",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-5e84c42c4be8:p22:c118",
+     "source_type": "report",
+     "company_id": "INE860A01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-5e84c42c4be8\n\nPage: 22\n\nSection: BRSR Section C — Principle 6: Environment > Parameter Unit FY 2022-23 FY 2021-22\n\nImportant Metrics:\n- 1: 1.\n- 6: 6.\n- 1, 2, 2022, 23, 2021, 22, 1, 3, 15,878, 18,765, 2, 3, 157,865, 143,642, 1, 2, 2, 0.17, 0.18, 2: Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2022-23 FY 2021-22 Total Scope 1 emissions , CH 3 (Break-up of the GHG into CO,, N,O, HFCs, PFCs, SF,, if available) Metric tonnes of CO, equivalent 15,878 18,765 Total Scope 2 emissions , CH 3 (Break-up of the GHG into CO,, N,O, HFCs, PFCs, SF,, if available) Metric tonnes of CO, equivalent 157,865 143,642 Total Scope 1 and Scope 2 emissions per rupee of turnover MT CO2 Equivalent / Million 2 0.17 0.18 Note: 2.\n- 7: 7.\n- 3: 3.\n- 8: 8.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\n1. 6. Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2022-23 FY 2021-22 Total Scope 1 emissions , CH 3 (Break-up of the GHG into CO,, N,O, HFCs, PFCs, SF,, if available) Metric tonnes of CO, equivalent 15,878 18,765 Total Scope 2 emissions , CH 3 (Break-up of the GHG into CO,, N,O, HFCs, PFCs, SF,, if available) Metric tonnes of CO, equivalent 157,865 143,642 Total Scope 1 and Scope 2 emissions per rupee of turnover MT CO2 Equivalent / Million 2 0.17 0.18 Note:\n2. 7. Does the entity have any project related to reducing Green House Gas emissions? If yes, then provide details.\n3. 8. Provide details related to waste management by the entity, in the following format:",
+     "url_or_citation": "BRSR_2022-23-5e84c42c4be8 page 22",
+     "date": "2022-23",
+     "score": 0.11103078722953796,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter Unit FY 2022-23 FY 2021-22",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-5e84c42c4be8:p23:c131",
+     "source_type": "report",
+     "company_id": "INE860A01027",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-5e84c42c4be8\n\nPage: 23\n\nSection: BRSR Section C — Principle 6: Environment > ....... EnsuredregularmonitoringandreportingonITwastemetrics, suchasthequantity\n\nSurrounding Context: emissions and removals was conducted by BSI against ISO 14064-1:2018 Briefly describe the waste management practices adopted in your establishments. Reduce, Recycle, Reuse —The waste management programs are based on the principles of 3R's. (India) Directives in the year 2018, HCLTech has made all its campuses in India free from 'Single use plastics' through alternative arrangements from the year 2019 Other hazardous waste —Other hazardous wastes that include bio medical waste & sanitary napkin waste is disposed in a safe manner. 10 If the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctuaries, biosphere reserves, wetlands, biodiversity hotspots, forests, coastal regulation zones etc.) where environmental approvals / clearances are required, please specify details in the following format: Not Applicable 1. 11.\n\nOriginal Table:\n| S. No. Not Applicable | Specify the law / regulation / guidelines which was not complied with \\| \\| | Provide details of the non compliance | regulatory agencies such as pollution control boards or by courts \\| Any fines / penalties / action taken by \\| \\| | Corrective action taken, if any |\n| --- | --- | --- | --- | --- |",
+     "url_or_citation": "BRSR_2022-23-5e84c42c4be8 page 23",
+     "date": "2022-23",
+     "score": 0.024089353159070015,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > ....... EnsuredregularmonitoringandreportingonITwastemetrics, suchasthequantity",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-5e84c42c4be8:p9:c39",
+     "source_type": "report",
+     "company_id": "INE860A01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-5e84c42c4be8\n\nPage: 9\n\nSection: BRSR Section C — Principle-wise Performance Disclosure > Governance, Leadership, and Oversight\n\nImportant Metrics:\n- 12: 12.\n- 1: If answer to question (1) above is \"No\" i.e., not all Principles are covered by a policy, reasons to be stated: Not Applicable SECTION C: PRINCIPLE WISE PERFORMANCE DISCLOSURE \"SECTION In this section, the Company will delve into how it has demonstrated its performance in integrating the National Guidelines of Responsible Business Conduct (\"NGRBC') Principles and its core elements with its key processes and decisions.\n\nGraph or Trend Interpretation From Text:\n- While the essential indicators are mandatory, the leadership indicators present an opportunity for it to aspire towards higher levels of responsibility and showcase its voluntary disclosures.\n\nSource Text:\n12. If answer to question (1) above is \"No\" i.e., not all Principles are covered by a policy, reasons to be stated:\n\nNot Applicable\n\nSECTION C: PRINCIPLE WISE PERFORMANCE DISCLOSURE \"SECTION\n\nIn this section, the Company will delve into how it has demonstrated its performance in integrating the National Guidelines of Responsible Business Conduct (\"NGRBC') Principles and its core elements with its key processes and decisions.\n\nThe information sought is categorized as \"Essential\" and \"Leadership\". While the essential indicators are mandatory, the leadership indicators present an opportunity for it to aspire towards higher levels of responsibility and showcase its voluntary disclosures. The Company's comprehensive report encompasses both essential and leadership indicators, providing a thorough assessment of its commitment to social, environmental, and ethical responsibility.",
+     "url_or_citation": "BRSR_2022-23-5e84c42c4be8 page 9",
+     "date": "2022-23",
+     "score": 0.0072441366501152515,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle-wise Performance Disclosure > Governance, Leadership, and Oversight",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE860A01027",
+     "source_type": "registry",
+     "company_id": "INE860A01027",
+     "text": "SBTi Target Dashboard (snapshot 2026-10-27) lists HCL Technologies; near-term status: Validated Targets; near-term classification 1.5°C, target year FY2030; long-term status: Validated Targets; net-zero status: Validated Targets, net-zero year FY2040; target language: Overall Net-Zero Target: HCL Technologies commits to reach net-zero greenhouse gas emissions across the value chain by FY2040. Near-Term Targets: HCL Technologies commits to reduce absolute scope 1 and 2 GHG emissions 50% by FY2030 from a FY2020 base year.  HCL Technologies also commits to reduce absolute scope 3 GHG emissions 42% within the same timeframe.  Long-Term Targets: HCL Technologies commits to reduce absolute scope 1, 2 and 3 GHG emissions 90% by FY2040 from a FY2020 base year..",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": true,
+      "matched_by": "isin",
+      "date_updated": "2025-12-04"
+     }
+    },
+    {
+     "evidence_id": "registry:nzt:INE860A01027",
+     "source_type": "registry",
+     "company_id": "INE860A01027",
+     "text": "Net Zero Tracker (snapshot 2026-10-28; record updated 2026-02-23) records for HCL Technologies: end target Net zero; target year 2040; status: In corporate strategy; interim target (Emissions reduction target) year 2030, reduction 50; published plan: No; reporting: Annual reporting; target text: \"Planet • Achieve net zero by 2040\" {SR 2024, p. 5}. Source: https://web.archive.org/web/20260928170002/https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2024/11/15/sustainability-report-fy24.pdf.",
+     "url_or_citation": "https://web.archive.org/web/20260928170002/https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2024/11/15/sustainability-report-fy24.pdf",
+     "date": "2026-10-28",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "nzt",
+      "found": true,
+      "matched_by": "isin",
+      "citation": "Net Zero Tracker (zerotracker.net, CC BY 4.0), snapshot 2026-10-28"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "HCLTech participated in several green projects that included increasing the percentage of renewable energy in its energy mix via power purchase agreements, energy efficiency measures that focused on optimization of chiller, EOL replacement of UPS, HVAC High side and Low side, ATCS Operation Elevator & STP operations.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-5e84c42c4be8:c120:e7e8836682",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-5e84c42c4be8",
+    "page": 22,
+    "vagueness_score": 0.1628,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "The report's initiative table lists a Renewable Energy / Renewable Power Purchase initiative with an outcome of 24624.46.",
+    "The same table lists Energy Efficiency / Chiller Operational Performances Improvement with an outcome of 143.75.",
+    "The table also lists Energy Efficiency / Effective utilization of UPS (94.91), Energy Efficiency / HVAC Operational Performances Improvement (827.73), and Energy Efficiency / Elevator & STP Operation optimization (21.57).",
+    "These reported initiatives directly match the green projects named in the claim: renewable power purchase, chiller optimization, UPS, HVAC, and elevator & STP operations."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-5e84c42c4be8:p25:c141",
+     "text": "Renewable Energy / Renewable Power Purchase | Outcome of the initiative: 24624.46"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-5e84c42c4be8:p25:c141",
+     "text": "Energy Efficiency / Chiller Operational Performances Improvement | Outcome of the initiative: 143.75"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-5e84c42c4be8:p25:c141",
+     "text": "Energy Efficiency / Effective utilization of UPS | Outcome of the initiative: 94.91"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-5e84c42c4be8:p25:c141",
+     "text": "Energy Efficiency / HVAC Operational Performances Improvement | Outcome of the initiative: 827.73"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-5e84c42c4be8:p25:c141",
+     "text": "Energy Efficiency / Elevator & STP Operation optimization | Outcome of the initiative: 21.57"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-5e84c42c4be8:p25:c141",
+     "source_type": "report",
+     "company_id": "INE860A01027",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-5e84c42c4be8\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > Not Applicable.\n\nSurrounding Context: emissions and removals was conducted by BSI against ISO 14064-1:2018. 1. 3. Water withdrawal, consumption and discharge in areas of water stress (in kilolitres): For each facility / plant located in areas of water stress, provide the following information: (i) Name of the area: (ii) Nature of operations: (iii) Water withdrawal, consumption and discharge in the following format: 2. 4.\n\nStructured Table Relationships:\n- Renewable Energy / Renewable Power Purchase | Outcome of the initiative: 24624.46\n- Energy Efficiency / Chiller Operational Performances Improvement | Outcome of the initiative: 143.75\n- Energy Efficiency / HVAC Operational Performances Improvement | Outcome of the initiative: 827.73\n- Energy Efficiency / Energy Efficient Lighting & Controls | Outcome of the initiative: 498.18\n- Energy Efficiency / Effective utilization of UPS | Outcome of the initiative: 94.91\n- Energy Efficiency / Elevator & STP Operation optimization | Outcome of the initiative: 21.57\n- Energy Efficiency / Solar water Heater | Outcome of the initiative: 0\n- Water Management / STP Treated Water use | Outcome of the initiative: 7.86\n- Water Management / Sensor Based water Taps | Outcome of the initiative: 2.91\n- Water Management / Water efficient Operational control | Outcome of the initiative: 25.63\n\nKey Values:\n- Outcome of the initiative: 24624.46 (Renewable Energy / Renewable Power Purchase)\n- Outcome of the initiative: 143.75 (Energy Efficiency / Chiller Operational Performances Improvement)\n- Outcome of the initiative: 827.73 (Energy Efficiency / HVAC Operational Performances Improvement)\n- Outcome of the initiative: 498.18 (Energy Efficiency / Energy Efficient Lighting & Controls)\n- Outcome of the initiative: 94.91 (Energy Efficiency / Effective utilization of UPS)\n- Outcome of the initiative: 21.57 (Energy Efficiency / Elevator & STP Operation optimization)\n- Outcome of the initiative: 0 (Energy Efficiency / Solar water Heater)\n- Outcome of the initiative: 7.86 (Water Management / STP Treated Water use)\n- Outcome of the initiative: 2.91 (Water Management / Sensor Based water Taps)\n- Outcome of the initiative: 25.63 (Water Management / Water efficient Operational control)\n\nOriginal Table:\n| Initiative undertaken | Details of the initiative (Web-link, if any, may be provided alongwith summary) | Outcome of the in",
+     "url_or_citation": "BRSR_2022-23-5e84c42c4be8 page 25",
+     "date": "2022-23",
+     "score": 0.5381808876991272,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Not Applicable.",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli_arith",
+     "action": "passed",
+     "n": 3
+    },
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  }
+ ]
+}

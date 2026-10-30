@@ -8,16 +8,16 @@
  },
  "risk": {
   "company_id": "INE646L01027",
-  "n_claims": 9,
-  "mean_vagueness": 0.6709444444444445,
+  "n_claims": 17,
+  "mean_vagueness": 0.4874176470588235,
   "share_contradicted": 0.0,
-  "share_unverifiable": 0.1111111111111111,
+  "share_unverifiable": 0.29411764705882354,
   "cross_year_flags": 0,
-  "risk": 0.21795,
+  "risk": 0.19034294117647058,
   "components": {
-   "vagueness": 0.6709444444444445,
+   "vagueness": 0.4874176470588235,
    "contradicted": 0.0,
-   "unverifiable": 0.1111111111111111,
+   "unverifiable": 0.29411764705882354,
    "cross_year": 0.0
   }
  },
@@ -36,9 +36,9 @@
     "fiscal_year": "2022-23",
     "doc_id": "BRSR_2022-23-b95b7610c6a8",
     "page": 4,
-    "vagueness_score": 0.9529,
+    "vagueness_score": 0.9005,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Vague",
@@ -110,9 +110,9 @@
     "fiscal_year": "2022-23",
     "doc_id": "BRSR_2022-23-b95b7610c6a8",
     "page": 10,
-    "vagueness_score": 0.5822,
+    "vagueness_score": 0.6146,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Vague",
@@ -169,9 +169,9 @@
     "fiscal_year": "2022-23",
     "doc_id": "BRSR_2022-23-b95b7610c6a8",
     "page": 17,
-    "vagueness_score": 0.7633,
+    "vagueness_score": 0.781,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Supported",
@@ -203,7 +203,14 @@
     }
    ],
    "numeric_check": null,
-   "guard_log": []
+   "guard_log": [
+    {
+     "guard": "restate",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "only company narrative restating the claim was cited (guideline §5.1)"
+    }
+   ]
   },
   {
    "claim": {
@@ -218,9 +225,9 @@
     "fiscal_year": "2022-23",
     "doc_id": "BRSR_2022-23-b95b7610c6a8",
     "page": 17,
-    "vagueness_score": 0.8207,
+    "vagueness_score": 0.593,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Vague",
@@ -263,9 +270,9 @@
     "fiscal_year": "2022-23",
     "doc_id": "BRSR_2022-23-b95b7610c6a8",
     "page": 17,
-    "vagueness_score": 0.7863,
+    "vagueness_score": 0.7296,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Unverifiable",
@@ -336,11 +343,11 @@
     "fiscal_year": "2022-23",
     "doc_id": "BRSR_2022-23-b95b7610c6a8",
     "page": 17,
-    "vagueness_score": 0.6957,
-    "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_score": 0.3553,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
-   "verdict": "Vague",
+   "verdict": "Unverifiable",
    "judge_verdict": "Supported",
    "confidence": 0.92,
    "rationale": [
@@ -429,9 +436,9 @@
     "fiscal_year": "2022-23",
     "doc_id": "BRSR_2022-23-b95b7610c6a8",
     "page": 17,
-    "vagueness_score": 0.0281,
+    "vagueness_score": 0.0566,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Unverifiable",
    "judge_verdict": "Unverifiable",
@@ -535,9 +542,9 @@
     "fiscal_year": "2022-23",
     "doc_id": "BRSR_2022-23-b95b7610c6a8",
     "page": 17,
-    "vagueness_score": 0.8388,
+    "vagueness_score": 0.5725,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Unverifiable",
@@ -580,9 +587,9 @@
     "fiscal_year": "2022-23",
     "doc_id": "BRSR_2022-23-b95b7610c6a8",
     "page": 21,
-    "vagueness_score": 0.5705,
-    "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_score": 0.3251,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Vague",
@@ -619,6 +626,603 @@
      "direction": "supporting",
      "meta": {
       "section": "BRSR Section A — General Disclosures > Executive Summary",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "IndiGo has ambitious target of planting one million saplings across the country by the end",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1000000.0,
+    "unit": "saplings",
+    "claim_id": "BRSR_2023-24-1e4cb7bb3784:c14:be753baa7c",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1e4cb7bb3784",
+    "page": 5,
+    "vagueness_score": 0.0175,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.92,
+   "rationale": [
+    "Page 5 of the BRSR report mentions afforestation and tree plantation in certain rural areas through the IndiGoReach CSR arm, but attaches no number of saplings to it.",
+    "The only quantified target on that page is women leadership reaching 25% by 2025, not a tree-planting target.",
+    "No evidence excerpt states a target of one million saplings or gives a completion date for such planting."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p5:c13",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 5\n\nSection: Executive Summary\n\nImportant Metrics:\n- 25: governance, preserving shareholders' We have also joined IATA's initiative, 25 by that focuses on increasing trust and maximising long-term corporate value.\n- 25%, 2025: which stands on the firm foundation women leadership to 25% by 2025.\n\nGraph or Trend Interpretation From Text:\n- principles in our efforts to make a growth.\n\nClimate Quantities:\n- 25%\n- Target year: 2025\n\nSource Text:\noutreach programs through our Corporate Social Responsibility (CSR) arm, IndiGoReach,\n\nbackground or identity.\n\ngovernance, preserving shareholders'\nWe have also joined IATA's initiative, 25 by that focuses on increasing\n\ntrust and maximising long-term\n\ncorporate value.\n\nwhich stands on the firm foundation\n\nwomen leadership to 25% by 2025. Additionally, we have taken steps to of four pillars: Children and Education, As we look at the future, we remain\n\nWomen €mpowerment, Environment, and LGBI@+ individuals feel supported and Heritage which serve as guiding and valued at IndiGo. principles in our efforts to make a growth. We invite all our stakeholders\n\nensure that people with disabilities,\n\nsteadfast in our commitment to ESG principles and the pursuit of sustainable\n\nmeaninoful difference in the world. Our\n\nto read our ESG report and provide\n\nlocal outreach efforts to societies we serve include afforestation and tree plantation in certain rural areas to aid",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 5",
+     "date": "2023-24",
+     "score": 0.4852272570133209,
+     "direction": "supporting",
+     "meta": {
+      "section": "Executive Summary",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Deploy alternative energy sources wherever possible.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-1e4cb7bb3784:c45:572d47a716",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1e4cb7bb3784",
+    "page": 11,
+    "vagueness_score": 0.8251,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The page 29 energy table reports renewable-source electricity consumption and total fuel consumption with only dashes and no numerical values.",
+    "Page 33 describes the company's climate initiatives as newer aircraft and fuel-saving standard operating procedures, with no alternative-energy deployment reported.",
+    "Page 11, where the claim appears, addresses waste management, recycling, and single-use plastic rather than energy.",
+    "The claim contains no numeric value, defined scope, baseline year, or target year, so there is no reported figure to check it against."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p29:c158",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 29\n\nSection: BRSR Section C — Principle 6: Environment > by the respondent on account of participating in an investigation is viewed extremely seriously and appropriate action i\n\nSurrounding Context: 1. Provide details of any corrective actions taken or underway to address significant risks / concerns arising from the assessments at Question 9 above. Response: Nil Is the premise/office of the entity accessible to differently abled visitors, as per the requirements of the Rights of Persons with Disabilities Act, 2016? Response: Yes Details on assessment of value chain partners: Percentage of value chain partners (by value of business done with such partners) that were assessed Particulars Child Labour Nil Nil Forced/involuntary labour Sexual harassment Nil Nil Nil Discrimination at workplace Wages Others – please specify Nil Provide details of any corrective actions taken or underway to address significant risks / concerns arising from the assessments at Question 4 above. Response: Nil PRINCIPLE 6 Businesses should respect and make efforts to protect and restore the environment.\n\nOriginal Table:\n| Total fuel consumption (B) | - - |\n| --- | --- |\n| Energy consumption through other sources (C)* | - - |",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 29",
+     "date": "2023-24",
+     "score": 0.007860397920012474,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > by the respondent on account of participating in an investigation is viewed extremely seriously and appropriate action i",
+      "kind": "table"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p33:c184",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Please provide details of total Scope 3 emissions & its intensity, in the following format\n\nImportant Metrics:\n- 1: initiatives, as per the following format: N Initiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary) Outcome of the initiative 1.\n- 1, 2: 1 Latest generation aircraft Reducing fuel consumption is our most effective lever for CO2 reduction, a The initiative has led to a CO2 2.\n- 2, 20%, 80%, 15%, 50%: 2 Optimisation key element for us is renewing the fleet with Airbus A320ne0 family aircraft reduction of 20% per available Already around 80% of our fleet is neo, making it 15% more fuel efficient seat kilometer between and 50% quieter than the older generation aircraft.\n- 2016, 2023: FY 2016 and FY 2023.\n\nClimate Quantities:\n- 20%\n- 80%\n- 15%\n- 50%\n\nSource Text:\ninitiatives, as per the following format:\n\nN\n\nInitiative undertaken Details of the initiative (Web-link, if any, may be provided along-with summary)\nOutcome of the initiative\n\n1. 1 Latest generation aircraft Reducing fuel consumption is our most effective lever for CO2 reduction, a The initiative has led to a CO2\n2. 2 Optimisation\n\nkey element for us is renewing the fleet with Airbus A320ne0 family aircraft reduction of 20% per available Already around 80% of our fleet is neo, making it 15% more fuel efficient seat kilometer between and 50% quieter than the older generation aircraft. FY 2016 and FY 2023. On an ongoing basis, we follow flying SOPs which lead to fuel optimisation Reduction of GHG emissions\n\nof Flying SOPs on an ongoing basis. Few of the examples are single engine taxi, reduced flap landing and takeoff, descent profile optimisation, weight reduction due to reduction in hold fuel, and electronic flight bags.\n\n(Standard Operating Procedures)\n\nOn-ground initiatives",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 33",
+     "date": "2023-24",
+     "score": 0.007624398916959763,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Please provide details of total Scope 3 emissions & its intensity, in the following format",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p11:c46",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 11\n\nSection: BRSR Section A — General Disclosures > Indicate\n\nImportant Metrics:\n- 1: Opportunity 1.\n- 2: • Recycling opportunities result 2.\n- 1: • Reduction of single use plastic reduces environmental perception, and prevents 1.\n- 3: 3 Waste Waste management Well defined waste management and risk processes.\n- 2: 2.\n- 4, 85%, 1: 4 Risk Over 85% of our fleet meets management is critical to maintain Certain parts of our operations generate waste which may have an ecological focused on proper waste management and elimination of single use 1.\n- 2: • Appropriate disposal of waste (discarded cabin seats, waste oil 2.\n- 3: • E-waste managed by ISO 3.\n- 4: • Damaged or worn-out plastic, rubber, or metal parts are 4.\n\nClimate Quantities:\n- 85%\n\nSource Text:\nand\n\nairport.\n\nOpportunity\n\n1. • Recycling opportunities result\n2. • Reduction of single use plastic reduces environmental perception, and prevents\n1. 3 Waste Waste management Well defined waste management and risk processes. in saving cost. ecological balance. and oil filters) as per regulatory footprint, improves customer's norms to authorised vendors. cost in the form of fines and bearing. We are certified vendors. penalties. plastic. replaced regularly. recyclable options.\n2. 4 Risk Over 85% of our fleet meets\n\nmanagement\n\nis critical to maintain Certain parts of our operations generate waste which may have an ecological focused on proper waste management and elimination of single use\n\n1. • Appropriate disposal of waste (discarded cabin seats, waste oil\n2. • E-waste managed by ISO\n3. • Damaged or worn-out plastic, rubber, or metal parts are\n4. • Substitution of single use plastic products with biodegradable and\n\nAircraft noise Aircraft noise is a source of community annoyance and can adversely affect\n\n• Aircraft noise above the",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 11",
+     "date": "2023-24",
+     "score": 0.0014191395603120327,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Indicate",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Utilise energy efficient practices in all corporate offices and airport.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-1e4cb7bb3784:c45:47afde4d1f",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1e4cb7bb3784",
+    "page": 11,
+    "vagueness_score": 0.5322,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.8,
+   "rationale": [
+    "The claim is generic with no number, metric, baseline year, or target year (all structured fields are null), so there is no specific value or date to check.",
+    "The page 11 source text does not state that energy efficient practices are used in all corporate offices and the airport.",
+    "The report says renewable energy is procured at \"few of the airports wherever the infrastructure permits.\"",
+    "The report describes Ahmedabad as the \"first station\" to have 100% ecofriendly electric coaches."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p11:c46",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 11\n\nSection: BRSR Section A — General Disclosures > Indicate\n\nImportant Metrics:\n- 1: Opportunity 1.\n- 2: • Recycling opportunities result 2.\n- 1: • Reduction of single use plastic reduces environmental perception, and prevents 1.\n- 3: 3 Waste Waste management Well defined waste management and risk processes.\n- 2: 2.\n- 4, 85%, 1: 4 Risk Over 85% of our fleet meets management is critical to maintain Certain parts of our operations generate waste which may have an ecological focused on proper waste management and elimination of single use 1.\n- 2: • Appropriate disposal of waste (discarded cabin seats, waste oil 2.\n- 3: • E-waste managed by ISO 3.\n- 4: • Damaged or worn-out plastic, rubber, or metal parts are 4.\n\nClimate Quantities:\n- 85%\n\nSource Text:\nand\n\nairport.\n\nOpportunity\n\n1. • Recycling opportunities result\n2. • Reduction of single use plastic reduces environmental perception, and prevents\n1. 3 Waste Waste management Well defined waste management and risk processes. in saving cost. ecological balance. and oil filters) as per regulatory footprint, improves customer's norms to authorised vendors. cost in the form of fines and bearing. We are certified vendors. penalties. plastic. replaced regularly. recyclable options.\n2. 4 Risk Over 85% of our fleet meets\n\nmanagement\n\nis critical to maintain Certain parts of our operations generate waste which may have an ecological focused on proper waste management and elimination of single use\n\n1. • Appropriate disposal of waste (discarded cabin seats, waste oil\n2. • E-waste managed by ISO\n3. • Damaged or worn-out plastic, rubber, or metal parts are\n4. • Substitution of single use plastic products with biodegradable and\n\nAircraft noise Aircraft noise is a source of community annoyance and can adversely affect\n\n• Aircraft noise above the",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 11",
+     "date": "2023-24",
+     "score": 0.01982457935810089,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Indicate",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p33:c185",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Please provide details of total Scope 3 emissions & its intensity, in the following format\n\nImportant Metrics:\n- 100%: Ahmedabad is our first station to have 100% fleet of ecofriendly electric coaches.\n- 98%: Reducing water footprint Water As a new initiative our aircraft are now getting fitted with an innovative nozzle that can help reduce on-board water consumption by up to 98%.\n- 2023,, 5: Waste Management Starting 2023, we have made changes to our onboard 5 Reducing waste at our operations service process which results in reduction of waste generation and better segregation.\n- 100 million: Replacement of over 100 million single use plastic products with biodegradable products\n\nClimate Quantities:\n- 100%\n- 98%\n\nSource Text:\noptimisation, weight reduction due to reduction in hold fuel, and electronic flight bags.\n\n(Standard Operating Procedures)\n\nOn-ground initiatives\nIn our ground operations we are transitioning towards electrification of our Reduction of GHG emissions\n\nground operations. Ahmedabad is our first station to have 100% fleet of ecofriendly electric coaches. Our training facility ifly is utilising certain amount of renewable energy to meet its energy requirement. We also procure renewable energy at few of the airports wherever the infrastructure permits.\n\nReducing water footprint\n\nWater As a new initiative our aircraft are now getting fitted with an innovative\n\nnozzle that can help reduce on-board water consumption by up to 98%. Waste Management Starting 2023, we have made changes to our onboard\n\n5\n\nReducing waste at our operations\n\nservice process which results in reduction of waste generation and better\n\nsegregation.\n\nReplacement of over 100 million single use plastic products with\n\nbiodegradable products",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 33",
+     "date": "2023-24",
+     "score": 0.010731304064393044,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Please provide details of total Scope 3 emissions & its intensity, in the following format",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "4.0% 3.0% reduction of carbon footprint of our ground operations",
+    "claim_type": "pct_reduction",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 4.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-1e4cb7bb3784:c99:21de746b5e",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1e4cb7bb3784",
+    "page": 20,
+    "vagueness_score": 0.0617,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "The report's on-ground initiatives text describes electrification of ground operations, Ahmedabad's 100% fleet of ecofriendly electric coaches, and renewable energy use at some airports, but states no percentage reduction in the carbon footprint of ground operations. [report:BRSR_2023-24-1e4cb7bb3784:p33:c185]",
+    "The emissions table reports Scope 1 emissions of 8,414,458.31 metric tonnes CO2 equivalent in FY 2024 versus 6,789,520.00 in FY 2023, and Scope 2 of 12,427.97 versus 4,445.00, with an expanded FY 2024 boundary. [report:BRSR_2023-24-1e4cb7bb3784:p31:c170]",
+    "The evidence contains no baseline year, target year, scope, or defined percentage reduction figure specifically for the carbon footprint of ground operations."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p33:c185",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Please provide details of total Scope 3 emissions & its intensity, in the following format\n\nImportant Metrics:\n- 100%: Ahmedabad is our first station to have 100% fleet of ecofriendly electric coaches.\n- 98%: Reducing water footprint Water As a new initiative our aircraft are now getting fitted with an innovative nozzle that can help reduce on-board water consumption by up to 98%.\n- 2023,, 5: Waste Management Starting 2023, we have made changes to our onboard 5 Reducing waste at our operations service process which results in reduction of waste generation and better segregation.\n- 100 million: Replacement of over 100 million single use plastic products with biodegradable products\n\nClimate Quantities:\n- 100%\n- 98%\n\nSource Text:\noptimisation, weight reduction due to reduction in hold fuel, and electronic flight bags.\n\n(Standard Operating Procedures)\n\nOn-ground initiatives\nIn our ground operations we are transitioning towards electrification of our Reduction of GHG emissions\n\nground operations. Ahmedabad is our first station to have 100% fleet of ecofriendly electric coaches. Our training facility ifly is utilising certain amount of renewable energy to meet its energy requirement. We also procure renewable energy at few of the airports wherever the infrastructure permits.\n\nReducing water footprint\n\nWater As a new initiative our aircraft are now getting fitted with an innovative\n\nnozzle that can help reduce on-board water consumption by up to 98%. Waste Management Starting 2023, we have made changes to our onboard\n\n5\n\nReducing waste at our operations\n\nservice process which results in reduction of waste generation and better\n\nsegregation.\n\nReplacement of over 100 million single use plastic products with\n\nbiodegradable products",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 33",
+     "date": "2023-24",
+     "score": 0.3711296021938324,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Please provide details of total Scope 3 emissions & its intensity, in the following format",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p31:c170",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: table\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > Corporate overview Value creation for stakeholders Statutary reports Financial statements\n\nSurrounding Context: If yes, provide details of its coverage and implementation Response: Nil Please provide details of air emissions (other than GHG emissions) by the entity, in the following format | Parameter | Please specify unit FY 2024 FY 2093 | | --- | --- | | NOx | Ton 45,927 37,017 | | SOx | Ton 1,523 1,228 | Note: The value for FY 2023 was re-stated due to change in methodology in calculations. Response: Yes Note 1: The NOx and SOx emissions have been calculated based on the well to wake emissions of our jet fuel consumption The emission factors have been sourced from National Renewable Energy Laboratory (NREL). Provide details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) & its intensity, in the following format: Parameter Unit FY 2024 FY 2023 Metric tonnes of CO2 equivalent 1. Total Scope 1 emissions (Break-up of the GHG into CO2, CH4, 8,414,458.31 6,789,520.00 N20, HFCs, FCs, SFG, NF3, if available) 2. Total Scope 2 emissions (Break-up of the GHG into CO2, CH4, 12,427.97 4,445.00 N2O, HFCs, PFCs, NF3, if available) Metric tonnes of CO2 equivalent Total Scope 1 and Scope 2 emission intensity per rupee of Metric tonnes of CO2 equivalent 0.0003 0.0003 turnover adjusted for Purch\n\nStructured Table Relationships:\n- NOx | Please specify unit FY 2024 FY 2093: Ton 45,927 37,017\n- SOx | Please specify unit FY 2024 FY 2093: Ton 1,523 1,228\n\nKey Values:\n- Please specify unit FY 2024 FY 2093: Ton 45,927 37,017 (NOx)\n- Please specify unit FY 2024 FY 2093: Ton 1,523 1,228 (SOx)\n\nOriginal Table:\n| Parameter | Please specify unit FY 2024 FY 2093 |\n| --- | --- |\n| NOx | Ton 45,927 37,017 |\n| SOx | Ton 1,523 1,228 |",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 31",
+     "date": "2023-24",
+     "score": 0.01091937068849802,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Corporate overview Value creation for stakeholders Statutary reports Financial statements",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2023-24-1e4cb7bb3784:c99:21de746b5e",
+    "status": "insufficient_data",
+    "reason": "baseline or target year not stated",
+    "series": "scope1+scope2_emissions",
+    "unit": null,
+    "target_reduction": 0.04,
+    "baseline_year": null,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": null,
+    "latest_value": null,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": null,
+    "values": {},
+    "sources": []
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "IndiGo has undertaken the following mechanisms for GHG emission reduction and Ground CO2 reduction by minimising diesel consumption: 1. 1 By using electrical vehicles and other ground equipment like electric baggage tugs 2. 2 By using CNG vehicles. 3. 3 By using other fuel economical diesel equipment.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-1e4cb7bb3784:c173:e5e69596bd",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1e4cb7bb3784",
+    "page": 31,
+    "vagueness_score": 0.2952,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.85,
+   "rationale": [
+    "Page 4 mentions electrification of ground equipment and eco-friendly electric coaches [report:BRSR_2023-24-1e4cb7bb3784:p4:c6].",
+    "Page 4 mentions gradually phasing out diesel operated equipment [report:BRSR_2023-24-1e4cb7bb3784:p4:c6].",
+    "The provided evidence covers pages 4, 11, 32, and 33 but not page 31 where the claim appears.",
+    "No provided evidence mentions CNG vehicles or fuel-economical diesel equipment."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p4:c6",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 4\n\nSection: Executive Summary\n\nImportant Metrics:\n- 2024,, 367: equipment and electrification of ground of March 2024, we had 367 aircraft in operations.\n- in 88, 100%, 33: With a presence in 88 domestic One of our most significant actions has became our first station to have 100% and 33!\n- 106.7, 2024: ~106.7 min passengers in FY 2024.\n- 1: Our investment 1 international cities, we served One of the cornerstones of our sustainability strategy is our ambition in the latest generation of fuel-efficient At IndiGo, as we navigate through our\n\nClimate Quantities:\n- 100%\n\nSource Text:\nth\n\nal! ee?\n\nwe WEP\n\na\n\nExecutive Summary\n\ngradually phasing out diesel operated\n\nmaintaining the highest standards of\n\nInterGlobe Aviation Limited is a leading\n\nair transportation Company in India. As safety and excellence. equipment and electrification of ground of March 2024, we had 367 aircraft in operations. In this direction, Ahmedabad our fleet. With a presence in 88 domestic One of our most significant actions has became our first station to have 100% and 33! been the investment in a modern fleet fleet of eco-friendly electric coaches. ~106.7 min passengers in FY 2024. of fuel-efficient aircraft. Our investment\n\n1 international cities, we served\n\nOne of the cornerstones of our sustainability strategy is our ambition\n\nin the latest generation of fuel-efficient\n\nAt IndiGo, as we navigate through our",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 4",
+     "date": "2023-24",
+     "score": 0.7741303443908691,
+     "direction": "supporting",
+     "meta": {
+      "section": "Executive Summary",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p4:c9",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 4\n\nSection: Executive Summary\n\nImportant Metrics:\n- 1: our operations team is working towards 1.\n- 3: 3 international stations are yet to be operational (Post COVID).\n- 98: 98\n\nSource Text:\nour water consumption and minimising waste generation across\n\nenvironmental sustainability alone. We\n\nprioritise social responsibility, fostering\nemissions and resource conservation.\n\nBeing the preferred carrier in India, we, at IndiGo, recognise our responsibility to mitigate these impacts and head\n\na diverse and inclusive workplace with our operations. By implementing\n\na strong safety culture where every\n\ninnovative water-saving technologies on our aircraft and reducing single-use plastics in our catering services, we are\n\nemployee feels valued and empowered. towards a more sustainable future. We've implemented robust community\n\nengagement programs, supporting\n\nSince inception, we have implemented a series of initiatives aimed at minimising our environmental footprint while\n\nworking towards a more sustainable local initiatives and giving back to the and resource-efficient future. On ground, communities we serve. our operations team is working towards\n\n1. 3 international stations are yet to be operational (Post COVID).\n\n98",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 4",
+     "date": "2023-24",
+     "score": 0.7117387056350708,
+     "direction": "supporting",
+     "meta": {
+      "section": "Executive Summary",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p11:c45",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 11\n\nSection: BRSR Section A — General Disclosures > Indicate\n\nImportant Metrics:\n- 1: compared to old generation 1.\n- 2: • Younger aircraft are fuel 2.\n- is 4.4: e average fleet age is 4.4 years.\n- 1: Opportunity 1.\n- 2: • Recycling opportunities result 2.\n\nGraph or Trend Interpretation From Text:\n- • Less aircraft weight results in lower fuel burn, thereby e Fleet strategy efficient, and result in a lower it IndiGo maintains a young Flight Operations aircraft fleet; currently the cost.\n\nSource Text:\nobjectives are: aircraft.\n\ncompared to old generation\n\n1. • Younger aircraft are fuel\n2. • Less aircraft weight results in lower fuel burn, thereby\ne Fleet strategy efficient, and result in a lower it IndiGo maintains a young\n\nFlight Operations aircraft fleet; currently the cost.\n\ne\n\naverage fleet age is 4.4 years.\n\n• Ground operations\n\ne Sustainable office iii. Light weight aircraft.\n\nresulting in reduced cost.\n\nspaces\n\nOur flight operations' standard\n\nUsage of GPUs and ACUs\n\noperating procedures are\n\nhelp in reducing the cost of operations and improved\n\ndesigned to optimise fuel cost. Usage of Ground Power Units\n\ncarbon footprint.\n\n(GPU) and Air Conditioning Units\n\n(ACU) instead of Auxiliary power\n\nunits.\n\n• Deploy alternative energy\n\nsources wherever possible.\n\nUtilise energy efficient practices\n\nin all corporate offices and\n\nairport.\n\nOpportunity\n\n1. • Recycling opportunities result\n2. • Reduction of single use plastic reduces environmental perception, and prevents",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 11",
+     "date": "2023-24",
+     "score": 0.6309269666671753,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Indicate",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p32:c181",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 32\n\nSection: BRSR Section C — Principle 6: Environment > Parameter FY 2094 (MT) FY 2093 (MT)\n\nImportant Metrics:\n- 4: Response: Nil 4.\n- 13: 13 Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India, such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder (YIN).\n- 1, 1: If not, provide details of all such non-compliances, in the following format: Response: Yes, the Company is compliant with all the applicable laws Leadership Indicators 1 Water withdrawal, consumption, and discharge in areas of water stress (in kilolitres): For each facility / plant located in areas of water stress, provide the following information: 1.\n- 2: (i) Name of the area 2.\n\nSource Text:\nResponse: Nil\n4. 13 Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India, such as the Water (Prevention\nand Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder\n\n(YIN). If not, provide details of all such non-compliances, in the following format:\n\nResponse: Yes, the Company is compliant with all the applicable laws\n\nLeadership Indicators\n\n1 Water withdrawal, consumption, and discharge in areas of water stress (in kilolitres):\n\nFor each facility / plant located in areas of water stress, provide the following information:\n\n1. (i) Name of the area\n2. (ii) Nature of operations\n\nResponse: Nil",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 32",
+     "date": "2023-24",
+     "score": 0.013910447247326374,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter FY 2094 (MT) FY 2093 (MT)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p32:c180",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 32\n\nSection: BRSR Section C — Principle 6: Environment > Parameter FY 2094 (MT) FY 2093 (MT)\n\nImportant Metrics:\n- 2: Response: Nil 2.\n- 11, 3: 11 IF the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctuaries, biosphere reserves, wetlands, biodiversity hotspots, forests, coastal regulation zones etc.) where environmental approvals / clearances are required, please specify details in the following format: Response: Nil 3.\n- 12, 4: 12 Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year: Response: Nil 4.\n- 13: 13 Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India, such as the Water (Prevention\n\nSource Text:\nby the Company to reduce usage of hazardous and toxic chemicals in your products and processes and the practices adopted to manage such wastes.\nResponse: Nil\n2. 11 IF the entity has operations/offices in/around ecologically sensitive areas (such as national parks, wildlife sanctuaries, biosphere reserves, wetlands, biodiversity hotspots, forests, coastal regulation zones etc.) where environmental approvals / clearances are required, please specify details in the following format: Response: Nil\n3. 12 Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year: Response: Nil\n4. 13 Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India, such as the Water (Prevention",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 32",
+     "date": "2023-24",
+     "score": 0.010557301342487335,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Parameter FY 2094 (MT) FY 2093 (MT)",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p33:c187",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Please provide details of total Scope 3 emissions & its intensity, in the following format\n\nImportant Metrics:\n- 197: Response: Nil InterGlobe Aviation Limited 197\n\nSource Text:\nThe plan also encompasses training and drills, financial and insurance issues, and coordination with external agencies and code share partners.\nDisclose any significant adverse impact to the environment, arising from the value chain of the entity. What mitigation or adaptation measures have been taken by the entity in this regard?\n\nResponse: None.\n\nPercentage of value chain partners (by value of business done with such partners) that were assessed for environmental\n\nimpacts.\n\nResponse: Nil\n\nInterGlobe Aviation Limited\n\n197",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 33",
+     "date": "2023-24",
+     "score": 0.009379390627145767,
+     "direction": "refuting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Please provide details of total Scope 3 emissions & its intensity, in the following format",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "On an ongoing basis, we follow flying SOPs which lead to fuel optimisation Reduction of GHG emissions of Flying SOPs on an ongoing basis.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-1e4cb7bb3784:c184:13eb4f9339",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1e4cb7bb3784",
+    "page": 33,
+    "vagueness_score": 0.8192,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 33 ties standard operating procedures to optimisation, weight reduction from reduced hold fuel, and electronic flight bags, but gives no GHG emissions figure for flying SOPs.",
+    "The claim supplies no value, unit, scope, baseline year, or target year, so there is no specific figure to verify.",
+    "The SBTi dashboard and Net Zero Tracker list no target for ISIN INE646L01027."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p33:c185",
+     "text": "optimisation, weight reduction due to reduction in hold fuel, and electronic flight bags."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p33:c185",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 33\n\nSection: BRSR Section C — Principle 6: Environment > Please provide details of total Scope 3 emissions & its intensity, in the following format\n\nImportant Metrics:\n- 100%: Ahmedabad is our first station to have 100% fleet of ecofriendly electric coaches.\n- 98%: Reducing water footprint Water As a new initiative our aircraft are now getting fitted with an innovative nozzle that can help reduce on-board water consumption by up to 98%.\n- 2023,, 5: Waste Management Starting 2023, we have made changes to our onboard 5 Reducing waste at our operations service process which results in reduction of waste generation and better segregation.\n- 100 million: Replacement of over 100 million single use plastic products with biodegradable products\n\nClimate Quantities:\n- 100%\n- 98%\n\nSource Text:\noptimisation, weight reduction due to reduction in hold fuel, and electronic flight bags.\n\n(Standard Operating Procedures)\n\nOn-ground initiatives\nIn our ground operations we are transitioning towards electrification of our Reduction of GHG emissions\n\nground operations. Ahmedabad is our first station to have 100% fleet of ecofriendly electric coaches. Our training facility ifly is utilising certain amount of renewable energy to meet its energy requirement. We also procure renewable energy at few of the airports wherever the infrastructure permits.\n\nReducing water footprint\n\nWater As a new initiative our aircraft are now getting fitted with an innovative\n\nnozzle that can help reduce on-board water consumption by up to 98%. Waste Management Starting 2023, we have made changes to our onboard\n\n5\n\nReducing waste at our operations\n\nservice process which results in reduction of waste generation and better\n\nsegregation.\n\nReplacement of over 100 million single use plastic products with\n\nbiodegradable products",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 33",
+     "date": "2023-24",
+     "score": 0.8296538591384888,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Please provide details of total Scope 3 emissions & its intensity, in the following format",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE646L01027",
+     "source_type": "registry",
+     "company_id": "INE646L01027",
+     "text": "The listed company (ISIN INE646L01027) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    },
+    {
+     "evidence_id": "registry:nzt:INE646L01027",
+     "source_type": "registry",
+     "company_id": "INE646L01027",
+     "text": "The listed company (ISIN INE646L01027) is not covered by Net Zero Tracker (snapshot 2026-10-28), which tracks the largest listed companies; absence is not evidence of no target.",
+     "url_or_citation": "Net Zero Tracker (zerotracker.net, CC BY 4.0), snapshot 2026-10-28",
+     "date": "2026-10-28",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "nzt",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "Ahmedabad is our first station to have 100% fleet of ecofriendly electric coaches.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 100.0,
+    "unit": "%",
+    "claim_id": "BRSR_2023-24-1e4cb7bb3784:c185:2e681b0dce",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1e4cb7bb3784",
+    "page": 33,
+    "vagueness_score": 0.0565,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Unverifiable",
+   "confidence": 0.7,
+   "rationale": [
+    "The report's executive summary states that Ahmedabad became the first station to have a 100% fleet of eco-friendly electric coaches, which repeats the claim's own wording rather than providing independent backing.",
+    "The SBTi Target Dashboard and Net Zero Tracker do not list ISIN INE646L01027, so no registry confirms this station-level fleet claim.",
+    "The report's only related ground-operations figure is a percentage carbon-footprint reduction from EVs, not station-wise coach fleet shares."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p4:c6",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 4\n\nSection: Executive Summary\n\nImportant Metrics:\n- 2024,, 367: equipment and electrification of ground of March 2024, we had 367 aircraft in operations.\n- in 88, 100%, 33: With a presence in 88 domestic One of our most significant actions has became our first station to have 100% and 33!\n- 106.7, 2024: ~106.7 min passengers in FY 2024.\n- 1: Our investment 1 international cities, we served One of the cornerstones of our sustainability strategy is our ambition in the latest generation of fuel-efficient At IndiGo, as we navigate through our\n\nClimate Quantities:\n- 100%\n\nSource Text:\nth\n\nal! ee?\n\nwe WEP\n\na\n\nExecutive Summary\n\ngradually phasing out diesel operated\n\nmaintaining the highest standards of\n\nInterGlobe Aviation Limited is a leading\n\nair transportation Company in India. As safety and excellence. equipment and electrification of ground of March 2024, we had 367 aircraft in operations. In this direction, Ahmedabad our fleet. With a presence in 88 domestic One of our most significant actions has became our first station to have 100% and 33! been the investment in a modern fleet fleet of eco-friendly electric coaches. ~106.7 min passengers in FY 2024. of fuel-efficient aircraft. Our investment\n\n1 international cities, we served\n\nOne of the cornerstones of our sustainability strategy is our ambition\n\nin the latest generation of fuel-efficient\n\nAt IndiGo, as we navigate through our",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 4",
+     "date": "2023-24",
+     "score": 0.9669317603111267,
+     "direction": "supporting",
+     "meta": {
+      "section": "Executive Summary",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p20:c99",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 20\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > PRINCIPLE 2\n\nImportant Metrics:\n- in 4.0%, 3.0%: Capex Our spend on EVs and environment friendly ground equipment has helped in 4.0% 3.0% reduction of carbon footprint of our ground operations.\n- 14, 2023, 24: ] 14 Annual Report 2023-24\n\nClimate Quantities:\n- 4.0%\n- 3.0%\n\nSource Text:\nCapex Our spend on EVs and environment friendly ground equipment has helped in\n\n4.0% 3.0%\n\nreduction of carbon footprint of our ground operations.\n\n] 14\n\nAnnual Report 2023-24",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 20",
+     "date": "2023-24",
+     "score": 0.004316605627536774,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > PRINCIPLE 2",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:sbti:INE646L01027",
+     "source_type": "registry",
+     "company_id": "INE646L01027",
+     "text": "The listed company (ISIN INE646L01027) does not appear under its own name or ISIN in the SBTi Target Dashboard (snapshot 2026-10-27). Parent or group entities may be listed separately; this is not evidence that no group-level target exists.",
+     "url_or_citation": "SBTi Target Dashboard export, snapshot 2026-10-27",
+     "date": "2026-10-27",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "sbti",
+      "found": false
+     }
+    },
+    {
+     "evidence_id": "registry:nzt:INE646L01027",
+     "source_type": "registry",
+     "company_id": "INE646L01027",
+     "text": "The listed company (ISIN INE646L01027) is not covered by Net Zero Tracker (snapshot 2026-10-28), which tracks the largest listed companies; absence is not evidence of no target.",
+     "url_or_citation": "Net Zero Tracker (zerotracker.net, CC BY 4.0), snapshot 2026-10-28",
+     "date": "2026-10-28",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "nzt",
+      "found": false
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "In our ground operations we are transitioning towards electrification of our Reduction of GHG emissions ground operations.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2023-24-1e4cb7bb3784:c185:33d9a6c0ca",
+    "fiscal_year": "2023-24",
+    "doc_id": "BRSR_2023-24-1e4cb7bb3784",
+    "page": 33,
+    "vagueness_score": 0.7505,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.8,
+   "rationale": [
+    "The claim specifies no number, baseline year, target year, or measurable scope for electrification of ground operations.",
+    "IndiGo uses electrical vehicles and electric baggage tugs for GHG emission reduction and Ground CO2 reduction by minimising diesel consumption.",
+    "Spend on EVs and environment friendly ground equipment helped reduce the carbon footprint of ground operations."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p31:c173",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 31\n\nSection: BRSR Section C — Principle 6: Environment > Corporate overview Value creation for stakeholders Statutary reports Financial statements\n\nImportant Metrics:\n- 3: airport operational locations (offices, operational areas, hangars, etc.) 3.\n- 3: Note 3: The intensity number is revised basis the per rupee of turnover.\n- 1: Response: IndiGo has undertaken the following mechanisms for GHG emission reduction and Ground CO2 reduction by minimising diesel consumption: 1.\n- 1, 2: 1 By using electrical vehicles and other ground equipment like electric baggage tugs 2.\n- 2: 2 By using CNG vehicles.\n- 3: 3.\n- 3: 3 By using other fuel economical diesel equipment.\n- 2094, 2093: Provide details related to waste management by the entity, in the following format: Parameter FY 2094 (MT) FY 2093 (MT) Total waste generated (in metric tonnes) Plastic waste (A) E-waste (B) Bio-medical waste (C) Construction and demolition waste (D) - Battery waste (E)\n\nSource Text:\nairport operational locations (offices, operational areas, hangars, etc.)\n3. Note 3: The intensity number is revised basis the per rupee of turnover.\nDoes the entity have any project related to reducing Green House Gas emission? If yes, then provide details.\n\nResponse: IndiGo has undertaken the following mechanisms for GHG emission reduction and Ground CO2 reduction by minimising diesel consumption:\n\n1. 1 By using electrical vehicles and other ground equipment like electric baggage tugs\n2. 2 By using CNG vehicles.\n3. 3 By using other fuel economical diesel equipment.\n\nProvide details related to waste management by the entity, in the following format:\n\nParameter\n\nFY 2094 (MT) FY 2093 (MT)\n\nTotal waste generated (in metric tonnes) Plastic waste (A) E-waste (B) Bio-medical waste (C) Construction and demolition waste (D) - Battery waste (E)",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 31",
+     "date": "2023-24",
+     "score": 0.6670207381248474,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Corporate overview Value creation for stakeholders Statutary reports Financial statements",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2023-24-1e4cb7bb3784:p20:c99",
+     "source_type": "report",
+     "company_id": "INE646L01027",
+     "text": "Content Type: text\n\nDocument: BRSR_2023-24-1e4cb7bb3784\n\nPage: 20\n\nSection: BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > PRINCIPLE 2\n\nImportant Metrics:\n- in 4.0%, 3.0%: Capex Our spend on EVs and environment friendly ground equipment has helped in 4.0% 3.0% reduction of carbon footprint of our ground operations.\n- 14, 2023, 24: ] 14 Annual Report 2023-24\n\nClimate Quantities:\n- 4.0%\n- 3.0%\n\nSource Text:\nCapex Our spend on EVs and environment friendly ground equipment has helped in\n\n4.0% 3.0%\n\nreduction of carbon footprint of our ground operations.\n\n] 14\n\nAnnual Report 2023-24",
+     "url_or_citation": "BRSR_2023-24-1e4cb7bb3784 page 20",
+     "date": "2023-24",
+     "score": 0.5328484177589417,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 2: Sustainable and Safe Goods and Services > PRINCIPLE 2",
       "kind": "text"
      }
     }

@@ -22,3 +22,11 @@ rag_app/logs/
 rag_app/data/ocr/
 rag_app/results/metrics_remeasure/_odl_cache/
 *.tmp
+# macOS and LaTeX build output (the paper is built on Overleaf)
+.DS_Store
+paper/*.pdf
+*.aux
+*.bbl
+*.blg
+*.out
+*.synctex.gz

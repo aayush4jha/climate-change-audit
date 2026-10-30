@@ -1,0 +1,1928 @@
+{
+  "experiment": "rq4_guards_brsr",
+  "split": "all",
+  "timestamp": "2026-10-28T15:03:08+00:00",
+  "git_commit": "c69e53250a59f8f7744d5c813e356f666a31aea4",
+  "git_dirty": false,
+  "seed": 13,
+  "chunker_version": "opendataloader-pdf-json-v7-brsr-units",
+  "models": {
+    "llm_backend": "nvidia",
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "embed_backend": "nvidia",
+    "embed": "nvidia/nemotron-3-embed-1b",
+    "embed_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "rerank_backend": "none",
+    "rerank": "",
+    "rerank_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "rerank_status": "disabled"
+  },
+  "packages": {
+    "python": "3.12.7",
+    "PyMuPDF": "2.0",
+    "opendataloader-pdf": "2.5.15",
+    "faiss-cpu": "1.15.1",
+    "rank-bm25": "0.2.2",
+    "numpy": "1.26.4",
+    "openai": "3.38.0",
+    "google-genai": "2.33.0",
+    "sentence-transformers": "6.2.0",
+    "torch": "2.10.0",
+    "transformers": "5.5.0"
+  },
+  "config": {
+    "configs": {
+      "none": {
+        "id_whitelist": false,
+        "span": false,
+        "nli": false,
+        "consistency_runs": 1
+      },
+      "all": {
+        "id_whitelist": true,
+        "span": true,
+        "nli": true,
+        "consistency_runs": 1
+      },
+      "all-id": {
+        "id_whitelist": false,
+        "span": true,
+        "nli": true,
+        "consistency_runs": 1
+      },
+      "all-span": {
+        "id_whitelist": true,
+        "span": false,
+        "nli": true,
+        "consistency_runs": 1
+      },
+      "all-nli": {
+        "id_whitelist": true,
+        "span": true,
+        "nli": false,
+        "consistency_runs": 1
+      },
+      "all+consistency3": {
+        "id_whitelist": true,
+        "span": true,
+        "nli": true,
+        "consistency_runs": 3
+      }
+    },
+    "judge_runs": 3,
+    "llm": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "n_per_label": null,
+    "gold": "data/annotation/silver/gold_silver_v1.csv"
+  },
+  "metrics": {
+    "none": {
+      "accuracy": {
+        "value": 0.6095890410958904,
+        "ci95": [
+          0.5340753424657535,
+          0.6917808219178082
+        ]
+      },
+      "accusation_precision": 0.0,
+      "n_accusations": 6,
+      "coverage": 0.2671232876712329,
+      "decisive_accuracy": 0.10256410256410256,
+      "verdicts": {
+        "Vague": 77,
+        "Supported": 33,
+        "Contradicted": 6,
+        "Unverifiable": 30
+      },
+      "demotions": {}
+    },
+    "all": {
+      "accuracy": {
+        "value": 0.7671232876712328,
+        "ci95": [
+          0.6986301369863014,
+          0.8287671232876712
+        ]
+      },
+      "accusation_precision": null,
+      "n_accusations": 0,
+      "coverage": 0.06164383561643835,
+      "decisive_accuracy": 0.1111111111111111,
+      "verdicts": {
+        "Vague": 77,
+        "Unverifiable": 60,
+        "Supported": 9
+      },
+      "demotions": {
+        "span": 13,
+        "nli": 32
+      }
+    },
+    "all-id": {
+      "accuracy": {
+        "value": 0.7671232876712328,
+        "ci95": [
+          0.6986301369863014,
+          0.8287671232876712
+        ]
+      },
+      "accusation_precision": null,
+      "n_accusations": 0,
+      "coverage": 0.06164383561643835,
+      "decisive_accuracy": 0.1111111111111111,
+      "verdicts": {
+        "Vague": 77,
+        "Unverifiable": 60,
+        "Supported": 9
+      },
+      "demotions": {
+        "span": 13,
+        "nli": 32
+      }
+    },
+    "all-span": {
+      "accuracy": {
+        "value": 0.7671232876712328,
+        "ci95": [
+          0.6986301369863014,
+          0.8287671232876712
+        ]
+      },
+      "accusation_precision": null,
+      "n_accusations": 0,
+      "coverage": 0.0684931506849315,
+      "decisive_accuracy": 0.1,
+      "verdicts": {
+        "Vague": 77,
+        "Unverifiable": 59,
+        "Supported": 10
+      },
+      "demotions": {
+        "nli": 43
+      }
+    },
+    "all-nli": {
+      "accuracy": {
+        "value": 0.6506849315068494,
+        "ci95": [
+          0.5753424657534246,
+          0.726027397260274
+        ]
+      },
+      "accusation_precision": 0.0,
+      "n_accusations": 1,
+      "coverage": 0.2191780821917808,
+      "decisive_accuracy": 0.125,
+      "verdicts": {
+        "Vague": 77,
+        "Supported": 31,
+        "Unverifiable": 37,
+        "Contradicted": 1
+      },
+      "demotions": {
+        "span": 13
+      }
+    },
+    "all+consistency3": {
+      "accuracy": {
+        "value": 0.7671232876712328,
+        "ci95": [
+          0.6986301369863014,
+          0.8287671232876712
+        ]
+      },
+      "accusation_precision": null,
+      "n_accusations": 0,
+      "coverage": 0.0547945205479452,
+      "decisive_accuracy": 0.125,
+      "verdicts": {
+        "Vague": 77,
+        "Unverifiable": 61,
+        "Supported": 8
+      },
+      "demotions": {
+        "consistency": 11,
+        "nli": 27,
+        "span": 7
+      }
+    },
+    "risk_coverage_all": [
+      {
+        "threshold": 0.0,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.05,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.1,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.15,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.2,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.25,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.3,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.35,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.45,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.06164383561643835,
+        "risk": 0.8888888888888888,
+        "n_answered": 9
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.04794520547945205,
+        "risk": 1.0,
+        "n_answered": 7
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.04794520547945205,
+        "risk": 1.0,
+        "n_answered": 7
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.00684931506849315,
+        "risk": 1.0,
+        "n_answered": 1
+      },
+      {
+        "threshold": 1.0,
+        "coverage": 0.0,
+        "risk": null,
+        "n_answered": 0
+      }
+    ],
+    "risk_coverage_none": [
+      {
+        "threshold": 0.0,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.05,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.1,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.15,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.2,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.25,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.3,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.35,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.4,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.45,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.5,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.55,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.6,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.65,
+        "coverage": 0.2671232876712329,
+        "risk": 0.8974358974358975,
+        "n_answered": 39
+      },
+      {
+        "threshold": 0.7,
+        "coverage": 0.2602739726027397,
+        "risk": 0.8947368421052632,
+        "n_answered": 38
+      },
+      {
+        "threshold": 0.75,
+        "coverage": 0.2602739726027397,
+        "risk": 0.8947368421052632,
+        "n_answered": 38
+      },
+      {
+        "threshold": 0.8,
+        "coverage": 0.2465753424657534,
+        "risk": 0.8888888888888888,
+        "n_answered": 36
+      },
+      {
+        "threshold": 0.85,
+        "coverage": 0.2191780821917808,
+        "risk": 0.90625,
+        "n_answered": 32
+      },
+      {
+        "threshold": 0.9,
+        "coverage": 0.2191780821917808,
+        "risk": 0.90625,
+        "n_answered": 32
+      },
+      {
+        "threshold": 0.95,
+        "coverage": 0.0821917808219178,
+        "risk": 0.9166666666666666,
+        "n_answered": 12
+      },
+      {
+        "threshold": 1.0,
+        "coverage": 0.0,
+        "risk": null,
+        "n_answered": 0
+      }
+    ]
+  },
+  "n": 146,
+  "per_item": [
+    {
+      "claim_id": "BRSR_2022-23-54953b57f646:c168:81e15722a9",
+      "gold": "Supported",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-54953b57f646:c168:e4cc71bd83",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-54953b57f646:c192:3a8b4b4197",
+      "gold": "Supported",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-54953b57f646:c192:2d6a135b4e",
+      "gold": "Unverifiable",
+      "none": "Contradicted",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-142530660dcd:c65:2e831114dc",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-142530660dcd:c184:a883c8058f",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-142530660dcd:c209:c7beacee1a",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-ffb0897bb226:c5:542eda8e42",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-ffb0897bb226:c5:a3874e32b8",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-ffb0897bb226:c6:878a0e29cd",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-d240fe76e442:c51:42f129f324",
+      "gold": "Unverifiable",
+      "none": "Contradicted",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-d240fe76e442:c69:3345ee35f9",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-d240fe76e442:c154:bca632f6b7",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-72a94c4a52de:c213:7e81e8c694",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-72a94c4a52de:c222:df2a58c7f1",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-72a94c4a52de:c225:4e4aa0f705",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-72a94c4a52de:c226:f99bd7602a",
+      "gold": "Supported",
+      "none": "Supported",
+      "all": "Supported",
+      "all-id": "Supported",
+      "all-span": "Supported",
+      "all-nli": "Supported",
+      "all+consistency3": "Supported"
+    },
+    {
+      "claim_id": "BRSR_2022-23-72a94c4a52de:c237:d4fd51ea96",
+      "gold": "Supported",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b35c15f7633d:c4:334c39108d",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b35c15f7633d:c65:061537f9c0",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b35c15f7633d:c130:d8315ebd5e",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b35c15f7633d:c133:2dcdb19ad6",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b35c15f7633d:c260:a2dc848add",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b35c15f7633d:c294:bd3d220dbb",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-7022720f3954:c151:035466960d",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-7022720f3954:c152:40a683c009",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-7022720f3954:c152:3543b7cd07",
+      "gold": "Unverifiable",
+      "none": "Contradicted",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-7022720f3954:c152:f6b033e5c0",
+      "gold": "Unverifiable",
+      "none": "Contradicted",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-7022720f3954:c152:f900357d46",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-7022720f3954:c160:1b271d628d",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-7022720f3954:c176:ff2816a876",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c32:3a5cdc8cc9",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c34:3c03d186dd",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c51:47625db580",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c231:b179fe7e31",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c239:c1ef415d53",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c245:36e068a2bd",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-9d4a45fb2e0e:c247:a115af5eee",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-e4e8ee34a68f:c161:114dd9a60b",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-e4e8ee34a68f:c184:7e65e41234",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-2e2282e6fdc2:c72:d4afc858a1",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Supported",
+      "all-id": "Supported",
+      "all-span": "Supported",
+      "all-nli": "Supported",
+      "all+consistency3": "Supported"
+    },
+    {
+      "claim_id": "BRSR_2022-23-2e2282e6fdc2:c158:b81f83f14e",
+      "gold": "Supported",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-2e2282e6fdc2:c174:ecdcec7a4f",
+      "gold": "Supported",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-2e2282e6fdc2:c175:af07a12f7a",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-2e2282e6fdc2:c175:6e4d1d0ec5",
+      "gold": "Supported",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-2e2282e6fdc2:c176:4b0817784b",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-2e2282e6fdc2:c181:08ab73a705",
+      "gold": "Supported",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-dbfde8b79e9f:c100:021f680e58",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-dbfde8b79e9f:c261:62a1a73a42",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-dbfde8b79e9f:c261:7406b0ec58",
+      "gold": "Supported",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-dbfde8b79e9f:c262:34cf9db8a0",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-dbfde8b79e9f:c290:d5174e7f24",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-dbfde8b79e9f:c290:d95de47089",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-49a595473f1f:c53:63fa394d37",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-49a595473f1f:c58:b57ab01c33",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-49a595473f1f:c60:3ce1804820",
+      "gold": "Vague",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Supported",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-49a595473f1f:c204:6a17132d7f",
+      "gold": "Vague",
+      "none": "Supported",
+      "all": "Supported",
+      "all-id": "Supported",
+      "all-span": "Supported",
+      "all-nli": "Supported",
+      "all+consistency3": "Supported"
+    },
+    {
+      "claim_id": "BRSR_2022-23-49a595473f1f:c245:e89dcd4cea",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b95b7610c6a8:c7:82939d6793",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b95b7610c6a8:c39:08cb25e230",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b95b7610c6a8:c80:b5fb766ef9",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b95b7610c6a8:c80:728bbf785e",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b95b7610c6a8:c80:10df00b41a",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b95b7610c6a8:c80:510b41a6e5",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-b95b7610c6a8:c84:6cc8f263ee",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-bed02ae49857:c51:030fe94eda",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-bed02ae49857:c51:f8d056b266",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Supported",
+      "all-id": "Supported",
+      "all-span": "Supported",
+      "all-nli": "Supported",
+      "all+consistency3": "Supported"
+    },
+    {
+      "claim_id": "BRSR_2022-23-bed02ae49857:c51:1368be9b50",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-bed02ae49857:c51:ca9435e84d",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-bed02ae49857:c219:c2040ba8ef",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-bed02ae49857:c219:bea07e6f97",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a0d32e705261:c24:0e42f35545",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a0d32e705261:c24:f5eb508d87",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a0d32e705261:c34:a76136eb37",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a0d32e705261:c35:73d94a6c10",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a0d32e705261:c131:c45a4d2e5f",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-7b154b38a334:c35:7eb155c85a",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-7b154b38a334:c35:c0e2da3778",
+      "gold": "Supported",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-7b154b38a334:c35:0ab858b474",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-e00bf9e94ef7:c77:a7da89420a",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-e00bf9e94ef7:c80:8eb06f653a",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-e00bf9e94ef7:c117:f348e25952",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-e00bf9e94ef7:c118:24ecb7e29d",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-e00bf9e94ef7:c120:1a4e8dc63d",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-e00bf9e94ef7:c241:05d62bbff1",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-e00bf9e94ef7:c285:333bebc205",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a9b571a4d6cf:c151:4e5c2ce02b",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a9b571a4d6cf:c151:393ec7a4ed",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a9b571a4d6cf:c151:125a0dec5b",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a9b571a4d6cf:c151:c2594de1c1",
+      "gold": "Supported",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a9b571a4d6cf:c186:f755616e8e",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-0210651a4214:c196:bbe22d6cc1",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-0210651a4214:c197:fe8b0abd7a",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-0210651a4214:c198:6b847b0bbb",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-0210651a4214:c198:f2b4c959f8",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-0210651a4214:c199:c1a4aadfb4",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-0210651a4214:c199:9c7ef35061",
+      "gold": "Vague",
+      "none": "Supported",
+      "all": "Supported",
+      "all-id": "Supported",
+      "all-span": "Supported",
+      "all-nli": "Supported",
+      "all+consistency3": "Supported"
+    },
+    {
+      "claim_id": "BRSR_2022-23-0210651a4214:c201:cd477d74c1",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-97c127369d8c:c69:061175bc76",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-97c127369d8c:c154:23353f500d",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-226a17afe714:c29:bb01b0c4e0",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-226a17afe714:c45:920b3a1309",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-226a17afe714:c141:a43073cb9a",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-226a17afe714:c141:d4259c8390",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-226a17afe714:c142:efd02f2f6e",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Supported",
+      "all-id": "Supported",
+      "all-span": "Supported",
+      "all-nli": "Supported",
+      "all+consistency3": "Supported"
+    },
+    {
+      "claim_id": "BRSR_2022-23-226a17afe714:c142:cba7512440",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a25b8620bdb6:c97:da02baf496",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Supported",
+      "all-id": "Supported",
+      "all-span": "Supported",
+      "all-nli": "Supported",
+      "all+consistency3": "Supported"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a25b8620bdb6:c97:f32c64ee12",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a25b8620bdb6:c99:81cfeded65",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a25b8620bdb6:c204:7dba1fa8ce",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a25b8620bdb6:c439:fed628a69a",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a25b8620bdb6:c440:8505713aff",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-a25b8620bdb6:c523:5bc1851eab",
+      "gold": "Vague",
+      "none": "Supported",
+      "all": "Supported",
+      "all-id": "Supported",
+      "all-span": "Supported",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-07c09541fb7d:c39:acc02f51e6",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-07c09541fb7d:c74:aaeb4da2df",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-07c09541fb7d:c152:5af0a2b5c2",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-07c09541fb7d:c180:f459cf932c",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2022-23-f9b17d9f6b87:c93:6acc8c77b5",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-f9b17d9f6b87:c198:2cb70a14e4",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-f9b17d9f6b87:c210:10e772830f",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-f9b17d9f6b87:c211:ce35c07051",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-f9b17d9f6b87:c211:8664f31fe3",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2022-23-f9b17d9f6b87:c238:02eadcceb3",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-8d184771bab0:c207:88c498831a",
+      "gold": "Supported",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-8d184771bab0:c207:c6acc8af67",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-8d184771bab0:c208:0aba957e52",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2023-24-3be0f35ac686:c46:5670a540f1",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2023-24-3be0f35ac686:c99:eb3f44b349",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2023-24-3be0f35ac686:c262:8938a8ec56",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-4968f2e090f6:c1:06687e3a0e",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-4968f2e090f6:c206:d7d568670b",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-4968f2e090f6:c209:703b33e50f",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-18997138c846:c170:d2562b79a9",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Supported",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2023-24-18997138c846:c171:709669444a",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-18997138c846:c174:ba25932b87",
+      "gold": "Unverifiable",
+      "none": "Unverifiable",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2023-24-18997138c846:c174:11647ab113",
+      "gold": "Unverifiable",
+      "none": "Contradicted",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Unverifiable",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2023-24-be9df8231a8a:c87:125c7702cc",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-be9df8231a8a:c252:6846dd7455",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-be9df8231a8a:c252:79d33be3f4",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-be9df8231a8a:c253:d166558c61",
+      "gold": "Unverifiable",
+      "none": "Contradicted",
+      "all": "Unverifiable",
+      "all-id": "Unverifiable",
+      "all-span": "Unverifiable",
+      "all-nli": "Contradicted",
+      "all+consistency3": "Unverifiable"
+    },
+    {
+      "claim_id": "BRSR_2023-24-be9df8231a8a:c280:9e7487b6de",
+      "gold": "Unverifiable",
+      "none": "Supported",
+      "all": "Supported",
+      "all-id": "Supported",
+      "all-span": "Supported",
+      "all-nli": "Supported",
+      "all+consistency3": "Supported"
+    },
+    {
+      "claim_id": "BRSR_2023-24-be9df8231a8a:c280:dec61e4261",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-6b2b5e03ea51:c99:55ca49f484",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-6b2b5e03ea51:c242:db1c7a24b4",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-5a7e0f744325:c21:9ca463b73b",
+      "gold": "Vague",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    },
+    {
+      "claim_id": "BRSR_2023-24-5a7e0f744325:c177:301b501a5b",
+      "gold": "Unverifiable",
+      "none": "Vague",
+      "all": "Vague",
+      "all-id": "Vague",
+      "all-span": "Vague",
+      "all-nli": "Vague",
+      "all+consistency3": "Vague"
+    }
+  ]
+}

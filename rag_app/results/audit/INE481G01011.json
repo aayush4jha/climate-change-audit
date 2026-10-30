@@ -9,13 +9,13 @@
  "risk": {
   "company_id": "INE481G01011",
   "n_claims": 21,
-  "mean_vagueness": 0.48464285714285715,
+  "mean_vagueness": 0.33762857142857144,
   "share_contradicted": 0.0,
   "share_unverifiable": 0.2857142857142857,
   "cross_year_flags": 0,
-  "risk": 0.18824999999999997,
+  "risk": 0.1441457142857143,
   "components": {
-   "vagueness": 0.48464285714285715,
+   "vagueness": 0.33762857142857144,
    "contradicted": 0.0,
    "unverifiable": 0.2857142857142857,
    "cross_year": 0.0
@@ -36,9 +36,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 4,
-    "vagueness_score": 0.7316,
+    "vagueness_score": 0.4621,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Vague",
@@ -109,9 +109,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 4,
-    "vagueness_score": 0.8601,
+    "vagueness_score": 0.632,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Vague",
@@ -171,11 +171,11 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 4,
-    "vagueness_score": 0.0022,
+    "vagueness_score": 0.0021,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
-   "verdict": "Unverifiable",
+   "verdict": "Supported",
    "judge_verdict": "Supported",
    "confidence": 0.95,
    "rationale": [
@@ -289,10 +289,9 @@
    },
    "guard_log": [
     {
-     "guard": "nli",
-     "action": "demoted",
-     "from": "Supported",
-     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+     "guard": "nli_arith",
+     "action": "passed",
+     "n": 1
     }
    ]
   },
@@ -309,11 +308,11 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 4,
-    "vagueness_score": 0.5381,
-    "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_score": 0.4372,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
-   "verdict": "Unverifiable",
+   "verdict": "Vague",
    "judge_verdict": "Supported",
    "confidence": 0.85,
    "rationale": [
@@ -390,11 +389,11 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 4,
-    "vagueness_score": 0.3486,
+    "vagueness_score": 0.3487,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
-   "verdict": "Supported",
+   "verdict": "Unverifiable",
    "judge_verdict": "Supported",
    "confidence": 0.8,
    "rationale": [
@@ -438,7 +437,14 @@
     }
    ],
    "numeric_check": null,
-   "guard_log": []
+   "guard_log": [
+    {
+     "guard": "restate",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "only company narrative restating the claim was cited (guideline §5.1)"
+    }
+   ]
   },
   {
    "claim": {
@@ -453,11 +459,11 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 7,
-    "vagueness_score": 0.8231,
-    "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_score": 0.3139,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
-   "verdict": "Vague",
+   "verdict": "Unverifiable",
    "judge_verdict": "Supported",
    "confidence": 0.95,
    "rationale": [
@@ -503,11 +509,6 @@
    "numeric_check": null,
    "guard_log": [
     {
-     "guard": "span",
-     "action": "dropped_quotes",
-     "n": 1
-    },
-    {
      "guard": "nli",
      "action": "demoted",
      "from": "Supported",
@@ -528,9 +529,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 7,
-    "vagueness_score": 0.6762,
+    "vagueness_score": 0.6878,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Supported",
@@ -614,9 +615,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 11,
-    "vagueness_score": 0.5786,
+    "vagueness_score": 0.4191,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Supported",
@@ -666,11 +667,11 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 11,
-    "vagueness_score": 0.7671,
-    "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_score": 0.3554,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
-   "verdict": "Vague",
+   "verdict": "Unverifiable",
    "judge_verdict": "Supported",
    "confidence": 0.85,
    "rationale": [
@@ -746,11 +747,11 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 15,
-    "vagueness_score": 0.6822,
-    "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_score": 0.1934,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
-   "verdict": "Vague",
+   "verdict": "Unverifiable",
    "judge_verdict": "Supported",
    "confidence": 0.9,
    "rationale": [
@@ -828,11 +829,11 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 15,
-    "vagueness_score": 0.0021,
+    "vagueness_score": 0.002,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
-   "verdict": "Unverifiable",
+   "verdict": "Supported",
    "judge_verdict": "Supported",
    "confidence": 0.99,
    "rationale": [
@@ -919,10 +920,9 @@
    },
    "guard_log": [
     {
-     "guard": "nli",
-     "action": "demoted",
-     "from": "Supported",
-     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+     "guard": "nli_arith",
+     "action": "passed",
+     "n": 1
     }
    ]
   },
@@ -939,9 +939,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 15,
-    "vagueness_score": 0.2878,
+    "vagueness_score": 0.2975,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Unverifiable",
    "judge_verdict": "Supported",
@@ -1005,9 +1005,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 15,
-    "vagueness_score": 0.8484,
+    "vagueness_score": 0.5454,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Unverifiable",
@@ -1079,9 +1079,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 15,
-    "vagueness_score": 0.8058,
+    "vagueness_score": 0.5677,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Supported",
@@ -1153,9 +1153,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 15,
-    "vagueness_score": 0.6484,
+    "vagueness_score": 0.4918,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Unverifiable",
@@ -1226,9 +1226,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 17,
-    "vagueness_score": 0.0576,
+    "vagueness_score": 0.0578,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Unverifiable",
    "judge_verdict": "Contradicted",
@@ -1324,9 +1324,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 17,
-    "vagueness_score": 0.0052,
+    "vagueness_score": 0.0053,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Supported",
    "judge_verdict": "Supported",
@@ -1429,9 +1429,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 17,
-    "vagueness_score": 0.5007,
-    "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_score": 0.532,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Vague",
@@ -1474,9 +1474,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 17,
-    "vagueness_score": 0.0826,
+    "vagueness_score": 0.1047,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Vague",
@@ -1582,11 +1582,11 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 17,
-    "vagueness_score": 0.0124,
+    "vagueness_score": 0.0097,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
-   "verdict": "Unverifiable",
+   "verdict": "Supported",
    "judge_verdict": "Supported",
    "confidence": 0.97,
    "rationale": [
@@ -1672,10 +1672,9 @@
    },
    "guard_log": [
     {
-     "guard": "nli",
-     "action": "demoted",
-     "from": "Supported",
-     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+     "guard": "nli_arith",
+     "action": "passed",
+     "n": 1
     }
    ]
   },
@@ -1692,9 +1691,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-3449e65f04fb",
     "page": 17,
-    "vagueness_score": 0.9187,
+    "vagueness_score": 0.6246,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Vague",

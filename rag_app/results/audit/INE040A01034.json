@@ -8,21 +8,534 @@
  },
  "risk": {
   "company_id": "INE040A01034",
-  "n_claims": 10,
-  "mean_vagueness": 0.2766,
+  "n_claims": 17,
+  "mean_vagueness": 0.31328235294117646,
   "share_contradicted": 0.0,
-  "share_unverifiable": 0.6,
+  "share_unverifiable": 0.5294117647058824,
   "cross_year_flags": 0,
-  "risk": 0.17298,
+  "risk": 0.17339647058823526,
   "components": {
-   "vagueness": 0.2766,
+   "vagueness": 0.31328235294117646,
    "contradicted": 0.0,
-   "unverifiable": 0.6,
+   "unverifiable": 0.5294117647058824,
    "cross_year": 0.0
   }
  },
  "cross_year_flags": [],
  "claims": [
+  {
+   "claim": {
+    "verbatim_span": "The Bank has taken a target to become carbon neutral by FY 32.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": 2031,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-07194737b18e:c41:d0eb82053f",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-07194737b18e",
+    "page": 10,
+    "vagueness_score": 0.2343,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.94,
+   "rationale": [
+    "The FY2022-23 BRSR material-topics table pairs the Greenhouse Gas topic with the text 'Committed to carbon' and 'potential neutrality for FY 32.' [report:BRSR_2022-23-07194737b18e:p8:c30]",
+    "The same page's Important Metrics restate the Greenhouse Gas commitment as 'potential neutrality for FY 32.' [report:BRSR_2022-23-07194737b18e:p8:c30]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p8:c30",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 8\n\nSection: BRSR Section A — General Disclosures > Introduction to Our How We Our Responsible Statutory Reports and\n\nImportant Metrics:\n- 1, 32: Greenhouse Gas Enhances scrutiny from (1 Committed to carbon Negative (GHG) emissions stakeholders, potential neutrality for FY 32.\n- 1: damage to our reputation and 1 Well-defined carbon generates negative public neutrality strategy perception.\n\nSource Text:\nMaterial Topics Indicate whether The rationale for identifying In case of risk, the approach to Financial identified risk/opportunity risk/ opportunity adapt or mitigate implications of the\n\nR/O risk or opportunity\n\n(Indicate positive\n\nor negative\n\nimplications)\n\nHealthy Asset Quality Enhances the Bank's financial N.A Positive\n\nperformance by minimizing credit losses, improving profitability, and ensuring a\n\nrobust capital base.\n\nGreenhouse Gas Enhances scrutiny from (1 Committed to carbon Negative (GHG) emissions stakeholders, potential neutrality for FY 32.\n\ndamage to our reputation and 1 Well-defined carbon generates negative public neutrality strategy perception. encompassing technical\n\nand management pillars.\n\nHigh Customer Expands customer base, NA. Positive Satisfaction increases customer loyalty, and\n\nsatisfies customers' financial\n\ngoals.",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 8",
+     "date": "2022-23",
+     "score": 0.659225344657898,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Introduction to Our How We Our Responsible Statutory Reports and",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "Innovative technologies have enhanced energy efficiency and we are on the path to reducing our footprint in line with carbon neutrality strategy.",
+    "claim_type": "net_zero",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-07194737b18e:c184:9d527edbd8",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-07194737b18e",
+    "page": 25,
+    "vagueness_score": 0.5666,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Contradicted",
+   "confidence": 0.92,
+   "rationale": [
+    "The report states that FY23 saw emissions rise by 14% despite an 18% increase in the customer base. [report:BRSR_2022-23-07194737b18e:p25:c185]",
+    "The bank has taken a target to become carbon neutral by FY 32. [report:BRSR_2022-23-07194737b18e:p10:c41]",
+    "The report describes a well-defined carbon neutrality strategy. [report:BRSR_2022-23-07194737b18e:p8:c30]"
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p25:c185",
+     "text": "Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p10:c41",
+     "text": "The Bank has taken a target to become carbon neutral by FY 32."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p25:c185",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report\n\nImportant Metrics:\n- 1799: to savings of approximately 1799 tCO, emissions.\n- 33.10: As part of our green event guidelines we have conserved approximately 33.10 Lakh square feet of paper.\n- 30: Our ambitious tree plantation initiative has successfully planted over 30 lakh trees, reducing GHG emissions and enhancing our social and relationship capital.\n- 18%, 14%: Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability.\n\nGraph or Trend Interpretation From Text:\n- Where paper use is necessary, we utilize recycled paper to lower our ecological footprint.\n- Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability.\n\nClimate Quantities:\n- 18%\n- 14%\n\nSource Text:\nto savings of approximately 1799 tCO, emissions. By prioritizing renewable sources, we\n\nare actively working towards a more sustainable energy mix.\nAs aresponsible bank, we prioritize paper waste reduction and tree plantation within our value chain. Through our digital solutions and process automation, we have significantly reduced paper waste generation. As part of our green event\n\nguidelines we have conserved approximately 33.10 Lakh square feet of paper. Our ambitious tree plantation initiative has successfully planted over 30 lakh trees, reducing GHG emissions and enhancing our social and relationship capital.\n\nBy digitizing processes, we enable customers to minimize visits to physical locations, reducing associated emissions.\n\nWhere paper use is necessary, we utilize recycled paper to lower our ecological footprint. Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability.",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 25",
+     "date": "2022-23",
+     "score": 0.3929477632045746,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p10:c41",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 10\n\nSection: BRSR Section B — Management and Process Disclosures > Introduction to Our How We Our Responsible Statutory Reports and\n\nImportant Metrics:\n- 32: The Bank has taken a target to become carbon neutral by FY 32.\n- 25%, 25,: Performance against the goal is elaborated in the 'Environment' chapter of the IR The Bank has taken a target to achieve gender diversity (Women percentage) of 25% by FY 25, progress and efforts on this are described in 'Social -People' chapter of the report.\n\nClimate Quantities:\n- 25%\n\nSource Text:\nbe done in the next NA NA. NA NA NA N.A N.A NA NA\n\nfinancial year (Yes/No)\n\nAny other reason (please specify) N.A N.A. N.A. N.A N.A N.A N.A N.A N.A.\nThe Bank has taken a target to become carbon neutral by FY 32. Performance against the goal is elaborated in the 'Environment' chapter of the IR The Bank has taken a target to achieve gender diversity (Women percentage) of 25% by FY 25, progress and efforts on this are described in 'Social\n\n-People' chapter of the report.\n\nThe Bank has considered multiple targets as part of our Parivartan initiative, more details on this can be found in the 'Social - Communities' chapter\n\nof this report. All policies of the Bank are evaluated internally\n\nAll policies have been developed as a result of detailed consultations and research on the best practices adopted by banks and\n\norganizations across the industry and as per the requirements of HDFC Bank",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 10",
+     "date": "2022-23",
+     "score": 0.13277190923690796,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section B — Management and Process Disclosures > Introduction to Our How We Our Responsible Statutory Reports and",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p8:c30",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 8\n\nSection: BRSR Section A — General Disclosures > Introduction to Our How We Our Responsible Statutory Reports and\n\nImportant Metrics:\n- 1, 32: Greenhouse Gas Enhances scrutiny from (1 Committed to carbon Negative (GHG) emissions stakeholders, potential neutrality for FY 32.\n- 1: damage to our reputation and 1 Well-defined carbon generates negative public neutrality strategy perception.\n\nSource Text:\nMaterial Topics Indicate whether The rationale for identifying In case of risk, the approach to Financial identified risk/opportunity risk/ opportunity adapt or mitigate implications of the\n\nR/O risk or opportunity\n\n(Indicate positive\n\nor negative\n\nimplications)\n\nHealthy Asset Quality Enhances the Bank's financial N.A Positive\n\nperformance by minimizing credit losses, improving profitability, and ensuring a\n\nrobust capital base.\n\nGreenhouse Gas Enhances scrutiny from (1 Committed to carbon Negative (GHG) emissions stakeholders, potential neutrality for FY 32.\n\ndamage to our reputation and 1 Well-defined carbon generates negative public neutrality strategy perception. encompassing technical\n\nand management pillars.\n\nHigh Customer Expands customer base, NA. Positive Satisfaction increases customer loyalty, and\n\nsatisfies customers' financial\n\ngoals.",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 8",
+     "date": "2022-23",
+     "score": 0.11922705918550491,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section A — General Disclosures > Introduction to Our How We Our Responsible Statutory Reports and",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "restate",
+     "action": "demoted",
+     "from": "Contradicted",
+     "reason": "only company narrative restating the claim was cited (guideline §5.1)"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "By prioritizing renewable sources, we are actively working towards a more sustainable energy mix.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-07194737b18e:c184:5d9690d3ec",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-07194737b18e",
+    "page": 25,
+    "vagueness_score": 0.4861,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "In FY 2022-23, total energy consumed from renewable sources was 10,333.68 GJ while non-renewable sources totaled 1,964,764.69 GJ.",
+    "In FY 2021-22, total energy consumed from renewable sources was reported as N.A."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p27:c199",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report\n\nImportant Metrics:\n- 2021, 22: Parameter FY 2021-22 (Previous Financial Year) From renewable sources Total electricity consumption (A) NA.\n- 1,310,888.10, 285,611.45: From non-renewable sources Total electricity consumption (D) 1,310,888.10 GJ Total fuel consumption (E) 285,611.45 GJ Energy consumption through other sources (F) NA.\n- 1,596,499.55: Total energy consumed from non-renewable sources (D+E+F) 1,596,499.55 GJ Note: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n\nClimate Quantities:\n- 1,310,888.10 GJ\n- 285,611.45 GJ\n- 1,596,499.55 GJ\n\nSource Text:\nParameter FY 2021-22\n\n(Previous Financial Year)\n\nFrom renewable sources Total electricity consumption (A) NA. Total fuel consumption (B) N.A. Energy consumption through other sources (C) Total energy consumed from renewable sources (A+B+C) N.A. From non-renewable sources Total electricity consumption (D) 1,310,888.10 GJ\n\nTotal fuel consumption (E) 285,611.45 GJ Energy consumption through other sources (F) NA. Total energy consumed from non-renewable sources (D+E+F) 1,596,499.55 GJ\n\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency?\n\n(Y/N) If yes, name of the external agency.\n\nLJ Yes, assurance undertaken by Price Waterhouse LLP\n\nProvide the following details related to water discharged:\n\nLI Not Applicable.",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 27",
+     "date": "2022-23",
+     "score": 0.09835220873355865,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p27:c198",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: table\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 27\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report\n\nSurrounding Context: am Details of environmental impact assessments of projects undertaken by the entity based on applicable laws, in the current financial year: LI Not Applicable. 12 Is the entity compliant with the applicable environmental law/ regulations/ guidelines in India; such as the Water (Prevention and Control of Pollution) Act, Air (Prevention and Control of Pollution) Act, Environment protection act and rules thereunder (Y/N). Leadership Indicators { Provide break-up of the total energy consumed (in Joules or multiples) from renewable and non-renewable sources, in the following format: | FY 2022-23 (Current Financial Year) | | --- | | 10,333.68 GJ | | N.A. | | 10,333.68 GJ | | 1,555,810.69 GJ | | 408,954.00 GJ | | N.A. | | 1,964,764.69 GJ | Parameter FY 2021-22 (Previous Financial Year) From renewable sources Total electricity consumption (A) NA.\n\nClimate Quantities:\n- 10,333.68 GJ\n- 1,555,810.69 GJ\n- 408,954.00 GJ\n- 1,964,764.69 GJ\n\nOriginal Table:\n| FY 2022-23 (Current Financial Year) |\n| --- |\n| 10,333.68 GJ |\n| N.A. |\n| N.A. |\n| 10,333.68 GJ |\n| 1,555,810.69 GJ |\n| 408,954.00 GJ |\n| N.A. |\n| 1,964,764.69 GJ |",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 27",
+     "date": "2022-23",
+     "score": 0.057222627103328705,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report",
+      "kind": "table"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "On the demand side, we have successfully implemented Smart loT systems and other measures to reduce emissions.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-07194737b18e:c184:e722dfa399",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-07194737b18e",
+    "page": 25,
+    "vagueness_score": 0.5867,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.9,
+   "rationale": [
+    "The report states that installation of Smart IoT systems saved 5.2 million+ units of electricity on the demand side, quoted as \"Installation of Smart loT systems has reduced 5.2million + units saved through Smart (Demand Side) the electricity consumption.\" [report:BRSR_2022-23-07194737b18e:p28:c206]",
+    "Page 25 reports emissions savings of approximately 1799 tCO2, quoted as \"to savings of approximately 1799 tCO, emissions.\" [report:BRSR_2022-23-07194737b18e:p25:c185]",
+    "Page 25 states that digital solutions and process automation significantly reduced paper waste generation, quoted as \"Through our digital solutions and process automation, we have significantly reduced paper waste generation.\" [report:BRSR_2022-23-07194737b18e:p25:c185]"
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p28:c206",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 4 Please provide details of total Scope 3 emissions & its intensity, in the following format:\n\nImportant Metrics:\n- 33.10: Green Event guidelines Green event guidelines that includes digital, Saved about 33.10 Lakh square feet of green marketing initiatives have helped paper reduce paper consumption.\n- 30, 45,000, 5.2million, 2533.8 MW, 1799, 238.5, 336.65 MW: Tree Plantation 30 Lakh+ trees planted so far 45,000+ tCO,e/per year CO, sequestration potential created through our plantation activities so far Energy Reduction Initiatives Installation of Smart loT systems has reduced 5.2million + units saved through Smart (Demand Side) the electricity consumption loT Renewable Energy Initiatives Installed solar panels in our office 2533.8 MWh electricity procured e e (Supply Side) buildings, increasing use of onsite through Green Tariff and 1799 tCO,e renewable energy 238.5 kWp of solar emissions avoided power commissioned so far and green 336.65 MWh of electricity consumed tariff from utility and are transforming from solar rooftop plants, leading to\n\nClimate Quantities:\n- 2533.8 MWh [=9,122 GJ]\n- 336.65 MWh [=1,212 GJ]\n\nSource Text:\nGreen Event guidelines Green event guidelines that includes digital, Saved about 33.10 Lakh square feet of green marketing initiatives have helped paper\n\nreduce paper consumption.\n\nTree Plantation 30 Lakh+ trees planted so far 45,000+ tCO,e/per year CO, sequestration potential created through our plantation activities so far\n\nEnergy Reduction Initiatives Installation of Smart loT systems has reduced 5.2million + units saved through Smart (Demand Side) the electricity consumption loT Renewable Energy Initiatives\n\nInstalled solar panels in our office\n\n2533.8 MWh electricity procured\n\ne\n\ne\n\n(Supply Side) buildings, increasing use of onsite through Green Tariff and 1799 tCO,e renewable energy 238.5 kWp of solar emissions avoided power commissioned so far and green 336.65 MWh of electricity consumed tariff from utility and are transforming from solar rooftop plants, leading to",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 28",
+     "date": "2022-23",
+     "score": 0.860298752784729,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 4 Please provide details of total Scope 3 emissions & its intensity, in the following format:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p25:c185",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report\n\nImportant Metrics:\n- 1799: to savings of approximately 1799 tCO, emissions.\n- 33.10: As part of our green event guidelines we have conserved approximately 33.10 Lakh square feet of paper.\n- 30: Our ambitious tree plantation initiative has successfully planted over 30 lakh trees, reducing GHG emissions and enhancing our social and relationship capital.\n- 18%, 14%: Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability.\n\nGraph or Trend Interpretation From Text:\n- Where paper use is necessary, we utilize recycled paper to lower our ecological footprint.\n- Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability.\n\nClimate Quantities:\n- 18%\n- 14%\n\nSource Text:\nto savings of approximately 1799 tCO, emissions. By prioritizing renewable sources, we\n\nare actively working towards a more sustainable energy mix.\nAs aresponsible bank, we prioritize paper waste reduction and tree plantation within our value chain. Through our digital solutions and process automation, we have significantly reduced paper waste generation. As part of our green event\n\nguidelines we have conserved approximately 33.10 Lakh square feet of paper. Our ambitious tree plantation initiative has successfully planted over 30 lakh trees, reducing GHG emissions and enhancing our social and relationship capital.\n\nBy digitizing processes, we enable customers to minimize visits to physical locations, reducing associated emissions.\n\nWhere paper use is necessary, we utilize recycled paper to lower our ecological footprint. Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability.",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 25",
+     "date": "2022-23",
+     "score": 0.26476573944091797,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "span",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "no quote is an exact substring of its cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "We have installed solar panels on our office buildings and procured renewable electricity, leading to savings of approximately 1799 tCO, emissions.",
+    "claim_type": "renewable_share",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": 1799.0,
+    "unit": "tCO,",
+    "claim_id": "BRSR_2022-23-07194737b18e:c184:adff13d086",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-07194737b18e",
+    "page": 25,
+    "vagueness_score": 0.007,
+    "vague": false,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Unverifiable",
+   "judge_verdict": "Supported",
+   "confidence": 0.96,
+   "rationale": [
+    "The report states \"Installed solar panels in our office\" buildings and procured renewable electricity through a green tariff and solar rooftop plants, commissioning \"238.5 kWp of solar\" power with \"336.65 MWh of electricity\" consumed from solar rooftop plants [report:BRSR_2022-23-07194737b18e:p28:c206]. It reports these renewable energy initiatives avoided \"1799 tCO,e\" of emissions [report:BRSR_2022-23-07194737b18e:p28:c206]. Page 25 repeats \"to savings of approximately 1799 tCO, emissions.\" in connection with prioritizing renewable sources [report:BRSR_2022-23-07194737b18e:p25:c185].",
+    "confidence: 0.96}Supported: The report states ",
+    " buildings and procured renewable electricity through a green tariff and solar rooftop plants, commissioning ",
+    " power with ",
+    " consumed from solar rooftop plants [report:BRSR_2022-23-07194737b18e:p28:c206]. It reports these renewable energy initiatives avoided ",
+    " of emissions [report:BRSR_2022-23-07194737b18e:p28:c206]. Page 25 repeats "
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p28:c206",
+     "text": "Installed solar panels in our office"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p28:c206",
+     "text": "238.5 kWp of solar"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p28:c206",
+     "text": "336.65 MWh of electricity"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p28:c206",
+     "text": "1799 tCO,e"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p25:c185",
+     "text": "to savings of approximately 1799 tCO, emissions."
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p28:c206",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 4 Please provide details of total Scope 3 emissions & its intensity, in the following format:\n\nImportant Metrics:\n- 33.10: Green Event guidelines Green event guidelines that includes digital, Saved about 33.10 Lakh square feet of green marketing initiatives have helped paper reduce paper consumption.\n- 30, 45,000, 5.2million, 2533.8 MW, 1799, 238.5, 336.65 MW: Tree Plantation 30 Lakh+ trees planted so far 45,000+ tCO,e/per year CO, sequestration potential created through our plantation activities so far Energy Reduction Initiatives Installation of Smart loT systems has reduced 5.2million + units saved through Smart (Demand Side) the electricity consumption loT Renewable Energy Initiatives Installed solar panels in our office 2533.8 MWh electricity procured e e (Supply Side) buildings, increasing use of onsite through Green Tariff and 1799 tCO,e renewable energy 238.5 kWp of solar emissions avoided power commissioned so far and green 336.65 MWh of electricity consumed tariff from utility and are transforming from solar rooftop plants, leading to\n\nClimate Quantities:\n- 2533.8 MWh [=9,122 GJ]\n- 336.65 MWh [=1,212 GJ]\n\nSource Text:\nGreen Event guidelines Green event guidelines that includes digital, Saved about 33.10 Lakh square feet of green marketing initiatives have helped paper\n\nreduce paper consumption.\n\nTree Plantation 30 Lakh+ trees planted so far 45,000+ tCO,e/per year CO, sequestration potential created through our plantation activities so far\n\nEnergy Reduction Initiatives Installation of Smart loT systems has reduced 5.2million + units saved through Smart (Demand Side) the electricity consumption loT Renewable Energy Initiatives\n\nInstalled solar panels in our office\n\n2533.8 MWh electricity procured\n\ne\n\ne\n\n(Supply Side) buildings, increasing use of onsite through Green Tariff and 1799 tCO,e renewable energy 238.5 kWp of solar emissions avoided power commissioned so far and green 336.65 MWh of electricity consumed tariff from utility and are transforming from solar rooftop plants, leading to",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 28",
+     "date": "2022-23",
+     "score": 0.9958712458610535,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 4 Please provide details of total Scope 3 emissions & its intensity, in the following format:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p25:c185",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report\n\nImportant Metrics:\n- 1799: to savings of approximately 1799 tCO, emissions.\n- 33.10: As part of our green event guidelines we have conserved approximately 33.10 Lakh square feet of paper.\n- 30: Our ambitious tree plantation initiative has successfully planted over 30 lakh trees, reducing GHG emissions and enhancing our social and relationship capital.\n- 18%, 14%: Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability.\n\nGraph or Trend Interpretation From Text:\n- Where paper use is necessary, we utilize recycled paper to lower our ecological footprint.\n- Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability.\n\nClimate Quantities:\n- 18%\n- 14%\n\nSource Text:\nto savings of approximately 1799 tCO, emissions. By prioritizing renewable sources, we\n\nare actively working towards a more sustainable energy mix.\nAs aresponsible bank, we prioritize paper waste reduction and tree plantation within our value chain. Through our digital solutions and process automation, we have significantly reduced paper waste generation. As part of our green event\n\nguidelines we have conserved approximately 33.10 Lakh square feet of paper. Our ambitious tree plantation initiative has successfully planted over 30 lakh trees, reducing GHG emissions and enhancing our social and relationship capital.\n\nBy digitizing processes, we enable customers to minimize visits to physical locations, reducing associated emissions.\n\nWhere paper use is necessary, we utilize recycled paper to lower our ecological footprint. Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability.",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 25",
+     "date": "2022-23",
+     "score": 0.9937267303466797,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "4 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
+  {
+   "claim": {
+    "verbatim_span": "O Yes, the Bank remains committed to implementing meaningful and system-driven changes to reduce the greenhouse gas (GHG) intensity of our operations.",
+    "claim_type": "intensity",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-07194737b18e:c184:4fdf12ea55",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-07194737b18e",
+    "page": 25,
+    "vagueness_score": 0.6696,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Vague",
+   "confidence": 0.9,
+   "rationale": [
+    "Page 25 of the BRSR presents the commitment wording together with Scope 1 and Scope 2 emission intensity figures of 1.94, 2.18 and 2 tCO2e per FTE, without attaching a reduction target, baseline year, or target year to the commitment.",
+    "The deterministic computation from the report's tables returns insufficient_data because the material is not a quantified percentage reduction target.",
+    "Net Zero Tracker records a separate carbon-neutrality target for FY 2031-32 covering Scope 1 and 2, rather than a GHG intensity reduction target."
+   ],
+   "quotes": [],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p25:c183",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report\n\nImportant Metrics:\n- 1, 1.94, 2.18, 2, 1: Total Scope 1 and Scope tCO,e per Full 1.94 2.18 2* emission intensity Time Employee (optional) - the relevant metric may be selected by the entity 1.\n- 1, 81, 2: 1 For calculation methodology/approach/assumptions, please refer to the chapter on page 81 ofthe Integrated Annual Report 2.\n- 2, 1: 2 At present, data on account of gases released from refrigerants has not been included in Scope 1 emissions as the bank is in the process of collating the same.\n- 3: 3.\n- 3, 2: 3 Scope 2* emissions have been calculated as per market-based approach.\n\nClimate Quantities:\n- Scopes: 1, 2\n\nSource Text:\nTotal Scope 1 and Scope tCO,e per Full 1.94 2.18 2* emission intensity Time Employee (optional) - the relevant\n\nmetric may be selected by the entity\n1. 1 For calculation methodology/approach/assumptions, please refer to the chapter on page 81 ofthe Integrated Annual Report\n2. 2 At present, data on account of gases released from refrigerants has not been included in Scope 1 emissions as the bank is in the process of collating the same.\n3. 3 Scope 2* emissions have been calculated as per market-based approach.\n\nNote: Indicate if any independent assessment/ evaluation/assurance has been carried out by an external agency? (Y/N) If yes,\n\nname of the external agency.\n\nYes, assurance undertaken by Price Waterhouse LLP\n\nDoes the entity have any project related to reducing Green House Gas emissions? If Yes, then provide details.\n\nO Yes, the Bank remains committed to implementing meaningful and system-driven changes to reduce the greenhouse gas",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 25",
+     "date": "2022-23",
+     "score": 0.9675556421279907,
+     "direction": "both",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "registry:nzt:INE040A01034",
+     "source_type": "registry",
+     "company_id": "INE040A01034",
+     "text": "Net Zero Tracker (snapshot 2026-10-28; record updated 2026-02-22) records for HDFC Bank: end target Carbon neutral(ity); target year 2032; baseline 2024, reduction n/a; status: In corporate strategy; published plan: No; reporting: Annual reporting; target text: \"We have set an ambitious target to achieve carbon neutrality for our Scope 1 and 2 emissions by FY 2031-32\" (FY2024 Annual Report, p.134).",
+     "url_or_citation": "https://web.archive.org/web/20260222142048/https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/annual-reports/2024-25/HDFC_Bank_Annual_Report_2024_25-310202.pdf",
+     "date": "2026-10-28",
+     "score": null,
+     "direction": null,
+     "meta": {
+      "registry": "nzt",
+      "found": true,
+      "matched_by": "issuer_isin",
+      "citation": "Net Zero Tracker (zerotracker.net, CC BY 4.0), snapshot 2026-10-28"
+     }
+    }
+   ],
+   "numeric_check": {
+    "claim_id": "BRSR_2022-23-07194737b18e:c184:4fdf12ea55",
+    "status": "insufficient_data",
+    "reason": "not a quantified percentage reduction target",
+    "series": "",
+    "unit": null,
+    "target_reduction": null,
+    "baseline_year": null,
+    "target_year": null,
+    "baseline_value": null,
+    "latest_year": null,
+    "latest_value": null,
+    "change_to_date": null,
+    "required_annual": null,
+    "observed_annual": null,
+    "projected_change": null,
+    "yoy_change": null,
+    "values": {},
+    "sources": []
+   },
+   "guard_log": []
+  },
+  {
+   "claim": {
+    "verbatim_span": "On the supply side, we have taken steps to promote renewable energy adoption.",
+    "claim_type": "generic",
+    "scope": null,
+    "baseline_year": null,
+    "target_year": null,
+    "value": null,
+    "unit": null,
+    "claim_id": "BRSR_2022-23-07194737b18e:c184:dfe62067d6",
+    "fiscal_year": "2022-23",
+    "doc_id": "BRSR_2022-23-07194737b18e",
+    "page": 25,
+    "vagueness_score": 0.4319,
+    "vague": true,
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
+   },
+   "verdict": "Vague",
+   "judge_verdict": "Supported",
+   "confidence": 0.85,
+   "rationale": [
+    "Page 25 states \"By prioritizing renewable sources, we are actively working towards a more sustainable energy mix.\"",
+    "Page 28 lists renewable energy initiatives under \"(Supply Side)\" including \"2533.8 MWh electricity procured\" through green tariff from the utility.",
+    "Page 28 reports \"238.5 kWp of solar\" power commissioned and \"336.65 MWh of electricity consumed\" from solar rooftop plants."
+   ],
+   "quotes": [
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p25:c185",
+     "text": "By prioritizing renewable sources, we are actively working towards a more sustainable energy mix."
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p28:c206",
+     "text": "238.5 kWp of solar"
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p28:c206",
+     "text": "336.65 MWh of electricity consumed"
+    }
+   ],
+   "cited_evidence": [
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p28:c206",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 28\n\nSection: BRSR Section C — Principle 6: Environment > 4 Please provide details of total Scope 3 emissions & its intensity, in the following format:\n\nImportant Metrics:\n- 33.10: Green Event guidelines Green event guidelines that includes digital, Saved about 33.10 Lakh square feet of green marketing initiatives have helped paper reduce paper consumption.\n- 30, 45,000, 5.2million, 2533.8 MW, 1799, 238.5, 336.65 MW: Tree Plantation 30 Lakh+ trees planted so far 45,000+ tCO,e/per year CO, sequestration potential created through our plantation activities so far Energy Reduction Initiatives Installation of Smart loT systems has reduced 5.2million + units saved through Smart (Demand Side) the electricity consumption loT Renewable Energy Initiatives Installed solar panels in our office 2533.8 MWh electricity procured e e (Supply Side) buildings, increasing use of onsite through Green Tariff and 1799 tCO,e renewable energy 238.5 kWp of solar emissions avoided power commissioned so far and green 336.65 MWh of electricity consumed tariff from utility and are transforming from solar rooftop plants, leading to\n\nClimate Quantities:\n- 2533.8 MWh [=9,122 GJ]\n- 336.65 MWh [=1,212 GJ]\n\nSource Text:\nGreen Event guidelines Green event guidelines that includes digital, Saved about 33.10 Lakh square feet of green marketing initiatives have helped paper\n\nreduce paper consumption.\n\nTree Plantation 30 Lakh+ trees planted so far 45,000+ tCO,e/per year CO, sequestration potential created through our plantation activities so far\n\nEnergy Reduction Initiatives Installation of Smart loT systems has reduced 5.2million + units saved through Smart (Demand Side) the electricity consumption loT Renewable Energy Initiatives\n\nInstalled solar panels in our office\n\n2533.8 MWh electricity procured\n\ne\n\ne\n\n(Supply Side) buildings, increasing use of onsite through Green Tariff and 1799 tCO,e renewable energy 238.5 kWp of solar emissions avoided power commissioned so far and green 336.65 MWh of electricity consumed tariff from utility and are transforming from solar rooftop plants, leading to",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 28",
+     "date": "2022-23",
+     "score": 0.17404486238956451,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > 4 Please provide details of total Scope 3 emissions & its intensity, in the following format:",
+      "kind": "text"
+     }
+    },
+    {
+     "evidence_id": "report:BRSR_2022-23-07194737b18e:p25:c185",
+     "source_type": "report",
+     "company_id": "INE040A01034",
+     "text": "Content Type: text\n\nDocument: BRSR_2022-23-07194737b18e\n\nPage: 25\n\nSection: BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report\n\nImportant Metrics:\n- 1799: to savings of approximately 1799 tCO, emissions.\n- 33.10: As part of our green event guidelines we have conserved approximately 33.10 Lakh square feet of paper.\n- 30: Our ambitious tree plantation initiative has successfully planted over 30 lakh trees, reducing GHG emissions and enhancing our social and relationship capital.\n- 18%, 14%: Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability.\n\nGraph or Trend Interpretation From Text:\n- Where paper use is necessary, we utilize recycled paper to lower our ecological footprint.\n- Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability.\n\nClimate Quantities:\n- 18%\n- 14%\n\nSource Text:\nto savings of approximately 1799 tCO, emissions. By prioritizing renewable sources, we\n\nare actively working towards a more sustainable energy mix.\nAs aresponsible bank, we prioritize paper waste reduction and tree plantation within our value chain. Through our digital solutions and process automation, we have significantly reduced paper waste generation. As part of our green event\n\nguidelines we have conserved approximately 33.10 Lakh square feet of paper. Our ambitious tree plantation initiative has successfully planted over 30 lakh trees, reducing GHG emissions and enhancing our social and relationship capital.\n\nBy digitizing processes, we enable customers to minimize visits to physical locations, reducing associated emissions.\n\nWhere paper use is necessary, we utilize recycled paper to lower our ecological footprint. Despite a 18% increase in our customer base, FY23 saw emissions rise by 14%, underscoring our unwavering commitment to sustainability.",
+     "url_or_citation": "BRSR_2022-23-07194737b18e page 25",
+     "date": "2022-23",
+     "score": 0.07927534729242325,
+     "direction": "supporting",
+     "meta": {
+      "section": "BRSR Section C — Principle 6: Environment > Business Responsibility &Sustainability Report",
+      "kind": "text"
+     }
+    }
+   ],
+   "numeric_check": null,
+   "guard_log": [
+    {
+     "guard": "nli",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "1 rationale sentence(s) not entailed by cited evidence"
+    }
+   ]
+  },
   {
    "claim": {
     "verbatim_span": "(ii) The Bank aspires to be carbon neutral by FY32.",
@@ -36,9 +549,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-9bec20c016a6",
     "page": 11,
-    "vagueness_score": 0.3416,
+    "vagueness_score": 0.2612,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Unverifiable",
    "judge_verdict": "Unverifiable",
@@ -50,18 +563,7 @@
    "quotes": [],
    "cited_evidence": [],
    "numeric_check": null,
-   "guard_log": [
-    {
-     "guard": "id_whitelist",
-     "action": "dropped_ids",
-     "ids": [
-      "p36:c207",
-      "p9:c43",
-      "p8:c40",
-      "registry:sbti"
-     ]
-    }
-   ]
+   "guard_log": []
   },
   {
    "claim": {
@@ -76,9 +578,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-9bec20c016a6",
     "page": 18,
-    "vagueness_score": 0.0686,
+    "vagueness_score": 0.0366,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Unverifiable",
    "judge_verdict": "Unverifiable",
@@ -135,9 +637,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-9bec20c016a6",
     "page": 36,
-    "vagueness_score": 0.8025,
+    "vagueness_score": 0.6765,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Unverifiable",
@@ -208,9 +710,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-9bec20c016a6",
     "page": 36,
-    "vagueness_score": 0.0371,
+    "vagueness_score": 0.0287,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Unverifiable",
    "judge_verdict": "Supported",
@@ -259,9 +761,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-9bec20c016a6",
     "page": 36,
-    "vagueness_score": 0.065,
+    "vagueness_score": 0.0745,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Unverifiable",
    "judge_verdict": "Supported",
@@ -313,10 +815,15 @@
    "numeric_check": null,
    "guard_log": [
     {
-     "guard": "nli",
+     "guard": "nli_arith",
+     "action": "passed",
+     "n": 2
+    },
+    {
+     "guard": "restate",
      "action": "demoted",
      "from": "Supported",
-     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+     "reason": "only company narrative restating the claim was cited (guideline §5.1)"
     }
    ]
   },
@@ -333,9 +840,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-9bec20c016a6",
     "page": 36,
-    "vagueness_score": 0.6106,
+    "vagueness_score": 0.6419,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Unverifiable",
@@ -392,9 +899,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-9bec20c016a6",
     "page": 36,
-    "vagueness_score": 0.7005,
+    "vagueness_score": 0.461,
     "vague": true,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Vague",
    "judge_verdict": "Supported",
@@ -426,7 +933,14 @@
     }
    ],
    "numeric_check": null,
-   "guard_log": []
+   "guard_log": [
+    {
+     "guard": "restate",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "only company narrative restating the claim was cited (guideline §5.1)"
+    }
+   ]
   },
   {
    "claim": {
@@ -441,9 +955,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-9bec20c016a6",
     "page": 40,
-    "vagueness_score": 0.0649,
+    "vagueness_score": 0.0729,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Unverifiable",
    "judge_verdict": "Supported",
@@ -477,10 +991,15 @@
    "numeric_check": null,
    "guard_log": [
     {
-     "guard": "nli",
+     "guard": "nli_arith",
+     "action": "passed",
+     "n": 2
+    },
+    {
+     "guard": "restate",
      "action": "demoted",
      "from": "Supported",
-     "reason": "2 rationale sentence(s) not entailed by cited evidence"
+     "reason": "only company narrative restating the claim was cited (guideline §5.1)"
     }
    ]
   },
@@ -497,11 +1016,11 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-9bec20c016a6",
     "page": 40,
-    "vagueness_score": 0.0569,
+    "vagueness_score": 0.0694,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
-   "verdict": "Supported",
+   "verdict": "Unverifiable",
    "judge_verdict": "Supported",
    "confidence": 0.98,
    "rationale": [
@@ -545,7 +1064,14 @@
     }
    ],
    "numeric_check": null,
-   "guard_log": []
+   "guard_log": [
+    {
+     "guard": "restate",
+     "action": "demoted",
+     "from": "Supported",
+     "reason": "only company narrative restating the claim was cited (guideline §5.1)"
+    }
+   ]
   },
   {
    "claim": {
@@ -560,9 +1086,9 @@
     "fiscal_year": "2023-24",
     "doc_id": "BRSR_2023-24-9bec20c016a6",
     "page": 40,
-    "vagueness_score": 0.0183,
+    "vagueness_score": 0.0209,
     "vague": false,
-    "vagueness_model": "lr-vagueness_silver_v1-seed13"
+    "vagueness_model": "lr-vagueness_silver_v2-f12-seed13"
    },
    "verdict": "Unverifiable",
    "judge_verdict": "Unverifiable",
