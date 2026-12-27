@@ -13,7 +13,7 @@ __pycache__/
 /.claude/settings*.json
 **/.claude/settings*.json
 .gcm/
-# climate-audit pipeline
+# climate-audit pipeline (legacy paths, now symlinks into dataset/)
 rag_app/storage/
 rag_app/data/raw/
 rag_app/data/news/
@@ -21,6 +21,17 @@ rag_app/logs/
 # regenerable caches: OCR'd copies of report PDFs, extraction cache, atomic-write temp files
 rag_app/data/ocr/
 rag_app/results/metrics_remeasure/_odl_cache/
+# dataset/ — heavy external corpora, benchmarks, caches and vector store
+dataset/brsr/
+dataset/nse/
+dataset/xbrl/
+dataset/benchmarks/ClimRetrieve/
+dataset/benchmarks/hf_download.log
+dataset/news/
+dataset/ocr/
+dataset/storage/
+# local snapshot archive of the whole dataset — never push as a single blob
+/dataset.zip
 *.tmp
 # macOS and LaTeX build output (the paper is built on Overleaf)
 .DS_Store
@@ -30,3 +41,4 @@ paper/*.pdf
 *.blg
 *.out
 *.synctex.gz
+paper/*.zip

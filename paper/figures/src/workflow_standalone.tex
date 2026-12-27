@@ -1,0 +1,10 @@
+% Standalone build of the worked-example figure for PDF/SVG/PNG export:
+%   cd paper/figures/src && tectonic workflow_standalone.tex
+\documentclass[border=4pt]{standalone}
+\usepackage{newtxtext,newtxmath}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\begin{document}
+\input{../workflow_tikz}
+\end{document}

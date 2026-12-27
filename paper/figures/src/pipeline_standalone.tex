@@ -1,0 +1,10 @@
+% Standalone build of Fig. 1 (six-stage pipeline) for PDF/SVG/PNG export:
+%   cd paper/figures/src && tectonic pipeline_standalone.tex
+\documentclass[border=4pt]{standalone}
+\usepackage{newtxtext,newtxmath}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\begin{document}
+\input{../pipeline_tikz}
+\end{document}

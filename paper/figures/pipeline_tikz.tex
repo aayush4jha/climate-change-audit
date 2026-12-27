@@ -1,0 +1,28 @@
+% Six-stage climate-claim audit pipeline (Fig. 1), same visual language as quantx_architecture_tikz.tex.
+% Needs: \usepackage{tikz} \usetikzlibrary{arrows.meta,positioning}
+\definecolor{qxblue}{HTML}{2A78D6}
+\definecolor{qxink}{HTML}{1F2A30}
+\definecolor{qxedge}{HTML}{5C676D}
+\definecolor{qxstore}{HTML}{E9EDEC}
+\begin{tikzpicture}[
+  font=\scriptsize, text=qxink,
+  stage/.style={draw=qxedge, line width=0.5pt, rounded corners=2pt, fill=white, align=center,
+                minimum height=1.05cm, text width=2.5cm, inner sep=2.5pt},
+  model/.style={stage, draw=qxblue, fill=qxblue!10},
+  guard/.style={align=center, text width=2.5cm, font=\tiny\itshape, text=qxedge},
+  arr/.style={-{Stealth[length=1.6mm,width=1.3mm]}, line width=0.55pt, draw=qxedge}]
+\node[stage] (s1) {\textbf{1 Ingestion}\\glyph-level tables,\\units, fiscal years};
+\node[model, right=0.3cm of s1] (s2) {\textbf{2 Claims}\\ClimateBERT detector,\\LLM schema extraction};
+\node[model, right=0.3cm of s2] (s3) {\textbf{3 Vagueness}\\calibrated logistic\\regression};
+\node[model, right=0.3cm of s3] (s4) {\textbf{4 Evidence}\\report text and tables,\\registries, news};
+\node[stage, right=0.3cm of s4] (s5) {\textbf{5 Numeric check}\\target progress\\computed in Python};
+\node[model, right=0.3cm of s5, line width=0.9pt] (s6) {\textbf{6 Verdict}\\LLM judge,\\then the controls};
+\foreach \a/\b in {s1/s2,s2/s3,s3/s4,s4/s5,s5/s6} \draw[arr] (\a) -- (\b);
+\node[guard, below=0.12cm of s1] {guards against\\mis-parsed tables};
+\node[guard, below=0.12cm of s2] {guards against\\invented claims};
+\node[guard, below=0.12cm of s3] {guards against\\unfalsifiable claims};
+\node[guard, below=0.12cm of s4] {guards against\\self-confirmation};
+\node[guard, below=0.12cm of s5] {guards against\\LLM arithmetic};
+\node[guard, below=0.12cm of s6] {guards against\\unfaithful verdicts};
+\node[font=\tiny\itshape, text=qxedge, anchor=south east] at (s6.north east) {blue box: model-based stage \quad white box: deterministic code};
+\end{tikzpicture}

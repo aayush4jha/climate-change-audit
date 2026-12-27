@@ -1,0 +1,425 @@
+RESPONSES TO REVIEW COMMENTS
+Paper: Verifying Corporate Climate Claims in Indian Sustainability Reports with
+       Evidence Retrieval, Language Models and Python Arithmetic
+Authors: Yash Ingle (U23AI062), Aayush Jha (U23AI032), Krishna Mehra (U23AI064)
+
+All numbers below come from the project's result files (rag_app/results/).
+The revised paper is paper/aifs_paper.tex; the previous version is kept in
+paper/archive/aifs_paper_v1.tex.
+
+
+======================================================================
+SUMMARY OF CHANGES TO THE PAPER
+======================================================================
+
+1. Simpler language throughout. Long technical sentences were rewritten in
+   plain terms (for example "controls" are now "safety checks", and each
+   check is explained in one line).
+2. The comparison with the older version of the system was removed. The
+   paper no longer reports the first version, the error analysis of that
+   version, the before/after table or the before/after figure. It now
+   describes and evaluates only the final system.
+3. New section "The Four Verdict Classes" with a definition table, the
+   decision questions and examples (comment 1).
+4. New dataset table, evidence-source table and annotation description
+   (comments 2 and 5).
+5. New worked example that follows one real claim from extraction to
+   verdict, with a figure (comments 4 and 11).
+6. New class-wise results table (precision, recall, F1 per class) and a
+   confusion matrix figure (comment 11).
+7. The safety-check ablation now names the most effective checks
+   (comment 3), and the method explains why the checks are switchable
+   (comment 7) and how the ranking weights were chosen (comment 6).
+8. The abstract no longer contains the "preliminary" sentence (comment 8);
+   the conclusion was rewritten (comment 10).
+
+
+======================================================================
+COMMENT 1
+Q: Clearly define the four verdict classes and distinguish "Vague" from
+   "Unverifiable" using representative examples and classification
+   criteria.
+======================================================================
+
+Answer:
+Every claim gets exactly one verdict, decided by three questions asked in
+order:
+
+  Step 1. Could any realistic evidence show the claim true or false?
+          If NO  -> VAGUE.
+          Signs: no measurable quantity, scope, period or concrete action;
+          wording such as "strive to" or "numerous initiatives".
+  Step 2. Is there independent evidence about the same metric, scope and
+          period? (a reported table figure, a registry record or a factual
+          news report; a sentence that repeats the claim does NOT count)
+          If NO  -> UNVERIFIABLE.
+  Step 3. Does the evidence agree?
+          Numbers match within 1% (or a registry confirms a status)
+                 -> SUPPORTED.
+          Evidence conflicts beyond that tolerance
+                 -> CONTRADICTED.
+
+Definitions and examples:
+
+  SUPPORTED     Independent evidence confirms the claim.
+                Example (real, TCS FY 2023-24): "RE consumption ... increased
+                from 55.2% in FY 2022-23 to 74% in FY 2023-24". The report's
+                own energy table gives 74.09% and 55.19%.
+
+  CONTRADICTED  Independent evidence conflicts with the claim.
+                Example (illustrative): a report claims a 15% cut in Scope 1
+                emissions while its own Scope 1 table shows an increase.
+
+  UNVERIFIABLE  The claim is specific enough to check, but no independent
+                evidence settles it.
+                Example: "We introduced electric vehicles in our logistics
+                fleet", with no table, registry or news item about it.
+
+  VAGUE         Nothing could ever confirm or refute the claim.
+                Example: "We have undertaken numerous initiatives to reduce
+                our carbon footprint."
+
+The key difference:
+  - VAGUE is about the WORDING: the claim is written so that it commits to
+    nothing measurable.
+  - UNVERIFIABLE is about the EVIDENCE: the claim is checkable, but the
+    evidence is not available.
+Extra rules: a target needs a value AND a year or baseline to be specific
+("75% green power" with no year is Vague). If the evidence uses a different
+definition (for example an intensity figure against an absolute target),
+the verdict is Unverifiable, never Contradicted.
+
+Change in the paper: new Section "The Four Verdict Classes" with Table I
+(rule, example and meaning for each class) and the three decision questions.
+
+
+======================================================================
+COMMENT 2
+Q: Provide human-annotation details, inter-annotator agreement, dataset
+   distribution, and class-wise precision, recall, and F1 scores.
+======================================================================
+
+Answer:
+
+Dataset distribution
+  Corpus: 35 NIFTY 50 companies (18 emission-heavy, 17 lighter sectors),
+  63 BRSR reports (29 for FY 2022-23, 34 for FY 2023-24), 668 climate
+  claims found in 57 reports.
+  Claims by type (corpus / reference set):
+      general climate claim   449 / 98
+      net-zero target          88 / 19
+      renewable share          65 / 12
+      percentage reduction     36 / 9
+      intensity                25 / 6
+      offset-based              5 / 2
+  Reference set: 150 claims drawn across 25 companies; 146 confirmed as
+  climate claims (claim precision 0.973).
+  Reference labels: Unverifiable 74, Vague 60, Supported 12, Contradicted 0.
+
+Annotation details
+  - A written guideline with worked examples (data/annotation/guidelines.md).
+  - Four steps per claim: (1) is it a climate claim; (2) correct the
+    extracted fields; (3) is it vague; (4) the verdict, with the evidence
+    IDs used and an exact quote.
+  - The reference labels were written by an LLM annotator that applied the
+    guideline step by step.
+  - Extracted fields agree with the annotation 97-99% of the time
+    (claim type 0.973, scope 0.986, baseline year 0.973, target year 0.973).
+
+Agreement
+  - The vagueness label was produced twice, in two independent labelling
+    passes. They agree on 95.2% of the 146 claims: Cohen's kappa = 0.90.
+  - Human annotation: two human annotators are labelling a 50-claim pilot
+    set with our browser tool (rag_app/static/annotate.html), which hides
+    the system's own verdicts so the annotators are not influenced. Human
+    inter-annotator agreement (Cohen's kappa, target at least 0.6) will be
+    reported when they finish. It is not available yet, so the paper does
+    not report a human kappa.
+
+Class-wise results (146 reference claims, final system)
+      Class          Precision   Recall    F1      Support
+      Supported        0.400     0.167    0.235      12
+      Contradicted       -         -        -         0
+      Unverifiable     0.831     0.797    0.814      74
+      Vague            0.771     0.900    0.831      60
+      Accuracy                            0.788     146
+      Macro-F1                            0.627
+  No reference claim is Contradicted and the system predicted none on this
+  set, so no score exists for that class. On CLIMATE-FEVER, where
+  Contradicted claims exist, the Contradicted class with safety checks on
+  has precision 0.812, recall 0.325, F1 0.464.
+
+Change in the paper: new Table II (dataset distribution), an annotation
+paragraph with the kappa value, Table IX (class-wise results) and Fig. 9
+(confusion matrix).
+
+
+======================================================================
+COMMENT 3
+Q: Explain the ablation results showing Contradicted-verdict precision
+   improving from 0.66 to 0.81, identifying the most effective
+   verification controls.
+======================================================================
+
+Answer:
+How the ablation works: the judge is run once per claim (three times for
+the repeat check), and every on/off combination of safety checks is then
+applied to the SAME judge outputs. Any difference therefore comes from the
+checks alone, not from chance.
+
+The 0.66 -> 0.81 result (CLIMATE-FEVER, 120 claims):
+  - Checks off: 29 Contradicted verdicts, 19 correct, 10 wrong
+    -> precision 19/29 = 0.66.
+  - The checks removed 13 of these accusations: 7 of the 10 wrong ones and
+    6 correct ones.
+  - Checks on: 16 Contradicted verdicts, 13 correct, 3 wrong
+    -> precision 13/16 = 0.81.
+
+Which checks are most effective (measured per check on EmeraldData and on
+our BRSR reference set):
+  1. Entailment (NLI) check: the most effective single check. On BRSR it
+     removed the last wrong accusation (accuracy 0.699 -> 0.767). On
+     EmeraldData it raised accusation precision from 0.29 to 0.33.
+  2. Repeat check (three runs must agree): adds precision on top. On
+     EmeraldData, all checks plus three runs reached accusation precision
+     0.50.
+  3. Independent-evidence check: stops the judge from treating a claim's
+     own repetition as proof. On BRSR it changed 10 decisive verdicts to
+     Unverifiable, and all 10 changes agreed with the reference labels.
+  4. Evidence-ID and quote checks: never fired, because with a strict
+     output format the judge always cited real evidence and quoted it
+     exactly. They stay on as cheap insurance.
+Overall on BRSR: without checks the judge made 3 accusations, all wrong;
+with the checks on it made none.
+
+Change in the paper: Section "RQ4: Which Safety Checks Matter" now gives
+this breakdown, with Table VIII and Fig. 7.
+
+
+======================================================================
+COMMENT 4
+Q: During presentation, demonstrate one complete claim-to-verdict
+   workflow involving evidence retrieval, deterministic calculations, and
+   verdict generation.
+======================================================================
+
+Answer (the example is in the paper as Fig. 3 and in the slides as
+slide 10):
+  Claim (TCS, BRSR FY 2023-24, page 24): "The RE consumption as a
+  percentage of total energy consumption has increased from 55.2% in
+  FY 2022-23 to 74% in FY 2023-24."
+  1. Extraction: renewable-share claim, value 74%, baseline FY 2022-23;
+     vagueness score 0.03 (threshold 0.38) -> specific.
+  2. Evidence retrieval: supporting and conflicting queries over the
+     report (the claim's own sentence excluded) plus an SBTi lookup return
+     7 items, including the Principle 6 energy table on page 25.
+  3. Deterministic calculation (Python), from the table:
+        1,266,288,297 / 1,709,182,976 = 74.09%   (FY 2023-24)
+          830,543,637 / 1,505,016,079 = 55.19%   (FY 2022-23)
+     Both are within 1% of the claimed 74% and 55.2%.
+  4. LLM judge: Supported, confidence 0.98, citing the page 25 table and
+     the page 28 text.
+  5. Safety checks: evidence IDs exist, quote found word for word, each
+     reason entailed by the evidence (NLI 0.99), independent evidence
+     (a table) cited. All passed.
+  6. Final verdict: SUPPORTED, shown with links to pages 24, 25 and 28.
+
+Live demo: open http://127.0.0.1:8765/audit.html, click Tata Consultancy
+Services, and expand this claim. (Start the server first:
+  cd rag_app && .venv/bin/python -m uvicorn server:app --port 8765)
+
+Note for the presenter: for reduction-target claims, the Python checker
+computes the change to date, the required and achieved yearly rates and a
+projection to the target year (tested in RQ3). In our current corpus most
+target claims do not state a baseline value that the BRSR tables report,
+so for those claims the checker correctly returns "insufficient data"
+instead of guessing. If asked, say so plainly; it is the designed
+behaviour.
+
+
+======================================================================
+COMMENT 5
+Q: three public climate registries and news
+======================================================================
+
+Answer:
+Besides the company's own report, the system uses three public climate
+registries and news. Each is saved as a dated snapshot, and companies are
+matched by ISIN (the official security code) so evidence never attaches to
+the wrong company.
+
+  Source            What it provides                          Coverage (of 35)
+  SBTi              Science-based targets validated by the    11
+                    Science Based Targets initiative, with
+                    their status
+  Net Zero Tracker  Net-zero and interim targets, status,     26
+                    scope coverage (CC BY 4.0)
+  Climate TRACE     Independent plant-level emission          11
+                    estimates (used only as supporting
+                    information, never alone to contradict,
+                    because it uses calendar years)
+  GDELT news        Factual news events in the report's       varies
+                    time window (one year before to six
+                    months after); a headline alone can
+                    never produce a Contradicted verdict
+
+Being missing from a registry is never counted against a company.
+
+Change in the paper: new Table III (evidence sources) and an explanation in
+Section "Data and Annotation".
+
+
+======================================================================
+COMMENT 6
+Q: How weights are assigned?
+======================================================================
+
+Answer:
+There are two kinds of weights in the system.
+
+1. Company risk-score weights (set by us). The company score is a weighted
+   sum of four signals, ordered by how serious each is for a reviewer:
+      Share of Contradicted claims   0.35  (strongest warning sign)
+      Average vagueness              0.30  (common greenwashing pattern)
+      Changes between years          0.20  (moved targets, restated
+                                            baselines)
+      Share of Unverifiable claims   0.15  (often just missing evidence,
+                                            so weighted lowest)
+   The weights sum to 1. To check that the ranking does not depend on these
+   exact numbers, we drew 1,000 random weight sets from a Dirichlet
+   distribution centred on them. The mean Kendall's tau between those
+   rankings and the default ranking is 0.69, so the ordering stays largely
+   the same.
+
+2. Vagueness-model weights (learned). The vagueness score is a logistic
+   regression over twelve features; its weights are learned from labelled
+   claims, not set by hand. It reaches F1 0.789 on 492 claims from
+   companies not used in training.
+
+Change in the paper: new subsection "Company Ranking" explaining the
+weights and the robustness test; the vagueness subsection states that its
+weights are learned.
+
+
+======================================================================
+COMMENT 7
+Q: What is switchable controls? Why required?
+======================================================================
+
+Answer:
+The "controls" (now called "safety checks" in the paper) are six checks
+that run after the language model gives its verdict. Each one can reject a
+Supported or Contradicted verdict and change it to Unverifiable:
+  1. Evidence-ID check: every cited evidence item must exist.
+  2. Quote check: every quote must appear word for word in its source.
+  3. Entailment check: each reason must follow from the evidence (NLI).
+  4. Repeat check: three runs with shuffled evidence must agree.
+  5. Independent-evidence check: the verdict must rest on a table, registry
+     or news item, not only on the company's own wording.
+  6. Arithmetic check: Python recomputes every number in a reason.
+
+"Switchable" means each check has an on/off flag in the configuration.
+
+Why this is required:
+  - Research: turning the checks off one at a time on the same model
+    outputs is the only way to measure what each check contributes (RQ4).
+  - Practice: a user can choose stricter settings when a wrong accusation
+    would be costly, or looser settings when more coverage is wanted.
+  - Transparency: every time a check changes a verdict, the reason is
+    logged and shown to the analyst.
+
+Change in the paper: subsection "Safety Checks" lists the six checks in
+plain words and explains why they are switchable.
+
+
+======================================================================
+COMMENT 8
+Q: Why this sentence is written in abstract? "we report this gain as
+   preliminary until human annotation is complete"
+======================================================================
+
+Answer:
+The sentence was there because the improvement it referred to compared an
+older version of the system with the final one, measured on reference
+labels that were produced by an LLM annotator rather than by people. We
+wanted to be careful about that.
+
+As suggested, the sentence has been removed from the abstract, together
+with the old-versus-new comparison it described. The abstract now reports
+the final system's results directly. The fact that the human-labelled test
+set is still in progress is mentioned once, neutrally, in Section
+"Scope and Responsible Use", which is the right place for it.
+
+
+======================================================================
+COMMENT 9
+Q: What does this mean "The system is intended to produce flags for human
+   review, not findings of greenwashing"?
+======================================================================
+
+Answer:
+In plain words: the system tells an analyst WHERE TO LOOK; it does not
+decide WHO IS GREENWASHING.
+  - A verdict is a pointer to a claim that needs attention, together with
+    the evidence and page numbers behind it.
+  - A Contradicted verdict only means that the cited evidence conflicts
+    with the claim as written. The conflict could also come from a restated
+    figure or a table-reading error, which a person can check on the linked
+    page in a minute.
+  - Wrongly accusing a named company can cause real harm, so the final
+    judgement stays with a human.
+
+Change in the paper: the abstract now says "The system helps analysts
+decide which claims need a closer look", and Section "Scope and Responsible
+Use" explains the meaning in plain words.
+
+
+======================================================================
+COMMENT 10
+Q: Check Conclusion.
+======================================================================
+
+Answer:
+The conclusion was rewritten. It now states clearly:
+  - what the system does (checks BRSR climate claims against the company's
+    own figures, registries and news, with four defined verdicts and
+    evidence for each);
+  - the three main findings (hybrid search with reranking finds evidence
+    best; Python arithmetic removes errors a language model can hide;
+    safety checks, the entailment check above all, make accusations far
+    more reliable);
+  - the headline result (78.8% accuracy across the four classes on 146
+    reference claims);
+  - the next steps (complete the human-labelled test set, add more report
+    years to track targets over time, extend registry and news coverage).
+The old conclusion's references to the earlier system version and to
+"not yet significant" gains were removed along with that comparison.
+
+
+======================================================================
+COMMENT 11
+Q: Important: Classification (4 Classes), Accuracy, class-wise Precision,
+   Recall, F1 score. Demonstrate one complete claim-to-verdict workflow.
+======================================================================
+
+Answer:
+Four-class classification on the 146-claim reference set:
+  Accuracy 0.788, macro-F1 0.627 (95% CI 0.533 to 0.730).
+  Class-wise precision, recall and F1: see the table under Comment 2.
+  Confusion matrix (rows = reference label, columns = system verdict;
+  order Supported, Contradicted, Unverifiable, Vague):
+      Supported    (12):   2   0    6    4
+      Unverifiable (74):   3   0   59   12
+      Vague        (60):   0   0    6   54
+  Unverifiable and Vague (92% of the set) both reach F1 above 0.81.
+  Supported is the hardest class because the system is cautious: of the 12
+  Supported claims, 6 were marked Unverifiable and 4 Vague, often because
+  the confirming table row was not among the retrieved evidence.
+  Across all 668 corpus claims: Unverifiable 322, Vague 308, Supported 36,
+  Contradicted 2.
+
+Complete claim-to-verdict workflow: see Comment 4 (paper Fig. 3, slide 10).
+
+Change in the paper: Section "Four-Class Results on BRSR Reports" with
+Table IX and Figs. 8 and 9; Section "Worked Example: From Claim to Verdict"
+with Fig. 3.

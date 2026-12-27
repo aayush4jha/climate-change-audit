@@ -1,0 +1,52 @@
+% Worked example: one real claim from claim to verdict (TCS BRSR FY 2023-24, final pipeline run).
+% Same visual language as quantx_architecture_tikz.tex. Needs tikz + arrows.meta.
+\definecolor{qxblue}{HTML}{2A78D6}
+\definecolor{qxink}{HTML}{1F2A30}
+\definecolor{qxedge}{HTML}{5C676D}
+\definecolor{qxaqua}{HTML}{1BAF7A}
+\definecolor{qxpanel}{HTML}{F4F6F5}
+\begin{tikzpicture}[
+  font=\scriptsize, text=qxink,
+  wfbox/.style={draw=qxedge, line width=0.5pt, rounded corners=2pt, fill=white, align=left,
+               text width=5.25cm, minimum height=3.05cm, inner sep=5pt, anchor=north west,
+               execute at begin node={\hyphenpenalty=10000 \exhyphenpenalty=10000}},
+  model/.style={wfbox, draw=qxblue, fill=qxblue!7},
+  done/.style={wfbox, draw=qxaqua, line width=1pt, fill=qxaqua!10},
+  head/.style={font=\footnotesize\bfseries},
+  arr/.style={-{Stealth[length=1.8mm,width=1.4mm]}, line width=0.6pt, draw=qxedge}]
+% row 1
+\node[wfbox] (s1) at (0,0) {{\footnotesize\bfseries 1\quad Claim extracted}\\[2pt]
+  \textit{``The RE consumption as a percentage of total energy consumption has increased from 55.2\% in FY 2022-23 to 74\% in FY 2023-24.''}\\[1pt]
+  {\color{qxedge}TCS, BRSR FY 2023-24, page 24}\\[3pt]
+  Type: renewable share \quad Value: 74\%\\
+  Baseline: FY 2022-23 \quad Quantified: yes\\
+  Vagueness score 0.03 (threshold 0.38): \textbf{specific}};
+\node[model] (s2) at (6.1,0) {{\footnotesize\bfseries 2\quad Evidence retrieved}\\[2pt]
+  Supporting and refuting queries over the report (the claim's own text excluded) and an SBTi lookup return 7 items, including:\\[2pt]
+  \textbf{p.\,25, energy table:} renewable 1,26,62,88,297\,MJ of 1,70,91,82,976\,MJ total (FY 2023-24); 83,05,43,637 of 1,50,50,16,079\,MJ (FY 2022-23)\\[2pt]
+  \textbf{p.\,28, text:} ``increase in renewable energy use to 74 percent''};
+\node[wfbox] (s3) at (12.2,0) {{\footnotesize\bfseries 3\quad Python arithmetic}\\[4pt]
+  FY 2023-24: 1,266,288,297 / 1,709,182,976 = \textbf{74.09\%}\\[3pt]
+  FY 2022-23: \;\,830,543,637 / 1,505,016,079 = \textbf{55.19\%}\\[5pt]
+  Both values are within the $\pm$1\% tolerance of the claimed 74\% and 55.2\%, so the reported table confirms the claim.};
+% row 2
+\node[model] (s4) at (0,-3.75) {{\footnotesize\bfseries 4\quad LLM judge}\\[3pt]
+  Verdict: \textbf{Supported} (confidence 0.98)\\[2pt]
+  Cites the p.\,25 table and the p.\,28 text.\\[2pt]
+  Rationale: the table shows renewable sources supplied 55.2\% of energy in FY 2022-23 and 74\% in FY 2023-24.};
+\node[wfbox] (s5) at (6.1,-3.75) {{\footnotesize\bfseries 5\quad Safety checks}\\[3pt]
+  Cited evidence IDs exist in the bundle: \textbf{passed}\\
+  Quote appears word for word in its source: \textbf{passed}\\
+  Each rationale sentence entailed by the evidence (NLI $\geq$ 0.99): \textbf{passed}\\
+  Independent evidence (a reported table) cited: \textbf{passed}\\[2pt]
+  {\color{qxedge}No check demoted the verdict.}};
+\node[done] (s6) at (12.2,-3.75) {{\footnotesize\bfseries 6\quad Final verdict}\\[6pt]
+  {\normalsize\bfseries SUPPORTED}\\[6pt]
+  Shown to the analyst with the claim, the two cited sources and links to pages 24, 25 and 28 of the report.};
+% arrows
+\draw[arr] (s1.east |- 0,-1.5) -- (s2.west |- 0,-1.5);
+\draw[arr] (s2.east |- 0,-1.5) -- (s3.west |- 0,-1.5);
+\draw[arr] (s3.south) -- ++(0,-0.3) -| (s4.north);
+\draw[arr] (s4.east |- 0,-5.25) -- (s5.west |- 0,-5.25);
+\draw[arr] (s5.east |- 0,-5.25) -- (s6.west |- 0,-5.25);
+\end{tikzpicture}

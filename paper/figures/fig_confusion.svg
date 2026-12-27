@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="266.388125pt" height="121.024219pt" viewBox="0 0 266.388125 121.024219" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-07T13:16:40.035618</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M -0 121.024219 
+L 266.388125 121.024219 
+L 266.388125 0 
+L -0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 72.438125 98.46 
+L 264.948125 98.46 
+L 264.948125 1.44 
+L 72.438125 1.44 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p73650be5ab)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAQwAAACHCAYAAADjjGc8AAACEUlEQVR4nO3WPS6EUQBG4ZlBIlq1WIWEwjbswRL0dqNWWosFCJLJIH6ST6863b2S51nBW52864/vZVnBHy+7r9ETpnF2cz96wjQ2owcA/4dgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgAJlgANn69f1nGT1iFocHe6MnTOP89mH0hGncXV+MnjANDwPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPIBAPI9p+2n6M3TOPk+Gj0hGlcXZ6OnjCNx+e30ROm4WEAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAAmWAA2S/TkxZ3bXPboQAAAABJRU5ErkJggg==" id="image99c66d84fa" transform="scale(1 -1) translate(0 -97.2)" x="72.438125" y="-1.26" width="192.96" height="97.2"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="fill: #5c676d; font: 7px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="96.501875" y="106.820625" transform="rotate(-0 96.501875 106.820625)">Supported</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="fill: #5c676d; font: 7px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="144.629375" y="106.820625" transform="rotate(-0 144.629375 106.820625)">Contradicted</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="fill: #5c676d; font: 7px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="192.756875" y="106.820625" transform="rotate(-0 192.756875 106.820625)">Unverifiable</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="fill: #5c676d; font: 7px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="240.884375" y="106.8075" transform="rotate(-0 240.884375 106.8075)">Vague</text>
+     </g>
+    </g>
+    <g id="text_5">
+     <text style="fill: #1f2a30; font: 8px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="168.693125" y="117.872969" transform="rotate(-0 168.693125 117.872969)">Predicted verdict</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5"/>
+     <g id="text_6">
+      <text style="fill: #5c676d; font: 7px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: end" x="68.938125" y="20.040313" transform="rotate(-0 68.938125 20.040313)">Supported (n=12)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6"/>
+     <g id="text_7">
+      <text style="fill: #5c676d; font: 7px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: end" x="68.938125" y="52.380313" transform="rotate(-0 68.938125 52.380313)">Unverifiable (n=74)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7"/>
+     <g id="text_8">
+      <text style="fill: #5c676d; font: 7px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: end" x="68.938125" y="84.720312" transform="rotate(-0 68.938125 84.720312)">Vague (n=60)</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="fill: #1f2a30; font: 8px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="6.995" y="49.95" transform="rotate(-90 6.995 49.95)">Reference label</text>
+    </g>
+   </g>
+   <g id="text_10">
+    <text style="fill: #1f2a30; font: 700 7.5px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="96.501875" y="19.291055" transform="rotate(-0 96.501875 19.291055)">2</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #1f2a30; font: 7.5px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="144.629375" y="19.411758" transform="rotate(-0 144.629375 19.411758)">0</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #1f2a30; font: 7.5px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="192.756875" y="19.411758" transform="rotate(-0 192.756875 19.411758)">6</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #1f2a30; font: 7.5px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="240.884375" y="19.411758" transform="rotate(-0 240.884375 19.411758)">4</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #1f2a30; font: 7.5px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="96.501875" y="51.751758" transform="rotate(-0 96.501875 51.751758)">3</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #1f2a30; font: 7.5px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="144.629375" y="51.751758" transform="rotate(-0 144.629375 51.751758)">0</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #ffffff; font: 700 7.5px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="192.756875" y="51.631055" transform="rotate(-0 192.756875 51.631055)">59</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #1f2a30; font: 7.5px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="240.884375" y="51.751758" transform="rotate(-0 240.884375 51.751758)">12</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #1f2a30; font: 7.5px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="96.501875" y="84.091758" transform="rotate(-0 96.501875 84.091758)">0</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #1f2a30; font: 7.5px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="144.629375" y="84.091758" transform="rotate(-0 144.629375 84.091758)">0</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #1f2a30; font: 7.5px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="192.756875" y="84.091758" transform="rotate(-0 192.756875 84.091758)">6</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #ffffff; font: 700 7.5px 'Times New Roman', 'Times', 'DejaVu Serif', serif; text-anchor: middle" x="240.884375" y="83.971055" transform="rotate(-0 240.884375 83.971055)">54</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p73650be5ab">
+   <rect x="72.438125" y="1.44" width="192.51" height="97.02"/>
+  </clipPath>
+ </defs>
+</svg>

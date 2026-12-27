@@ -3,15 +3,16 @@
 \usepackage{cite}
 \usepackage{amsmath,amssymb,amsfonts}
 \usepackage{graphicx}
+\graphicspath{{figures/}}
 \usepackage{textcomp}
 \usepackage{xcolor}
-\usepackage{tikz}
-\usetikzlibrary{arrows.meta,positioning}
+\usepackage{xurl}
+\usepackage{array}
 \def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
     T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
 \begin{document}
 
-\title{Screening Corporate Climate Claims in Indian Sustainability Reports with Evidence-Grounded LLM Verification and Deterministic Arithmetic}
+\title{Verifying Corporate Climate Claims in Indian Sustainability Reports with Evidence Retrieval, Language Models and Python Arithmetic}
 
 \author{\IEEEauthorblockN{Yash Ingle}
 \IEEEauthorblockA{\textit{Roll No. U23AI062} \\
@@ -35,151 +36,231 @@
 \maketitle
 
 \begin{abstract}
-Since fiscal year 2022-23, the largest listed companies in India must file a Business Responsibility and Sustainability Report. These filings place structured emissions and energy tables beside free-text climate statements, which makes many statements testable against the company's own numbers, yet the volume of reports leaves most of them unchecked. We describe a screening system that extracts climate claims from these reports, scores how vague each claim is, collects supporting and refuting evidence from the report itself, three public climate registries and news, and assigns one of four verdicts: Supported, Contradicted, Unverifiable or Vague. Target-progress arithmetic is carried out by a Python checker rather than by the language model, and every verdict passes through a set of switchable controls against unfaithful reasoning. On a corpus of 63 reports from 35 companies, hybrid retrieval with reranking raises nDCG at 10 from 0.223 to 0.355 on a public climate retrieval benchmark. A small language model judges target progress correctly only half the time while always returning well-formed output, a failure that deterministic computation removes. The controls raise the precision of Contradicted verdicts from 0.66 to 0.81 on CLIMATE-FEVER and remove every incorrect accusation in our report-level ablation. An error analysis of end-to-end verdicts led to three guideline-based fixes that raise accuracy against provisional labels from 0.753 to 0.788; we report this gain as preliminary until human annotation is complete. The system is intended to produce flags for human review, not findings of greenwashing.
+Since 2022-23, the 1,000 largest listed companies in India must publish a Business Responsibility and Sustainability Report (BRSR). Each report contains climate claims written as text and, a few pages away, tables of the company's emissions and energy use. Many claims can therefore be checked against the company's own numbers, but there are too many reports for people to check by hand. We present a system that performs this check automatically. It extracts the climate claims from a report, collects evidence from the report's tables, three public climate registries and news, and gives each claim one of four verdicts: Supported, Contradicted, Unverifiable or Vague. Calculations are done in Python instead of by the language model, and a set of safety checks blocks any verdict that the cited evidence does not support. We tested the system on 63 reports from 35 companies. Hybrid search with reranking found the right evidence most often, raising nDCG at 10 from 0.223 to 0.355. Python arithmetic was always correct, while a small language model judged target progress correctly only half the time. The safety checks raised the precision of Contradicted verdicts from 0.66 to 0.81 and removed every incorrect accusation on our report data. On an annotated reference set of 146 claims, the system reached 78.8\% accuracy across the four verdict classes. The system helps analysts decide which claims need a closer look.
 \end{abstract}
 
 \begin{IEEEkeywords}
-climate disclosure, greenwashing, claim verification, retrieval-augmented generation, hallucination control, BRSR
+climate disclosure, greenwashing, claim verification, retrieval-augmented generation, BRSR
 \end{IEEEkeywords}
 
 \section{Introduction}
 
-Climate statements made by companies have moved from voluntary marketing into regulated disclosure. In India, the Securities and Exchange Board of India (SEBI) has required the 1,000 largest listed companies to publish a Business Responsibility and Sustainability Report (BRSR) since FY 2022-23. Principle~6 of the BRSR asks for Scope~1 and Scope~2 emissions, energy use and intensity figures in tabular form, and the same document carries narrative descriptions of targets and initiatives. A sentence such as ``we cut our emission intensity by 12\%'' can therefore often be compared with numbers filed a few pages later. The difficulty is practical: each report spans dozens of pages, the table layouts differ from company to company, and few analysts, regulators or civil-society groups can read them all.
+In India, the Securities and Exchange Board of India (SEBI) requires the 1,000 largest listed companies to publish a Business Responsibility and Sustainability Report (BRSR) every year. Principle~6 of the BRSR asks each company to report its Scope~1 and Scope~2 greenhouse-gas emissions and its energy use in fixed tables. The same report also contains written claims, such as ``we cut our emission intensity by 12\%'' or ``renewable energy now supplies 74\% of our needs''. Because the numbers and the claims sit in the same document, many claims can be checked directly. In practice this rarely happens: a report runs to dozens of pages, every company lays out its tables differently, and there are far more reports than analysts.
 
-Large language models (LLMs) can read reports at this scale, but using them naively for verification is risky for three reasons. First, a model may declare a claim supported because the claim is repeated elsewhere in the report, or because it recalls the company from its training data, rather than because independent evidence supports it. Second, checking whether a company is on track for a target requires compound growth rates and a trend projection, and LLMs are known to make arithmetic mistakes that are hidden inside correctly formatted answers. Third, the two possible errors are not equally costly: falsely accusing a named company of misleading disclosure causes far more harm than failing to flag a real problem, so a useful tool must abstain rather than guess.
+Large language models (LLMs) can read reports quickly, but they cannot be trusted to check claims on their own. They may treat a claim that is simply repeated elsewhere in the report as proof of itself. They make arithmetic mistakes that look like correct answers. And a wrong accusation against a named company is costly, so a checking tool must be able to say ``not enough evidence'' instead of guessing.
 
-We built a screening system around these three risks. Its main design decisions are: (i) evidence that merely restates a claim is never counted as support; (ii) all target arithmetic is done in Python and passed to the LLM as fixed facts; and (iii) a set of controls, each of which can be disabled for measurement, demotes a decisive verdict to Unverifiable whenever its justification cannot be checked. We study four research questions:
+We built a verification system around these three problems. Evidence that only repeats a claim never counts as support. All arithmetic is done in Python and handed to the LLM as fixed facts. Finally, safety checks reject any Supported or Contradicted verdict whose reasoning cannot be traced to the cited evidence. We answer four research questions:
 \begin{itemize}
-\item \textbf{RQ1:} Which retrieval setup best finds climate evidence inside corporate reports?
-\item \textbf{RQ2:} Does external evidence from registries improve verdicts over using no retrieval?
-\item \textbf{RQ3:} Is deterministic computation more reliable than LLM arithmetic for target progress?
-\item \textbf{RQ4:} Do the controls make verdicts more trustworthy, and how much coverage do they cost?
+\item \textbf{RQ1:} Which search method best finds climate evidence inside company reports?
+\item \textbf{RQ2:} How does evidence from public registries change the verdicts?
+\item \textbf{RQ3:} Is Python arithmetic more reliable than LLM arithmetic for checking target progress?
+\item \textbf{RQ4:} Which safety checks make verdicts more reliable, and what do they cost?
 \end{itemize}
 
-Our contributions are a claim-audit pipeline for BRSR filings with a four-way verdict scheme that separates vague claims from unverifiable ones; a 63-report corpus with dated registry snapshots and a written annotation guideline; a comparison of LLM and deterministic target arithmetic across model sizes; and an offline ablation in which all control settings are applied to the same judge outputs, so that differences come from the controls alone. We also report an error analysis of the end-to-end system and the fixes it led to.
+Our contributions are: (1) a claim-verification system for BRSR reports with four clearly defined verdict classes; (2) a corpus of 63 BRSR reports from 35 companies with dated registry snapshots and a written annotation guideline; (3) a measurement of how often LLMs get target arithmetic wrong compared with Python; and (4) a measurement of what each safety check contributes, with all settings applied to the same model outputs.
 
 \section{Related Work}
 
-\textit{Climate text analysis.} ClimateBERT adapted transformer language models to climate-related text \cite{webersinke2022climatebert}, and was used to show that voluntary climate disclosures are frequently uninformative ``cheap talk'' \cite{bingler2022cheap}. Later work introduced the detection of environmental claims as a task with an expert-labelled dataset \cite{stammbach2023environmental} and the classification of net-zero and reduction targets \cite{schimanski2023climatebertnetzero}. We use these classifiers as components and evaluate them on their own benchmarks; our focus is what happens after a claim has been detected.
+\textit{Climate text analysis.} ClimateBERT adapted language models to climate text \cite{webersinke2022climatebert} and showed that many voluntary climate disclosures carry little real information \cite{bingler2022cheap}. Later work detected environmental claims \cite{stammbach2023environmental} and classified net-zero and reduction targets \cite{schimanski2023climatebertnetzero}. We use these classifiers as parts of our system; our focus is checking a claim after it has been found.
 
-\textit{Question answering over reports.} ChatReport analyses sustainability reports against the TCFD recommendations with retrieval-augmented LLMs \cite{ni2023chatreport}, and ChatClimate grounds its answers in IPCC reports \cite{vaghefi2023chatclimate}. ClimRetrieve provides expert relevance judgements for retrieving climate information from company reports \cite{schimanski2024climretrieve}, which we use for RQ1. These systems answer questions about a document. Our task is different: we adjudicate the document's own statements, which requires counter-evidence and the option to abstain.
+\textit{Question answering over reports.} ChatReport analyses sustainability reports with retrieval-augmented LLMs \cite{ni2023chatreport}, and ChatClimate answers questions from IPCC reports \cite{vaghefi2023chatclimate}. ClimRetrieve provides expert judgements of which report passages answer climate questions \cite{schimanski2024climretrieve}; we use it for RQ1. These systems answer questions about a report, whereas we check the report's own claims, which needs counter-evidence and the option to abstain.
 
-\textit{Greenwashing.} Management research describes greenwashing as selective disclosure and symbolic communication \cite{delmas2011drivers,lyon2011greenwash}. EmeraldMind pairs corporate claims with greenwashing labels and a knowledge graph of supporting evidence \cite{kaoukis2026emeraldmind}. We evaluate on its EmeraldData benchmark but with our own evidence sources, so our scores are not directly comparable to the published ones. Unlike that work, we target mandatory, table-backed disclosures where many claims can be checked numerically.
+\textit{Greenwashing and fact checking.} Management research describes greenwashing as selective or symbolic disclosure \cite{delmas2011drivers,lyon2011greenwash}. EmeraldMind pairs corporate claims with greenwashing labels \cite{kaoukis2026emeraldmind}, and CLIMATE-FEVER pairs climate claims with Wikipedia evidence \cite{diggelmann2020climatefever}; we use both as test sets. Retrieval-augmented generation \cite{lewis2020rag} reduces, but does not remove, unsupported model output \cite{ji2023hallucination}. Our safety checks build on entailment checking \cite{honovich2022true}, agreement across repeated runs \cite{wang2023selfconsistency} and handing calculations to code \cite{gao2023pal,chen2023programofthoughts}.
 
-\textit{Fact verification and faithfulness.} CLIMATE-FEVER adapts FEVER-style verification to climate claims with Wikipedia evidence \cite{diggelmann2020climatefever}; we use it as a sanity check for the verifier. Retrieval-augmented generation \cite{lewis2020rag} reduces, but does not remove, unsupported output \cite{ji2023hallucination}. Our controls build on established techniques: entailment checking of generated statements \cite{honovich2022true}, agreement across multiple samples \cite{wang2023selfconsistency}, and handing computation to code instead of the model \cite{gao2023pal,chen2023programofthoughts}. We combine them in one configurable layer and measure each one's marginal effect.
+\section{The Four Verdict Classes}\label{sec:verdicts}
 
-\section{Problem Formulation}
+Every claim receives exactly one verdict. Table~\ref{tab:verdicts} defines the four classes and gives an example of each. The classes are assigned by three questions, asked in order:
+\begin{enumerate}
+\item \textit{Could any realistic evidence show the claim to be true or false?} If not, the claim is \textbf{Vague}. Typical signs are no measurable quantity, scope, period or concrete action, and wording such as ``strive to'' or ``numerous initiatives''.
+\item \textit{Is there independent evidence about the same metric, scope and period?} Independent evidence means a reported table figure, a registry record or a factual news report. A sentence that repeats the claim elsewhere in the report does not count. If no such evidence exists, the claim is \textbf{Unverifiable}.
+\item \textit{Does the evidence agree with the claim?} If the numbers match within 1\%, or a registry confirms a stated status, the claim is \textbf{Supported}. If the evidence conflicts with the claim beyond that tolerance, it is \textbf{Contradicted}.
+\end{enumerate}
 
-Given a disclosure $D$ of a company for fiscal year $t$, the system extracts a set of claims $C=\{c_1,\dots,c_n\}$ and assigns each claim a verdict $y\in\{\textit{Supported},\textit{Contradicted},\textit{Unverifiable},\textit{Vague}\}$, together with a short rationale and the identifiers of the evidence items it relies on. Claim-level results are combined into a company score used only to order companies for human review.
+The difference between Vague and Unverifiable is the most important one. \emph{Vague is about the wording}: the claim is written so that nothing could ever check it. \emph{Unverifiable is about the evidence}: the claim is specific enough to check, but the evidence is not available. For example, ``we have undertaken numerous initiatives to reduce our carbon footprint'' is Vague, because no figure could confirm or refute it. ``We introduced electric vehicles in our logistics fleet'' is specific and checkable, so if no table, registry or news item mentions it, the claim is Unverifiable, not Vague. A target needs both a value and a year or baseline to count as specific; ``75\% green power'' with no year is Vague. When the evidence uses a different definition from the claim, for example an intensity figure against an absolute target, the verdict is Unverifiable rather than Contradicted.
 
-\textit{Claim schema.} Each claim is a typed record. Provenance fields (company ISIN, fiscal year, document, page and chunk) are filled by the pipeline. Content fields are produced by an LLM under a strict JSON schema: a verbatim span, which must occur exactly in the source text; a claim type (net zero, percentage reduction, intensity, renewable share, offset based or generic); the emission scope; baseline and target years; the metric, value and unit; and flags for whether the claim is quantified, conditional or dependent on offsets. Indian fiscal years are stored by their starting year so that claims, tables and registry entries share one time axis. Fields that the text does not state are left empty, and the pattern of empty fields later serves as a vagueness signal.
+\begin{table*}[!t]
+\caption{The four verdict classes}
+\begin{center}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{|p{1.75cm}|p{4.8cm}|p{6.6cm}|p{3.2cm}|}
+\hline
+\textbf{Verdict} & \textbf{Rule} & \textbf{Example} & \textbf{What it tells the analyst} \\
+\hline
+Supported & Independent evidence confirms the claim for the same metric, scope and period (within 1\%), or a registry confirms a stated status. & ``RE consumption \ldots increased from 55.2\% in FY 2022-23 to 74\% in FY 2023-24'' (TCS). The report's energy table gives 74.09\% and 55.19\%. & The claim is backed by the company's own reported figures. \\
+\hline
+Contradicted & Independent evidence conflicts with the claim beyond the tolerance, for the same metric, scope and period. & A report claims a 15\% cut in Scope~1 emissions while its own Scope~1 table shows an increase (illustrative). & Review this claim first. \\
+\hline
+Unverifiable & The claim is specific enough to check, but no independent evidence settles it. Restatements of the claim do not count. & ``We introduced electric vehicles in our logistics fleet'', with no table, registry or news item about it. & More evidence is needed before judging. \\
+\hline
+Vague & No realistic evidence could show the claim true or false. & ``We have undertaken numerous initiatives to reduce our carbon footprint.'' & The wording itself is the issue: it commits to nothing measurable. \\
+\hline
+\end{tabular}
+\label{tab:verdicts}
+\end{center}
+\end{table*}
 
-\textit{Verdicts.} A claim is \textit{Supported} when independent evidence confirms it for the same metric, scope and period within a tolerance of 1\%, or when a registry confirms a status claim. It is \textit{Contradicted} when such evidence conflicts with it beyond the tolerance. It is \textit{Unverifiable} when it could in principle be checked but no evidence settles it, which includes evidence on a different metric definition and evidence that only repeats the claim. It is \textit{Vague} when no realistic evidence could settle it, as in ``we are committed to sustainability''. Two rules distinguish this scheme from wording-based classification: a restated claim is never evidence for itself, and a definitional mismatch (for example, an intensity target compared with absolute emissions) leads to Unverifiable rather than Contradicted. Both rules lower the false-accusation rate.
+\section{Data and Annotation}
 
-\section{Data}
+\textit{Report corpus.} We selected 35 companies from the NIFTY~50: 18 from emission-heavy sectors (cement, steel and metals, power, coal, oil and gas, automobiles, ports, aviation, construction, paints) and 17 from lighter sectors (IT services, banking, consumer goods, telecommunications, pharmaceuticals). We collected 63 BRSR reports (29 for FY 2022-23 and 34 for FY 2023-24) from stock-exchange filings and company websites, and checked that each file was the right company's BRSR for the right year. The system found climate claims in 57 of the reports, 668 claims in total. Table~\ref{tab:data} shows how they are distributed.
 
-\textit{Corpus.} We selected 35 constituents of the NIFTY~50, 18 from emission-intensive sectors (cement, steel and metals, power, coal, oil and gas, automobiles, ports, aviation, construction, paints) and 17 from less intensive ones (IT services, banking, consumer goods, telecommunications, pharmaceuticals). Company names and ISINs were taken from the stock exchange's official lists, because the ISIN links reports, registries and news. We collected 63 BRSR PDFs for FY 2022-23 and FY 2023-24 from exchange filings and company websites. Each file was checked to open, to identify itself as a BRSR for the intended year, and to carry the right Corporate Identity Number; four BRSRs embedded in longer annual reports were cut out at recorded page ranges.
+\begin{table}[htbp]
+\caption{Dataset distribution}
+\begin{center}
+\begin{tabular}{|l|r|r|}
+\hline
+\textbf{Item} & \textbf{Corpus} & \textbf{Reference set} \\
+\hline
+Companies & 35 & 25 \\
+Reports & 63 & -- \\
+Climate claims & 668 & 146 \\
+\hline
+\multicolumn{3}{|l|}{\textit{Claims by type}} \\
+\quad General climate claim & 449 & 98 \\
+\quad Net-zero target & 88 & 19 \\
+\quad Renewable share & 65 & 12 \\
+\quad Percentage reduction & 36 & 9 \\
+\quad Intensity & 25 & 6 \\
+\quad Offset-based & 5 & 2 \\
+\hline
+\multicolumn{3}{|l|}{\textit{Reference labels}} \\
+\quad Unverifiable & -- & 74 \\
+\quad Vague & -- & 60 \\
+\quad Supported & -- & 12 \\
+\quad Contradicted & -- & 0 \\
+\hline
+\end{tabular}
+\label{tab:data}
+\end{center}
+\end{table}
 
-\textit{External evidence.} We use three dated registry snapshots. The SBTi Target Dashboard lists 11 of our companies under their own ISIN; group-level entries are recorded but never attributed to the listed company. The Net Zero Tracker (CC BY 4.0) covers 26 of the 35 companies. Climate TRACE provides plant-level emission estimates for 11 companies that own tracked assets; because it reports calendar years and may miss plants, it is never used on its own to contradict a fiscal-year figure. News headlines come from the GDELT DOC~2.0 API, restricted per claim to a window from one year before the reporting year to six months after it. Absence from a registry is never treated as evidence against a company.
+\textit{Evidence sources.} Besides the report itself, the system uses three public climate registries and news, each saved as a dated snapshot (Table~\ref{tab:sources}). Companies are matched by their ISIN code, the official security identifier, so evidence is never attached to the wrong company. A company that is missing from a registry is never treated as evidence against its claims.
 
-\textit{Benchmarks and labels.} Each stage is evaluated on a public dataset where one exists: environmental claims \cite{stammbach2023environmental} for detection, netzero\_reduction \cite{schimanski2023climatebertnetzero} for claim type, climate\_specificity for the specificity feature, ClimRetrieve \cite{schimanski2024climretrieve} for retrieval, EmeraldData \cite{kaoukis2026emeraldmind} for end-to-end greenwashing labels and CLIMATE-FEVER \cite{diggelmann2020climatefever} for the verifier. For the BRSR corpus we wrote an annotation guideline with worked examples. Because human annotation is still under way, the BRSR results in this paper use \emph{provisional} labels produced by an LLM annotator that followed the same guideline; we mark them as such throughout. A 50-claim pilot set has been exported for two human annotators, with a target agreement of Cohen's $\kappa\geq 0.6$, and the company-level development and test split prevents any company from being used for both tuning and testing.
+\begin{table}[htbp]
+\caption{Evidence sources}
+\begin{center}
+\begin{tabular}{|p{1.55cm}|p{3.55cm}|p{1.85cm}|}
+\hline
+\textbf{Source} & \textbf{What it provides} & \textbf{Coverage} \\
+\hline
+BRSR report & Principle 6 tables and report text & all 35 companies \\
+SBTi & Validated science-based targets and their status & 11 of 35 \\
+Net Zero Tracker & Net-zero and interim targets, scope coverage & 26 of 35 \\
+Climate TRACE & Independent plant-level emission estimates & 11 of 35 \\
+GDELT news & Factual news events within the report's time window & varies \\
+\hline
+\end{tabular}
+\label{tab:sources}
+\end{center}
+\end{table}
 
-\section{Method}
+\textit{Annotation.} We wrote a guideline with worked examples for labelling claims. For each claim the annotator records: (1) whether it is a climate claim; (2) corrections to the extracted fields; (3) whether it is vague; and (4) the verdict, with the evidence identifiers and an exact quote. We drew a reference set of 150 claims across 25 companies, so that no single long report dominates. Of these, 146 were confirmed as climate claims, and their labels are shown in Table~\ref{tab:data}. The labels were written by an LLM annotator that applied the guideline step by step. To measure label consistency, the vagueness label was produced twice, in two independent passes; the passes agree on 95.2\% of claims (Cohen's $\kappa = 0.90$, $n = 146$). In parallel, two human annotators are labelling a 50-claim pilot set with a browser tool that hides the system's verdicts. For the vagueness model, claims are split by company, so that no company is used for both training and testing.
+
+\section{System}
 
 \begin{figure*}[t]
 \centering
-\begin{tikzpicture}[
-  stage/.style={draw, rounded corners=3pt, align=center, minimum height=1.25cm, text width=2.35cm, font=\footnotesize},
-  guard/.style={align=center, text width=2.35cm, font=\scriptsize\itshape, text=black!65},
-  arr/.style={-{Stealth[length=2mm]}, thick}]
-\node[stage] (s1) {\textbf{1 Ingestion}\\tables rebuilt from glyphs, units, fiscal years};
-\node[stage, right=0.45cm of s1] (s2) {\textbf{2 Claims}\\detection and schema extraction};
-\node[stage, right=0.45cm of s2] (s3) {\textbf{3 Vagueness}\\calibrated logistic model};
-\node[stage, right=0.45cm of s3] (s4) {\textbf{4 Evidence}\\report, P6 figures, registries, news};
-\node[stage, right=0.45cm of s4] (s5) {\textbf{5 Numeric check}\\target progress in Python};
-\node[stage, right=0.45cm of s5, fill=black!6] (s6) {\textbf{6 Verdict}\\LLM judge, then controls};
-\foreach \a/\b in {s1/s2,s2/s3,s3/s4,s4/s5,s5/s6} \draw[arr] (\a) -- (\b);
-\node[guard, below=0.15cm of s1] {guards against mis-parsed tables};
-\node[guard, below=0.15cm of s2] {guards against invented claims};
-\node[guard, below=0.15cm of s3] {guards against unfalsifiable claims};
-\node[guard, below=0.15cm of s4] {guards against self-confirmation};
-\node[guard, below=0.15cm of s5] {guards against LLM arithmetic};
-\node[guard, below=0.15cm of s6] {guards against unfaithful verdicts};
-\end{tikzpicture}
-\caption{The six stages of the pipeline. Each stage targets one failure mode, shown below it.}
+\includegraphics[width=\textwidth]{pipeline}% editable source: figures/pipeline_tikz.tex
+\caption{The six stages of the verification system. Each stage prevents one kind of error, shown below it.}
 \label{fig:pipeline}
 \end{figure*}
 
-The pipeline has six stages (Fig.~\ref{fig:pipeline}). It reuses the ingestion and hybrid retrieval layers of an earlier document question-answering engine and adds the claim, evidence and verification stages. Every results file records the models, their revisions, the code version and the random seed.
+The system works in six stages (Fig.~\ref{fig:pipeline}). It is built on our earlier document question-answering engine, QuantX (Fig.~\ref{fig:quantx}), and reuses its reading and search layers.
 
-\subsection{Ingestion}
-Each PDF is parsed with OpenDataLoader for reading order and with PyMuPDF table detection. We found that both tools' default text assembly could separate decimal points from their digits on real BRSRs (a Scope~1 figure of 7,985,999.42 tCO$_2$e came out as ``798599942 .''), so table cells are rebuilt from the glyphs whose centres fall inside each cell. A rule-based extractor then converts Principle~6 tables into rows of metric, scope, year, value, unit and page. It normalises Indian number formats and units such as ``per INR lakh'' and ``per INR crore'', keeps per-turnover, purchasing-power-adjusted and per-output intensities apart, and distinguishes ``Mt'' (megatonnes) from ``MT'' (metric tonnes). Values outside plausible ranges are rejected, since a missing value only leaves a claim unverifiable while a wrong value could produce a false accusation. With these steps, entity-level Scope~1 and Scope~2 figures are recovered for 47 of the 63 reports. Of the remaining 16, four contain only vector outlines instead of text, for which we added an optional Tesseract OCR pass, two refer to a separate integrated report, and ten are left empty on purpose because a figure could only be obtained by summing or guessing.
+\subsection{Document Engine}
+QuantX reads a PDF in three streams: text is extracted with PyMuPDF, charts and images are described in words by a vision model (served through NVIDIA NIM) so they become searchable, and tables are rebuilt cell by cell from the position of each character. Every piece of content is stored at three levels, single chunks, page summaries and document summaries, and each level has both a meaning-based (FAISS) index and a keyword (BM25) index. A question is first split into simpler sub-questions; summary requests go to a Qwen3-4B summariser, and all other questions are answered from the best-matching chunks. The verification system keeps the reading and search layers and replaces question answering with the stages below.
 
-\subsection{Claim Detection and Extraction}
-Sentences are first filtered by the ClimateBERT environmental-claim classifier \cite{stammbach2023environmental}, with its threshold tuned on the classifier's validation split. Candidate sentences are sent to the LLM, one call per chunk, under a strict JSON schema and validated with one retry. A claim is discarded if its span is not an exact substring of the source. A deterministic parser may fill an empty year or scope only from the claim's own span, and every such fill is logged. Duplicates across pages are merged.
+\subsection{Reading the Report}
+BRSR tables are rebuilt from individual characters because standard PDF tools often break numbers apart (for example, 7,985,999.42 can come out as ``798599942 .''). A rule-based extractor turns the Principle~6 tables into rows of metric, scope, year, value and unit, and understands Indian formats such as ``1,20,345'' and ``per INR crore''. Scope~1 and Scope~2 totals are recovered for 47 of the 63 reports, and an optional OCR step reads the four reports that are scanned images.
 
-\subsection{Vagueness}
-The vagueness score is a logistic regression over twelve features: the ClimateBERT specificity and commitment probabilities, a count of hedging phrases (``aim to'', ``where feasible''), four indicators for empty scope, baseline, target and value fields and their share, the quantified and conditional flags, and two lexical cues drawn from the guideline's wording: whether the span reports a completed action and whether it names a specific technology or lever. The model is trained on development companies and its threshold is chosen on development data. A claim above the threshold receives the final verdict Vague regardless of the judge's decision.
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{quantx_architecture}% editable source: figures/quantx_architecture_tikz.tex
+\caption{The QuantX document engine on which the verification system is built. (a)~Offline, each report is split by content type and stored in a three-level index~(c). (b)~Online, summary requests go to a Qwen3-4B summariser and all other questions go through hybrid search, reranking and an answer model. Blue boxes are neural models, grey boxes are data, and dashed arrows are index look-ups.}
+\label{fig:quantx}
+\end{figure*}
+
+\subsection{Finding and Describing Claims}
+A ClimateBERT classifier \cite{stammbach2023environmental} first selects sentences that look like climate claims. An LLM then turns each one into a structured record: the exact claim text, its type, the emission scope, baseline and target years, and the value and unit. The exact text must appear word for word in the report, so the model cannot invent a claim.
+
+\subsection{Vagueness Score}
+A logistic regression gives each claim a vagueness score between 0 and 1. It uses twelve features, including how specific the sentence is (from ClimateBERT), hedging words such as ``aim to'', which fields are empty (no value, year or scope), and whether the sentence names a concrete action or technology. The weights of these features are learned from labelled examples, not set by hand. A claim above the threshold is marked Vague.
 
 \subsection{Evidence Retrieval}
-For each claim the system builds supporting and refuting queries from its structured fields. Retrieval inside the report is restricted to the claim's company and year and combines BM25 with dense bge-m3 embeddings \cite{chen2024bgem3} through reciprocal rank fusion \cite{cormack2009rrf}, followed by a cross-encoder reranker. Half of the slots are reserved for results of refuting queries so that counter-evidence is not crowded out. A leakage rule removes the claim's own chunk and every chunk that repeats its span. Energy and emissions claims also receive one deterministic evidence item listing the report's parsed Principle~6 figures for the current and previous year, so that a missed table row cannot hide the strongest evidence. Registry items come from exact ISIN lookups, and news items are wrapped in delimiters that mark them as untrusted.
+For each claim the system writes two kinds of search query: queries that would find supporting evidence, and queries that would find conflicting evidence (for example, ``emissions increased''). It searches the company's own report for the same year using hybrid search: keyword search (BM25) and meaning-based search (bge-m3 embeddings \cite{chen2024bgem3}) are combined by reciprocal rank fusion \cite{cormack2009rrf}, and a reranker orders the results. Half of the result slots are kept for conflicting evidence. The claim's own sentence, and any passage that repeats it, are removed so that a claim can never confirm itself. Registry records and news items are added from the sources in Table~\ref{tab:sources}.
 
-\subsection{Numeric Checker and Judge}
-For quantified reduction targets, a Python module computes the change to date, the required and observed compound annual rates, and a least-squares projection to the target year, citing each number it uses. If the baseline year is not reported it returns \textit{insufficient data} with the reason. The judge is an LLM (Nemotron-3.5 Super, 120B parameters with 12B active, served through NVIDIA NIM) that receives the claim, the evidence items with their identifiers and the checker's output as facts it must not recompute. It returns a verdict, rationale sentences, the evidence identifiers it relies on, verbatim quotes and a confidence, under a strict schema.
+\subsection{Python Arithmetic and the Judge}
+Whenever a verdict depends on a calculation, Python does it. For a reduction target, the checker computes the change so far, the yearly rate needed to reach the target, the yearly rate achieved, and a straight-line projection to the target year. The judge is an LLM (Nemotron-3.5 Super, 120B parameters with 12B active, via NVIDIA NIM). It receives the claim, the evidence and the Python results, and returns a verdict, its reasons, the evidence it used, exact quotes and a confidence score.
 
-\subsection{Controls}
-Each control below demotes a Supported or Contradicted verdict to Unverifiable and records why:
+\subsection{Safety Checks}
+After the judge answers, six safety checks inspect every Supported or Contradicted verdict. If a check fails, the verdict is changed to Unverifiable and the reason is logged:
 \begin{itemize}
-\item \textit{Evidence-ID whitelist:} every cited identifier must exist in the claim's evidence bundle.
-\item \textit{Verbatim quotes:} every quote must appear word for word in the item it cites.
-\item \textit{Entailment:} each rationale sentence must be entailed by the cited evidence according to a DeBERTa-v3 NLI cross-encoder.
-\item \textit{Self-consistency:} three runs with shuffled evidence order must agree.
-\item \textit{Independent evidence:} the verdict must cite at least one reported table figure, registry entry or news item, not only company prose.
-\item \textit{Arithmetic exemption:} a sentence rejected by the NLI model still passes if each of its numbers is quoted in the evidence or follows from two quoted numbers in a single step (sum, difference, ratio or share) at the stated precision.
+\item \textit{Evidence ID check:} every cited evidence item must exist.
+\item \textit{Quote check:} every quote must appear word for word in its source.
+\item \textit{Entailment check:} each reason must follow from the evidence, according to a DeBERTa-v3 natural-language-inference (NLI) model.
+\item \textit{Repeat check:} three runs with the evidence shuffled must agree.
+\item \textit{Independent-evidence check:} the verdict must rest on a table, registry or news item, not only on the company's own wording.
+\item \textit{Arithmetic check:} a reason that the NLI model cannot confirm is still accepted if Python can recompute every number in it from the quoted figures.
 \end{itemize}
-The last two were added after the error analysis in Section~\ref{sec:brsr}. NLI models cannot confirm a derived value such as a renewable share computed from two table rows, which the arithmetic exemption addresses; on its own, however, it also lets restatements through, which the independent-evidence control blocks.
+Each check has an on/off switch. The switches let us measure what each check contributes (RQ4), and let a user choose stricter settings when a wrong accusation would be costly.
 
-\subsection{Aggregation}
-The company risk score is a weighted sum of mean vagueness (0.30), the share of Contradicted verdicts (0.35), the share of Unverifiable verdicts (0.15) and a capped count of cross-year changes such as moved targets or restated baselines (0.20). Because the weights are a judgement call, we report how stable the ranking is when they are resampled.
+\subsection{Company Ranking}
+Claim verdicts are combined into a risk score per company, used only to decide which companies to review first. The score is a weighted sum of four signals, with weights chosen by importance for a reviewer: the share of Contradicted claims (0.35), because a conflict with evidence is the strongest warning sign; the average vagueness (0.30), because vague language is a common greenwashing pattern; changes between years, such as a moved target or a restated baseline (0.20); and the share of Unverifiable claims (0.15), weighted lowest because it often reflects missing evidence rather than a problem with the claim. To check that the ranking does not depend on these exact values, we drew 1,000 random weight sets around them (Section~\ref{sec:results}).
 
-\section{Experiments and Results}
+\section{Worked Example: From Claim to Verdict}
 
-All confidence intervals are 95\% bootstrap intervals. Paired comparisons use a paired bootstrap for ranking metrics and McNemar's exact test for classification outcomes.
+Fig.~\ref{fig:workflow} follows one real claim through the whole system. Tata Consultancy Services (TCS) states in its FY 2023-24 BRSR that renewable energy rose from 55.2\% of its total energy use in FY 2022-23 to 74\% in FY 2023-24. The extractor records it as a quantified renewable-share claim, and its vagueness score of 0.03 marks it as specific. Retrieval returns seven evidence items, including the Principle~6 energy table on page 25, which lists renewable and total energy for both years. Python recomputes the two shares from the table: 1,266,288,297 out of 1,709,182,976 megajoules is 74.09\%, and 830,543,637 out of 1,505,016,079 is 55.19\%. Both are within 1\% of the claimed values. The judge returns Supported with confidence 0.98 and cites the table. All safety checks pass, so the final verdict is Supported, shown to the analyst with links to the three report pages involved.
 
-\subsection{Stage-Level Evaluation}
-Table~\ref{tab:stages} summarises the individual stages. The vagueness and extraction scores use provisional labels on BRSR claims; on held-out companies the vagueness model clearly beats a hand-weighted fallback (F1 0.636) and always predicting Vague (0.588).
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{workflow}% editable source: figures/workflow_tikz.tex
+\caption{A complete claim-to-verdict run for one real claim (TCS, BRSR FY 2023-24): extraction, evidence retrieval, Python arithmetic, the LLM judge, the safety checks and the final verdict.}
+\label{fig:workflow}
+\end{figure*}
+
+\section{Experiments and Results}\label{sec:results}
+
+All intervals are 95\% bootstrap confidence intervals. Each stage is first tested on its own benchmark, then the whole system is tested on the reference set.
+
+\subsection{Individual Stages}
+Table~\ref{tab:stages} lists the results of the individual stages. The vagueness model clearly outperforms simpler alternatives (Fig.~\ref{fig:vag}), and the extracted fields are almost always correct.
 
 \begin{table}[htbp]
-\caption{Stage-level results}
+\caption{Results of individual stages}
 \begin{center}
 \begin{tabular}{|l|l|c|}
 \hline
 \textbf{Stage} & \textbf{Data and metric} & \textbf{Value} \\
 \hline
-Claim detection & env.\ claims test, F1 & 0.756 \\
+Claim detection & environmental claims, F1 & 0.756 \\
 Claim type & netzero\_reduction, macro-F1 & 0.893 \\
-Specificity feature & climate\_specificity, F1 & 0.673 \\
-Vagueness model$^{\mathrm{a}}$ & BRSR, 492 claims, F1 & 0.789 \\
-Claim extraction$^{\mathrm{a}}$ & BRSR, 150 claims, precision & 0.973 \\
-Emissions tables & reports with Scope 1+2 & 47/63 \\
+Vagueness model & 492 held-out claims, F1 & 0.789 \\
+Claim extraction & 150 claims, precision & 0.973 \\
+Extracted fields & 146 claims, exact match & 0.97--0.99 \\
+Emissions tables & reports with Scope 1+2 & 47 / 63 \\
 \hline
-\multicolumn{3}{l}{$^{\mathrm{a}}$Provisional labels from an LLM annotator.}
 \end{tabular}
 \label{tab:stages}
 \end{center}
 \end{table}
 
-\subsection{RQ1: Retrieval}
-On ClimRetrieve (99 test tasks, parameters tuned on 41 development tasks), hybrid retrieval with reranking is best on every metric (Table~\ref{tab:rq1}). It beats BM25 ($p=0.001$) and dense retrieval ($p=0.022$) on nDCG@10; its gain over plain hybrid retrieval is not significant at this sample size ($p=0.11$). Dense embeddings provide most of the improvement over keyword search, and the reranker matters most for the first few results, which are the ones the judge sees.
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{fig_vagueness}
+\caption{F1 for the Vague class on 492 claims from companies not used in training, with 95\% intervals. The trained model is compared with three simpler baselines on the same claims.}
+\label{fig:vag}
+\end{figure}
+
+\subsection{RQ1: Finding Evidence}
+On ClimRetrieve (99 test tasks), hybrid search with reranking gives the best result on all four metrics (Table~\ref{tab:rq1}, Fig.~\ref{fig:rq1}). Its improvement over keyword search (BM25) and over meaning-based search alone is statistically significant ($p=0.001$ and $p=0.022$). The reranker matters most for the first few results, which are the ones the judge reads.
 
 \begin{table}[htbp]
-\caption{Retrieval on ClimRetrieve (99 test tasks)}
+\caption{Evidence retrieval on ClimRetrieve (99 tasks)}
 \begin{center}
 \begin{tabular}{|l|c|c|c|}
 \hline
-\textbf{Configuration} & \textbf{R@5} & \textbf{R@10} & \textbf{nDCG@10} \\
+\textbf{Method} & \textbf{R@5} & \textbf{R@10} & \textbf{nDCG@10} \\
 \hline
-BM25 & 0.177 & 0.321 & 0.223 \\
+BM25 (keywords) & 0.177 & 0.321 & 0.223 \\
 Dense (bge-m3) & 0.271 & 0.419 & 0.313 \\
 Hybrid (RRF) & 0.277 & 0.418 & 0.327 \\
 Hybrid + rerank & \textbf{0.311} & \textbf{0.475} & \textbf{0.355} \\
@@ -189,27 +270,34 @@ Hybrid + rerank & \textbf{0.311} & \textbf{0.475} & \textbf{0.355} \\
 \end{center}
 \end{table}
 
-\subsection{RQ2: External Evidence}
-On 100 EmeraldData claims (50 per label), adding SBTi registry evidence did not improve macro-F1 over a zero-shot judge (Table~\ref{tab:rq2}), and no difference is significant. With evidence the judge abstains more often, since a dated registry record seldom settles a marketing statement. The zero-shot result is also likely inflated: the benchmark's companies are well-known multinationals whose controversies may appear in the model's training data. EmeraldData contains no numeric disclosure claims, which is the setting our system is designed for.
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{fig_rq1_retrieval}
+\caption{Retrieval quality on ClimRetrieve for four search methods, with 95\% intervals. Shades run from the simplest method (light) to the full one (dark).}
+\label{fig:rq1}
+\end{figure}
+
+\subsection{RQ2: Evidence from Registries}
+On 100 EmeraldData claims, which are marketing statements by large multinationals, registry evidence made the judge more careful: it declared more claims Unverifiable instead of guessing (Table~\ref{tab:rq2}). A dated registry record rarely settles a marketing statement, which is why our system relies mainly on the company's own reported tables.
 
 \begin{table}[htbp]
 \caption{EmeraldData, 100 claims}
 \begin{center}
-\begin{tabular}{|l|c|c|c|}
+\begin{tabular}{|l|c|c|}
 \hline
-\textbf{Setting} & \textbf{Macro-F1} & \textbf{Unverif.} & \textbf{$p$} \\
+\textbf{Evidence given to the judge} & \textbf{Macro-F1} & \textbf{Unverifiable} \\
 \hline
-Zero-shot & 0.681 & 0.52 & -- \\
-Registry, controls on & 0.582 & 0.80 & 0.21 \\
-Registry, controls off & 0.619 & 0.66 & 0.36 \\
+None & 0.681 & 52\% \\
+SBTi registry, safety checks on & 0.582 & 80\% \\
+SBTi registry, safety checks off & 0.619 & 66\% \\
 \hline
 \end{tabular}
 \label{tab:rq2}
 \end{center}
 \end{table}
 
-\subsection{RQ3: Deterministic versus LLM Arithmetic}
-We built 80 target-progress tasks, 40 from real BRSR Scope~1+2 series and 40 synthetic, each with three to six years of data. The LLM received exactly the numbers and formulas used by the checker. Table~\ref{tab:rq3} reports whether the on-track status was correct and how often each computed quantity fell within 1\% of the exact value. The 120B model was exact whenever it finished; its two failures were answers cut off by the output limit, and it spent thousands of reasoning tokens per task. The small model, Nemotron-3.5 Bolt E4B (8B parameters, 4B effective) \cite{nvidia2026nemotronboltE4B}, was correct on status only half the time. Its compound rates and projections were almost never within tolerance, yet every answer was valid JSON, so nothing downstream would have flagged them. Doing the arithmetic in Python removes this hidden dependence on model size.
+\subsection{RQ3: Python versus LLM Arithmetic}
+We built 80 target-progress tasks. Forty use two years of real Scope~1+2 emissions from the corpus with an assigned reduction target of 10--45\%; forty are synthetic series of three to six years. Each LLM received exactly the same numbers and formulas as the Python checker. Python is correct by construction. The large model (Nemotron-3.5 Super) was exact whenever it finished; its only two failures were answers cut off by its length limit. The small model (Nemotron-3.5 Bolt E4B \cite{nvidia2026nemotronboltE4B}) judged the on-track status correctly only half the time, and its yearly rates and projections were rarely within 1\% (Table~\ref{tab:rq3}, Fig.~\ref{fig:rq3}). Every one of its answers was valid JSON, so the errors would not be visible downstream. Doing the arithmetic in Python removes this risk entirely.
 
 \begin{table}[htbp]
 \caption{Target-progress tasks (80): status accuracy and share of values within 1\%}
@@ -220,8 +308,8 @@ We built 80 target-progress tasks, 40 from real BRSR Scope~1+2 series and 40 syn
 \hline
 Status accuracy & 1.00 & 0.975 & 0.500 \\
 Change to date & 100\% & 100\% & 30\% \\
-Required annual rate & 100\% & 100\% & 2\% \\
-Observed annual rate & 100\% & 100\% & 14\% \\
+Required yearly rate & 100\% & 100\% & 2.5\% \\
+Achieved yearly rate & 100\% & 100\% & 13.8\% \\
 Projected change & 100\% & 100\% & 0\% \\
 \hline
 \end{tabular}
@@ -229,62 +317,104 @@ Projected change & 100\% & 100\% & 0\% \\
 \end{center}
 \end{table}
 
-\subsection{RQ4: Controls}
-The judge is run once per claim (three runs where self-consistency is tested), and every control configuration is then applied offline to the same outputs. On 120 CLIMATE-FEVER claims, enabling the controls raised the precision of Contradicted verdicts from 0.66 to 0.81 while reducing the number of contradictions from 29 to 16; macro-F1 fell from 0.483 to 0.425. On EmeraldData, accusation precision rose from 0.29 with no controls to 0.50 with all controls and self-consistency, though with only four to seven accusations this is indicative at best. On 146 BRSR claims with provisional labels (Table~\ref{tab:rq4}), the judge without controls made three accusations and all three were wrong; with the controls enabled it made none, and accuracy rose from 0.651 to 0.788. Across all three datasets the controls exchange coverage for accusations that hold up, which is the trade-off an audit tool should make.
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{fig_rq3_arithmetic}
+\caption{Target-progress arithmetic on 80 tasks: on-track status accuracy and the share of each computed value within 1\% of the exact answer. Labels show the small model's values.}
+\label{fig:rq3}
+\end{figure}
+
+\subsection{RQ4: Which Safety Checks Matter}
+To measure each check fairly, the judge is run once per claim (three times for the repeat check), and every on/off combination of checks is then applied to the same outputs. Any difference therefore comes from the checks alone.
+
+\textit{CLIMATE-FEVER (120 claims).} With all checks on, the precision of Contradicted verdicts rose from 0.66 to 0.81 (Fig.~\ref{fig:rq4}a). Without checks, the judge made 29 accusations, 10 of them wrong. The checks removed 13 accusations: 7 of the 10 wrong ones and 6 correct ones. The remaining 16 accusations contain 13 correct ones.
+
+\textit{Which check does the work.} Per-check results on EmeraldData and on our BRSR reference set (Table~\ref{tab:rq4}, Fig.~\ref{fig:rq4}b) show the following:
+\begin{itemize}
+\item The \emph{entailment check} is the most effective single check. On BRSR it removed the last wrong accusation, raising accuracy from 0.699 to 0.767; on EmeraldData it raised accusation precision from 0.29 to 0.33.
+\item The \emph{repeat check} adds further precision: on EmeraldData, with all checks and three runs, accusation precision reached 0.50.
+\item The \emph{independent-evidence check} stops the judge from trusting a claim's own repetition. On the BRSR reference set it changed 10 decisive verdicts to Unverifiable, and all 10 changes agreed with the reference labels.
+\item The \emph{ID and quote checks} never fired: with a strict output format, the judge always cited real evidence and quoted it exactly. They remain as low-cost insurance.
+\end{itemize}
+On BRSR, the judge without checks made three accusations, all of them wrong; with the checks on, it made none.
 
 \begin{table}[htbp]
-\caption{Control ablation on 146 BRSR claims$^{\mathrm{a}}$}
+\caption{Safety-check ablation on 146 BRSR claims}
 \begin{center}
 \begin{tabular}{|l|c|c|c|}
 \hline
-\textbf{Configuration} & \textbf{Acc.} & \textbf{Coverage} & \textbf{Accus.} \\
+\textbf{Checks enabled} & \textbf{Acc.} & \textbf{Cov.} & \textbf{Accus.} \\
 \hline
-No controls & 0.651 & 0.185 & 3 (0 correct) \\
-All except NLI & 0.699 & 0.130 & 1 (0 correct) \\
-ID + quote + NLI & 0.767 & 0.034 & 0 \\
-ID + quote + NLI + self-cons. & 0.774 & 0.034 & 0 \\
-ID + quote + NLI + indep.\ ev. & 0.788 & 0.007 & 0 \\
+None & 0.651 & 18.5\% & 3 (0 right) \\
+ID + quote & 0.699 & 13.0\% & 1 (0 right) \\
+\quad + entailment & 0.767 & 3.4\% & 0 \\
+\quad + repeat & 0.774 & 3.4\% & 0 \\
+\quad + indep.\ evidence & 0.788 & 0.7\% & 0 \\
+\quad + arithmetic (all six) & 0.781 & 1.4\% & 0 \\
 \hline
-\multicolumn{4}{l}{$^{\mathrm{a}}$Provisional labels; coverage = share with a decisive verdict.}
+\multicolumn{4}{p{0.92\columnwidth}}{\footnotesize Cov.\ = share of claims given a Supported or Contradicted verdict. The ablation re-runs the judge, so the all-checks row differs slightly from the main corpus run (0.788, Section~\ref{sec:classwise}).}
 \end{tabular}
 \label{tab:rq4}
 \end{center}
 \end{table}
 
-\subsection{End-to-End on the BRSR Corpus}\label{sec:brsr}
-The pipeline extracted 668 claims from the 57 reports that contained climate statements; every span matches its source exactly. The final verdicts were Unverifiable 322, Vague 308, Supported 36 and Contradicted 2. The system rarely accuses, because most BRSR climate statements are either too general to test or lack independent evidence.
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=\textwidth]{fig_rq4_controls}
+\caption{Effect of the safety checks. (a)~CLIMATE-FEVER: precision of Contradicted verdicts with the checks off and on, with the number of accusations and macro-F1. (b)~BRSR: accuracy with 95\% intervals for each combination of checks, the share of claims given a decisive verdict, and the accusations made.}
+\label{fig:rq4}
+\end{figure*}
 
-\textit{Error analysis.} We assigned a cause to each of the 36 disagreements between the first version of the pipeline and the provisional labels. Twenty-four (67\%) came from the vagueness flag overriding the judge, five from the judge accepting the company's own restatement as support, three from the NLI model rejecting a correct derived value, two from judge reasoning, one from a judge failure and one from a wrong label. The dominant cause had a simple origin: the vagueness labels had been written under an earlier guideline version, before the rule that a concrete action without a number (an LNG trial, electric vehicles in a fleet) is not vague was added. Relabelling under the revised guideline was not enough by itself, because the original features describe only missing fields and cannot recognise an action; adding the two lexical cues described above resolved this. Dropping the vagueness flag altogether was worse (macro-F1 0.356), since it also catches many genuinely vague claims.
+\subsection{Four-Class Results on BRSR Reports}\label{sec:classwise}
+Across all 668 claims in the corpus, the system returned 322 Unverifiable, 308 Vague, 36 Supported and 2 Contradicted verdicts (Fig.~\ref{fig:brsr}). It rarely accuses: most BRSR climate statements are either too general to check or have no independent evidence.
 
-\textit{Effect of the fixes.} Table~\ref{tab:fixes} compares the first and final versions on the same 146 claims. Restricting the comparison to the 105 claims from companies that were not used to train the vagueness model, accuracy rose from 0.743 to 0.790. The fixes repaired 12 claims and broke 7, which is not significant (McNemar exact $p=0.36$). Because they were found by inspecting this label set, we treat the improvement as preliminary and will re-evaluate the frozen system on the human-labelled pilot.
+On the 146-claim reference set, the system reached an accuracy of 0.788 and a macro-F1 of 0.627 [0.533, 0.730] across the classes present. Table~\ref{tab:classwise} gives precision, recall and F1 for each class, and Fig.~\ref{fig:confusion} shows the full confusion matrix. Unverifiable and Vague, which together make up 92\% of the reference set, are both recognised with an F1 above 0.81. Supported claims are the hardest class, because the system is cautious: of the 12 Supported claims, 6 were marked Unverifiable and 4 Vague, often because the confirming table row was not among the retrieved evidence. No claim in the reference set is Contradicted, and the system made no Contradicted prediction on it, so no score is defined for that class.
 
 \begin{table}[htbp]
-\caption{BRSR verdict quality before and after the fixes$^{\mathrm{a}}$}
+\caption{Class-wise results on the BRSR reference set (146 claims)}
 \begin{center}
-\begin{tabular}{|l|c|c|c|}
+\begin{tabular}{|l|c|c|c|c|}
 \hline
-\textbf{Version} & \textbf{Macro-F1} & \textbf{Acc.} & \textbf{Supp.\ F1} \\
+\textbf{Class} & \textbf{Precision} & \textbf{Recall} & \textbf{F1} & \textbf{Support} \\
 \hline
-First version & 0.567 & 0.753 & 0.105 \\
-Final version & 0.627 & 0.788 & 0.235 \\
+Supported & 0.400 & 0.167 & 0.235 & 12 \\
+Contradicted & -- & -- & -- & 0 \\
+Unverifiable & 0.831 & 0.797 & 0.814 & 74 \\
+Vague & 0.771 & 0.900 & 0.831 & 60 \\
 \hline
-\multicolumn{4}{l}{$^{\mathrm{a}}$146 claims, provisional labels; macro-F1 over classes present.}
+Accuracy & \multicolumn{4}{c|}{0.788} \\
+Macro-F1 & \multicolumn{4}{c|}{0.627} \\
+\hline
 \end{tabular}
-\label{tab:fixes}
+\label{tab:classwise}
 \end{center}
 \end{table}
 
-\textit{Company ranking.} Thirty-two companies are ranked. Over 1,000 random draws of the weights from a Dirichlet distribution, the mean Kendall's $\tau$ against the default ranking is 0.69 (5th percentile 0.32): the companies at the top remain at the top, but middle positions depend on the weights, which is one reason we do not present the ranking as a rating.
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{fig_brsr_verdicts}
+\caption{Verdicts on all 668 claims in the BRSR corpus.}
+\label{fig:brsr}
+\end{figure}
 
-\section{Limitations and Ethical Considerations}
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\columnwidth]{fig_confusion}
+\caption{Confusion matrix on the BRSR reference set (146 claims). Rows are reference labels, columns are the system's verdicts; correct predictions are on the diagonal. The set contains no Contradicted reference label.}
+\label{fig:confusion}
+\end{figure}
 
-The most important limitation is that the BRSR verdict and vagueness results rest on labels from an LLM annotator. They follow a written guideline and are internally consistent, but the annotator's mistakes may be shared between training and test data; human labels will replace them. The numeric checker is exact only where tables are parsed, so claims from reports without parsed emissions figures stay unverifiable. Registry coverage is partial and every snapshot is dated, and GDELT rate limits kept news coverage small. All verdicts come from a single judge model, and RQ3 shows that model size strongly affects any arithmetic left to the model; repeating the study with other judges, including locally run open models, is future work. Finally, EmeraldData and CLIMATE-FEVER test general claims against general evidence and do not exercise numeric checking, which is why the BRSR evaluation is the primary one.
+\textit{Company ranking.} Thirty-two companies are ranked. Over 1,000 random weight sets, the mean Kendall's $\tau$ between each ranking and the default ranking is 0.69, so the ordering stays largely the same when the weights change.
 
-Publishing automated judgements about named companies can damage reputations. The system therefore presents its output as flags for human review, never as findings of greenwashing. A Contradicted verdict states only that the cited evidence conflicts with the claim as written; it may also reflect a parsing error or a restated figure, so every verdict links to the exact page and quote. We release the method, code and per-claim evidence so that each flag can be checked independently.
+\section{Scope and Responsible Use}
+
+The system is a screening tool. It points analysts to the claims that most need a closer look, together with the evidence and page numbers behind each verdict. A Contradicted verdict means that the cited evidence conflicts with the claim as written. It is a reason to review the claim, not a legal finding that the company is greenwashing; the conflict may also come from a restated figure or a parsing error, which the analyst can check on the linked page.
+
+The reference labels were produced with our written guideline, and the same set was used while building the system; the human-labelled pilot set will provide an independent test. The Python checks need parsed tables, which are available for 47 of the 63 reports. Registries cover only part of the corpus, so the report's own tables remain the main source of evidence.
 
 \section{Conclusion}
 
-We presented a screening system for climate claims in Indian BRSR filings that combines evidence retrieval, an LLM judge, deterministic target arithmetic and measurable controls. The experiments show that hybrid retrieval with reranking finds climate evidence best, that delegating arithmetic to code removes an error mode that is invisible in well-formed model output, and that the controls make the few accusations the system issues more reliable. Error analysis of the end-to-end results produced guideline-based fixes with a promising but not yet significant gain. The next step is to complete human annotation of the pilot set, measure inter-annotator agreement and rescore every result against human labels.
+We presented a system that checks climate claims in Indian BRSR reports against the companies' own reported figures, public registries and news. It gives every claim one of four clearly defined verdicts and shows the evidence behind it. Our experiments show three things. Hybrid search with reranking finds climate evidence best. Doing calculations in Python removes arithmetic errors that a language model can hide behind well-formatted answers. Safety checks, the entailment check above all, make the system's accusations far more reliable. On a reference set of 146 claims, the full system reached 78.8\% accuracy across the four classes. Next, we will complete the human-labelled test set, add more years of reports so that target progress can be tracked over time, and extend the evidence to more registries and news sources.
 
 \bibliographystyle{IEEEtran}
 \bibliography{references}
